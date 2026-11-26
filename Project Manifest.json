@@ -937,6 +937,32 @@
           }
         ],
         "image_generation": "Not used; theme images must be existing sourced artwork unless the user explicitly requests generated artwork."
+      },
+      "jujutsu_kaisen": {
+        "franchise": "Jujutsu Kaisen",
+        "shared_by": [
+          "Jujutsu Kaisen — Story",
+          "Jujutsu Kaisen — RPG"
+        ],
+        "css_path": "Bots/Jujutsu Kaisen/Chat Theme/JJK.Chat Theme.css",
+        "background_images_packaged": [],
+        "background_image_candidates": [
+          {
+            "bot": "Jujutsu Kaisen — Story",
+            "title": "Shibuya Incident subway ensemble key visual",
+            "source": "https://animecorner.me/king-gnu-to-perform-jujutsu-kaisen-season-2-shibuya-incident-arc-opening-song/",
+            "image": "https://static.animecorner.me/2023/08/jujutsu-kaisen-shibuya-incident-opening-king-gnu-anime.jpg",
+            "status": "Selected source; image binary is not included in this release."
+          },
+          {
+            "bot": "Jujutsu Kaisen — RPG",
+            "title": "Jujutsu Kaisen 0 ensemble battle key visual",
+            "source": "https://animeanime.jp/article/2021/10/27/64947.html",
+            "image": "https://animeanime.jp/imgs/p/jtKDOVlKAvjRrNw8SXAVejagI61Nrq_oqaqr/444732.jpg",
+            "status": "Selected source; image binary is not included in this release."
+          }
+        ],
+        "image_generation": "Not used; selected artwork is existing sourced artwork."
       }
     }
   },
