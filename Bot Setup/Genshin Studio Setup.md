@@ -179,7 +179,7 @@ SoundCloud uploader: Phirito
 
 **Allow readers to use their own API key: ON.** This is a Studio/account or reader-side permission, not a Character Card V2 field. Enable the actual reader-own-key control where available and verify with a test account. Never place secrets in bot files.
 
-**Avatar/image policy:** Both card exports intentionally leave the avatar empty. Use existing sourced Genshin artwork only; do not substitute AI-generated art or unapproved wallpapers. Artwork candidates and source links are recorded in the Project Manifest, not in a separate source-note Markdown file.
+**Avatar/image policy:** Both card exports intentionally leave the avatar empty. Use existing sourced Genshin artwork only; do not substitute AI-generated art or unapproved wallpapers. Separate existing-artwork candidates are recorded in the Project Manifest. Neither image binary is packaged yet; select the preferred image and upload it separately. Do not add a standalone source-note Markdown file.
 
 ## Import and Studio verification checklist
 

@@ -559,8 +559,13 @@
     },
     {
       "path": "Bot Setup/Genshin Studio Setup.md",
-      "size_bytes": 7995,
-      "sha256": "70641730555cd7e09c401e7327fc55d2f5bbc8e5bab7e3bb7a4cf5dd07d5f843"
+      "size_bytes": 8093,
+      "sha256": "8f14c3c8e7ceaa57afe085716108832eccb2b40ef1daea468738d2a933ece383"
+    },
+    {
+      "path": "Bots/Genshin Impact/Chat Theme/GI.Chat Theme.css",
+      "size_bytes": 6579,
+      "sha256": "4d7f1bf9a10da9a85379ec248b8e5698e74f1a0b65ae8f11ba5a37da80c50a8a"
     }
   ],
   "qa_policy": {
@@ -1014,6 +1019,33 @@
           }
         ],
         "image_generation": "Not used; selected artwork is existing sourced artwork."
+      },
+      "genshin_impact": {
+        "franchise": "Genshin Impact",
+        "shared_by": [
+          "Genshin Impact — Story",
+          "Genshin Impact — RPG"
+        ],
+        "css_path": "Bots/Genshin Impact/Chat Theme/GI.Chat Theme.css",
+        "background_images_packaged": [],
+        "background_image_candidates": [
+          {
+            "bot": "Genshin Impact — Story",
+            "title": "Genshin Impact — character ensemble promotional key visual",
+            "source": "https://genshin.hoyoverse.com/ru/news/detail/158020",
+            "image": "https://fastcdn.hoyoverse.com/content-v2/hk4e/165481/68e5404b4d597c099a863638759672c5_8279311172537721280.jpg",
+            "status": "Official HoYoverse promotional artwork candidate; image binary is not packaged."
+          },
+          {
+            "bot": "Genshin Impact — RPG",
+            "title": "Genshin Impact Version 7.1 — Snezhnaya ensemble key visual",
+            "source": "https://prtimes.jp/main/html/rd/p/000000445.000096124.html",
+            "image": "https://prcdn.freetls.fastly.net/release_image/96124/445/96124-445-4204b72bf6636455c3566a9bee94511a-1920x1080.jpg?auto=webp&fit=bounds&format=jpeg&height=1260&width=2400",
+            "resolution": "1920 × 1080 source artwork",
+            "status": "Official Version 7.1 promotional artwork candidate; image binary is not packaged."
+          }
+        ],
+        "image_generation": "Not used; existing promotional artwork candidates only. No image binary packaged."
       }
     }
   },
@@ -1313,7 +1345,13 @@
         "studio_lorebook_summary_characters": 368,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
         "size_bytes": 267400,
-        "sha256": "48e109c4c1457354ed07a44327342e0f9e916561f43a23966476a7c7bd888df6"
+        "sha256": "48e109c4c1457354ed07a44327342e0f9e916561f43a23966476a7c7bd888df6",
+        "image_candidate": {
+          "title": "Genshin Impact — character ensemble promotional key visual",
+          "source": "https://genshin.hoyoverse.com/ru/news/detail/158020",
+          "image": "https://fastcdn.hoyoverse.com/content-v2/hk4e/165481/68e5404b4d597c099a863638759672c5_8279311172537721280.jpg",
+          "status": "Official HoYoverse promotional artwork candidate; image binary is not packaged."
+        }
       },
       "Genshin_RPG": {
         "name": "Genshin Impact — RPG",
@@ -1378,7 +1416,14 @@
         "studio_lorebook_summary_characters": 465,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
         "size_bytes": 988606,
-        "sha256": "33771dc85075bc0e5b9e250e25902226216911b19cf6d30c66072ee75d0c1a18"
+        "sha256": "33771dc85075bc0e5b9e250e25902226216911b19cf6d30c66072ee75d0c1a18",
+        "image_candidate": {
+          "title": "Genshin Impact Version 7.1 — Snezhnaya ensemble key visual",
+          "source": "https://prtimes.jp/main/html/rd/p/000000445.000096124.html",
+          "image": "https://prcdn.freetls.fastly.net/release_image/96124/445/96124-445-4204b72bf6636455c3566a9bee94511a-1920x1080.jpg?auto=webp&fit=bounds&format=jpeg&height=1260&width=2400",
+          "resolution": "1920 × 1080 source artwork",
+          "status": "Official Version 7.1 promotional artwork candidate; image binary is not packaged."
+        }
       }
     },
     "story_attachment_rule": "Story receives the Genshin Universal Lorebook only. RPG receives the Genshin Impact RPG System Lorebook and the Genshin Universal Lorebook."
