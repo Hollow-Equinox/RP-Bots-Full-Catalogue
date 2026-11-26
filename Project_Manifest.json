@@ -18,6 +18,13 @@
       "internal_title": "My Hero Academia RPG Behavior Prompt Model 1",
       "sha256": "6f02135ad9c24d7e3416fb1facd2ef2dde32b456a29ec2159be1ed0fad196f0c",
       "size_bytes": 158991
+    },
+    "jujutsu_kaisen": {
+      "text_path": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.RPG Behavior Prompt Model 1.docx.txt",
+      "internal_title": "Jujutsu Kaisen RPG Behavior Prompt Model 1",
+      "text_sha256": "d94893581d43e51d611d54a9d64592ed5e32314556ab7da156fc5fd9b118b25a",
+      "text_size_bytes": 387109,
+      "source_format_status": "UTF-8 authoring source is committed as .docx.txt. The binary .docx companion is not included in this release."
     }
   },
   "system_lorebooks": {
@@ -58,6 +65,18 @@
       ],
       "sha256": "b649ad8ed8db8b94cb041e3564ac4f1aaf1c3d43cf093cf15a8457c3a3e0e2e2",
       "size_bytes": 643624
+    },
+    "jujutsu_kaisen": {
+      "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.RPG System Lorebook.json",
+      "model": "1",
+      "entries": 165,
+      "indexes": [
+        "24a Reference Cursed Technique Index",
+        "24b Reference Jujutsu Mastery Index",
+        "24c Reference Cursed Tool and Object Index"
+      ],
+      "sha256": "99e873a42166cd11d9bd7be88429a99263cd54933c919c3612560d6bcc1dfbcd",
+      "size_bytes": 571114
     }
   },
   "hp_setting_lorebooks": {
@@ -211,6 +230,10 @@
     "MHA_RPG": [
       "MHA RPG System Lorebook",
       "MHA Universal Lorebook"
+    ],
+    "JJK_RPG": [
+      "JJK RPG System Lorebook",
+      "JJK Universal Lorebook"
     ]
   },
   "story_bot_attachment_rule": "Story bots receive factual setting references only. RPG system lorebooks and RPG behaviour prompts are attached only to their corresponding RPG bots.",
@@ -225,7 +248,16 @@
     "hybrid_1991_setting_establishes_ancient_magic": true,
     "mha_prompt_self_contained": true,
     "mha_campaign_period_is_user_selected": true,
-    "mha_quirk_reference_presence_grants_ownership": false
+    "mha_quirk_reference_presence_grants_ownership": false,
+    "jjk_prompt_self_contained": true,
+    "jjk_rpg_system_self_contained": true,
+    "jjk_campaign_period_is_user_selected": true,
+    "jjk_modulo_is_separate_2086_branch": true,
+    "jjk_cursed_energy_is_single_native_resource": true,
+    "jjk_sorcerer_grade_is_not_rpg_tier_or_level": true,
+    "jjk_technique_reference_presence_grants_ownership": false,
+    "jjk_story_receives_system_lorebook": false,
+    "jjk_rpg_receives_system_lorebook": true
   },
   "bot_setup_documents": [
     "Bot_Setup/RPG_File_Creation_Master_Instructions.docx",
@@ -233,7 +265,8 @@
     "Bot_Setup/RPG_Project_Release_Notes.docx",
     "Bot_Setup/RPG_Private_Source_and_Dependency_Mapping.docx",
     "Bot_Setup/MHA Studio Setup.md",
-    "Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx.txt"
+    "Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx.txt",
+    "Bot_Setup/JJK Studio Setup.md"
   ],
   "removed_from_new_baseline": [
     "Proposal audit/register",
@@ -295,8 +328,8 @@
     },
     {
       "path": "Bots/File Prefix Key.txt",
-      "size_bytes": 130,
-      "sha256": "563e78d26c6f05577f295d5a70bba319355d2a78c1d13c9ead1840d2062cfd6b"
+      "size_bytes": 161,
+      "sha256": "92ffd5c601a33215b39a3d0eeef4d3a41b8cc7f80997a444f11499b4df7b642c"
     },
     {
       "path": "Bots/Generic/Behavior Prompts/Ge.RPG Behavior Prompt Model 1.docx",
@@ -400,8 +433,8 @@
     },
     {
       "path": "Bots/Lorebook Entry Prefix Key.txt",
-      "size_bytes": 194,
-      "sha256": "80e9dbb848e628573e4815e736d37d3804b9a619e3a4d920dd16322f8f016025"
+      "size_bytes": 225,
+      "sha256": "f953a29fc51cf1d8913b816d334a3b4ac9de71c49bbb2eb2ba9b52c7d099e225"
     },
     {
       "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Behavior Prompt Model 1.docx",
@@ -452,6 +485,36 @@
       "path": "QA_Tools/run_release_qa.py",
       "size_bytes": 33568,
       "sha256": "6fe16bc2a4bede4616404255bea802c67b54dd2f01d7a78b753fb4352e4f6292"
+    },
+    {
+      "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
+      "size_bytes": 255073,
+      "sha256": "a3f6935ecc411c174677603a6a8b693e230d6fc8750b0d453977465938b748ba"
+    },
+    {
+      "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
+      "size_bytes": 872468,
+      "sha256": "511aa537860e5c7dac7ab48db46e4fe6b095a3ac8a448db04b07012890c175ee"
+    },
+    {
+      "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.Universal Lorebook.json",
+      "size_bytes": 200167,
+      "sha256": "430d79b80e9dcfeae1b8fbccefc14b2f426c7c69147bac210f387391eedebb07"
+    },
+    {
+      "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.RPG System Lorebook.json",
+      "size_bytes": 571114,
+      "sha256": "99e873a42166cd11d9bd7be88429a99263cd54933c919c3612560d6bcc1dfbcd"
+    },
+    {
+      "path": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.RPG Behavior Prompt Model 1.docx.txt",
+      "size_bytes": 387109,
+      "sha256": "d94893581d43e51d611d54a9d64592ed5e32314556ab7da156fc5fd9b118b25a"
+    },
+    {
+      "path": "Bot_Setup/JJK Studio Setup.md",
+      "size_bytes": 9084,
+      "sha256": "c887b0d289ac1cebac71f5c202d38a4f08068c55c5c8db5a70dcfc89300af530"
     }
   ],
   "qa_policy": {
@@ -828,6 +891,20 @@
         "system_prompt_characters": 5999,
         "max_characters": 24000,
         "within_limit": true
+      },
+      {
+        "name": "Jujutsu Kaisen — Story",
+        "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
+        "system_prompt_characters": 6531,
+        "max_characters": 24000,
+        "within_limit": true
+      },
+      {
+        "name": "Jujutsu Kaisen — RPG",
+        "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
+        "system_prompt_characters": 10684,
+        "max_characters": 24000,
+        "within_limit": true
       }
     ]
   },
@@ -868,5 +945,186 @@
         "image_generation": "Not used; theme images must be existing sourced artwork unless the user explicitly requests generated artwork."
       }
     }
+  },
+  "jjk_setting_lorebooks": {
+    "manifest_type": "JJK factual setting-lorebook architecture",
+    "purpose": "One integrated factual JJK setting reference shared by Story and RPG; RPG mechanics remain a separate Lorebook.",
+    "architecture_rules": {
+      "system_lorebook_is_separate": true,
+      "single_integrated_setting_reference": true,
+      "campaign_period_selected_per_bot_or_chat": true,
+      "story_bots_receive_system_lorebook": false,
+      "rpg_bots_receive_system_lorebook": true,
+      "original_manga_continuity_through": "Chapter 271",
+      "prequel": "Jujutsu Kaisen 0",
+      "optional_future_branch": "Jujutsu Kaisen Modulo (2086)"
+    },
+    "setting_reference": {
+      "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.Universal Lorebook.json",
+      "entries": 117,
+      "intended_for": [
+        "Jujutsu Kaisen — Story",
+        "Jujutsu Kaisen — RPG"
+      ],
+      "sha256": "430d79b80e9dcfeae1b8fbccefc14b2f426c7c69147bac210f387391eedebb07",
+      "size_bytes": 200167
+    },
+    "shared_mechanics_lorebook": {
+      "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.RPG System Lorebook.json",
+      "entries": 165,
+      "attached_to": [
+        "Jujutsu Kaisen — RPG"
+      ],
+      "sha256": "99e873a42166cd11d9bd7be88429a99263cd54933c919c3612560d6bcc1dfbcd",
+      "size_bytes": 571114
+    },
+    "bot_loadouts": {
+      "JJK_Story": [
+        "JJK Universal Lorebook"
+      ],
+      "JJK_RPG": [
+        "JJK RPG System Lorebook",
+        "JJK Universal Lorebook"
+      ]
+    },
+    "important_boundaries": {
+      "setting_reference_does_not_grant_technique_ownership": true,
+      "technique_exposure_is_not_acquisition": true,
+      "canon_sorcerer_grade_does_not_map_to_rpg_tier_level": true,
+      "campaign_period_is_user_selected": true,
+      "modulo_future_branch_is_separate": true,
+      "canon_events_are_mandatory": false
+    }
+  },
+  "jjk_bot_exports": {
+    "format": "chara_card_v2",
+    "image_policy": "No image/avatar is embedded in either card export; picture intentionally left unassigned for manual selection.",
+    "bots": {
+      "JJK_Story": {
+        "name": "Jujutsu Kaisen — Story",
+        "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
+        "attachments": [
+          "JJK Universal Lorebook"
+        ],
+        "alternate_greetings": 9,
+        "character_book_entries": 117,
+        "universal_lorebook_entries": 117,
+        "system_prompt_characters": 6531,
+        "alternate_greeting_characters": [
+          1208,
+          1250,
+          1278,
+          1225,
+          1138,
+          1106,
+          1016,
+          994,
+          997
+        ],
+        "creator_notes_characters": 2386,
+        "first_message_characters": 1385,
+        "example_dialogue_characters": 1335,
+        "scenario_characters": 610,
+        "personality_characters": 479,
+        "avatar_embedded": false,
+        "studio_settings_companion": "Bot_Setup/JJK Studio Setup.md",
+        "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
+        "recommended_models": {
+          "primary": "K3 (Moonshot)",
+          "alternative": "GLM 5.3 (Zhipu)"
+        },
+        "soundtrack": {
+          "track": "Jujutsu Kaisen OP 1 Lo-Fi — Kaikai Kitan (Eve)",
+          "artist": "DLoSnipe",
+          "service": "SoundCloud",
+          "url": "https://m.soundcloud.com/dlo-snipe/jujutsu-kaisen-op-1-lo-fi-kaikai-kitan-evedlosnipe"
+        },
+        "sheet_mode": "disabled_for_story",
+        "sheet_tracker_enabled": false,
+        "sheet_field_guidance": "Character Sheet OFF; Bonds, Scene/World, People/Cast and Choices ON. Extra Sheet Entries, Custom Blocks and Starting Values empty.",
+        "studio_tags": [
+          "action",
+          "adventure",
+          "comedy",
+          "drama",
+          "mystery",
+          "scenario",
+          "slice-of-life",
+          "school",
+          "anime"
+        ],
+        "studio_tag_count": 9,
+        "studio_tagline": "Open-ended, character-driven Jujutsu Kaisen Story Mode. Explore jujutsu society and let the world respond to your choices.",
+        "studio_lorebook_summary_characters": 480,
+        "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
+        "size_bytes": 255073,
+        "sha256": "a3f6935ecc411c174677603a6a8b693e230d6fc8750b0d453977465938b748ba"
+      },
+      "JJK_RPG": {
+        "name": "Jujutsu Kaisen — RPG",
+        "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
+        "attachments": [
+          "JJK RPG System Lorebook",
+          "JJK Universal Lorebook"
+        ],
+        "alternate_greetings": 9,
+        "character_book_entries": 282,
+        "universal_lorebook_entries": 117,
+        "rpg_system_lorebook_entries": 165,
+        "system_prompt_characters": 10684,
+        "alternate_greeting_characters": [
+          1300,
+          1180,
+          1161,
+          1026,
+          980,
+          1019,
+          991,
+          957,
+          1004
+        ],
+        "creator_notes_characters": 4712,
+        "first_message_characters": 1955,
+        "example_dialogue_characters": 1173,
+        "scenario_characters": 686,
+        "personality_characters": 355,
+        "avatar_embedded": false,
+        "studio_settings_companion": "Bot_Setup/JJK Studio Setup.md",
+        "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
+        "recommended_models": {
+          "primary": "GLM 5.3 (Zhipu)",
+          "alternative": "K3 (Moonshot)"
+        },
+        "soundtrack": {
+          "track": "Jujutsu Kaisen OP 1 Lo-Fi — Kaikai Kitan (Eve)",
+          "artist": "DLoSnipe",
+          "service": "SoundCloud",
+          "url": "https://m.soundcloud.com/dlo-snipe/jujutsu-kaisen-op-1-lo-fi-kaikai-kitan-evedlosnipe"
+        },
+        "sheet_mode": "default_rpg_tracker_no_custom_entries",
+        "sheet_tracker_enabled": true,
+        "sheet_field_guidance": "Character Sheet ON with Bonds, Scene/World, People/Cast and Choices ON. Extra Sheet Entries, Custom Blocks and Starting Values empty.",
+        "studio_tags": [
+          "action",
+          "adventure",
+          "comedy",
+          "drama",
+          "mystery",
+          "scenario",
+          "slice-of-life",
+          "school",
+          "anime",
+          "RPG",
+          "Game"
+        ],
+        "studio_tag_count": 11,
+        "studio_tagline": "An always-on Jujutsu Kaisen RPG. Develop your jujutsu, master Cursed Energy, and shape the world through play.",
+        "studio_lorebook_summary_characters": 541,
+        "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
+        "size_bytes": 872468,
+        "sha256": "511aa537860e5c7dac7ab48db46e4fe6b095a3ac8a448db04b07012890c175ee"
+      }
+    },
+    "story_attachment_rule": "Story receives the JJK Universal Lorebook only. RPG receives both the JJK RPG System Lorebook and the JJK Universal Lorebook."
   }
 }
