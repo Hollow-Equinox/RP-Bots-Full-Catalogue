@@ -278,11 +278,10 @@ if studio_setup_path.exists():
 # Franchise-wide MHA chat theme: one shared stylesheet, optional source links, no generated/embedded artwork.
 theme_meta=manifest_data.get('chat_themes',{}).get('themes',{}).get('my_hero_academia',{})
 theme_css_rel=theme_meta.get('css_path','Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css')
-theme_src_rel=theme_meta.get('background_sources_path','Bots/My Hero Academia/Chat Theme/MHA.Chat Theme Background Sources.md')
+theme_src_rel=theme_meta.get('background_sources_path')
 theme_css_path=ROOT/theme_css_rel
-theme_src_path=ROOT/theme_src_rel
 check(theme_css_path.exists(), 'MHA franchise-wide chat theme CSS exists')
-check(theme_src_path.exists(), 'MHA existing background image source list exists')
+check(not theme_src_rel, 'MHA source links remain in the project manifest without a separate .md source note')
 if theme_css_path.exists():
     css=theme_css_path.read_text(encoding='utf-8')
     check(len(css)<20000, 'MHA chat theme CSS is below 20,000 characters', f'{len(css)} characters')
