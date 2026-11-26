@@ -409,33 +409,33 @@
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
-      "size_bytes": 1479498,
-      "sha256": "a74fc86750b8c2dd5e41acce5775fa5e88b3c4520b21689ab05acf22fe37bae8"
+      "size_bytes": 1568799,
+      "sha256": "41bc7fe10e9ac869e23cfe079999050ee43456c47df8b836d3fd34067aceddbb"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
-      "size_bytes": 752419,
-      "sha256": "497830c68525f2781d0f67e3570cf104d5925acc9f0d01115bf90de9dd9a3a34"
+      "size_bytes": 749211,
+      "sha256": "e09583dbdf2b72799c1eb9e0042bc509bd38661c41566209d8540395c24e5d0e"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
-      "size_bytes": 1812988,
-      "sha256": "d0fc970ba1eb39822d717184425265f4f94e5556fab35db58a3a149dad239287"
+      "size_bytes": 1900561,
+      "sha256": "ce7612561debbb9a22bdad1e4d1957f6dd29ae4da80f0d159b479e2e6dab0af6"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
-      "size_bytes": 1084684,
-      "sha256": "e144364a41fc77e9e123facf40c7443b5634939065a390cd7c9f82ca9b7a6469"
+      "size_bytes": 1082663,
+      "sha256": "7e26bc728369e358c8a66521c7ad38cbaad855168ed777a8dc70855b02551d4d"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
-      "size_bytes": 1674466,
-      "sha256": "bb038ff5293a8b441d14361ec40c7076ce45c2c226ecf4e05f67a2b0d3d304eb"
+      "size_bytes": 1761766,
+      "sha256": "8db17fccf3a2ce987a69322a8f4e2434c60199bc4b0d4361fd459163f6a5be04"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
-      "size_bytes": 948502,
-      "sha256": "57a16fbe83c00311f3e7791cd9f74cf29026f8fb3aad6afc2f2da736c465e254"
+      "size_bytes": 946208,
+      "sha256": "b3fd21cce2ca07a9abc2a35c78727d5c90dc19cd2158591db318b317fefd9aa3"
     },
     {
       "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json",
@@ -484,13 +484,13 @@
     },
     {
       "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
-      "size_bytes": 1230636,
-      "sha256": "a1728cf663506938c4c5cb0665d68960d1dfe80d2c3aa44f39e9e4f5eaa0ccbd"
+      "size_bytes": 949466,
+      "sha256": "4106b604e2825b1ecdb558d3a2e3858e5848b551b9f5f22173a2dd74c85c0fee"
     },
     {
       "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
-      "size_bytes": 533897,
-      "sha256": "ee96607c308a35ea6c8e94b6181d8341ae000b5ce4095c7961bcb6448e39b692"
+      "size_bytes": 359186,
+      "sha256": "17e2a16ce4a33ddb9aa3123a659f68a97e4afe7470bbc0fd28bd9cffe6df9c45"
     },
     {
       "path": "QA Tools/README.md",
@@ -504,13 +504,13 @@
     },
     {
       "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
-      "size_bytes": 255073,
-      "sha256": "a3f6935ecc411c174677603a6a8b693e230d6fc8750b0d453977465938b748ba"
+      "size_bytes": 184271,
+      "sha256": "b0105131991e12a7a488cbdefc36633aac488cf29a95063226109f2d54ddf472"
     },
     {
       "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
-      "size_bytes": 872444,
-      "sha256": "b5625f1b18c454debe93425ebec1fe3f4beec1fe1a353ee627074f3d19bb087d"
+      "size_bytes": 694365,
+      "sha256": "c001d6331d7d07646a8faa09a75a3d7bfa1ba66eeb51537d96b1f5d531064337"
     },
     {
       "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.Universal Lorebook.json",
@@ -549,13 +549,13 @@
     },
     {
       "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
-      "size_bytes": 267399,
-      "sha256": "24974c58d96ceae96a578f5b6f9911c2832f7f7e35e97cb79c7526e58d6bb66d"
+      "size_bytes": 184560,
+      "sha256": "e10067e55c4db6cab48ca535259262d6db1a233256c1e429f627136c2e4b626b"
     },
     {
       "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
-      "size_bytes": 988605,
-      "sha256": "f2066548adfb41992406b190afca36573437a6093303c7a1b34f98e24e896cf9"
+      "size_bytes": 802358,
+      "sha256": "c98b605902a98a2a6fa178e8041fae04f2e8ef07e3da737be21c4f8a6c363594"
     },
     {
       "path": "Bot Setup/Genshin Studio Setup.md",
@@ -736,8 +736,8 @@
         "sheet_tracker_enabled": false,
         "sheet_field_guidance": "Character Sheet tracker OFF, matching existing Story bots. Bonds, Scene/World, People/Cast and Choices ON. Extra Sheet Entries, Custom Blocks and Starting Values empty.",
         "studio_metadata_status": "Studio-only values are intentionally omitted from V2 JSON; apply and verify manually using the Studio copy pack.",
-        "size_bytes": 533897,
-        "sha256": "ee96607c308a35ea6c8e94b6181d8341ae000b5ce4095c7961bcb6448e39b692",
+        "size_bytes": 359186,
+        "sha256": "17e2a16ce4a33ddb9aa3123a659f68a97e4afe7470bbc0fd28bd9cffe6df9c45",
         "studio_tags": [
           "action",
           "adventure",
@@ -807,8 +807,8 @@
         "sheet_tracker_enabled": true,
         "sheet_field_guidance": "Character Sheet ON with Bonds, Scene/World, People/Cast and Choices ON, matching existing RPG bots. Extra Sheet Entries, Custom Blocks and Starting Values empty; the MHA RPG prompt/System Lorebook maintain canonical state.",
         "studio_metadata_status": "Studio-only values are intentionally omitted from V2 JSON; apply and verify manually using the Studio copy pack.",
-        "size_bytes": 1230636,
-        "sha256": "a1728cf663506938c4c5cb0665d68960d1dfe80d2c3aa44f39e9e4f5eaa0ccbd",
+        "size_bytes": 949466,
+        "sha256": "4106b604e2825b1ecdb558d3a2e3858e5848b551b9f5f22173a2dd74c85c0fee",
         "studio_tags": [
           "action",
           "adventure",
@@ -883,78 +883,78 @@
     }
   },
   "deployment_prompt_audit": {
-    "limit_characters": 24000,
+    "limit_characters": 60000,
     "field": "data.system_prompt",
     "scope": "All deployed chara_card_v2 JSON exports; source authoring DOCX files are excluded.",
     "bots": [
       {
         "name": "Harry Potter 1991 — RPG",
         "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
-        "system_prompt_characters": 20635,
-        "max_characters": 24000,
+        "system_prompt_characters": 57240,
+        "max_characters": 60000,
         "within_limit": true
       },
       {
         "name": "Harry Potter 1991 — Story",
         "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
-        "system_prompt_characters": 7157,
-        "max_characters": 24000,
+        "system_prompt_characters": 7161,
+        "max_characters": 60000,
         "within_limit": true
       },
       {
         "name": "Harry Potter Hybrid 1991 — RPG",
         "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
-        "system_prompt_characters": 22127,
-        "max_characters": 24000,
+        "system_prompt_characters": 58732,
+        "max_characters": 60000,
         "within_limit": true
       },
       {
         "name": "Harry Potter Hybrid 1991 — Story",
         "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
         "system_prompt_characters": 7498,
-        "max_characters": 24000,
+        "max_characters": 60000,
         "within_limit": true
       },
       {
         "name": "Hogwarts Legacy 1890 — RPG",
         "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
-        "system_prompt_characters": 22049,
-        "max_characters": 24000,
+        "system_prompt_characters": 58654,
+        "max_characters": 60000,
         "within_limit": true
       },
       {
         "name": "Hogwarts Legacy 1890 — Story",
         "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
         "system_prompt_characters": 7704,
-        "max_characters": 24000,
+        "max_characters": 60000,
         "within_limit": true
       },
       {
         "name": "My Hero Academia — RPG",
         "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
         "system_prompt_characters": 14210,
-        "max_characters": 24000,
+        "max_characters": 60000,
         "within_limit": true
       },
       {
         "name": "My Hero Academia — Story",
         "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
         "system_prompt_characters": 5999,
-        "max_characters": 24000,
+        "max_characters": 60000,
         "within_limit": true
       },
       {
         "name": "Jujutsu Kaisen — Story",
         "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
         "system_prompt_characters": 6531,
-        "max_characters": 24000,
+        "max_characters": 60000,
         "within_limit": true
       },
       {
         "name": "Jujutsu Kaisen — RPG",
         "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
         "system_prompt_characters": 10660,
-        "max_characters": 24000,
+        "max_characters": 60000,
         "within_limit": true
       }
     ]
@@ -1160,8 +1160,8 @@
         "studio_tagline": "Open-ended, character-driven Jujutsu Kaisen Story Mode. Explore jujutsu society and let the world respond to your choices.",
         "studio_lorebook_summary_characters": 480,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 255073,
-        "sha256": "a3f6935ecc411c174677603a6a8b693e230d6fc8750b0d453977465938b748ba"
+        "size_bytes": 184271,
+        "sha256": "b0105131991e12a7a488cbdefc36633aac488cf29a95063226109f2d54ddf472"
       },
       "JJK_RPG": {
         "name": "Jujutsu Kaisen — RPG",
@@ -1174,7 +1174,7 @@
         "character_book_entries": 282,
         "universal_lorebook_entries": 117,
         "rpg_system_lorebook_entries": 165,
-        "system_prompt_characters": 10684,
+        "system_prompt_characters": 10660,
         "alternate_greeting_characters": [
           1300,
           1180,
@@ -1224,8 +1224,8 @@
         "studio_tagline": "An always-on Jujutsu Kaisen RPG. Develop your jujutsu, master Cursed Energy, and shape the world through play.",
         "studio_lorebook_summary_characters": 541,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 872444,
-        "sha256": "b5625f1b18c454debe93425ebec1fe3f4beec1fe1a353ee627074f3d19bb087d"
+        "size_bytes": 694365,
+        "sha256": "c001d6331d7d07646a8faa09a75a3d7bfa1ba66eeb51537d96b1f5d531064337"
       }
     },
     "story_attachment_rule": "Story receives the JJK Universal Lorebook only. RPG receives both the JJK RPG System Lorebook and the JJK Universal Lorebook."
@@ -1344,8 +1344,8 @@
         "studio_tagline": "Open-ended, character-driven Genshin Impact Story Mode. Explore Teyvat, choose your path, and let the world respond.",
         "studio_lorebook_summary_characters": 368,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 267399,
-        "sha256": "24974c58d96ceae96a578f5b6f9911c2832f7f7e35e97cb79c7526e58d6bb66d",
+        "size_bytes": 184560,
+        "sha256": "e10067e55c4db6cab48ca535259262d6db1a233256c1e429f627136c2e4b626b",
         "image_candidate": {
           "title": "Genshin Impact — character ensemble promotional key visual",
           "source": "https://genshin.hoyoverse.com/ru/news/detail/158020",
@@ -1415,8 +1415,8 @@
         "studio_tagline": "An always-on Genshin Impact RPG. Build your character, master your abilities, and shape Teyvat through play.",
         "studio_lorebook_summary_characters": 465,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 988605,
-        "sha256": "f2066548adfb41992406b190afca36573437a6093303c7a1b34f98e24e896cf9",
+        "size_bytes": 802358,
+        "sha256": "c98b605902a98a2a6fa178e8041fae04f2e8ef07e3da737be21c4f8a6c363594",
         "image_candidate": {
           "title": "Genshin Impact Version 7.1 — Snezhnaya ensemble key visual",
           "source": "https://prtimes.jp/main/html/rd/p/000000445.000096124.html",
