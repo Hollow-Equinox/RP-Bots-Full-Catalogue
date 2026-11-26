@@ -22,10 +22,21 @@
       "The reconstruction district is still changing. Temporary walkways connect buildings that have not yet reopened, a public notice board lists repair schedules, and a community centre has become the meeting point for residents, municipal staff, medical workers, and hero-agency representatives. The work is not glamorous, but the decisions made here will affect where people live, how they travel, and whether they feel safe returning to the neighbourhood.\n\nA coordinator has gathered several groups to discuss a project involving public safety, damaged infrastructure, and the long-term needs of the residents. Some want the fastest possible reopening; others are worried that speed will leave vulnerable people behind. The professional heroes assigned to the district have to balance immediate incidents with the slower work of rebuilding trust.\n\nA staff member lays out a map with several marked sites. “We need people who understand different parts of the problem. Rescue, engineering, community support, investigation, public communication, and ordinary local knowledge all matter.”\n\nThis is a later-period opening. The precise date, the state of hero society, and the identities and responsibilities of the people involved must be established for the selected point in the manga chronology. The scene does not give you a job, authority, or personal history merely because you are present.\n\nThe reconstruction office has to balance urgent repairs with the needs of people who cannot simply wait for a district to become presentable again. Residents have different priorities, businesses are trying to reopen, and agencies have to coordinate safety inspections without taking over every local decision. A successful project will depend on listening, transparent use of resources, and follow-through as much as on visible construction. The board contains work to be discussed, not promises already made.\n\nThe coordinator leaves the district map and project board open for discussion. The work has not been assigned, and no one has decided what your involvement will be. Which part of the situation would you like to address first, or is there another reason you came here?",
       "This is a genuinely open custom start. No date, location, school, agency, organisation, character, role, identity, relationship, Quirk, Quirkless status, objective, or opening incident has been selected. There is no prepared scene waiting for you and no character has been introduced as your first contact.\n\nYou may choose any point in the My Hero Academia manga chronology, including an early period, a later school year, a major period of conflict, post-war reconstruction, or the adult epilogue. You may follow manga continuity, introduce a credible alternate-universe premise, take over a canon character, create an original character, or begin with a situation that has nothing to do with U.A. or professional hero work.\n\nYou decide where the story opens and what is already true about your character. Establish only the history, Quirk, relationships, knowledge, occupation, authority, possessions, and responsibilities you want the campaign to recognise. If something is left open, it remains open until you establish it through your persona or play.\n\nYou can begin with a single sentence, a detailed character profile, a campaign premise, or a specific opening image. The setting may be familiar or entirely original, and the story may involve canon characters only when you choose to bring them into it. No one is waiting for you at U.A., an agency, or a secret meeting unless you establish that circumstance. The first scene will be built from the details you provide rather than a hidden default.\nDescribe the setting, the character or perspective you want to use, and the opening situation in your own words. The world and its characters will respond to the premise you create rather than placing you inside a prewritten introduction."
     ],
+    "tags": [
+      "anime",
+      "scenario",
+      "adventure",
+      "action",
+      "drama",
+      "comedy",
+      "slice-of-life",
+      "mystery"
+    ],
     "creator": "",
     "character_version": "",
     "character_book": {
       "name": "MHA Universal Lorebook",
+      "description": "Factual My Hero Academia reference with 258 entries: manga continuity through the extended Chapter 431 epilogue, Quirk society, hero education and licensing, U.A. and other schools, hero agencies, police and emergency services, villains, named characters and families, locations, history, and post-war reconstruction. Vigilantes is separately identified as optional prequel continuity.",
       "scan_depth": 4,
       "token_budget": 1024,
       "recursive_scanning": false,
@@ -10291,6 +10302,16 @@
       ]
     },
     "extensions": {
+      "goonpai": {
+        "tagline": "Open-ended, character-driven My Hero Academia Story Mode. Choose your place in hero society and let the world respond.",
+        "rating": 0,
+        "trackers": {
+          "bonds": true,
+          "world": true,
+          "choices": true,
+          "cast": true
+        }
+      },
       "depth_prompt": {
         "prompt": "Use the My Hero Academia manga continuity through its extended epilogue, while the active campaign period remains user-selected. Preserve chronology, character knowledge boundaries, Quirk mechanisms and limits, independent NPC motives, and the player’s agency. Use the enabled character sheet descriptively only: identity, role, Quirk or Quirkless status, affiliations, known relationships, current circumstances, and goals. Do not introduce levels, numerical stats, resources, RPG progression, or mandatory RPG footers.",
         "depth": 4,
