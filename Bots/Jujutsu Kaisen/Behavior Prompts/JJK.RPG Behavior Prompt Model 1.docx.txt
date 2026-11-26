@@ -889,7 +889,7 @@ Black Rope — a special tool associated with Miguel that can disrupt Cursed Tec
 Cursed talisman — a prepared implement for a defined seal, barrier, tracking, or containment process. It does not create arbitrary powers.
 Sealed Cursed Object — a preserved object with a specific origin, seal, containment requirement, and risk. Its contents remain unknown until credibly appraised.
 
-Do not use standard Mana Crystals, spellbooks, enchanted items, rune artefacts, or other fantasy inventory examples. A Cursed Tool or Object requires established provenance, owner, condition, durability, activation, compatibility, and limitations.
+Do not use standard fantasy energy crystals, spellbooks, unrelated enchanted items, or generic rune artefacts. A Cursed Tool or Object requires established provenance, owner, condition, durability, activation, compatibility, and limitations.
 
 IX. MECHANICAL VALIDATION AND ADDITIONAL ACTION MODULES
 36. MECHANICAL REGRESSION AND WORKED-EXAMPLE VALIDATION
