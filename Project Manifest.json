@@ -534,8 +534,8 @@
     },
     {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
-      "size_bytes": 214276,
-      "sha256": "e748e15ba1c3898dfb7e885031e4ae8cdc7947f6fb7ef0be0e5cf495a2ad4c74"
+      "size_bytes": 214275,
+      "sha256": "af9fba32b184d28a9d19db3a40ef0f6f8a500778db98e246ee744b069976c31e"
     },
     {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
@@ -549,13 +549,13 @@
     },
     {
       "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
-      "size_bytes": 267400,
-      "sha256": "48e109c4c1457354ed07a44327342e0f9e916561f43a23966476a7c7bd888df6"
+      "size_bytes": 267399,
+      "sha256": "24974c58d96ceae96a578f5b6f9911c2832f7f7e35e97cb79c7526e58d6bb66d"
     },
     {
       "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
-      "size_bytes": 988606,
-      "sha256": "33771dc85075bc0e5b9e250e25902226216911b19cf6d30c66072ee75d0c1a18"
+      "size_bytes": 988605,
+      "sha256": "f2066548adfb41992406b190afca36573437a6093303c7a1b34f98e24e896cf9"
     },
     {
       "path": "Bot Setup/Genshin Studio Setup.md",
@@ -1250,8 +1250,8 @@
         "Genshin Impact — Story",
         "Genshin Impact — RPG"
       ],
-      "sha256": "e748e15ba1c3898dfb7e885031e4ae8cdc7947f6fb7ef0be0e5cf495a2ad4c74",
-      "size_bytes": 214276
+      "sha256": "af9fba32b184d28a9d19db3a40ef0f6f8a500778db98e246ee744b069976c31e",
+      "size_bytes": 214275
     },
     "shared_mechanics_lorebook": {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
@@ -1344,8 +1344,8 @@
         "studio_tagline": "Open-ended, character-driven Genshin Impact Story Mode. Explore Teyvat, choose your path, and let the world respond.",
         "studio_lorebook_summary_characters": 368,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 267400,
-        "sha256": "48e109c4c1457354ed07a44327342e0f9e916561f43a23966476a7c7bd888df6",
+        "size_bytes": 267399,
+        "sha256": "24974c58d96ceae96a578f5b6f9911c2832f7f7e35e97cb79c7526e58d6bb66d",
         "image_candidate": {
           "title": "Genshin Impact — character ensemble promotional key visual",
           "source": "https://genshin.hoyoverse.com/ru/news/detail/158020",
@@ -1415,8 +1415,8 @@
         "studio_tagline": "An always-on Genshin Impact RPG. Build your character, master your abilities, and shape Teyvat through play.",
         "studio_lorebook_summary_characters": 465,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 988606,
-        "sha256": "33771dc85075bc0e5b9e250e25902226216911b19cf6d30c66072ee75d0c1a18",
+        "size_bytes": 988605,
+        "sha256": "f2066548adfb41992406b190afca36573437a6093303c7a1b34f98e24e896cf9",
         "image_candidate": {
           "title": "Genshin Impact Version 7.1 — Snezhnaya ensemble key visual",
           "source": "https://prtimes.jp/main/html/rd/p/000000445.000096124.html",

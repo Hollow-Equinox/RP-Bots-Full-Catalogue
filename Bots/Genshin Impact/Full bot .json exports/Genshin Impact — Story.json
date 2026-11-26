@@ -540,7 +540,7 @@
           "category": "world_info",
           "comment": "Memory and event history must remain distinct.",
           "constant": true,
-          "content": "IR MINSUL — WORLD MEMORY\n\nIrminsul is an immense metaphysical root system connected to Teyvat's memories and records. It is closely linked to the land, ley lines, and the way information about the world's past is preserved. Changes to Irminsul can alter records and memories, but they must be understood through the specific story event that causes them.\n\nA rewritten record does not license arbitrary changes to every physical event or to every character's personal experience. Distinguish documentary history, personal memory, world knowledge, and the actual sequence of events. Some beings or outsiders may be affected differently; do not generalise beyond established evidence.",
+          "content": "IRMINSUL — WORLD MEMORY\n\nIrminsul is an immense metaphysical root system connected to Teyvat's memories and records. It is closely linked to the land, ley lines, and the way information about the world's past is preserved. Changes to Irminsul can alter records and memories, but they must be understood through the specific story event that causes them.\n\nA rewritten record does not license arbitrary changes to every physical event or to every character's personal experience. Distinguish documentary history, personal memory, world knowledge, and the actual sequence of events. Some beings or outsiders may be affected differently; do not generalise beyond established evidence.",
           "enabled": true,
           "extensions": {
             "goonpai_book": "Genshin Universal Lorebook"
