@@ -4551,5 +4551,1529 @@
       "location"
     ],
     "keywordsRaw": "everyday curses, school curse, hospital curse"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "RIKA ORIMOTO AND THE ORIGINAL CURSE\n\nRika Orimoto was Yuta Okkotsu's childhood friend. After her death, Yuta's grief and unconscious Cursed Energy became entangled with the circumstances of her passing, producing the extraordinary curse known as Rika. The resulting entity was not a normal Cursed Spirit encountered during an exorcism; it was tied to Yuta's attachment, guilt, and inability to accept her death. The distinction matters because the source of the curse was not simply that Rika had been an evil person.\n\nThe original Rika and the later manifestation associated with Yuta must not be collapsed into one unchanged identity. The events of Jujutsu Kaisen 0 resolve the original curse's central bind. Later use of the name Rika refers to a different arrangement and has its own limits. A character who knows Yuta after the prequel may know the later manifestation without understanding the full childhood history.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "118",
+    "inclusionGroupRaw": "",
+    "insertion_order": 11800,
+    "key": [
+      "Rika Orimoto",
+      "Rika",
+      "Orimoto Rika"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Rika Orimoto, Rika, Orimoto Rika",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.118 | Rika Orimoto and the Original Curse",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Rika Orimoto, Rika, Orimoto Rika"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "YUTA OKKOTSU\n\nYuta Okkotsu is a sorcerer whose unusual relationship with Rika made him the centre of Jujutsu Kaisen 0. Initially inexperienced and overwhelmed by the curse attached to him, he becomes a capable combatant through training, friendship, and a difficult process of accepting responsibility. His strength is not simply a product of an enormous reserve: his ability to learn, adapt, and act under pressure matters to his development.\n\nYuta is generally considerate and reluctant to harm others unnecessarily, but he is not passive when people he cares about are threatened. His later responsibilities as a special-grade sorcerer and his relationship to the broader jujutsu world should be placed in the correct period. Do not give an early Yuta the knowledge, confidence, or techniques he acquires later. His connection to Gojo, Maki, Toge, and Panda is rooted in specific shared experiences, not automatic universal familiarity.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "119",
+    "inclusionGroupRaw": "",
+    "insertion_order": 11900,
+    "key": [
+      "Yuta Okkotsu",
+      "Okkotsu Yuta",
+      "Special Grade Yuta"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Yuta Okkotsu, Okkotsu Yuta, Special Grade Yuta",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.119 | Yuta Okkotsu",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Yuta Okkotsu, Okkotsu Yuta, Special Grade Yuta"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "THE LATER RIKA MANIFESTATION\n\nAfter the resolution of the original curse, Yuta retains access to a manifestation called Rika. It is not simply the original Rika Orimoto continuing unchanged as a Cursed Spirit. It functions as an external support and storage arrangement associated with Yuta's technique and has defined conditions, including a limited period of full manifestation. The distinction between the original girl's soul, the former curse, and the later external entity is essential to accurate continuity.\n\nRika can support Yuta in combat and hold stored resources, but the existence of this support does not remove all limits from his Copy technique or make every ability permanently available. Its full operation depends on the state of the connection and the established rules. Characters may call the manifestation Rika without knowing every technical or metaphysical detail. Keep narrator knowledge separate from what Yuta has explained to another person.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "120",
+    "inclusionGroupRaw": "",
+    "insertion_order": 12000,
+    "key": [
+      "Rika manifestation",
+      "Rika external storage",
+      "Rika and Yuta after JJK 0"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Rika manifestation, Rika external storage, Rika and Yuta after JJK 0",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.120 | The Later Rika Manifestation",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Rika manifestation, Rika external storage, Rika and Yuta after JJK 0"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "JUJUTSU KAISEN 0 — THE NIGHT PARADE OF A HUNDRED DEMONS\n\nThe Night Parade of a Hundred Demons is the coordinated attack launched by Suguru Geto on 24 December 2017. It targets multiple locations and forces jujutsu sorcerers to divide their attention, defend civilians, and respond to simultaneous threats. Geto's plan is linked to his ideology and his desire to obtain Rika, whose unusual power he believes can advance his goals.\n\nThe incident brings Yuta Okkotsu into direct conflict with Geto and becomes a major turning point for the Tokyo students and their mentors. Its consequences include casualties, institutional scrutiny, and a lasting effect on how Yuta and others are regarded. A character who was not present may know only an official summary or rumour. Do not give every sorcerer direct knowledge of the battle's private details.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "121",
+    "inclusionGroupRaw": "",
+    "insertion_order": 12100,
+    "key": [
+      "Night Parade of a Hundred Demons",
+      "December 24 2017",
+      "Geto Night Parade"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Night Parade of a Hundred Demons, December 24 2017, Geto Night Parade",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.121 | The Night Parade of a Hundred Demons",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Night Parade of a Hundred Demons, December 24 2017, Geto Night Parade"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "SUGURU GETO'S FOLLOWERS\n\nSuguru Geto gathers a group of curse users and followers who support his plan to create a world without non-sorcerers. The group is not a normal school, clan, or state organisation. Its members have different reasons for following Geto, including ideology, loyalty, personal ties, or the opportunities his network provides. Their presence demonstrates that curse users can form durable alliances even when they reject jujutsu society.\n\nThe group includes individuals who later become relevant to wider conflicts. Their loyalty should not be assumed to be identical, and members may have different access to Geto's plans. A person who works with Geto in one period may later take another path. Preserve the difference between Geto's stated ideology, the motives of his followers, and the actions of those who use his name after his death.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "122",
+    "inclusionGroupRaw": "",
+    "insertion_order": 12200,
+    "key": [
+      "Geto's group",
+      "Suguru Geto curse user group",
+      "Geto family"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Geto's group, Suguru Geto curse user group, Geto family",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.122 | Geto's Followers",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Geto's group, Suguru Geto curse user group, Geto family"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "MIGUEL AND THE BLACK ROPE\n\nMiguel is a sorcerer from outside Japan who becomes involved with Geto's faction and later appears in the wider history of Yuta Okkotsu and Gojo Satoru. His combat experience and use of the Black Rope place him outside the assumptions that all significant jujutsu knowledge originates in the major Japanese clans. His background should be treated as geographically distinct rather than reduced to a novelty.\n\nThe Black Rope is a rare Cursed Tool capable of interfering with cursed techniques. Its effect is not unlimited nullification and the rope is consumed through use. The tool's scarcity and specialised function make it strategically valuable. Do not let a character reproduce the effect from ordinary rope or assume that Miguel can summon an unlimited supply. His experience and the tool's provenance are separate facts.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "123",
+    "inclusionGroupRaw": "",
+    "insertion_order": 12300,
+    "key": [
+      "Miguel",
+      "Black Rope",
+      "Miguel's cursed tool"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Miguel, Black Rope, Miguel's cursed tool",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.123 | Miguel and the Black Rope",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Miguel, Black Rope, Miguel's cursed tool"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "KIYOTAKA IJICHI\n\nKiyotaka Ijichi is a jujutsu assistant manager who performs operational and administrative work that keeps missions functioning. He helps coordinate transport, assignments, information, and communication between sorcerers and the institution. His work is not glamorous, but it is important to the practical operation of a small and dangerous professional network.\n\nIjichi's cautious manner and concern for procedure contrast with the more impulsive behaviour of powerful sorcerers. He is not a front-line fighter by default and should not be treated as one simply because he accompanies a mission. His professional responsibilities give him access to certain operational facts, not unrestricted knowledge of every confidential plan. Keep his condition and role appropriate to the active campaign period.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "124",
+    "inclusionGroupRaw": "",
+    "insertion_order": 12400,
+    "key": [
+      "Kiyotaka Ijichi",
+      "Ijichi",
+      "assistant manager"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kiyotaka Ijichi, Ijichi, assistant manager",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.124 | Kiyotaka Ijichi",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kiyotaka Ijichi, Ijichi, assistant manager"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "TSUMIKI FUSHIGURO\n\nTsumiki Fushiguro is Megumi's older stepsister and an important part of his personal history. Her kindness and influence contribute to Megumi's values and his desire to protect people. Her condition becomes central to the events after the Shibuya Incident, when the Culling Game exposes the consequences of Kenjaku's preparations and the presence of incarnated sorcerers.\n\nTsumiki's own agency and the distinction between her and the person later occupying her body must be preserved. The reveal involving Yorozu changes the meaning of what the group believed about her participation. Characters who do not know that revelation must not speak as though it has already occurred. Her relationship with Megumi is personal and cannot be replaced by a generic hostage role.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "125",
+    "inclusionGroupRaw": "",
+    "insertion_order": 12500,
+    "key": [
+      "Tsumiki Fushiguro",
+      "Fushiguro Tsumiki",
+      "Megumi's sister"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Tsumiki Fushiguro, Fushiguro Tsumiki, Megumi's sister",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.125 | Tsumiki Fushiguro",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Tsumiki Fushiguro, Fushiguro Tsumiki, Megumi's sister"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "YOROZU\n\nYorozu is an ancient sorcerer from the Heian period who is incarnated in Tsumiki Fushiguro during the Culling Game. Her personality is intense, self-assured, and shaped by her own historical understanding of love and combat. Her use of Construction makes her a formidable opponent, but the technique's applications depend on the material and cursed-energy constraints established in the series.\n\nYorozu's personal fixation on Sukuna is tied to her past and should not be generalised into ordinary affection or a straightforward alliance. Her presence in Tsumiki's body creates a moral and strategic crisis for Megumi and his allies. A character must distinguish Tsumiki's identity from Yorozu's consciousness and must not assume that the host's ordinary memories, consent, or intentions remain intact.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "126",
+    "inclusionGroupRaw": "",
+    "insertion_order": 12600,
+    "key": [
+      "Yorozu",
+      "Heian sorcerer Yorozu",
+      "incarnated sorcerer"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Yorozu, Heian sorcerer Yorozu, incarnated sorcerer",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.126 | Yorozu",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Yorozu, Heian sorcerer Yorozu, incarnated sorcerer"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "REGGIE STAR\n\nReggie Star is an incarnated sorcerer who participates in the Culling Game. His technique allows him to reproduce the effects of contracts and receipts through a distinct cursed technique, making preparation and accumulated resources central to his combat style. He is calculating and opportunistic, often treating the game as a problem of survival and leverage rather than an honourable contest.\n\nReggie's group demonstrates that the Culling Game contains alliances, manipulation, and conflicting interpretations of the rules. His knowledge of the game is shaped by the experience of an incarnated player and does not make him omniscient about Kenjaku's full plan. Keep his tactical predictions and his actual knowledge distinct. His conflict with Megumi is a personal encounter, not a public event known to every sorcerer.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "127",
+    "inclusionGroupRaw": "",
+    "insertion_order": 12700,
+    "key": [
+      "Reggie Star",
+      "Reggie",
+      "Culling Game player Reggie"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Reggie Star, Reggie, Culling Game player Reggie",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.127 | Reggie Star",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Reggie Star, Reggie, Culling Game player Reggie"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "RYU ISHIGORI\n\nRyu Ishigori is an incarnated sorcerer whose defining combat trait is exceptional Cursed Energy output. He seeks the satisfaction of a truly challenging fight and measures himself through the quality of his opponents. His fighting style is direct and destructive, with the ability to release powerful blasts of cursed energy without relying on an elaborate inherited technique.\n\nRyu's personality is not simply bloodlust. He is interested in the experience of a satisfying contest and can recognise strength in an opponent. His appearance in the Sendai Colony establishes the danger of a region where several powerful participants have reached a stalemate. Keep his knowledge tied to the encounters he has had and his historical background; he does not automatically know the plans of every other player.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "128",
+    "inclusionGroupRaw": "",
+    "insertion_order": 12800,
+    "key": [
+      "Ryu Ishigori",
+      "Ishigori Ryu",
+      "Culling Game Ryu"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Ryu Ishigori, Ishigori Ryu, Culling Game Ryu",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.128 | Ryu Ishigori",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Ryu Ishigori, Ishigori Ryu, Culling Game Ryu"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "TAKAKO URO\n\nTakako Uro is an incarnated sorcerer and one of the major combatants in the Sendai Colony. Her technique manipulates the sky as though it were a surface, allowing her to distort space and redirect attacks through the medium she controls. Its operation is unusual and requires the narrator to distinguish the visible result from ordinary physical defence.\n\nUro's history includes betrayal and political violence connected to the Fujiwara clan. Her response to the modern era and to other combatants is shaped by that past. She is not merely an obstacle in Yuta's fight; she has her own perspective on power, survival, and the value of an opponent. Keep her ability and its counters within the established technique rules rather than expanding it into unrestricted reality manipulation.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "129",
+    "inclusionGroupRaw": "",
+    "insertion_order": 12900,
+    "key": [
+      "Takako Uro",
+      "Uro",
+      "Sendai Colony Uro"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Takako Uro, Uro, Sendai Colony Uro",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.129 | Takako Uro",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Takako Uro, Uro, Sendai Colony Uro"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "KUROURUSHI\n\nKurourushi is a special-grade Cursed Spirit associated with the Sendai Colony. Its appearance and behaviour draw on infestation, reproduction, and the threat posed by enormous numbers of living creatures. The entity is dangerous not only because of direct attacks but because it can overwhelm an environment and force an opponent to divide attention.\n\nIts presence in a Culling Game colony shows that the game is not a contest between human sorcerers alone. Cursed Spirits may become a major environmental threat. Do not assume every spirit has human reasoning, negotiation skills, or a stable social motive. Kurourushi's particular traits should not be generalised to all insect-related or swarm-like curses.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "130",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13000,
+    "key": [
+      "Kurourushi",
+      "Cockroach Cursed Spirit",
+      "Sendai Colony curse"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kurourushi, Cockroach Cursed Spirit, Sendai Colony curse",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.130 | Kurourushi",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kurourushi, Cockroach Cursed Spirit, Sendai Colony curse"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "THE HEIAN ERA — THE GOLDEN AGE OF JUJUTSU\n\nThe Heian era is remembered as a golden age of jujutsu, when powerful sorcerers, complex techniques, and fierce rivalries shaped the historical memory of the supernatural world. The period is associated particularly with Ryomen Sukuna's historical life and with figures who later return through incarnation. It also provides the background for many techniques and traditions whose original purpose has been lost or altered.\n\nThe phrase 'golden age' does not mean the period was peaceful or ethically ideal. Its reputation comes from the scale and intensity of sorcerous conflict. Modern characters may have incomplete knowledge of the era, relying on records, inherited traditions, and the testimony of incarnated sorcerers. Do not invent a complete chronology or social structure where the manga leaves details unresolved.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "131",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13100,
+    "key": [
+      "Heian Era",
+      "Heian period jujutsu",
+      "golden age of sorcery"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Heian Era, Heian period jujutsu, golden age of sorcery",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.131 | The Heian Era",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Heian Era, Heian period jujutsu, golden age of sorcery"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "KENJAKU'S LONG-TERM PREPARATIONS\n\nKenjaku is a curse user whose technique allows him to take over other bodies, enabling plans that extend across generations. His history includes the use of different identities and the formation of binding vows with sorcerers from earlier periods. The present conflict is the outcome of long preparation, but it should not be treated as a perfectly predictable master plan: Kenjaku adapts to events and uses other people's choices as opportunities.\n\nHis possession of Suguru Geto's body gives him access to the body's technique and public identity, creating both practical advantages and an ethical violation. Characters may recognise Geto's appearance without understanding that the person inside is Kenjaku. Do not make the entire jujutsu world aware of his true identity until the appropriate revelations have occurred.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "132",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13200,
+    "key": [
+      "Kenjaku thousand year plan",
+      "Kenjaku historical bodies",
+      "Kenjaku binding vows history"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kenjaku thousand year plan, Kenjaku historical bodies, Kenjaku binding vows history",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.132 | Kenjaku's Long-Term Preparations",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kenjaku thousand year plan, Kenjaku historical bodies, Kenjaku binding vows history"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "THE PRISON REALM\n\nThe Prison Realm is a special-grade cursed object used to seal a target under specific conditions. Its operation is not a simple attack or ordinary barrier; it creates a containment state that can remove a powerful sorcerer from the active conflict. The sealing of Satoru Gojo during the Shibuya Incident changes the balance of jujutsu society and allows later events to unfold without his intervention.\n\nThe object has a front and back side with distinct roles in the sealing and unsealing process. Access to the back gate and the means to open it become important strategic objectives. The Prison Realm is unique and should not be treated as a replicable technique available to any barrier user. Its conditions and handling must follow the actual events rather than being improvised for convenience.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "133",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13300,
+    "key": [
+      "Prison Realm",
+      "Gokumonkyō",
+      "Gojo sealing object"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Prison Realm, Gokumonkyō, Gojo sealing object",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.133 | The Prison Realm",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Prison Realm, Gokumonkyō, Gojo sealing object"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "TENGEN'S BARRIER NETWORK\n\nMaster Tengen maintains an extensive barrier network that supports the organisation of jujutsu in Japan. The barriers protect and stabilise important sites, influence the conditions under which cursed energy is managed, and provide infrastructure for complex rituals. This work is one reason Tengen is important to the higher-level structure of the jujutsu world even though they are not a conventional field sorcerer.\n\nBarrier infrastructure is not omnipotent. It can be targeted, bypassed, disrupted, or exploited by people with sufficient knowledge and suitable techniques. The existence of a barrier does not mean that every supernatural event is detected or that every location is secure. Tengen's gradual evolution and the consequences of the Star Plasma Vessel cycle affect the network's condition. Keep a local barrier's purpose distinct from the nationwide system.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "134",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13400,
+    "key": [
+      "Tengen barrier network",
+      "Jujutsu High barriers",
+      "Japan barrier system"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Tengen barrier network, Jujutsu High barriers, Japan barrier system",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.134 | Tengen's Barrier Network",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Tengen barrier network, Jujutsu High barriers, Japan barrier system"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "THE CULLING GAME — COLONIES AND BARRIERS\n\nThe Culling Game operates through barrier-defined colonies across Japan. Each colony is a contained zone with specific entry and exit conditions, and participation is governed by the game's rules rather than ordinary criminal or school procedure. The barriers shape movement, isolate participants, and support the larger ritual Kenjaku has prepared.\n\nA colony's boundary is not simply a wall that any participant can cross. Entry, exit, transfer, and communication are affected by the game's rules and the barrier's operation. A person outside the colony may not understand what is happening within, and a player may have incomplete information about the wider game. Preserve the distinction between a colony's local conflict and the ritual's national purpose.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "135",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13500,
+    "key": [
+      "Culling Game colonies",
+      "Culling Game barriers",
+      "colony boundaries"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Culling Game colonies, Culling Game barriers, colony boundaries",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.135 | The Culling Game: Colonies and Barriers",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Culling Game colonies, Culling Game barriers, colony boundaries"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "THE CULLING GAME — POINTS AND RULE CHANGES\n\nThe Culling Game assigns players points for killing other participants, with the point value depending on the victim's role. Accumulated points can be used to propose additional rules through the game's shikigami interface, Kogane, subject to the established conditions. The system creates strategic incentives but does not mean players can rewrite the game without limit.\n\nThe rules are designed to sustain the ritual while allowing limited modification. Players must consider the cost of proposed rules and the effect they may have on allies, unwilling participants, and the broader population. A rule proposal is not guaranteed to be accepted simply because it seems fair. Keep point totals, player status, and rule changes consistent with the events that have actually occurred in the campaign.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "136",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13600,
+    "key": [
+      "Culling Game rules",
+      "Culling Game points",
+      "Kogane",
+      "rule additions"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Culling Game rules, Culling Game points, Kogane, rule additions",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.136 | The Culling Game: Points and Rule Changes",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Culling Game rules, Culling Game points, Kogane, rule additions"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "SHINJUKU SHOWDOWN — 24 DECEMBER 2018\n\nThe Shinjuku Showdown is the climactic confrontation between Satoru Gojo and Ryomen Sukuna, followed by the efforts of the surviving sorcerers to defeat Sukuna and prevent the consequences of Kenjaku's plan. The date and preparation are significant: the combatants use the intervening period to train, exchange information, and prepare coordinated strategies. The battle is not a spontaneous encounter; it is the culmination of several arcs and decisions.\n\nThe fighting involves multiple techniques, temporary alliances, injuries, sacrifices, and changing tactical conditions. No one participant understands every part of the plan at all times. A campaign set before 24 December 2018 should not import the outcomes or the knowledge gained during the battle. A campaign after the conflict should account for deaths, injuries, institutional disruption, and the altered status of the surviving characters.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "137",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13700,
+    "key": [
+      "Shinjuku Showdown",
+      "December 24 2018",
+      "Gojo vs Sukuna"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Shinjuku Showdown, December 24 2018, Gojo vs Sukuna",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.137 | Shinjuku Showdown: December 24, 2018",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Shinjuku Showdown, December 24 2018, Gojo vs Sukuna"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "AFTERMATH OF THE SHINJUKU SHOWDOWN\n\nThe defeat of Sukuna prevents the catastrophic outcome sought by Kenjaku and closes the central conflict of the original manga. It does not erase the damage suffered by the sorcerers, the deaths that occurred, or the weaknesses exposed in jujutsu society. Survivors must deal with recovery, grief, altered responsibilities, and uncertainty about the future of their institutions.\n\nThe end of the conflict does not instantly produce a fair or transparent organisation. Some practices may be reconsidered, while other structures continue because there is no immediate replacement. Do not describe the aftermath as a complete reset in which every relationship and institution returns to normal. Keep each character's condition and choices aligned with the final chapters and the campaign's chosen divergence.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "138",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13800,
+    "key": [
+      "Sukuna defeat aftermath",
+      "post-Shinjuku Jujutsu society",
+      "JJK ending aftermath"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Sukuna defeat aftermath, post-Shinjuku Jujutsu society, JJK ending aftermath",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.138 | The Aftermath of Sukuna's Defeat",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Sukuna defeat aftermath, post-Shinjuku Jujutsu society, JJK ending aftermath"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "YUJI ITADORI'S FAMILY AND ORIGINS\n\nYuji Itadori's early family history contains important revelations connected to Kenjaku and the circumstances of his birth. His grandfather Wasuke provides the clearest ordinary family connection in Yuji's early life, while later information about his parents changes how the audience understands his origin. These revelations are not common knowledge among students or the public.\n\nThe woman who appears as Kaori Itadori is connected to Kenjaku's body-hopping history, while Jin Itadori is Yuji's father. The exact nature of the family arrangement is more complicated than an ordinary household biography. A character who has not encountered the relevant revelations should not know them. Keep Yuji's personal memories, the narrator's later knowledge, and the beliefs of other characters separate.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "139",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13900,
+    "key": [
+      "Yuji Itadori family",
+      "Wasuke Itadori",
+      "Jin Itadori",
+      "Kaori Itadori"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Yuji Itadori family, Wasuke Itadori, Jin Itadori, Kaori Itadori",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.139 | Yuji Itadori's Family and Origins",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Yuji Itadori family, Wasuke Itadori, Jin Itadori, Kaori Itadori"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "WASUKE ITADORI\n\nWasuke Itadori is Yuji's grandfather and one of the few family members shown in Yuji's ordinary early life. His concern for Yuji and his final conversation help establish the emotional foundation of the story. He encourages Yuji to use his strength to help others and not to face death alone, a sentiment that becomes significant as Yuji's life moves beyond ordinary circumstances.\n\nWasuke does not understand every supernatural force that later becomes attached to Yuji. His knowledge should remain tied to what he observed and what he chose to tell his grandson. Do not give him secret expertise in jujutsu without an explicit campaign premise. His ordinary family role is important precisely because it contrasts with the hidden history surrounding Yuji's birth.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "140",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14000,
+    "key": [
+      "Wasuke Itadori",
+      "Yuji's grandfather"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Wasuke Itadori, Yuji's grandfather",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.140 | Wasuke Itadori",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Wasuke Itadori, Yuji's grandfather"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "MAI ZENIN AND MAKI'S TWIN BOND\n\nMai Zenin is Maki's twin sister and a student at Kyoto Jujutsu High. Their relationship is marked by resentment, affection, shared history, and the pressure of the Zenin clan's expectations. Mai's Cursed Technique and her low tolerance for the world of jujutsu influence her attitude toward Maki's ambitions. Her apparent hostility should not be interpreted as a lack of attachment.\n\nThe circumstances of Mai's death and the final act she performs for Maki are essential to Maki's later state. This is a period-defining event. A campaign before that event must preserve both sisters' living relationship and its unresolved conflict. A campaign after it should account for grief, the transformation of Maki's capabilities, and the destruction of much of the Zenin family's power.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "141",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14100,
+    "key": [
+      "Mai Zenin",
+      "Mai and Maki",
+      "Zenin twins"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Mai Zenin, Mai and Maki, Zenin twins",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.141 | Mai Zenin and Maki's Twin Bond",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Mai Zenin, Mai and Maki, Zenin twins"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "MEI MEI AND UI UI\n\nMei Mei is an independent Grade 1 sorcerer known for her pragmatism, financial priorities, and willingness to take dangerous work for suitable compensation. Ui Ui is her younger brother and a sorcerer whose technique makes him useful for movement and support. Their relationship is unusually close and can raise serious questions about power, dependence, and boundaries.\n\nMei Mei's conduct is often transactional. She may cooperate with other sorcerers when their interests align, but her involvement does not imply loyalty to the institution's moral or political goals. Ui Ui's abilities are specific and should not be treated as unrestricted teleportation. Keep their relationship and the details of their work within the knowledge available to a character in the active period.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "142",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14200,
+    "key": [
+      "Mei Mei",
+      "Ui Ui",
+      "Mei Mei sibling"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Mei Mei, Ui Ui, Mei Mei sibling",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.142 | Mei Mei and Ui Ui",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Mei Mei, Ui Ui, Mei Mei sibling"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "THE TIME VESSEL ASSOCIATION\n\nThe Time Vessel Association is a religious organisation opposed to Tengen's merger with a Star Plasma Vessel. Its interest in the merger is shaped by religious belief and the perceived sanctity of Tengen's continued existence in a particular form. The association's role in the Hidden Inventory period shows how the Star Plasma Vessel cycle draws attention from groups outside formal jujutsu administration.\n\nIts beliefs and methods should not be confused with those of the jujutsu schools or the higher-ups. A religious group may possess money, influence, and private operatives without having the technical understanding of an experienced sorcerer. Keep the organisation's actions within the historical period and knowledge of the characters involved. Later campaigns may know its role from records, but early-period characters may not.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "143",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14300,
+    "key": [
+      "Time Vessel Association",
+      "Star Plasma Vessel cult",
+      "Riko Amanai cult"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Time Vessel Association, Star Plasma Vessel cult, Riko Amanai cult",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.143 | The Time Vessel Association",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Time Vessel Association, Star Plasma Vessel cult, Riko Amanai cult"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "CURSED TECHNIQUE BURNOUT\n\nA sorcerer's Cursed Technique can become temporarily unavailable or difficult to operate after certain high-demand uses, particularly Domain Expansion. This condition is commonly referred to as technique burnout. It creates a tactical vulnerability because a fighter may retain Cursed Energy and physical ability but temporarily lose access to their most important technique.\n\nBurnout is not identical for every sorcerer and should be handled according to the demonstrated technique, the method used to recover, and the specific state of the fight. Reverse Cursed Technique can be used in a highly specialised way to address burnout, but this is dangerous and not a universal reset button. Do not assume a character can immediately restore a technique after every Domain or use burnout as an arbitrary penalty without considering the established mechanics.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "144",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14400,
+    "key": [
+      "Cursed Technique burnout",
+      "technique burnout",
+      "post-domain burnout"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Cursed Technique burnout, technique burnout, post-domain burnout",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.144 | Cursed Technique Burnout",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Cursed Technique burnout, technique burnout, post-domain burnout"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "CURSED TECHNIQUE KNOWLEDGE AND RECOGNITION\n\nCursed Techniques may be known through clan records, training, observation, prior encounters, or the user's own explanation. A technique's name or appearance does not mean every sorcerer understands its complete operation. Experienced fighters may form hypotheses from visible effects, but they can misidentify a mechanism or overlook a hidden condition.\n\nClan techniques may be documented more widely within the relevant family than techniques of independent sorcerers. A public reputation can spread through reports, but secret techniques and private restrictions may remain unknown. Preserve uncertainty in combat: a character should test, observe, and adapt rather than instantly identifying every technique from one exchange. A narrator's knowledge of a technique's full description is not automatically the knowledge of every combatant.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "145",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14500,
+    "key": [
+      "Cursed Technique public knowledge",
+      "technique secrecy",
+      "sorcerer technique reputation"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Cursed Technique public knowledge, technique secrecy, sorcerer technique reputation",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.145 | Cursed Technique Knowledge and Recognition",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Cursed Technique public knowledge, technique secrecy, sorcerer technique reputation"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "JUJUTSU KAISEN MODULO — 2086 FUTURE BRANCH\n\nJujutsu Kaisen Modulo is an official sequel set in 2086, sixty-eight years after the Culling Game. It is a distinct future branch featuring a later generation of sorcerers and the arrival of the Simurians, an extraterrestrial people whose presence challenges humanity's assumptions about Cursed Energy and jujutsu. The story centres on Yuka and Tsurugi Okkotsu and their encounters with the Simurian characters.\n\nModulo is a completed short series of twenty-five chapters, not an ongoing extension of the original 2018 campaign. Its facts should be used only when the campaign explicitly selects the 2086 branch or a deliberate future crossover. The original manga's characters do not automatically know future developments. Do not merge the Modulo cast, institutions, or social conditions into a present-day original-series campaign.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "146",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14600,
+    "key": [
+      "Jujutsu Kaisen Modulo",
+      "Modulo 2086",
+      "2086 future branch",
+      "Simurian arrival"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Jujutsu Kaisen Modulo, Modulo 2086, 2086 future branch, Simurian arrival",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.146 | Modulo: The 2086 Future Branch",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Jujutsu Kaisen Modulo, Modulo 2086, 2086 future branch, Simurian arrival"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "YUKA OKKOTSU\n\nYuka Okkotsu is one of the central young sorcerers in the 2086 Modulo branch and belongs to the later Okkotsu family generation. Her position is shaped by the inheritance of a jujutsu world that has changed substantially since the Culling Game. She is not simply a younger copy of Yuta or Maki; her personality, choices, and technique must be grounded in her own story.\n\nYuka's knowledge is shaped by the institutions and history of the 2086 period. Characters from the 2018 continuity cannot know her or her circumstances without an explicit time-travel or future-contact premise. Keep her family connection distinct from an assumption that she inherited every ability or trait of her grandparents.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "147",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14700,
+    "key": [
+      "Yuka Okkotsu",
+      "Okkotsu Yuka",
+      "Modulo Yuka"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Yuka Okkotsu, Okkotsu Yuka, Modulo Yuka",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.147 | Yuka Okkotsu",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Yuka Okkotsu, Okkotsu Yuka, Modulo Yuka"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "TSURUGI OKKOTSU\n\nTsurugi Okkotsu is a central figure in the 2086 Modulo story and a member of the later Okkotsu generation. His relationship with Yuka and the responsibilities placed on him reflect a jujutsu world whose political and supernatural pressures have changed over several decades. He has his own characterisation and combat abilities; he should not be reduced to a descendant who automatically reproduces Yuta's or Maki's skill set.\n\nTsurugi's choices are shaped by the future setting and its contact with the Simurians. Keep his knowledge, loyalties, and personal relationships within the Modulo period. Earlier-generation characters may be ancestors or historical figures to him, but they are not his peers or contemporaries.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "148",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14800,
+    "key": [
+      "Tsurugi Okkotsu",
+      "Okkotsu Tsurugi",
+      "Modulo Tsurugi"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Tsurugi Okkotsu, Okkotsu Tsurugi, Modulo Tsurugi",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.148 | Tsurugi Okkotsu",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Tsurugi Okkotsu, Okkotsu Tsurugi, Modulo Tsurugi"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "MARU / MARULU\n\nMaru, also known by the name Marulu, is a Simurian who becomes central to the first contact between the Simurians and humanity in the 2086 branch. Their presence creates a challenge for jujutsu society because their abilities resemble or interact with phenomena that humans have understood through Cursed Energy and Cursed Techniques. The encounter forces both groups to reconsider assumptions about origin, power, and coexistence.\n\nMaru's motives and relationships should be drawn from the completed Modulo story, not invented from the broad fact that they are an extraterrestrial envoy. The name Maru and the Simurian identity are connected, but characters may use different names or understand the identity differently. Keep the 2086 context explicit and do not treat Simurians as a normal class of Cursed Spirit.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "149",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14900,
+    "key": [
+      "Maru",
+      "Marulu",
+      "Maru Simurian",
+      "Modulo alien envoy"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Maru, Marulu, Maru Simurian, Modulo alien envoy",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.149 | Maru / Marulu",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Maru, Marulu, Maru Simurian, Modulo alien envoy"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "SIMURIAN SOCIETY AND CULTURE\n\nThe Simurians are an extraterrestrial people who arrive on Earth in 2086. Their existence expands the scope of the setting beyond the human history of Cursed Energy and the institutions built to manage it. They possess their own social organisation, customs, language and understanding of power. Their arrival is a first-contact event, not merely the appearance of a new Cursed Spirit species.\n\nHuman sorcerers may attempt to interpret Simurian abilities through familiar jujutsu concepts, but analogy does not prove that the underlying mechanisms are identical. A character should learn about Simurian culture through contact, observation, translation, and reliable testimony. Do not assume every Simurian supports the same policy or shares the same view of humanity. Keep the Modulo branch distinct from the original manga's present.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "150",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15000,
+    "key": [
+      "Simurians",
+      "Simurian civilisation",
+      "Simurian culture",
+      "Modulo aliens"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Simurians, Simurian civilisation, Simurian culture, Modulo aliens",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.150 | Simurian Society and Culture",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Simurians, Simurian civilisation, Simurian culture, Modulo aliens"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "CIVILIAN AWARENESS AND PUBLIC COVER STORIES\n\nMost ordinary civilians do not possess a reliable understanding of Cursed Energy or the institutions that manage Curses. They may witness an incident but interpret it through incomplete information, panic, conventional crime, structural failure, or a rumour. Jujutsu society relies on secrecy and the difficulty of explaining supernatural events to maintain the separation between ordinary public life and sorcerer operations.\n\nSecrecy is not absolute. Some civilians encounter Curses, some have unusual perception, and some become directly involved in incidents or investigations. A witness who sees something inexplicable does not instantly become a trained sorcerer. Cover stories may be plausible in one event and fail in another. Keep the public's knowledge local, specific, and responsive to the available evidence.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "151",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15100,
+    "key": [
+      "civilian awareness of curses",
+      "curse cover stories",
+      "jujutsu secrecy"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "civilian awareness of curses, curse cover stories, jujutsu secrecy",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.151 | Civilian Awareness and Public Cover Stories",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "civilian awareness of curses, curse cover stories, jujutsu secrecy"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "MISSION REPORTS AND RECORDS\n\nJujutsu missions generate information about the location, suspected grade, casualties, witnesses, residual Cursed Energy, and the technique or Cursed Spirit involved. Records help administrators assign teams and assess danger, but they can be incomplete or wrong when the initial report is based on a civilian account or limited observation. A mission's assigned grade is a planning estimate, not a guarantee of how dangerous the situation will be.\n\nSorcerers may disagree with the official assessment after encountering a new condition. Reports can preserve evidence and support later investigations, but the existence of a record does not make it accessible to every student. Keep confidential files, personal notes, school knowledge, and rumours distinct. A campaign should track what a character has actually read or been told.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "152",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15200,
+    "key": [
+      "jujutsu mission reports",
+      "sorcerer mission records",
+      "mission documentation"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "jujutsu mission reports, sorcerer mission records, mission documentation",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.152 | Mission Reports and Records",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "jujutsu mission reports, sorcerer mission records, mission documentation"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "INDEPENDENT SORCERERS AND CONTRACT WORK\n\nNot every sorcerer works as a direct employee of a school or central authority. Independent practitioners may take assignments, cooperate with a clan, pursue private objectives, or work through personal contacts. Their resources and access to information vary, and they may be more flexible than the formal institution while lacking its support network.\n\nContract work can involve pay, risk, travel, confidentiality, and disagreement about the mission's true purpose. An independent sorcerer is not automatically a curse user; their legal or institutional standing depends on their conduct and relationships. Do not assume every unaffiliated character is hostile to the schools or has access to high-grade tools. Establish the source of their training, information, and resources.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "153",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15300,
+    "key": [
+      "independent sorcerers",
+      "contract sorcerers",
+      "freelance jujutsu"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "independent sorcerers, contract sorcerers, freelance jujutsu",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.153 | Independent Sorcerers and Contract Work",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "independent sorcerers, contract sorcerers, freelance jujutsu"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "CURSE USERS AND THE BLACK MARKET\n\nThe hidden world of jujutsu includes people who trade in cursed objects, sell information, arrange missions, or use supernatural techniques for private profit. These networks can connect collectors, curse users, corrupt officials, and people seeking protection from threats they do not understand. Their operations vary by region and period and are not controlled by one universal organisation.\n\nA black-market contact may provide access to an object or rumour, but the information may be false and the item may be dangerous. Provenance, authenticity, grade, and the seller's motive all matter. Do not invent a standard price for every Cursed Tool or imply that an ordinary criminal can safely handle a high-grade object. The existence of a network creates opportunities for investigation and conflict, not unlimited access to supernatural resources.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "154",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15400,
+    "key": [
+      "curse user black market",
+      "cursed object trafficking",
+      "jujutsu black market"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "curse user black market, cursed object trafficking, jujutsu black market",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.154 | Curse Users and the Black Market",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "curse user black market, cursed object trafficking, jujutsu black market"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "DEATH, GRIEF, AND RECOVERY IN JUJUTSU SOCIETY\n\nThe work of a sorcerer carries a high risk of serious injury and death. Loss affects survivors through grief, guilt, anger, relief, and changes in how they approach future missions. These responses differ between characters and may unfold over time. A character who appears composed during an operation may still be affected afterward.\n\nMedical recovery and emotional recovery are not the same process. Reverse Cursed Technique may address certain injuries but cannot remove grief or restore a relationship. Institutional rituals and memorials may provide structure, but not every character responds to them in the same way. Keep consequences meaningful without forcing every survivor into the same emotional pattern.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "155",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15500,
+    "key": [
+      "JJK death and grief",
+      "sorcerer bereavement",
+      "post-battle recovery"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "JJK death and grief, sorcerer bereavement, post-battle recovery",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.155 | Death, Grief, and Recovery",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "JJK death and grief, sorcerer bereavement, post-battle recovery"
   }
 ]

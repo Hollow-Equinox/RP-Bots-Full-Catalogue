@@ -343,7 +343,7 @@
     "category": "world_info",
     "comment": "History and knowledge are fragmented.",
     "constant": true,
-    "content": "KHAENRI'AH\n\nKhaenri'ah was an ancient civilisation that existed without the ordinary structure of an Archon-ruled nation. Its people developed advanced craft, alchemy, machines, and other forms of power. It was destroyed in the catastrophe roughly five hundred years before the main game-era events.\n\nKhaenri'ah's history is bound to the Cataclysm, the Abyss, the curse afflicting some of its people, and the origins or actions of several major figures. Public accounts are fragmentary. A character should not know its full history merely because it appears in a lore reference.",
+    "content": "KHAENRI'AH — HISTORICAL OVERVIEW\n\nKhaenri'ah was an ancient human civilisation that existed outside the ordinary structure of the Seven Archon-governed nations. It had no ruling Archon and developed a distinctive civilisation through human institutions, alchemy, advanced machinery, and methods of power that did not simply depend on a nation's patron deity. Its history reaches far beyond the five-hundred-year-old Cataclysm, although the surviving record is incomplete and many details remain contested or deliberately concealed.\n\nThe civilisation is associated with successive royal dynasties, commonly discussed as the Crimson Moon Dynasty and the Eclipse Dynasty. The names, chronology, and political meaning of these periods should be treated carefully: not every surviving symbol or later account provides a complete history. King Irmin is a major royal figure in the surviving narrative, while the Five Sinners represent another layer of Khaenri'ahn power and knowledge. Their roles, motives, and relationships to the royal state are not all fully documented.\n\nKhaenri'ah developed the Art of Khemia, sophisticated alchemical practices, and advanced machines. Its creations include forms of artificial life and devices whose functions continued to operate long after the civilisation's destruction. Rhinedottir, known as Gold, is associated with Khemia and with the creation of beings such as Albedo and Durin. Khaenri'ah's technical achievements should not be reduced to ordinary machinery or treated as proof that every alchemical question has a known answer.\n\nThe Cataclysm roughly five centuries before the main game-era story devastated Khaenri'ah and brought catastrophe across Teyvat. The event is connected to Abyssal forces, the destruction of the nation, and a curse imposed on survivors. The consequences differ by ancestry: pure-blooded Khaenri'ahns are associated with an immortal curse, while people of mixed or outside ancestry were transformed into Hilichurls. The exact experience of every survivor is not identical, and the curse's nature is not fully understood by ordinary people.\n\nThe Abyss Order has historical ties to Khaenri'ah and to survivors such as Chlothar Alberich, but it is not identical to the Abyss itself. Dainsleif, the Alberich lineage, Halfdan, and other surviving figures preserve different fragments of the nation's history. Their testimony may conflict or be limited by personal knowledge. A character must not know the entire truth merely because this reference contains it.\n\nFor campaigns, separate confirmed facts from inference. The existence of the nation, its human character, its advanced arts, the Cataclysm, and the curse are established. Precise political chronology, the full motives of the Five Sinners, the complete cause of every catastrophe, and many details of the civilisation's everyday life remain incomplete.",
     "enabled": true,
     "extensions": {
       "goonpai_book": "Genshin Universal Lorebook"
@@ -5383,5 +5383,2571 @@
       "regional trade"
     ],
     "keywordsRaw": "Mora economy, regional trade, wages in Teyvat"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AH — DYNASTIC HISTORY\n\nKhaenri'ah's surviving historical references point to more than one royal period. The Crimson Moon Dynasty and the Eclipse Dynasty are important names in the nation's dynastic memory, but their exact succession, political transition, and relationship to every surviving ruin are not fully explained. Later discoveries provide fragments rather than a complete royal chronicle.\n\nA symbol associated with one dynasty may survive in architecture, equipment, records, or family traditions without revealing how ordinary people lived under that government. Avoid treating every Khaenri'ahn ruin as a direct representation of one single era. A campaign may explore a royal period as a historical setting, but should distinguish canon-confirmed events from original political details created for the campaign.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "131",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13100,
+    "key": [
+      "Khaenri'ah dynasties",
+      "Crimson Moon Dynasty",
+      "Eclipse Dynasty",
+      "Khaenri'ah royal history"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah dynasties, Crimson Moon Dynasty, Eclipse Dynasty, Khaenri'ah royal history",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.131 | Khaenri'ah: Dynastic History",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah dynasties, Crimson Moon Dynasty, Eclipse Dynasty, Khaenri'ah royal history"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE CRIMSON MOON DYNASTY\n\nThe Crimson Moon Dynasty is one of the dynastic names associated with Khaenri'ah's ancient past. Its imagery survives as an important part of the civilisation's historical and symbolic record. The dynasty is often discussed in connection with Khaenri'ah's royal history and the wider mystery of the Cataclysm, but the available narrative does not provide a complete list of rulers, laws, or everyday political institutions.\n\nA character who recognises the Crimson Moon symbol may know only that it is connected to an older Khaenri'ahn period. The symbol alone does not grant knowledge of the dynasty's full history or political ideology. Keep the distinction between an artefact's appearance, later interpretation, and a confirmed historical account.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "132",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13200,
+    "key": [
+      "Crimson Moon Dynasty",
+      "Crimson Moon",
+      "Khaenri'ah crimson moon"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Crimson Moon Dynasty, Crimson Moon, Khaenri'ah crimson moon",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.132 | The Crimson Moon Dynasty",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Crimson Moon Dynasty, Crimson Moon, Khaenri'ah crimson moon"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE ECLIPSE DYNASTY\n\nThe Eclipse Dynasty is associated with Khaenri'ah's later royal history and with the period remembered in accounts of the nation's fall. Its name appears in discussions of the monarchy and the symbols of the ancient civilisation. The relationship between the Eclipse Dynasty, King Irmin, and the Five Sinners is significant, but surviving information does not yet explain every change of power or the full structure of the court.\n\nDo not assume the dynasty's name itself describes a complete religious or astronomical doctrine. A character may encounter an eclipse motif without knowing its political meaning. Where a campaign uses Khaenri'ah before the Cataclysm, the dynasty's institutions and internal factions should be introduced carefully and should not be filled with unsupported canon claims.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "133",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13300,
+    "key": [
+      "Eclipse Dynasty",
+      "Eclipse",
+      "Khaenri'ah Eclipse"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Eclipse Dynasty, Eclipse, Khaenri'ah Eclipse",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.133 | The Eclipse Dynasty",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Eclipse Dynasty, Eclipse, Khaenri'ah Eclipse"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KING IRMIN\n\nKing Irmin is a royal figure associated with Khaenri'ah's late historical period. His name is part of the surviving record of the kingdom and its political turmoil. The monarchy existed within a civilisation that was not governed by one of the Seven Archons, and its rulers therefore cannot be treated as ordinary regional representatives of an Archon.\n\nThe available information about Irmin's reign, health, decisions, and relationship to the Five Sinners remains incomplete. References to him should be handled as fragments of a larger history, not as permission to invent a fully documented biography. A character who encounters his name in a ruin or record may recognise royal significance without understanding the events surrounding him.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "134",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13400,
+    "key": [
+      "King Irmin",
+      "Irmin",
+      "Khaenri'ah king"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "King Irmin, Irmin, Khaenri'ah king",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.134 | King Irmin",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "King Irmin, Irmin, Khaenri'ah king"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE FIVE SINNERS OF KHAENRI'AH\n\nThe Five Sinners are a group of powerful Khaenri'ahn figures whose identities and actions are tied to the civilisation's late history and the mysteries surrounding its destruction. Their names are associated with unusual titles and extraordinary knowledge or power. They include Rhinedottir, Hroptatyr, Vedrfolnir, Surtalogi, and Rerir.\n\nThe group should not be portrayed as a conventional council with a fully documented shared agenda. Their individual motives, relationships, and participation in the Cataclysm are not all known. Their titles and later revelations provide clues, but the narrator should distinguish direct confirmation from interpretations made by other characters. A survivor or scholar may know the identity of one Sinner without understanding the others.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "135",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13500,
+    "key": [
+      "Five Sinners",
+      "Five Sinners of Khaenri'ah",
+      "Khaenri'ah Sinners"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Five Sinners, Five Sinners of Khaenri'ah, Khaenri'ah Sinners",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.135 | The Five Sinners of Khaenri'ah",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Five Sinners, Five Sinners of Khaenri'ah, Khaenri'ah Sinners"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "RHINEDOTTIR — GOLD\n\nRhinedottir, known by the name Gold, is a Khaenri'ahn alchemist associated with the Art of Khemia and the creation of artificial life. Her work is connected to Albedo and to the catastrophic creation of Durin. She is one of the Five Sinners, and her knowledge reaches into forms of alchemy that ordinary practitioners cannot reproduce.\n\nGold's creations demonstrate both the scale of Khaenri'ahn technical achievement and the ethical dangers of treating life as an experiment. Her motives and current whereabouts are not completely known. Do not equate every alchemist with Gold or assume that a student who studies alchemy can reproduce her work. Her methods, resources, and historical context are exceptional.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "136",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13600,
+    "key": [
+      "Rhinedottir",
+      "Gold",
+      "Khaenri'ah alchemist Gold"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Rhinedottir, Gold, Khaenri'ah alchemist Gold",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.136 | Rhinedottir — Gold",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Rhinedottir, Gold, Khaenri'ah alchemist Gold"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "HROPTATYR\n\nHroptatyr is one of the Five Sinners of Khaenri'ah. The title and surviving references associate him with exceptional knowledge, but the full scope of his research, political role, and actions is not comprehensively documented. His existence is important to the wider history of the Sinners, yet the source material leaves substantial questions unresolved.\n\nDo not invent a complete biography, a catalogue of inventions, or a confirmed chain of command based only on the fact that he belongs to the group. Scholars and characters may form theories about his influence, but those theories should remain distinct from established facts. A Khaenri'ahn record bearing his name is evidence of a connection, not proof that its author understood his entire purpose.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "137",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13700,
+    "key": [
+      "Hroptatyr",
+      "Hroptatyr the Wise",
+      "Khaenri'ah Sinner Hroptatyr"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Hroptatyr, Hroptatyr the Wise, Khaenri'ah Sinner Hroptatyr",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.137 | Hroptatyr",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Hroptatyr, Hroptatyr the Wise, Khaenri'ah Sinner Hroptatyr"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "VEDRFOLNIR\n\nVedrfolnir is one of the Five Sinners of Khaenri'ah and is associated with the title 'the Visionary'. His identity places him among the figures whose knowledge and actions are relevant to the nation's lost history. The name is also connected to the broader mystery of prophetic insight and the ability to anticipate events, although the exact nature and limits of his power should not be overstated.\n\nHis role in the Cataclysm and his relationship to other Sinners are not fully explained by the surviving account. Characters may encounter references to him without knowing whether a particular prediction, record, or event was truly his work. Keep the distinction between a title, an ability, and an independently verified action.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "138",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13800,
+    "key": [
+      "Vedrfolnir",
+      "Vedrfolnir the Visionary",
+      "Khaenri'ah Sinner Vedrfolnir"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Vedrfolnir, Vedrfolnir the Visionary, Khaenri'ah Sinner Vedrfolnir",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.138 | Vedrfolnir",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Vedrfolnir, Vedrfolnir the Visionary, Khaenri'ah Sinner Vedrfolnir"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "SURTALOGI — THE FOUL\n\nSurtalogi is one of the Five Sinners of Khaenri'ah and is known by the title 'the Foul'. His name is connected to the deeper mysteries of Khaenri'ahn power and to figures whose influence reaches beyond the ordinary history of the kingdom. His significance should be treated as substantial, but not every aspect of his personality, allegiance, or later actions is known.\n\nDo not assume the title is a complete description of his motives or a simple moral verdict. The Sinners are individuals with separate histories and intentions. A character who hears of Surtalogi may know his title and association with Khaenri'ah while remaining ignorant of what he did, what he wanted, or where he is now.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "139",
+    "inclusionGroupRaw": "",
+    "insertion_order": 13900,
+    "key": [
+      "Surtalogi",
+      "Surtalogi the Foul",
+      "Khaenri'ah Sinner"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Surtalogi, Surtalogi the Foul, Khaenri'ah Sinner",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.139 | Surtalogi — The Foul",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Surtalogi, Surtalogi the Foul, Khaenri'ah Sinner"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "RERIR — THE RÄCHER OF SOLNARI\n\nRerir is one of the Five Sinners of Khaenri'ah and is associated with the title 'Rächer of Solnari'. His name and title form part of the fragmented record of the ancient civilisation. The full meaning of the title, the exact scope of his actions, and his relationship to the Cataclysm are not completely established in ordinary historical accounts.\n\nTreat this entry as a reference point rather than a complete biography. Later discoveries may add context, but characters should not automatically know those details. When an in-world source interprets the title, preserve the possibility that the source is partial, symbolic, or mistaken.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "140",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14000,
+    "key": [
+      "Rerir",
+      "Rächer of Solnari",
+      "Khaenri'ah Sinner Rerir"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Rerir, Rächer of Solnari, Khaenri'ah Sinner Rerir",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.140 | Rerir — The Rächer of Solnari",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Rerir, Rächer of Solnari, Khaenri'ah Sinner Rerir"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE ART OF KHEMIA\n\nThe Art of Khemia is a sophisticated alchemical tradition associated with Khaenri'ah. It goes beyond ordinary potion-making or the processing of materials and is connected to the creation and transformation of complex forms of life. Rhinedottir's work demonstrates how far its practitioners could push the boundaries of alchemical research, including the production of artificial beings.\n\nKhemia should not be treated as a universal spell that can produce any desired creature or object. Its use depends on knowledge, materials, method, and consequences that are not fully known. Modern alchemists may study surviving records or imitate limited procedures, but this does not mean they have mastered the ancient art. Distinguish ordinary alchemy, experimental research, and the exceptional works attributed to Gold.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "141",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14100,
+    "key": [
+      "Art of Khemia",
+      "Khemia",
+      "Khaenri'ah alchemy",
+      "Khaenri'ahn alchemy"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Art of Khemia, Khemia, Khaenri'ah alchemy, Khaenri'ahn alchemy",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.141 | The Art of Khemia",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Art of Khemia, Khemia, Khaenri'ah alchemy, Khaenri'ahn alchemy"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "ALBEDO AND KHAENRI'AHN CREATION\n\nAlbedo is an artificial human created through Rhinedottir's alchemical work and is associated with the title Kreideprinz. His existence connects modern Mondstadt to Khaenri'ah's lost Art of Khemia. He is highly knowledgeable in alchemy and research, but his knowledge is not identical to Gold's and should not be treated as complete access to the creator's entire body of work.\n\nAlbedo's origin is private knowledge in many periods. Characters who have not been told or who have not encountered the relevant evidence should not recognise him as an artificial human. His relationships with the Knights of Favonius, Sucrose, Timaeus, and the people of Mondstadt are shaped by his life after creation. Do not reduce his identity to his origin; he has his own choices and relationships.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "142",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14200,
+    "key": [
+      "Albedo",
+      "Kreideprinz",
+      "synthetic human",
+      "Gold creation"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Albedo, Kreideprinz, synthetic human, Gold creation",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.142 | Albedo and Khaenri'ahn Creation",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Albedo, Kreideprinz, synthetic human, Gold creation"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "DURIN AND THE DRAGONSPINE CATASTROPHE\n\nDurin is a dragon-like artificial lifeform connected to Rhinedottir's alchemical work. Its arrival and battle with Dvalin caused devastation and led to its remains falling upon Dragonspine. The mountain's dangerous environment and the surviving remains are connected to the wider history of Khaenri'ahn alchemy and the Cataclysm-era events.\n\nDurin's existence should not be reduced to an ordinary dragon or a natural elemental creature. Its origins are tied to artificial creation, and its legacy includes both physical remains and continuing supernatural effects. The precise details of every stage of its creation and the creator's intentions remain incomplete. A traveller may encounter the consequences of Durin without understanding the full history.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "143",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14300,
+    "key": [
+      "Durin",
+      "Dragonspine Durin",
+      "Gold's dragon",
+      "Durin's corruption"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Durin, Dragonspine Durin, Gold's dragon, Durin's corruption",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.143 | Durin and the Dragonspine Catastrophe",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Durin, Dragonspine Durin, Gold's dragon, Durin's corruption"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE ALBERICH CLAN\n\nThe Alberich clan is a Khaenri'ahn lineage connected to important figures in the nation's later history and to the formation of the Abyss Order. Members of the family appear in different contexts and generations, making the name important to the story of survivors, leadership, and inherited responsibility. The family's significance does not mean every descendant shares the same allegiance or knowledge.\n\nChlothar Alberich, Dainsleif, and Kaeya are associated with separate parts of this history. Their relationships and positions must not be collapsed into one simple family biography. A character who recognises the surname may know that it has Khaenri'ahn significance without knowing the details of each person's ancestry or decisions.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "144",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14400,
+    "key": [
+      "Alberich clan",
+      "House Alberich",
+      "Khaenri'ah Alberich"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Alberich clan, House Alberich, Khaenri'ah Alberich",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.144 | The Alberich Clan",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Alberich clan, House Alberich, Khaenri'ah Alberich"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "CHLOTHAR ALBERICH\n\nChlothar Alberich is a Khaenri'ahn survivor whose story is connected to the early history of the Abyss Order and to the fate of his family. His actions and beliefs provide an important perspective on the Cataclysm and the curse affecting Khaenri'ahns. He is not merely an anonymous founder: his personal grief, experiences, and choices are part of the history preserved through later discoveries.\n\nChlothar's account does not explain every event of the Cataclysm or represent every survivor's perspective. He acts from a particular history and a particular understanding of what happened. Characters may encounter his records or traces without knowing the complete sequence of his life. Keep his story distinct from the later organisation and its leadership.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "145",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14500,
+    "key": [
+      "Chlothar Alberich",
+      "Clothar Alberich",
+      "Alberich founder"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Chlothar Alberich, Clothar Alberich, Alberich founder",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.145 | Chlothar Alberich",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Chlothar Alberich, Clothar Alberich, Alberich founder"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "CARIBERT\n\nCaribert is connected to Chlothar Alberich and to the human cost of the curse imposed on people of Khaenri'ahn ancestry. His story provides a personal lens on an event that is otherwise often described through broad historical terms such as the Cataclysm and the transformation of survivors. His experience illustrates why the curse should not be treated as an abstract status effect without individual consequences.\n\nThe details of Caribert's life are revealed through a particular chain of events and character memories. They are not common knowledge across Teyvat. A person who knows that Hilichurls were once human does not automatically know Caribert's identity or his father's actions. Keep the story's private revelations within the appropriate chronology.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "146",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14600,
+    "key": [
+      "Caribert",
+      "Caribert Alberich",
+      "Hilichurl curse Caribert"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Caribert, Caribert Alberich, Hilichurl curse Caribert",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.146 | Caribert",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Caribert, Caribert Alberich, Hilichurl curse Caribert"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "DAINSLEIF — THE BOUGH KEEPER\n\nDainsleif is a Khaenri'ahn survivor who serves as a central guide to the mysteries of the Cataclysm, the Abyss, and the Traveler's sibling. He was associated with Khaenri'ah's royal guard and carries the consequences of the curse that followed the nation's destruction. His knowledge is extensive but shaped by personal history, long isolation, and his own judgements about the people and powers involved.\n\nDainsleif is not an impartial encyclopaedia. He withholds information, has strong views about the Abyss Order and the Heavenly Principles, and may be limited by what he witnessed. Characters should not assume they can obtain every answer from him in one conversation. His relationship to the Traveler is specific and develops through the story; earlier campaigns should preserve the knowledge boundary of their first meetings.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "147",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14700,
+    "key": [
+      "Dainsleif",
+      "Bough Keeper",
+      "Khaenri'ah royal guard"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Dainsleif, Bough Keeper, Khaenri'ah royal guard",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.147 | Dainsleif",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Dainsleif, Bough Keeper, Khaenri'ah royal guard"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "HALFDAN\n\nHalfdan is a Khaenri'ahn knight whose fate illustrates the lingering consequences of the Cataclysm and the curse affecting survivors. His presence connects the personal loyalty of Khaenri'ahn soldiers with the tragedy of a civilisation that was destroyed centuries earlier. He should be portrayed as a person with a history and allegiance, not merely as a generic enemy unit.\n\nThe circumstances of Halfdan's appearance and the knowledge revealed through him are tied to particular events. His actions may reflect memory, duty, and the effects of the curse rather than ordinary present-day political calculation. Characters who have not witnessed those events should not know his identity or history by default.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "148",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14800,
+    "key": [
+      "Halfdan",
+      "Black Serpent Knight Halfdan",
+      "Khaenri'ah knight"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Halfdan, Black Serpent Knight Halfdan, Khaenri'ah knight",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.148 | Halfdan",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Halfdan, Black Serpent Knight Halfdan, Khaenri'ah knight"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "ANFORTAS\n\nAnfortas is a Khaenri'ahn figure associated with the nation's military and political response during the Cataclysm. His name appears in the history of the survivors and the efforts to preserve elements of the kingdom after its collapse. His connection to the Alberich lineage and to military command provides a perspective separate from Dainsleif's personal testimony.\n\nThe surviving records do not supply a complete account of Anfortas's entire life or every decision he made. Treat inscriptions, reports, and later accounts as partial evidence. A historian may reconstruct a likely sequence from several sources, but the conclusion should remain appropriately qualified where the source material is incomplete.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "149",
+    "inclusionGroupRaw": "",
+    "insertion_order": 14900,
+    "key": [
+      "Anfortas",
+      "Anfortas Alberich",
+      "Khaenri'ah regent"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Anfortas, Anfortas Alberich, Khaenri'ah regent",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.149 | Anfortas",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Anfortas, Anfortas Alberich, Khaenri'ah regent"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KAEYA ALBERICH AND HIS KHAENRI'AHN HERITAGE\n\nKaeya Alberich is a Mondstadt resident and member of the Knights of Favonius whose family history connects him to Khaenri'ah. His heritage is not common knowledge to every person who knows him, and his own relationship with that history is complicated by family expectations, secrecy, and his life in Mondstadt. His identity should not be reduced to a hidden nationality or used to presume automatic loyalty to the Abyss Order.\n\nKaeya's relationship with Diluc and the Ragnvindr household is an important part of his personal history. His knowledge of Khaenri'ah is not necessarily complete, and he may choose what to reveal. Characters should distinguish what Kaeya says, what they infer, and what is independently confirmed. Earlier-period scenes must not treat later discoveries as already public.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "150",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15000,
+    "key": [
+      "Kaeya Alberich",
+      "Kaeya",
+      "Khaenri'ah descendant"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kaeya Alberich, Kaeya, Khaenri'ah descendant",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.150 | Kaeya Alberich",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kaeya Alberich, Kaeya, Khaenri'ah descendant"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "PIERRO — THE JESTER\n\nPierro, known as the Jester, is the first of the Fatui Harbingers and a figure whose history is connected to Khaenri'ah. His role links the ancient civilisation's destruction to the later political project of the Tsaritsa and the Fatui. His position gives him access to high-level plans and a perspective shaped by events that ordinary people do not know.\n\nThe exact details of Pierro's past, motives, and relationship to every Khaenri'ahn institution remain incomplete. Do not assume that his personal experience represents every survivor's view. His connection to the Fatui should not make all Fatui agents knowledgeable about Khaenri'ah. Preserve the difference between the Jester's private history and what the organisation communicates to its members.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "151",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15100,
+    "key": [
+      "Pierro",
+      "The Jester",
+      "Khaenri'ah Pierro"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Pierro, The Jester, Khaenri'ah Pierro",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.151 | Pierro and the Fatui",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Pierro, The Jester, Khaenri'ah Pierro"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE CURSE IMPOSED ON KHAENRI'AHN SURVIVORS\n\nThe Cataclysm was followed by a curse affecting people connected to Khaenri'ah. Accounts distinguish pure-blooded Khaenri'ahns, who are associated with an immortal curse, from people of mixed or outside ancestry who were transformed into Hilichurls. The difference is central to the tragedy of the survivors and should not be simplified into one identical condition.\n\nThe curse is not a normal spell that a healer can casually remove. It is associated with divine or cosmic forces beyond the reach of ordinary alchemy and magic. Its precise operation, exceptions, and possible means of relief are not fully known to most characters. A survivor's long life does not mean they are physically or emotionally unaffected by time, and the transformation of a person into a Hilichurl carries a loss that should be treated seriously.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "152",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15200,
+    "key": [
+      "Khaenri'ah curse",
+      "curse of immortality",
+      "curse of the Cataclysm"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah curse, curse of immortality, curse of the Cataclysm",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.152 | The Khaenri'ahn Curse",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah curse, curse of immortality, curse of the Cataclysm"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "PURE-BLOODED KHAENRI'AHNS AND THE IMMORTAL CURSE\n\nPure-blooded Khaenri'ahns are associated with a curse that prevents ordinary death through ageing and leaves them enduring across centuries. This condition is not a blessing in the ordinary sense. It carries the burden of witnessing the destruction of one's homeland, the loss of contemporaries, and the persistence of consequences that cannot be escaped through a normal lifespan.\n\nNot every individual who claims Khaenri'ahn descent is necessarily pure-blooded, and ancestry may be difficult to verify. The curse's exact effects and limits are not fully explained. Do not assume that immortality prevents injury, suffering, confinement, or every form of death. Keep each survivor's history and current condition grounded in the facts revealed about them.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "153",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15300,
+    "key": [
+      "pure-blooded Khaenri'ahns",
+      "immortal curse",
+      "Khaenri'ah pureblood"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "pure-blooded Khaenri'ahns, immortal curse, Khaenri'ah pureblood",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.153 | Pure-Blooded Khaenri'ahns and Immortality",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "pure-blooded Khaenri'ahns, immortal curse, Khaenri'ah pureblood"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "HILICHURLS AND THE CURSE OF TRANSFORMATION\n\nThe Cataclysm's curse transformed many people of Khaenri'ahn ancestry into Hilichurls. This revelation changes the moral meaning of the creatures encountered across Teyvat: they are not simply hostile monsters with no human history. Their condition is tied to a catastrophe that destroyed a nation and altered the lives of its people.\n\nThe fact that many Hilichurls were once human does not mean every Hilichurl can be safely restored or that every individual has the same memories. Their behaviour, language, and condition are affected by the curse. Characters may know only the common public view until they encounter evidence or testimony. Do not let an ordinary adventurer identify every Hilichurl as a Khaenri'ahn survivor without a plausible reason.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "154",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15400,
+    "key": [
+      "Hilichurls Khaenri'ah ancestry",
+      "Hilichurl curse",
+      "transformed Khaenri'ahns"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Hilichurls Khaenri'ah ancestry, Hilichurl curse, transformed Khaenri'ahns",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.154 | Hilichurls and Khaenri'ahn Ancestry",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Hilichurls Khaenri'ah ancestry, Hilichurl curse, transformed Khaenri'ahns"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AH AND THE ABYSS ORDER\n\nThe Abyss Order has historical roots connected to Khaenri'ah and to survivors of the Cataclysm, including Chlothar Alberich. The organisation's development is tied to grief, resentment, and a desire to oppose the powers believed responsible for the nation's fate. Its later operations include creatures, agents, and plans that reach across the Seven Nations.\n\nThe Abyss Order is not identical to the Abyss itself. The Order is an organisation with leaders, followers, and purposes; the Abyss is a broader supernatural force or realm with origins that are not fully understood. Do not treat every Abyssal creature as a member of the Order or every Order member as having the same knowledge of Khaenri'ah's history.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "155",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15500,
+    "key": [
+      "Khaenri'ah Abyss Order connection",
+      "Abyss Order origin",
+      "Abyss Order Khaenri'ah"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah Abyss Order connection, Abyss Order origin, Abyss Order Khaenri'ah",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.155 | Khaenri'ah and the Abyss Order",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah Abyss Order connection, Abyss Order origin, Abyss Order Khaenri'ah"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE ABYSS AND KHAENRI'AH — DISTINCT CONCEPTS\n\nKhaenri'ah was a human civilisation with its own political, cultural, and technical history. The Abyss is a broader supernatural concept associated with forces and phenomena beyond the ordinary order of Teyvat. The two are connected through the Cataclysm and the later history of the Abyss Order, but they are not interchangeable.\n\nA character should not assume that anything associated with Khaenri'ah is inherently Abyssal, or that every Abyssal event is a direct expression of the ancient kingdom. The relationship includes unresolved questions and conflicting interpretations. Preserve the difference between an organisation's use of Abyssal power, the nature of the Abyss itself, and the history of the human nation.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "156",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15600,
+    "key": [
+      "Abyss and Khaenri'ah",
+      "Abyss distinction",
+      "Abyssal power"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Abyss and Khaenri'ah, Abyss distinction, Abyssal power",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.156 | The Abyss and Khaenri'ah: Distinct Concepts",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Abyss and Khaenri'ah, Abyss distinction, Abyssal power"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AHN TECHNOLOGY AND RUIN MACHINES\n\nKhaenri'ah developed sophisticated machinery and technologies whose surviving forms appear throughout Teyvat. Ruin machines demonstrate durable construction, autonomous or semi-autonomous functions, and destructive capabilities that remain dangerous centuries after the civilisation's fall. Their continued operation raises questions about their original purpose, command systems, and maintenance.\n\nA ruin machine is not necessarily a simple robot that can be reprogrammed by anyone. Its control systems, power source, and response to intrusion may be poorly understood by modern scholars. Machines found in different regions may have different models or functions. A character who recognises one machine's attack pattern does not automatically know the structure of every ruin device. Keep their origin and their current state distinct.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "157",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15700,
+    "key": [
+      "Khaenri'ahn technology",
+      "ruin machines",
+      "Ruin Guards",
+      "ancient machinery"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ahn technology, ruin machines, Ruin Guards, ancient machinery",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.157 | Khaenri'ahn Technology and Ruin Machines",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ahn technology, ruin machines, Ruin Guards, ancient machinery"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AHN MILITARY AND BLACK SERPENT KNIGHTS\n\nKhaenri'ah had organised military forces whose members continued to appear in the world long after the kingdom's destruction. Black Serpent Knights and related figures preserve traces of the nation's military structure, equipment, and loyalties. Their existence demonstrates that the Cataclysm did not simply erase every person or institution at once; survivors and remnants endured in altered forms.\n\nThe precise chain of command and the full military organisation are not completely documented. Do not treat every Khaenri'ahn knight as a member of one uniform unit or assume that all remnants share the same present-day objective. A knight's memory, curse, and loyalty may differ from those of another survivor.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "158",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15800,
+    "key": [
+      "Black Serpent Knights",
+      "Khaenri'ah military",
+      "Khaenri'ahn royal guard"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Black Serpent Knights, Khaenri'ah military, Khaenri'ahn royal guard",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.158 | Khaenri'ahn Military and the Black Serpent Knights",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Black Serpent Knights, Khaenri'ah military, Khaenri'ahn royal guard"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AH — LOST CAPITAL AND GEOGRAPHY\n\nKhaenri'ah is associated with a civilisation distinct from the surface nations of Teyvat, and its surviving traces suggest a world of settlements, routes, structures, and technical centres that cannot be reconstructed from one ruin. The exact geography of the ancient kingdom and the location or extent of its capital remain subjects of incomplete knowledge. References to an underground nation should not be mistaken for a full map.\n\nSurviving gateways, ruins, and passages offer only partial access. A doorway found in one region may not provide a direct route to every part of the ancient kingdom. Do not create a complete map or fixed travel times based only on scattered ruins. A campaign may design additional original locations, but should identify them as reconstructed or invented rather than confirmed canon geography.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "159",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15900,
+    "key": [
+      "Khaenri'ah capital",
+      "Khaenri'ah geography",
+      "underground nation geography"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah capital, Khaenri'ah geography, underground nation geography",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.159 | Khaenri'ah's Lost Capital and Geography",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah capital, Khaenri'ah geography, underground nation geography"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AHN DAILY LIFE AND SOCIETY\n\nThe surviving story gives a clearer view of Khaenri'ah's exceptional rulers, alchemists, survivors, and military figures than of ordinary daily life. Yet the kingdom was a human civilisation and therefore included families, workers, artisans, scholars, merchants, children, public spaces, and local customs. Its people should not be portrayed as a nation made entirely of scientists, knights, or conspirators.\n\nMost details of ordinary housing, food, education, language variation, trade, and regional culture remain underdocumented. A historical campaign can develop these areas in a plausible way, but the details are worldbuilding choices rather than fixed canon. Preserve the distinction between a human society with advanced technology and a monolithic civilisation in which every citizen shared the same ideology.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "160",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16000,
+    "key": [
+      "Khaenri'ah everyday life",
+      "Khaenri'ahn society",
+      "ancient Khaenri'ah culture"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah everyday life, Khaenri'ahn society, ancient Khaenri'ah culture",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.160 | Khaenri'ahn Daily Life and Society",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah everyday life, Khaenri'ahn society, ancient Khaenri'ah culture"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AH — THE CATACLYSM TIMELINE\n\nThe Cataclysm occurred roughly five hundred years before the main game-era story and devastated Khaenri'ah. Its consequences spread far beyond the kingdom, affecting the Seven Nations, the gods and dragons, and the lives of those who survived. The event is associated with Abyssal forces, the destruction of the nation, and the curse imposed on its people.\n\nThe exact sequence of every battle, decision, and divine intervention is not fully known. Different characters preserve different fragments, and some may have reasons to conceal or reinterpret their role. A chronology should distinguish the broad date and outcome from specific causal claims that remain unresolved. Do not present one character's account as the complete and uncontested history.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "161",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16100,
+    "key": [
+      "Khaenri'ah Cataclysm timeline",
+      "500 years ago",
+      "Cataclysm chronology"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah Cataclysm timeline, 500 years ago, Cataclysm chronology",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.161 | Khaenri'ah: The Cataclysm Timeline",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah Cataclysm timeline, 500 years ago, Cataclysm chronology"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AH AND THE HEAVENLY PRINCIPLES\n\nKhaenri'ah's destruction and the curse on its people are connected to the larger mystery of Celestia and the Heavenly Principles. The ancient kingdom's human achievements and its independence from an Archon structure place it in a distinctive relationship with the established order of Teyvat. Characters interpret the Cataclysm through different beliefs about divine judgement, political conflict, and the nature of the Abyss.\n\nThe full motives and mechanism behind the punishment are not completely known. A character may hold a strong belief about who is responsible without possessing decisive evidence. Preserve the difference between an accusation, a surviving memory, and a confirmed event. Do not treat the entire history of Celestia as settled merely because Khaenri'ah's destruction is known.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "162",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16200,
+    "key": [
+      "Khaenri'ah Heavenly Principles",
+      "Celestia Khaenri'ah",
+      "divine punishment Khaenri'ah"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah Heavenly Principles, Celestia Khaenri'ah, divine punishment Khaenri'ah",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.162 | Khaenri'ah and the Heavenly Principles",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah Heavenly Principles, Celestia Khaenri'ah, divine punishment Khaenri'ah"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AHN LANGUAGE AND WRITTEN RECORDS\n\nKhaenri'ahn inscriptions, names, emblems, and written materials survive in ruins and artefacts across Teyvat. Their language and symbolism can provide clues about the civilisation's history, but a character's ability to recognise a symbol is not the same as fluency in the language. Translation may require comparison, context, specialist knowledge, and access to more than one surviving text.\n\nSome inscriptions may be damaged, stylised, ritualised, or written in a register that differs from everyday speech. A single translated phrase cannot establish an entire political doctrine. Scholars may disagree about a term or date, especially where the record is fragmentary. Do not allow automatic translation or universal comprehension unless the character has an established means of understanding the text.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "163",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16300,
+    "key": [
+      "Khaenri'ah language",
+      "Khaenri'ahn script",
+      "ancient inscriptions"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah language, Khaenri'ahn script, ancient inscriptions",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.163 | Khaenri'ah's Language and Written Records",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah language, Khaenri'ahn script, ancient inscriptions"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AHN SURVIVORS AND DESCENDANTS\n\nThe destruction of Khaenri'ah did not leave a single uniform group of survivors. Some endured through the curse, some were transformed, some lived under different identities, and some descendants grew up far from the ancient kingdom. Their relationship to Khaenri'ah varies according to ancestry, memory, knowledge, and personal choice.\n\nA survivor may seek to preserve the past, reject it, hide it, or use it to justify a political cause. A descendant may know little about their heritage or may have been deliberately kept uninformed. Do not assume that every person with Khaenri'ahn ancestry supports the Abyss Order or shares Dainsleif's outlook. Individual experience matters.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "164",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16400,
+    "key": [
+      "Khaenri'ahn survivors",
+      "Khaenri'ah descendants",
+      "survivors Cataclysm"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ahn survivors, Khaenri'ah descendants, survivors Cataclysm",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.164 | Khaenri'ahn Survivors Across Teyvat",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ahn survivors, Khaenri'ah descendants, survivors Cataclysm"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE KHAENRI'AHN ROYAL GUARD\n\nDainsleif's association with the royal guard places him within the kingdom's military and protective institutions before its destruction. The royal guard was part of Khaenri'ah's political structure, but the exact organisation, rank hierarchy, and full responsibilities of its members are not comprehensively documented. Its history is preserved primarily through survivors and remnants.\n\nA guard's loyalty may have been to the monarch, the nation, a particular assignment, or the people they were protecting. These motives should not be assumed identical. The existence of the royal guard does not make every Khaenri'ahn knight a personal guard of the king. Keep named individuals and their specific histories distinct.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "165",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16500,
+    "key": [
+      "Khaenri'ah royal guard",
+      "Dainsleif royal guard",
+      "royal guard history"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah royal guard, Dainsleif royal guard, royal guard history",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.165 | The Khaenri'ahn Royal Guard",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah royal guard, Dainsleif royal guard, royal guard history"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AH AND THE SEVEN NATIONS\n\nKhaenri'ah's history exists alongside the development of the Seven Nations, but it did not operate as an ordinary Archon-governed country. Its independent human civilisation and advanced technology complicate the political map commonly presented to travellers. The relationship between Khaenri'ah and individual nations was not necessarily the same across all periods.\n\nThe Cataclysm affected multiple regions and created lasting consequences beyond Khaenri'ah itself. Modern people may know the catastrophe through regional legends, historical records, or personal experience. Do not assume every nation has preserved the same version of events. Local accounts may emphasise different victims, threats, or divine figures.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "166",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16600,
+    "key": [
+      "Khaenri'ah and Seven Nations",
+      "Khaenri'ah outside Archon system",
+      "nation relations"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah and Seven Nations, Khaenri'ah outside Archon system, nation relations",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.166 | Khaenri'ah and the Seven Nations",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah and Seven Nations, Khaenri'ah outside Archon system, nation relations"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AHN REMAINS IN THE CHASM\n\nThe Chasm contains ancient structures, machinery, and traces that contribute to the wider picture of Khaenri'ah and its influence on Teyvat. The region's underground environment, hazardous geology, and historical layers make it an important site for exploration and research. A ruin found there may provide evidence of old technology without revealing the complete origin or purpose of the entire civilisation.\n\nExploration requires attention to local dangers, access routes, and the possibility that a structure belongs to a different historical layer. Not every ancient device in the Chasm is necessarily Khaenri'ahn. Keep the provenance of each object tied to inscriptions, design, or reliable research rather than assuming a single civilisation built everything underground.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "167",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16700,
+    "key": [
+      "Khaenri'ah ruins Chasm",
+      "Chasm ancient ruins",
+      "Khaenri'ahn machines in the Chasm"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah ruins Chasm, Chasm ancient ruins, Khaenri'ahn machines in the Chasm",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.167 | Khaenri'ah Ruins and the Chasm",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah ruins Chasm, Chasm ancient ruins, Khaenri'ahn machines in the Chasm"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AHN ALCHEMICAL ETHICS AND ARTIFICIAL LIFE\n\nThe Art of Khemia raises questions about creation, responsibility, and the moral status of beings produced through alchemy. Rhinedottir's creations demonstrate that a crafted being may develop its own personality and relationships beyond the intentions of its creator. The existence of artificial life should not be treated as proof that the creator controls every later choice.\n\nAlchemical success can carry unpredictable consequences. A created organism may be unstable, dangerous, or independent; the creator may not fully understand what has been made. Modern researchers who study Khemia face ethical questions about consent, risk, and the treatment of living beings. Avoid describing every artificial being as a weapon or every experiment as inherently evil.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "168",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16800,
+    "key": [
+      "Khaenri'ah alchemical ethics",
+      "artificial life Khemia",
+      "Gold experiments"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah alchemical ethics, artificial life Khemia, Gold experiments",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.168 | Khaenri'ah: Alchemical Ethics and Artificial Life",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah alchemical ethics, artificial life Khemia, Gold experiments"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AH AND THE FATUI'S HISTORICAL CONTEXT\n\nPierro's connection to Khaenri'ah provides an important personal link between the ancient kingdom and the modern Fatui. His experience of the nation's fall informs the political project he later serves under the Tsaritsa. This does not mean the Fatui as a whole is a Khaenri'ahn restoration movement or that every Harbinger understands the Jester's history.\n\nThe organisation contains many agents, officials, soldiers, researchers, and regional interests. Their loyalties and information differ. A Fatui operative may know the official mission without knowing Pierro's private motives. Keep the history of one leader distinct from the policy and behaviour of the whole organisation.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "169",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16900,
+    "key": [
+      "Khaenri'ah Fatui origins",
+      "Pierro Fatui founding",
+      "Fatui historical context"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah Fatui origins, Pierro Fatui founding, Fatui historical context",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.169 | Khaenri'ah and the Fatui's Founding Context",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah Fatui origins, Pierro Fatui founding, Fatui historical context"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "NOVOKITEZHGRAD\n\nNovokitezhgrad is a Snezhnayan area opened for exploration in Version 7.2. It is associated with the northern region's developed infrastructure and with the new Archon Quest material introduced in 'Hour of Ruin'. The area contains new routes, local points of interest, and enemies connected to the wider history of the northern territories.\n\nThe official Version 7.2 update identifies Novokitezhgrad as one of the newly available Snezhnayan areas. Its local layout and quest access should follow the current in-game map and the relevant quest conditions. A campaign set before the area is reached should not assume the player or their companions have explored it. Preserve the distinction between a location's existence and a character's personal discovery of it.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "170",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17000,
+    "key": [
+      "Novokitezhgrad",
+      "Snezhnaya Novokitezhgrad",
+      "Kitezhgrad"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Novokitezhgrad, Snezhnaya Novokitezhgrad, Kitezhgrad",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.170 | Novokitezhgrad",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Novokitezhgrad, Snezhnaya Novokitezhgrad, Kitezhgrad"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "WINGSPAN PEAK\n\nWingspan Peak is a Snezhnayan area made available in Version 7.2. It is part of the newly accessible northern geography and is connected to exploration and quest progression in the 'Hour of Ruin' update. The region includes routes and nearby points that expand the playable map beyond the earlier Snezhnayan areas.\n\nThe official update places Wingspan Peak among the new Version 7.2 areas. The Shadow Realm activity lies to its east and changes after completion of the relevant quest chain. Keep the state of the area tied to the campaign's completed quests rather than assuming every character sees the same accessible terrain.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "171",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17100,
+    "key": [
+      "Wingspan Peak",
+      "Snezhnaya Wingspan Peak",
+      "Wingspan"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Wingspan Peak, Snezhnaya Wingspan Peak, Wingspan",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.171 | Wingspan Peak",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Wingspan Peak, Snezhnaya Wingspan Peak, Wingspan"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "ROYAL RAILWAY TRANSPORT BUREAU\n\nThe Royal Railway Transport Bureau is a Snezhnayan institution connected to the railway network and the new Meeting Point added in Version 7.2. Its existence reinforces the importance of rail transport and organised infrastructure in Snezhnaya. The bureau's public role should be distinguished from any secret military or political functions unless the story establishes a direct connection.\n\nThe Meeting Point associated with the bureau can be unlocked through the relevant World Quest progression and construction requirements. This location is not automatically accessible to every traveller at the beginning of a Snezhnaya campaign. The bureau's full administrative structure, staff, and jurisdiction are not completely documented; avoid inventing a detailed national transport code from the name alone.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "172",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17200,
+    "key": [
+      "Royal Railway Transport Bureau",
+      "Snezhnaya railway bureau",
+      "Royal Railway"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Royal Railway Transport Bureau, Snezhnaya railway bureau, Royal Railway",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.172 | Royal Railway Transport Bureau",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Royal Railway Transport Bureau, Snezhnaya railway bureau, Royal Railway"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "TEPLO OASIS\n\nTeplo Oasis is a Snezhnayan Meeting Point introduced in Version 7.2. It becomes available through a sequence of story and World Quest conditions, including progress through the early Chapter VII storyline and completion of the associated quest chain. Its construction and Meeting Point Chronicle Quest make it part of the region's exploration and local narrative structure.\n\nThe oasis should be treated as a place with its own atmosphere and residents, not as a generic desert settlement transplanted from another nation. Its exact services and daily routines should be grounded in what the game depicts. A character who has not completed the relevant quest requirements should not assume the meeting point is already established or publicly accessible.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "173",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17300,
+    "key": [
+      "Teplo Oasis",
+      "Snezhnaya Teplo Oasis",
+      "Meeting Point Teplo"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Teplo Oasis, Snezhnaya Teplo Oasis, Meeting Point Teplo",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.173 | Teplo Oasis",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Teplo Oasis, Snezhnaya Teplo Oasis, Meeting Point Teplo"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE SHADOW REALM EAST OF WINGSPAN PEAK\n\nVersion 7.2 introduces a Shadow Realm area east of Wingspan Peak, presented through a third-person shooter combat activity. Its state changes after completion of the quest chain 'An Ancient Song of Flowing Crystal and Stone Chests'. Once the relevant story condition is met, the Shadow Realm area recedes and ordinary party exploration becomes available in that space.\n\nThe distinction between the active combat activity and the later exploration state is important. Do not describe the area as simultaneously operating in both configurations. Campaign chronology should record whether the player has completed the quest chain and which version of the space is currently present.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "174",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17400,
+    "key": [
+      "Shadow Realm Wingspan Peak",
+      "Shadow Realm Snezhnaya",
+      "Shadow Realm area"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Shadow Realm Wingspan Peak, Shadow Realm Snezhnaya, Shadow Realm area",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.174 | The Shadow Realm East of Wingspan Peak",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Shadow Realm Wingspan Peak, Shadow Realm Snezhnaya, Shadow Realm area"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "ARCHON QUEST CHAPTER VII, ACT V — HOUR OF RUIN\n\n'Hour of Ruin' is Archon Quest Chapter VII, Act V, made permanently available with Version 7.2 on 4 November 2026. Its unlock conditions include completing the preceding Chapter VII Act IV, 'A Requiem for the Underworld', and reaching the relevant Adventure Rank. It forms part of the current Snezhnaya storyline and should be placed after the earlier acts in the Chapter VII sequence.\n\nThe update's release notes provide the quest title and unlock conditions, not a licence to assume every character has completed it. A campaign set before Version 7.2 must not contain the new chapter's outcomes. A campaign within the current period should track whether the player has reached the act and which events have occurred in their own continuity.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "175",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17500,
+    "key": [
+      "Hour of Ruin",
+      "Archon Quest Chapter VII Act V",
+      "Version 7.2 Archon Quest"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Hour of Ruin, Archon Quest Chapter VII Act V, Version 7.2 Archon Quest",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.175 | Chapter VII Act V — Hour of Ruin",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Hour of Ruin, Archon Quest Chapter VII Act V, Version 7.2 Archon Quest"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "ARCHON QUEST CHAPTER VII, ACT VI — A YESTERDAY SENT FROM BEYOND\n\n'A Yesterday Sent From Beyond' is Archon Quest Chapter VII, Act VI, introduced in Version 7.2 after 'Hour of Ruin'. Its unlock conditions require completion of Act V and the relevant Adventure Rank. The title places the quest within the continuing Snezhnaya storyline, but the exact details of a character's knowledge depend on whether the act has been completed.\n\nThe quest should be kept chronologically after Act V. A character who has only heard its title or rumours about it does not know its revelations. Treat the official release schedule and unlock conditions as reference facts while letting the campaign's own events determine the player's progress.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "176",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17600,
+    "key": [
+      "A Yesterday Sent From Beyond",
+      "Archon Quest Chapter VII Act VI",
+      "Chapter VII Act VI"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "A Yesterday Sent From Beyond, Archon Quest Chapter VII Act VI, Chapter VII Act VI",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.176 | Chapter VII Act VI — A Yesterday Sent From Beyond",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "A Yesterday Sent From Beyond, Archon Quest Chapter VII Act VI, Chapter VII Act VI"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "MITYA\n\nMitya is a five-star Electro Catalyst character introduced in Version 7.2. The official character description presents Mitya as an exceptionally ingenious energy specialist with a talent for avoiding rigid schedules. In the combat system, Mitya is associated with the Stellar-Conduct reaction and the Polestar Field, which follows the active party member while Mitya is present.\n\nMitya's character identity should not be reduced to the numerical effects of their kit. Their professional skills, personality, relationships, and role in Snezhnaya's current story should be developed through the relevant quests and character material. A character who has not encountered Mitya cannot know their private history merely because their release information is in this reference.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "177",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17700,
+    "key": [
+      "Mitya",
+      "Rules Set at Naught",
+      "Mitya Electro"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Mitya, Rules Set at Naught, Mitya Electro",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.177 | Mitya",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Mitya, Rules Set at Naught, Mitya Electro"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "VALERIY\n\nValeriy is a four-star Electro Sword character introduced in Version 7.2 and is described as the commander of the Special Assignments Battalion. His official introduction emphasises his role in protecting key personnel and keeping operations on track. In gameplay terms, he supports Electro-related teams through defensive and offensive assistance.\n\nValeriy's military title and assignment should be treated as specific facts rather than proof that he commands every Snezhnayan force. His authority, chain of command, and personal relationships should be drawn from the active story period. A civilian or foreign traveller may know his public position without knowing classified details of a particular assignment.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "178",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17800,
+    "key": [
+      "Valeriy",
+      "Fort Fulguration",
+      "Valeriy Electro"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Valeriy, Fort Fulguration, Valeriy Electro",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.178 | Valeriy",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Valeriy, Fort Fulguration, Valeriy Electro"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE SPECIAL ASSIGNMENTS BATTALION\n\nThe Special Assignments Battalion is a Snezhnayan military unit associated with specialised operations and the protection of important personnel. Valeriy is identified as its commander in Version 7.2. The unit forms part of Snezhnaya's broader military and administrative structures, but it should not be assumed to represent the entire armed forces or the Fatui.\n\nA specialist battalion may carry out tasks that require coordination, protection, and controlled access to sensitive locations. Its exact organisation and operational doctrine are not fully detailed by its title. Keep its membership, authority, and mission scope tied to evidence in the story, and distinguish public assignments from classified operations.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "179",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17900,
+    "key": [
+      "Special Assignments Battalion",
+      "Snezhnaya Special Assignments Battalion",
+      "SAB"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Special Assignments Battalion, Snezhnaya Special Assignments Battalion, SAB",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.179 | The Special Assignments Battalion",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Special Assignments Battalion, Snezhnaya Special Assignments Battalion, SAB"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "WAVEBINDER\n\nThe Wavebinder is a powerful Volkodlak enemy found in Novokitezhgrad in Version 7.2. It is described as a creature brought into being through an ancient civilisation's ambition to explore the waters unhindered. It has a Courage state that builds as it drinks, after which its attacks become more ferocious and its elemental and physical resistances increase.\n\nThe official battle description notes that Electro damage and the related Stellar-Conduct interaction can reduce its accumulated Courage or make it leave the enhanced state sooner. This is a creature-specific counter, not a general rule for every Volkodlak. Keep its behaviour tied to the Version 7.2 enemy description and avoid assigning it an unrelated origin or faction.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "180",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18000,
+    "key": [
+      "Wavebinder",
+      "Volkodlak Wavebinder",
+      "Novokitezhgrad Wavebinder"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Wavebinder, Volkodlak Wavebinder, Novokitezhgrad Wavebinder",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.180 | Wavebinder",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Wavebinder, Volkodlak Wavebinder, Novokitezhgrad Wavebinder"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "ICEBOUND REFLECTION\n\nThe Icebound Reflection is a snow-and-ice monster associated with the Mindless Iceborn. Version 7.2 describes it as formed through the condensation of special frost and snow. Its combat traits include Cryo status and resistance conditions that can be altered by Stellar Glimmer reactions.\n\nIts vulnerability is tied to the reaction described in the current update, rather than to an ordinary physical weakness. The creature should be treated as part of the new Snezhnayan enemy ecology and not as a human-made machine or a Khaenri'ahn survivor. A campaign set before the relevant region becomes accessible should keep its discovery in the future.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "181",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18100,
+    "key": [
+      "Icebound Reflection",
+      "Mindless Iceborn",
+      "Snezhnaya ice monster"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Icebound Reflection, Mindless Iceborn, Snezhnaya ice monster",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.181 | Icebound Reflection",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Icebound Reflection, Mindless Iceborn, Snezhnaya ice monster"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "CHIMERIC SKORP AND CHIMERIC CROCOHOOF\n\nThe Chimeric Skorp and Chimeric Crocohoof are Aberrant Chimeric Monsters introduced in the Version 7.2 Snezhnaya areas. The update describes them as products of bio-alchemy that once flourished across the frozen wastes. Their existence adds evidence of advanced biological experimentation in the region's history.\n\nThey are distinct creatures with their own behaviour and battle conditions. The official update notes that certain aspects of their behaviour can be disrupted by Stellar Glimmer reactions. Do not assume that every chimeric creature has the same origin or that bio-alchemy in Snezhnaya is identical to Khaenri'ahn Khemia. Similar words or techniques do not prove the same school of research.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "182",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18200,
+    "key": [
+      "Chimeric Skorp",
+      "Chimeric Crocohoof",
+      "Aberrant Chimeric Monsters",
+      "Snezhnaya bio-alchemy"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Chimeric Skorp, Chimeric Crocohoof, Aberrant Chimeric Monsters, Snezhnaya bio-alchemy",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.182 | Chimeric Skorp and Chimeric Crocohoof",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Chimeric Skorp, Chimeric Crocohoof, Aberrant Chimeric Monsters, Snezhnaya bio-alchemy"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "GENSHIN IMPACT VERSION 7.2 — SNEZHNAYA SNAPSHOT\n\nVersion 7.2, 'Hour of Ruin', launched on 4 November 2026. It opened Novokitezhgrad and Wingspan Peak in Snezhnaya, advanced the Archon Quest through Chapter VII Acts V and VI, and introduced Mitya and Valeriy. The update also added new enemies, quests, Meeting Points, exploration activities, and railway-map access.\n\nThis snapshot establishes the source boundary for the current GI Universal Lorebook. It does not mean that every campaign is automatically set after those events. A historical or early-game campaign should use the version and quest state selected for that campaign. The official patch notes establish the update schedule and release content, while character knowledge remains dependent on in-world discovery.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "183",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18300,
+    "key": [
+      "Genshin Version 7.2",
+      "Snezhnaya 7.2",
+      "Hour of Ruin update snapshot"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Genshin Version 7.2, Snezhnaya 7.2, Hour of Ruin update snapshot",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.183 | Version 7.2 Snezhnaya Snapshot",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Genshin Version 7.2, Snezhnaya 7.2, Hour of Ruin update snapshot"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "STELLAR-CONDUCT\n\nStellar-Conduct is a reaction referenced in Version 7.2 and associated with the new northern combat systems and character Mitya. The official update describes Mitya as an Electro damage dealer who enables the party to trigger Stellar-Conduct and deals reaction damage through different applications. The Polestar Field and related effects are tied to this reaction.\n\nDo not assume Stellar-Conduct is an old, universally known reaction in every historical period. Its release and mechanical wording are version-sensitive. The Universal Lorebook records the current game-facing definition; the RPG System Lorebook governs how any selected campaign translates it into player-owned abilities and resolution. A player does not gain access to this reaction solely because it appears in the setting reference.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "184",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18400,
+    "key": [
+      "Stellar-Conduct",
+      "Stellar Conduct reaction",
+      "Version 7.2 Electro reaction"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Stellar-Conduct, Stellar Conduct reaction, Version 7.2 Electro reaction",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.184 | Stellar-Conduct",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Stellar-Conduct, Stellar Conduct reaction, Version 7.2 Electro reaction"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "STELLAR GLIMMER\n\nStellar Glimmer is a reaction term used in Version 7.2 enemy descriptions and related combat content. The official update identifies it as relevant to the Icebound Reflection and to certain chimeric enemies. It interacts with creature-specific states and is part of the current northern exploration and battle material.\n\nKeep the reaction's role tied to the current source description. It should not be treated as a generic replacement for all Electro reactions or as an ability available to every character. The active campaign's timeline determines whether the reaction and its associated content have been encountered.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "185",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18500,
+    "key": [
+      "Stellar Glimmer",
+      "Stellar Glimmer reaction",
+      "Version 7.2 Snezhnaya"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Stellar Glimmer, Stellar Glimmer reaction, Version 7.2 Snezhnaya",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.185 | Stellar Glimmer",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Stellar Glimmer, Stellar Glimmer reaction, Version 7.2 Snezhnaya"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "SNEZHNAYA'S RAILROAD MAP\n\nVersion 7.2 adds access to a new railroad map when the traveller uses the newly unlocked waypoint northeast of Fellfrost Peak. The map reflects the importance of rail transport in Snezhnaya and provides a navigational layer distinct from the ordinary regional map. It is associated with the newly opened areas and the Royal Railway infrastructure.\n\nA map unlock does not mean a character has travelled every route or knows every station. Keep travel records tied to the player's discoveries and completed quests. The presence of an official transport map should not be treated as proof that every rail line is operating, safe, public, or available for immediate travel.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "186",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18600,
+    "key": [
+      "Snezhnaya railroad map",
+      "railway map unlock",
+      "Snezhnaya rail routes"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Snezhnaya railroad map, railway map unlock, Snezhnaya rail routes",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.186 | The Railroad Map of Snezhnaya",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Snezhnaya railroad map, railway map unlock, Snezhnaya rail routes"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "MEETING POINTS AND REGIONAL CHRONICLE QUESTS\n\nVersion 7.2 adds Meeting Points in Snezhnaya, including Teplo Oasis and the Royal Railway Transport Bureau. Construction of these Meeting Points unlocks related Chronicle Quests, creating a settlement and community-building component within the new region. Access depends on the relevant Archon Quest and World Quest progression.\n\nA Meeting Point is not simply a fast-travel marker; it represents an established local hub whose state may change as the player completes objectives. The player should track whether the site is unlocked, under construction, or complete. Do not assume that a character who has not completed the prerequisites already has access to its services or Chronicle Quest.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "187",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18700,
+    "key": [
+      "Meeting Points",
+      "Meeting Point Chronicles",
+      "Snezhnaya Meeting Points"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Meeting Points, Meeting Point Chronicles, Snezhnaya Meeting Points",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.187 | Meeting Points and Regional Chronicles",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Meeting Points, Meeting Point Chronicles, Snezhnaya Meeting Points"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "SNEZHNAYA'S ANCIENT BIO-ALCHEMY\n\nVersion 7.2 describes certain Aberrant Chimeric Monsters as products of bio-alchemy that once flourished across the frozen wastes. This suggests a history of biological experimentation in the northern region, but it does not establish that every chimeric creature was made by one laboratory or one organisation. Their origin should be investigated through the specific evidence available in the story.\n\nSnezhnayan bio-alchemy and Khaenri'ahn Khemia may share a broad interest in transformation and artificial creation, but they should not be treated as identical disciplines without proof. The two traditions arise in different historical and political contexts. Keep the source, purpose, and methods of a particular creature or experiment distinct.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "188",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18800,
+    "key": [
+      "Snezhnaya bio-alchemy",
+      "frozen waste chimeras",
+      "Chimeric monsters origin"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Snezhnaya bio-alchemy, frozen waste chimeras, Chimeric monsters origin",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.188 | Snezhnaya's Ancient Bio-Alchemy",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Snezhnaya bio-alchemy, frozen waste chimeras, Chimeric monsters origin"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "NOD-KRAI AND THE NORTHERN BORDER\n\nNod-Krai is a distinct northern region associated with Snezhnaya rather than an eighth Archon-governed nation. It contains settlements, local traditions, organisations, and routes that connect to the wider northern world. Its location makes it a borderland where different interests and communities meet, and its campaign role is not identical to the political centre of Snezhnaya.\n\nThe newly opened Snezhnayan areas in Version 7.2 expand the northern map but do not erase Nod-Krai's distinct identity. Keep local factions, customs, and authority structures specific to each place. A traveller's experience in one northern settlement does not reveal the whole region.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "189",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18900,
+    "key": [
+      "Nod-Krai northern border",
+      "Snezhnaya Nod-Krai",
+      "northern territories"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Nod-Krai northern border, Snezhnaya Nod-Krai, northern territories",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.189 | Nod-Krai and Snezhnaya's Northern Border",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Nod-Krai northern border, Snezhnaya Nod-Krai, northern territories"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "SNEZHNAYA — CIVILIAN AND INDUSTRIAL LIFE\n\nSnezhnaya is often presented through its military, Fatui, and political influence, but ordinary life includes families, workers, merchants, schools, transport staff, craftsmen, and local communities. Industrial facilities and major infrastructure support the nation's scale, yet they do not define every citizen's beliefs or loyalties.\n\nPeople may depend on the state for employment or services without supporting every Fatui operation. Regional conditions, climate, transport access, and local leadership shape daily experience. Do not portray all Snezhnayans as agents of the Fatui or assume that every city has the same industrial character. A campaign should establish the specific district and the people the player encounters.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "190",
+    "inclusionGroupRaw": "",
+    "insertion_order": 19000,
+    "key": [
+      "Snezhnaya civilian life",
+      "Snezhnaya industry",
+      "Snezhnaya infrastructure"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Snezhnaya civilian life, Snezhnaya industry, Snezhnaya infrastructure",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.190 | Snezhnaya: Civilian and Industrial Life",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Snezhnaya civilian life, Snezhnaya industry, Snezhnaya infrastructure"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "SNEZHNAYA'S SPECIALISED MILITARY ASSIGNMENTS\n\nThe existence of a Special Assignments Battalion under Valeriy indicates that Snezhnaya maintains units for tasks requiring particular operational focus. Protection of important personnel, coordination, and keeping sensitive assignments on schedule are emphasised in the official character description. Such a unit should be understood as one part of a broader state and military structure.\n\nThe exact command chain and relationship to the Fatui are not fully established by the title alone. Do not automatically place every specialist soldier under a Harbinger or assume the battalion's members are all Fatui agents. A character's uniform, rank, and assignment should be grounded in the relevant story material.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "191",
+    "inclusionGroupRaw": "",
+    "insertion_order": 19100,
+    "key": [
+      "Snezhnaya military assignments",
+      "special military units",
+      "Valeriy battalion"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Snezhnaya military assignments, special military units, Valeriy battalion",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.191 | Snezhnaya's Specialised Military Assignments",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Snezhnaya military assignments, special military units, Valeriy battalion"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "SNEZHNAYA'S RAILWAY INFRASTRUCTURE\n\nThe railway network is an important part of Snezhnaya's developed infrastructure and becomes more visible through Version 7.2's map and regional transport material. Railways imply organised routes, stations, maintenance, personnel, scheduling, and links between settlements. They can support civilian movement and industrial activity, not only military deployment.\n\nA functioning railway is still subject to local conditions, access controls, weather, security, and the state of the line. A character should not assume that every station is open to travellers or that the map provides real-time information about service. Keep the difference between a route's existence and permission or ability to use it.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "192",
+    "inclusionGroupRaw": "",
+    "insertion_order": 19200,
+    "key": [
+      "Snezhnaya public railway",
+      "Snezhnaya rail transport",
+      "Royal Railway network"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Snezhnaya public railway, Snezhnaya rail transport, Royal Railway network",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.192 | Snezhnaya's Public Railway Infrastructure",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Snezhnaya public railway, Snezhnaya rail transport, Royal Railway network"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE NORTHERN CRISIS AND CAMPAIGN TIME\n\nThe current Snezhnaya storyline includes a developing northern crisis that is explored through Chapter VII and the Version 7.2 updates. The situation changes as travellers complete acts, World Quests, and regional discoveries. The existence of a new official quest does not mean all characters across Teyvat know its details or agree on what is happening.\n\nUse the active campaign's completed quest record to determine which events are public, which remain local, and which are known only to participants. An earlier timeline may contain foreshadowing or rumours, but not the full outcomes of later acts.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "193",
+    "inclusionGroupRaw": "",
+    "insertion_order": 19300,
+    "key": [
+      "Current Northern Crisis",
+      "Snezhnaya northern crisis",
+      "Chapter VII current events"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Current Northern Crisis, Snezhnaya northern crisis, Chapter VII current events",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.193 | The Northern Crisis and Campaign Time",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Current Northern Crisis, Snezhnaya northern crisis, Chapter VII current events"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact setting reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KHAENRI'AH — CONFIRMED FACTS AND OPEN QUESTIONS\n\nThe existence of Khaenri'ah as an ancient human civilisation, its independence from the ordinary Archon model, its advanced arts, the Cataclysm, and the curse affecting survivors are established parts of the story. Other details remain incomplete, including much of its everyday political life, the full chronology of its dynasties, the motives of the Five Sinners, and the precise causal chain that led to the Cataclysm.\n\nA character may hold a strong interpretation of an unresolved event. That interpretation is not automatically the narrator's final truth. In-world records may be biased, incomplete, damaged, or deliberately hidden. A useful lore reference should preserve uncertainty rather than inventing a definitive answer for every mystery.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "194",
+    "inclusionGroupRaw": "",
+    "insertion_order": 19400,
+    "key": [
+      "Khaenri'ah canon uncertainty",
+      "Khaenri'ah confirmed facts",
+      "Khaenri'ah mysteries"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Khaenri'ah canon uncertainty, Khaenri'ah confirmed facts, Khaenri'ah mysteries",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.194 | Khaenri'ah: Confirmed Facts and Open Questions",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "00 | Expanded Reference",
+      "Genshin Impact",
+      "Khaenri'ah and Snezhnaya",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Khaenri'ah canon uncertainty, Khaenri'ah confirmed facts, Khaenri'ah mysteries"
   }
 ]
