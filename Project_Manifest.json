@@ -22,7 +22,7 @@
     "jujutsu_kaisen": {
       "text_path": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.RPG Behavior Prompt Model 1.docx.txt",
       "internal_title": "Jujutsu Kaisen RPG Behavior Prompt Model 1",
-      "text_sha256": "d94893581d43e51d611d54a9d64592ed5e32314556ab7da156fc5fd9b118b25a",
+      "text_sha256": "5abeb05ff4fa12cf82c3e0446380757ae1dc11e48c51d85eea92ae14c5b60fdf",
       "text_size_bytes": 387109,
       "source_format_status": "UTF-8 authoring source is committed as .docx.txt. The binary .docx companion is not included in this release."
     }
@@ -75,8 +75,8 @@
         "24b Reference Jujutsu Mastery Index",
         "24c Reference Cursed Tool and Object Index"
       ],
-      "sha256": "99e873a42166cd11d9bd7be88429a99263cd54933c919c3612560d6bcc1dfbcd",
-      "size_bytes": 571114
+      "sha256": "257816435a391ee8489182278576d6c9aa7135f07a1e70532ef1352c97ac6aa3",
+      "size_bytes": 571130
     }
   },
   "hp_setting_lorebooks": {
@@ -493,8 +493,8 @@
     },
     {
       "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
-      "size_bytes": 872468,
-      "sha256": "511aa537860e5c7dac7ab48db46e4fe6b095a3ac8a448db04b07012890c175ee"
+      "size_bytes": 872444,
+      "sha256": "b5625f1b18c454debe93425ebec1fe3f4beec1fe1a353ee627074f3d19bb087d"
     },
     {
       "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.Universal Lorebook.json",
@@ -503,13 +503,13 @@
     },
     {
       "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.RPG System Lorebook.json",
-      "size_bytes": 571114,
-      "sha256": "99e873a42166cd11d9bd7be88429a99263cd54933c919c3612560d6bcc1dfbcd"
+      "size_bytes": 571130,
+      "sha256": "257816435a391ee8489182278576d6c9aa7135f07a1e70532ef1352c97ac6aa3"
     },
     {
       "path": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.RPG Behavior Prompt Model 1.docx.txt",
       "size_bytes": 387109,
-      "sha256": "d94893581d43e51d611d54a9d64592ed5e32314556ab7da156fc5fd9b118b25a"
+      "sha256": "5abeb05ff4fa12cf82c3e0446380757ae1dc11e48c51d85eea92ae14c5b60fdf"
     },
     {
       "path": "Bot_Setup/JJK Studio Setup.md",
@@ -902,7 +902,7 @@
       {
         "name": "Jujutsu Kaisen — RPG",
         "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
-        "system_prompt_characters": 10684,
+        "system_prompt_characters": 10660,
         "max_characters": 24000,
         "within_limit": true
       }
@@ -975,8 +975,8 @@
       "attached_to": [
         "Jujutsu Kaisen — RPG"
       ],
-      "sha256": "99e873a42166cd11d9bd7be88429a99263cd54933c919c3612560d6bcc1dfbcd",
-      "size_bytes": 571114
+      "sha256": "257816435a391ee8489182278576d6c9aa7135f07a1e70532ef1352c97ac6aa3",
+      "size_bytes": 571130
     },
     "bot_loadouts": {
       "JJK_Story": [
@@ -1121,8 +1121,8 @@
         "studio_tagline": "An always-on Jujutsu Kaisen RPG. Develop your jujutsu, master Cursed Energy, and shape the world through play.",
         "studio_lorebook_summary_characters": 541,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 872468,
-        "sha256": "511aa537860e5c7dac7ab48db46e4fe6b095a3ac8a448db04b07012890c175ee"
+        "size_bytes": 872444,
+        "sha256": "b5625f1b18c454debe93425ebec1fe3f4beec1fe1a353ee627074f3d19bb087d"
       }
     },
     "story_attachment_rule": "Story receives the JJK Universal Lorebook only. RPG receives both the JJK RPG System Lorebook and the JJK Universal Lorebook."
