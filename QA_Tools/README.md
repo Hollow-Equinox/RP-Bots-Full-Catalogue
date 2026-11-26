@@ -1,0 +1,19 @@
+# QA Tools
+
+These tools perform static package checks only. They validate JSON parsing, lorebook metadata, required reference-index placement, manifests and SHA-256 checksums. They also enforce the 24,000-character maximum on the `data.system_prompt` field of every deployed bot-card JSON export. They do not run a live GoonPAI session, invoke a runtime model or perform a live chat test.
+
+The 24,000-character cap applies to deployed card prompt fields, not authoring-master behaviour-prompt DOCX files or their text companions. Keep those source masters intact unless an authoring limit is separately specified.
+
+From the extracted catalogue root, run:
+
+```powershell
+python QA_Tools/run_release_qa.py
+```
+
+Keep `Project_Manifest.json`, `Project_Manifest.sha256` and the lorebook split manifest in sync whenever files are changed. Regenerate the manifest checksum after modifying the project manifest.
+
+MHA-specific checks also validate the integrated setting/system lorebook counts and hashes, Story/RPG attachment boundaries, and the behaviour-prompt DOCX/plain-text companion parity. These remain static package checks and do not substitute for a live GoonPAI test.
+
+The static checks also enforce MHA-specific consistency: Quirk-only setting boundaries, Mana/resource defaults, no reference-index ownership grants, ordinary Earth-bound campaign scope, Global faction-scale ceiling, disabled fantasy dungeon modules, and the MHA override for the generic Permadeath / Return-by-Death toggle and dependent Sleep Point logging. These checks validate files and metadata; they do not establish live platform/model behaviour.
+
+The package checks also validate the full MHA Story and RPG `chara_card_v2` exports, their nine alternate greetings, Lorebook attachment split, trackers, tag policy, and intentionally unassigned card images.

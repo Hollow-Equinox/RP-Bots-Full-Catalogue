@@ -1,0 +1,118 @@
+{
+  "manifest_type": "HP setting lorebook split and loadout manifest",
+  "purpose": "Records the current HP factual setting-lorebook architecture and standalone alternatives. Release-specific counts and hashes belong here, not in the version-neutral master instructions.",
+  "architecture_rules": {
+    "system_lorebook_is_separate": true,
+    "choose_one_setting_architecture_per_bot": [
+      "branched",
+      "standalone"
+    ],
+    "never_attach_branched_and_standalone_together": true,
+    "story_bots_receive_system_lorebook": false,
+    "rpg_bots_receive_system_lorebook": true,
+    "hybrid_active_present": "1991",
+    "hybrid_historical_reference": "1890s",
+    "hybrid_bridge_configuration_entry": "HBR.000"
+  },
+  "branched_lorebooks": {
+    "universal": {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Universal Lorebook.json",
+      "entries": 399,
+      "intended_for": [
+        "1991",
+        "1890",
+        "hybrid"
+      ]
+    },
+    "timeline_1991": {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Original Timeline (1991) Lorebook.json",
+      "entries": 73,
+      "intended_for": [
+        "1991",
+        "hybrid"
+      ]
+    },
+    "timeline_1890": {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Hogwarts Legacy Timeline (1890) Lorebook.json",
+      "entries": 206,
+      "intended_for": [
+        "1890",
+        "hybrid"
+      ]
+    },
+    "hybrid_bridge": {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json",
+      "entries": 23,
+      "intended_for": [
+        "hybrid"
+      ]
+    }
+  },
+  "standalone_masters": {
+    "timeline_1991": {
+      "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Original Timeline (1991) Standalone Master Lorebook.json",
+      "entries": 473,
+      "intended_for": [
+        "1991"
+      ]
+    },
+    "timeline_1890": {
+      "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json",
+      "entries": 606,
+      "intended_for": [
+        "1890"
+      ]
+    },
+    "hybrid": {
+      "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json",
+      "entries": 680,
+      "intended_for": [
+        "hybrid"
+      ]
+    }
+  },
+  "shared_mechanics_lorebook": {
+    "path": "Bots/Harry Potter/Deployment Lorebooks/HP.RPG System Lorebook.json",
+    "entries": 184,
+    "attached_to": [
+      "1991 RPG",
+      "1890 RPG",
+      "Hybrid RPG"
+    ],
+    "contains_shared_indexes": [
+      "24a Ancient Magic Ability Index",
+      "24b Ancient Magic Mastery Index",
+      "24c Reference Item Index"
+    ]
+  },
+  "mapping_policy": {
+    "match_priority": [
+      "entry ID",
+      "exact full name",
+      "manual content comparison"
+    ],
+    "same_name_is_not_content_equivalence": true,
+    "preserve_period_variants": true,
+    "unmatched_or_ambiguous_entries": "Flag for manual review; do not discard, merge or overwrite automatically."
+  },
+  "entry_counts": {
+    "HP.Hogwarts Legacy Timeline (1890) Lorebook.json": 206,
+    "HP.Original Timeline (1991) Lorebook.json": 73,
+    "HP.RPG System Lorebook.json": 184,
+    "HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json": 23,
+    "HP.Universal Lorebook.json": 399,
+    "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": 606,
+    "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": 680,
+    "HP.Original Timeline (1991) Standalone Master Lorebook.json": 473
+  },
+  "file_sha256": {
+    "HP.Hogwarts Legacy Timeline (1890) Lorebook.json": "33f49e6be0c45bd4de3cad8936f469d047d09ac3c0f4117df39bc1acb94669bd",
+    "HP.Original Timeline (1991) Lorebook.json": "c60546aa47647db3dba77db3cfcaf19193d0ba1a60ec5314b20fdce8740455cd",
+    "HP.RPG System Lorebook.json": "27e42e5a281c35928ceca3f998a71c522018a5e918461ea81ac70b6a977f6646",
+    "HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json": "816012250bbb437a4898f275360c0bb92b709a16af55ed036147d2ab2e020282",
+    "HP.Universal Lorebook.json": "2a51b81198fcf14cd873b4236243b0748f8d15e89c8ec54063a167de2fbd1a5b",
+    "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": "45bd9b8722c75b4e897c7231cfff332b6981f936291df53684c68ffb1911e870",
+    "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": "7052e789d84ec50f26ce5f5cdbda98c6c4c9ac8ce4e72e9f3b38a65bc8072092",
+    "HP.Original Timeline (1991) Standalone Master Lorebook.json": "7fd243225ba4155a16075e94c1096d36b25bde9634e32436b05b1dca0ac97c50"
+  }
+}

@@ -1,0 +1,78 @@
+Project Release Notes
+New project baseline established from the user-supplied catalogue ZIP. Earlier release history is intentionally not carried forward.
+New starting point
+This document starts the project release history from scratch. The supplied catalogue is the new baseline for future development. No prior release notes, audit totals, issue registers or historical change claims are carried forward as part of this new release history.
+The current catalogue is a source-file collection of behaviour prompts and lorebooks. It is not itself the six completed GoonPAI character cards or a live platform export. The bot creation instructions describe how to build the six cards and their attachments.
+Baseline contents
+
+Baseline architecture
+Generic mechanics
+The Generic behaviour prompt is setting-independent. Its corresponding Generic System Lorebook carries the setting-neutral mechanics and the Generic reference indexes. A Generic RPG bot uses that prompt and shared mechanics Lorebook with whatever external setting configuration is appropriate; no HP setting facts are included in the Generic source collection.
+Harry Potter mechanics and setting
+The HP behaviour prompt remains independent of the Generic prompt and timeline-independent. The HP RPG System Lorebook is shared by the three HP RPG bots. It contains the HP RPG mechanics, the Ancient Magic Ability Index (Section 24a), the Ancient Magic Mastery Index (Section 24b), the worked-example item index (Section 24c), and the governing eligibility/ownership rules.
+Branched and standalone alternatives
+Branched 1991 RPG loadout: HP System + Universal + 1991 Timeline.
+Branched 1890 RPG loadout: HP System + Universal + 1890 Timeline.
+Branched Hybrid RPG loadout: HP System + Universal + 1991 Timeline + 1890 Timeline + Hybrid Bridge.
+Standalone alternatives: HP System + the matching complete 1991, 1890 or Hybrid standalone setting master. Never combine branched and standalone architectures in the same bot.
+Ancient Magic architecture established in this baseline
+The HP RPG prompt and HP RPG System Lorebook both preserve the full conditional eligibility framework. The shared System Lorebook now also contains the full Ability and Mastery index definitions; the definitions are duplicated in the behaviour prompt for self-contained reference, but the RPG bots receive them through their shared mechanics attachment as well.
+Global prohibition: an explicit instruction that Ancient Magic must not exist anywhere disables it across the campaign and overrides other sources.
+Personal assignment: absent a global prohibition, explicit Player Persona or direct instruction may assign Ancient Magic Nature to the player without establishing wider campaign history or NPC knowledge.
+Campaign establishment: campaign history may be established by persona, Chat Persona or selected setting Lorebook. If established, the player receives default attunement only if they have not opted out or selected an incompatible Nature; a direct instruction for the current run controls over conflicting persona data.
+Personal opt-out/different Nature: blocks the player’s starting attunement without erasing campaign-level existence. Permanent prohibitions remain permanent; non-permanent opt-outs can be revisited only through a rare, supported and player-authorised event.
+Index ownership: attunement and index presence do not grant indexed Abilities or Masteries. Each entry must be individually granted through permitted Creative Mode or acquired under an established rule.
+Setting-specific establishment: the non-hybrid 1991 setting does not establish campaign Ancient Magic; the 1890 setting and Hybrid 1991 setting do establish it. In the Hybrid 1991 present, ordinary characters do not know Ancient Magic as a recognised phenomenon; preserve the concealed-source knowledge boundary.
+Files intentionally not carried into this new baseline
+No proposal audit/register document.
+No runtime regression or long-context test protocol document.
+No GoonPAI field/configuration copy packs or bot setup guide documents.
+No separate Ancient Magic Prompt-Only Index Supplement document; its index content is in the shared HP RPG System Lorebook and is also present in the HP behaviour prompt.
+No GoonPAI feature-request document.
+Release process from this point forward
+Use the two version-neutral master-instruction documents as the standing rules for source-file and bot creation.
+Record changing model versions, lorebook versions, entry counts, filenames, attachments, file hashes and release-specific changes in Project_Manifest.json and Lorebook_Split_Manifest.json.
+For each future release, begin from the latest main catalogue ZIP and preserve unrelated files. Update only affected files, their actual counterparts and the required manifest/checksum records.
+Update this release-notes document with actual changes, omissions, resolved issues and known limitations. Do not carry forward old release history unless the user explicitly asks for an archival section.
+Run static structural QA and DOCX rendering. Keep static package validation distinct from any real GoonPAI/GLM/Kimi runtime test.
+This is the project’s new starting point. The next edit is a new release-note entry relative to this baseline, not a continuation of the previous project release series.
+My Hero Academia source files added
+Added the first My Hero Academia source set before any MHA bot JSON exports. The source set contains an independently usable MHA RPG behaviour prompt, a shared MHA RPG System Lorebook, and a factual MHA setting Lorebook.
+The MHA behaviour prompt embeds the complete portable RPG rules and adds an MHA-specific layer for Quirk biology, Quirk training and strain, exceptional Quirk transfer/copy/erasure, hero licensing, U.A. academic life, professional agencies, support technology, public reputation, canon-character integrity, and timeline knowledge boundaries.
+The MHA RPG System Lorebook carries the full portable mechanics modules under MHA entry names and the setting-specific executable Quirk and hero-society rules. It is for the MHA RPG bot only; Story bots receive factual setting material only.
+The MHA Universal Lorebook is the single integrated factual reference for the manga continuity through its extended final-volume epilogue. The campaign period is selected per bot/chat; earlier campaigns must not use later events as character knowledge. No branched timeline or duplicate standalone master was created because this initial MHA source set uses one integrated canon reference.
+No MHA bot .json exports were created in this step. The source files are intended to be used when the MHA Story and RPG bot configurations are authored.
+MHA source audit and corrections
+The MHA source set was audited against the uploaded catalogue structure and its own deployment conventions. All original catalogue files were retained; the MHA files were added under the existing Bots/My Hero Academia folder structure.
+The audit reconciled the MHA starting Health and Stamina totals with the engine’s per-Stat Base Total formula by recording the remaining +80 in each pool as a permanent MHA Starting Resource Grant. Mana remains 0/0 (Not Applicable); Mana-only Wisdom and Willpower effects do not convert into Stamina or Quirk bonuses.
+Generic fantasy examples that incorrectly described ordinary MHA effects as spells or spellcasting were replaced with Quirk-technique and support-equipment examples. The MHA RPG System Lorebook metadata, entry counts, nested file hashes, and prompt/text companion references were synchronised.
+The release QA script now checks MHA-specific manifest hashes and counts, Story/RPG attachment boundaries, and DOCX/plain-text companion parity. Static QA does not substitute for a live GoonPAI runtime test. No MHA bot JSON exports were created in this source-file stage.
+Final MHA setting-override audit
+A further semantic audit found and repaired a contradiction in the inherited Permadeath / Return-by-Death toggle: disabling it no longer implies that Return-by-Death becomes the only defeat outcome. Ordinary MHA continuity now resolves defeat through setting-appropriate rescue, medical treatment, incapacitation, injury, and consequences; it does not roll back time, restore checkpoints, respawn, or resurrect characters. Permanent death and other irreversible outcomes remain subject to the existing explicit confirmation gate.
+Sleep Point logging is now conditional on Return-by-Death being explicitly authorised in a crossover or alternate-universe premise and enabled. The same conditions are reflected in the behaviour prompt and RPG System Lorebook defeat, fatigue, and optional-system modules. The QA script now checks these overrides together with Earth-bound campaign scope, the ordinary Global faction-scale cap, reference-index ownership boundaries, dungeon exclusions, prompt/text parity, and manifest integrity.
+
+MHA bot-card exports and Studio configuration
+Created the two separate My Hero Academia deployment cards: My Hero Academia — Story and My Hero Academia — RPG. Both use the catalogue’s chara_card_v2 export format, preserve an empty avatar field, and embed the factual MHA Universal Lorebook. The Story card receives only factual setting entries; the RPG card receives both the MHA RPG System Lorebook and the MHA Universal Lorebook.
+Expanded both cards to the established catalogue field standard. Each now has a populated GoonPAI tagline extension, 10 Story tags or 12 RPG tags (with RPG and Game in the final two slots), nine alternate greetings with a fully open ninth custom start, expanded first messages and example dialogue, substantial styled HTML Creator Notes, and a populated Character Book description summarising the embedded lorebook. The MHA Story and RPG cards both enable Character Sheet, Bonds, Scene/World, People/Cast and Choices trackers. The Story sheet is descriptive-only and does not introduce RPG stats or progression.
+Added Bot_Setup/MHA Studio Setup.md to record Studio-side values: Safe rating, Private visibility, remixing off, full-definition display off, public Lorebook visibility off, reader-supplied API-key access on, suggested runtime models, SoundCloud theme tracks, visual themes, sheet-field guidance, and found picture suggestions. The JSON avatar fields remain empty by design.
+Character Card V2 does not define standard fields for every proprietary Studio control. The known GoonPAI extension fields are carried in the card, while platform-specific settings without a verified GoonPAI import key are documented for manual application and post-import verification rather than represented with guessed JSON properties.
+Rebuilt both MHA cards after correcting an extra tenth RPG greeting. Their greeting arrays now contain exactly nine entries. Updated the Project Manifest, file inventory and SHA-256 checksum, and extended the release QA script to check the expanded fields, tags, greetings, lorebook summaries, trackers, Studio settings companion and prompt length policy.
+Static package QA passes 17,110 of 17,110 checks with zero failures. All eight deployed bot system_prompt fields remain within the 24,000-character limit. This is structural and content validation only; no live GoonPAI import or GLM 5.3 / Kimi K3 runtime test has been performed.
+Both MHA card JSONs also carry a namespaced extensions.goonpai.studio_setup metadata object containing the intended model, soundtrack, theme, reader API-key, privacy, avatar, and sheet-field settings. It is explicitly marked as unverified import support: the metadata is preserved for reference, but proprietary Studio controls still require post-import verification or manual application.
+
+
+MHA card correction and Bot Creation Master Instructions update
+Compared every field in all six existing Harry Potter Character Card V2 exports (three Story and three RPG) against both MHA exports, including all nine alternate greetings per card, all GoonPAI extensions, Lorebook summaries, tracker settings, and Creator Notes HTML. Also reviewed the current GoonPAI Bot Creation Master Instructions and the GoonPAI Edit Character field controls.
+
+Rewrote the first eight alternate greeting endings in both MHA cards. Dialogue may appear naturally inside each greeting, but the final player-facing close is now narration outside spoken dialogue, matching the existing HP exports. Alternate Greeting 9 remains a blank-slate custom start. Added answerable narrative endings to both First Messages and Example Dialogue fields.
+
+Kept Story at ten appropriate tags and RPG at twelve tags with RPG and Game in the final two positions. Both cards retain explicit GoonPAI tagline extension metadata. The Story and RPG Character Book descriptions are now meaningful summaries within the 600-character Studio limit.
+
+Both MHA cards now specify Character Sheet ON, with a descriptive-only non-RPG profile for Story and the full MHA RPG sheet for RPG. All five tracker switches are specified ON in the Studio setup sheet. Creator Notes retain Georgia/serif HTML styling; GoonPAI Look controls are separately specified as Serif name font plus name colour, Accent and Accent 2 values.
+
+Added exact Studio copy blocks for taglines, tags, Look values, recommended models and selectable model IDs, SoundCloud theme songs, Lorebook summaries, tracker toggles, privacy settings, blank-avatar policy, and reader-supplied API-key access. The desired reader API-key setting is ON, but the supplied Edit Character page does not expose a per-character control; it must be checked in account/platform settings and verified live. No API key is stored in any file.
+
+Expanded the version-neutral GoonPAI Bot Creation Master Instructions DOCX and plain-text companion. New durable requirements mandate inspection of all existing card JSONs before editing, separation of V2-importable fields from Studio-only controls, complete field-by-field Studio copy packs, SoundCloud-only soundtrack verification, explicit tracker and API-key handling, and greetings that never end on spoken dialogue.
+
+Updated the Project Manifest, SHA-256 inventory and release QA. Static QA passes 17,116/17,116 checks. This is file-level validation only; no live GoonPAI import or account-level API-key setting has been performed or verified.
+

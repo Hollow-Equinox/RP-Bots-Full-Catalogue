@@ -1,0 +1,66 @@
+Master Instructions — Prompt & Lorebook Creation
+Version-neutral project rules for creating, editing, validating and packaging prompts and lorebooks.
+Purpose and versioning boundary
+This document governs how project source files are authored and maintained. It is deliberately version-neutral: do not insert current model numbers, release dates, entry counts, file hashes, or release-specific filenames into these instructions. Record changing release information in the Project Manifest and Lorebook Split Manifest instead.
+The user’s latest explicit instructions take precedence over older assumptions, archived wording, prior drafts, and assistant suggestions. Never silently reverse an approved decision or fill a source gap by guessing.
+1. Source review and change planning
+Before editing, inspect the current project ZIP, the relevant source prompt/lorebook, the corresponding deployment and standalone copies, and the latest manifests. Use actual current file contents, not filenames, stale snippets, memory, or older releases as substitutes.
+Identify the requested change precisely. Prepare a concise change specification and an affected-file list before editing. Distinguish required edits from optional recommendations.
+Preserve all unrelated content. Do not rebuild or reorganize the deployment archive when the task calls for a narrow replacement. For a replacement task, use the latest main ZIP as the base and change only the requested file plus unavoidable manifests/checksums.
+When sources disagree, surface the conflict and follow the latest explicit user decision. Never silently reconcile contradictions by inventing a compromise.
+2. Behaviour prompt requirements
+Generic prompt
+Keep the Generic behaviour prompt completely setting-independent. Do not introduce Harry Potter terminology, characters, institutions, magic assumptions, campaign history, or other setting-specific content.
+Define optional systems in portable terms. A setting may supply factual terminology and context, but the Generic rules must not depend on a specific setting or another prompt.
+The Generic prompt must be complete for its declared role and understandable without the HP behaviour prompt.
+Harry Potter prompt
+Keep the HP behaviour prompt independently complete for its declared role. It must not depend on the Generic prompt or require a hidden cross-prompt lookup.
+Keep the general HP behaviour prompt timeline-independent. The active present and setting knowledge are established by the selected bot configuration and its selected setting-lorebook architecture, not by hard-coding one timeline into the general prompt.
+Preserve the four broad starting categories: replace/take over an existing character; start at Hogwarts; start elsewhere in the Wizarding World; or completely custom start. Professions, investigations, factions, companions, events and alternate-history ideas are variations, not extra top-level categories.
+Keep starting category, personal circumstances and canonical-storyline involvement independent. A character sharing a period or institution with a canon character is not automatically placed in that character’s personal storyline.
+A new Hogwarts entrant may begin in any suitable year, including a later year such as fifth year, with a plausible explanation. Do not assume every student is a first-year or every start is an arrival.
+Shared changes
+When a change affects both behaviour prompts, list it under the exact heading “Both prompts” before “Generic prompt only” or “Harry Potter prompt only”.
+Port setting-independent improvements from Generic to HP with appropriate setting adaptations. Examine HP-originated functionality for a setting-neutral Generic equivalent where one genuinely applies.
+Do not duplicate a setting-specific rule in Generic merely to create superficial parity. Record genuine differences clearly.
+3. Mechanical integrity and self-containment
+Preserve approved formulas, costs, thresholds, rank ladders, tier bands, conversions, starting values, action limits, confirmation rules, progression, footer order, player agency and checkpoint/event semantics unless the user explicitly approves a change.
+Do not rebalance, simplify, rename, round, merge or “fix” a protected mechanic just to make examples, tables or QA scripts easier.
+Every rule must define its own terms, conditions, inputs, outputs, costs, prerequisites, scaling, interactions, exceptions and display requirements sufficiently for execution.
+Do not use revision-dependent phrasing such as “as in the old version”, “unchanged from before”, or “see previous prompt”. A source file must stand on its own.
+Do not introduce mechanics through an example, index presence, reference entry, setting fact or NPC description. Ownership and eligibility require their explicit governing rules.
+4. Shared System Lorebooks
+System Lorebooks are shared mechanics-bearing references attached to the RPG bots that use them. They are separate from behaviour prompts and factual setting lorebooks. Each System Lorebook must be independently usable and must not depend on a private source map, an unprovided document, or the other behaviour prompt.
+Keep Generic and HP System Lorebooks separate. The Generic System Lorebook contains setting-neutral mechanics and its relevant reference indexes. The HP System Lorebook contains HP-compatible mechanics and the HP-specific magical systems and indexes.
+All mechanics indexes needed by RPG bots belong in their shared System Lorebook. In particular, the complete Ancient Magic Ability Index and Ancient Magic Mastery Index must be present directly in the shared HP RPG System Lorebook, not merely in the HP behaviour prompt or a separate supplement document. Preserve the reference-index nature of these entries: presence never grants ownership.
+The HP System Lorebook must contain the complete Ancient Magic Ability and Mastery definitions, index overview and relevant cross-ability interactions. The HP behaviour prompt may retain a duplicate copy for self-contained reference, but the shared System Lorebook is the required delivery path for the RPG bots.
+Keep each entry independently understandable. Use clear parent sections and module names; include complete executable rule text instead of “see other file” dependencies.
+Use a stable entry ID, unique name, useful activation keys, nonempty tags, valid metadata, enabled status and deliberate priority/constant settings. Preserve existing IDs and metadata unless a specific edit requires a change.
+Split oversized entries only at logical paragraph or rule boundaries. Continuation entries must retain the parent trigger terms and clearly identify the continued rule. Do not paraphrase or drop mechanics while splitting.
+Keep item/example indexes, Ability indexes, Mastery indexes and worked examples in the System Lorebook where they are intended to be retrieved by the RPG bots. Avoid duplicating an index in a separate setting Lorebook.
+5. Ancient Magic decision and ownership logic
+Keep four independent questions distinct and resolve them in this order:
+Global prohibition: an explicit instruction that Ancient Magic must not exist anywhere disables it for the player, NPCs and world, and overrides every other source.
+Campaign establishment: the Player Persona, Chat Persona or selected setting Lorebook may establish Ancient Magic in campaign history. This establishes the phenomenon, not character knowledge.
+Personal assignment: an explicit Player Persona or direct player instruction may assign Ancient Magic Nature to the player character, unless a global prohibition is active. Personal assignment does not establish wider history, NPCs, institutions or public knowledge.
+Personal opt-out or different Nature: a player-specific opt-out or incompatible starting Nature blocks the player character’s default attunement without removing campaign-level Ancient Magic. Distinguish permanent and non-permanent personal prohibitions; a later change requires a rare, campaign-supported and player-authorised event, never ordinary leveling.
+A direct instruction for the current run controls over conflicting persona data for that run. Keep perception, practical control, historical knowledge, public recognition and personal attunement separate. Attunement grants the applicable resource/access only; it does not automatically grant any indexed Ability or Mastery. Each indexed entry requires its own permitted grant or established acquisition. NPC attunement and knowledge require their own support.
+6. Setting Lorebooks and architecture
+Setting Lorebooks contain factual setting material, chronology, people, places, institutions, customs, environment and character-knowledge boundaries. They are not repositories for generic mechanics, costs, stats, progression, resource formulas or action resolution.
+The branched HP setting architecture consists of Universal, 1991 Timeline, 1890 Timeline and Hybrid Bridge references. Use only the books required by the selected timeline.
+Standalone setting masters are alternatives to the branched architecture, not additional attachments on top of it. A bot must use either its selected branched loadout or its matching standalone master, never both.
+The Hybrid present remains 1991; 1890 material is historical reference. Preserve HBR.000 configuration/knowledge boundaries and intentional same-titled period variants. Do not collapse period-specific entries merely because their titles match.
+When factual setting content changes, update the relevant standalone counterpart(s) as well as the branched source where appropriate. Compare actual content; exact-name matches alone do not prove equivalence.
+7. Validation and release control
+Validate JSON parsing, schema shape, entry counts, unique IDs and names, keys, tags, enabled/constant flags, priorities, insertion order and entry-body limits.
+Check that the required indexes exist in the shared System Lorebook and that prompts/lorebooks do not contradict their ownership and eligibility rules.
+Compare branched and standalone sources using IDs, names and content, while preserving intentional variants. Use the split manifest to record current structure and the project manifest for current files, versions, counts and hashes.
+Render every DOCX after editing and inspect every page for clipping, overlap, broken tables, missing glyphs and unreadable text. Re-render after corrections.
+Label static checks, document inspection and live platform/model testing separately. Never claim GoonPAI, GLM or Kimi behaviour was tested unless it was actually run with evidence.
+Keep release-specific facts in manifests and release notes. Do not update these generic master instructions merely because prompt versions, lorebook versions, counts or hashes changed.
+8. Packaging rules
+Keep source prompts, System Lorebooks, setting Lorebooks, standalone masters, Bot_Setup documentation, manifests and QA tools in their intended locations.
+Do not add an audit register, runtime regression protocol, configuration copy packs, GoonPAI feature-request document or separate Ancient Magic supplement unless the user explicitly requests them. The index content belongs in the shared HP System Lorebook.
+Do not create duplicate “final”, “fixed”, “updated” or competing copies inside the release. One authoritative file per role; history belongs in release notes and manifests.
+For a narrow update to an existing main ZIP, preserve every unrelated file exactly. Rebuild only when the user requests a rebuild or the project structure itself is being restructured.
+Authority rule: the user’s latest explicit decision controls. This document is version-neutral and changes only when the underlying working rules themselves are revised.

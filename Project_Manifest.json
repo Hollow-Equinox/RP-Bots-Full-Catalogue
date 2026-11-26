@@ -1,0 +1,872 @@
+{
+  "project": "RP Bots Full Catalogue",
+  "release_baseline": "First Revision — new starting point",
+  "release_notes": "Bot_Setup/RPG_Project_Release_Notes.docx",
+  "manifest_purpose": "Current release inventory, prompt/lorebook versions, counts, bot loadouts and file hashes. This is the release-specific source of truth.",
+  "prompt_versions": {
+    "generic": {
+      "path": "Bots/Generic/Behavior Prompts/Ge.RPG Behavior Prompt Model 1.docx",
+      "internal_title": "Original RPG Behavior Prompt Model 33"
+    },
+    "harry_potter": {
+      "path": "Bots/Harry Potter/Behavior Prompts/HP.RPG Behavior Prompt Model 1.docx",
+      "internal_title": "Harry Potter RPG Behavior Prompt Model 43"
+    },
+    "my_hero_academia": {
+      "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Behavior Prompt Model 1.docx",
+      "text_path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Behavior Prompt Model 1.docx.txt",
+      "internal_title": "My Hero Academia RPG Behavior Prompt Model 1",
+      "sha256": "6f02135ad9c24d7e3416fb1facd2ef2dde32b456a29ec2159be1ed0fad196f0c",
+      "size_bytes": 158991
+    }
+  },
+  "system_lorebooks": {
+    "generic": {
+      "path": "Bots/Generic/Deployment Lorebooks/Ge.RPG System Lorebook.json",
+      "model": "1",
+      "entries": 141,
+      "indexes": [
+        "24a Reference Ability Index",
+        "24b Reference Mastery Index",
+        "24c Reference Item Index"
+      ],
+      "sha256": "9483064e8088105151860f6b78a15f6ba0dd3012a636ee677f95735a17176c54",
+      "size_bytes": 637023
+    },
+    "harry_potter": {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.RPG System Lorebook.json",
+      "model": "8",
+      "entries": 185,
+      "indexes": [
+        "24a Ancient Magic Ability Index",
+        "24b Ancient Magic Mastery Index",
+        "24c Reference Item Index",
+        "24d Complete Ability–Mastery Interaction Matrix"
+      ],
+      "sha256": "4b3c0c0fd7367fefd0a1aa7baa9d7a03d9fed504c6b200e3c9944fb80663aafc",
+      "size_bytes": 865287
+    },
+    "my_hero_academia": {
+      "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.RPG System Lorebook.json",
+      "model": "1",
+      "entries": 165,
+      "indexes": [
+        "24a Reference Quirk Technique Index",
+        "24b Reference Physical Mastery Index",
+        "24c Reference Support Equipment Index",
+        "MHA Quirk/hero rules and ownership modules"
+      ],
+      "sha256": "b649ad8ed8db8b94cb041e3564ac4f1aaf1c3d43cf093cf15a8457c3a3e0e2e2",
+      "size_bytes": 643624
+    }
+  },
+  "hp_setting_lorebooks": {
+    "manifest_type": "HP setting lorebook split and loadout manifest",
+    "purpose": "Records the current HP factual setting-lorebook architecture and standalone alternatives. Release-specific counts and hashes belong here, not in the version-neutral master instructions.",
+    "architecture_rules": {
+      "system_lorebook_is_separate": true,
+      "choose_one_setting_architecture_per_bot": [
+        "branched",
+        "standalone"
+      ],
+      "never_attach_branched_and_standalone_together": true,
+      "story_bots_receive_system_lorebook": false,
+      "rpg_bots_receive_system_lorebook": true,
+      "hybrid_active_present": "1991",
+      "hybrid_historical_reference": "1890s",
+      "hybrid_bridge_configuration_entry": "HBR.000"
+    },
+    "branched_lorebooks": {
+      "universal": {
+        "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Universal Lorebook.json",
+        "entries": 399,
+        "intended_for": [
+          "1991",
+          "1890",
+          "hybrid"
+        ]
+      },
+      "timeline_1991": {
+        "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Original Timeline (1991) Lorebook.json",
+        "entries": 73,
+        "intended_for": [
+          "1991",
+          "hybrid"
+        ]
+      },
+      "timeline_1890": {
+        "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Hogwarts Legacy Timeline (1890) Lorebook.json",
+        "entries": 206,
+        "intended_for": [
+          "1890",
+          "hybrid"
+        ]
+      },
+      "hybrid_bridge": {
+        "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json",
+        "entries": 23,
+        "intended_for": [
+          "hybrid"
+        ]
+      }
+    },
+    "standalone_masters": {
+      "timeline_1991": {
+        "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Original Timeline (1991) Standalone Master Lorebook.json",
+        "entries": 473,
+        "intended_for": [
+          "1991"
+        ]
+      },
+      "timeline_1890": {
+        "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json",
+        "entries": 606,
+        "intended_for": [
+          "1890"
+        ]
+      },
+      "hybrid": {
+        "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json",
+        "entries": 680,
+        "intended_for": [
+          "hybrid"
+        ]
+      }
+    },
+    "shared_mechanics_lorebook": {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.RPG System Lorebook.json",
+      "entries": 184,
+      "attached_to": [
+        "1991 RPG",
+        "1890 RPG",
+        "Hybrid RPG"
+      ],
+      "contains_shared_indexes": [
+        "24a Ancient Magic Ability Index",
+        "24b Ancient Magic Mastery Index",
+        "24c Reference Item Index"
+      ]
+    },
+    "mapping_policy": {
+      "match_priority": [
+        "entry ID",
+        "exact full name",
+        "manual content comparison"
+      ],
+      "same_name_is_not_content_equivalence": true,
+      "preserve_period_variants": true,
+      "unmatched_or_ambiguous_entries": "Flag for manual review; do not discard, merge or overwrite automatically."
+    },
+    "entry_counts": {
+      "HP.Hogwarts Legacy Timeline (1890) Lorebook.json": 206,
+      "HP.Original Timeline (1991) Lorebook.json": 73,
+      "HP.RPG System Lorebook.json": 184,
+      "HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json": 23,
+      "HP.Universal Lorebook.json": 399,
+      "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": 606,
+      "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": 680,
+      "HP.Original Timeline (1991) Standalone Master Lorebook.json": 473
+    },
+    "file_sha256": {
+      "HP.Hogwarts Legacy Timeline (1890) Lorebook.json": "819eb17e616bea505a4de1a138a1a19c55e5c4f21c9bec158f662ddbf52be560",
+      "HP.Original Timeline (1991) Lorebook.json": "f36a3789630bb3ed9af35fc31d6c6a29a7a71319fdd9e849af9c08eb571b66ee",
+      "HP.RPG System Lorebook.json": "58adb19fd54f31292643ef9ab57ff5b34303c18a6e93727d82022cdff145ae13",
+      "HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json": "2f3cd64dd1af9d38d6924a849afa6251522ec6bd8ba10b74d43a53cfda9fe30e",
+      "HP.Universal Lorebook.json": "2ea4d365048a23ad79b575315a9a4c1270941b98ae3ac69a8bdb4a7ae6e16ac9",
+      "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": "9bf0e851a67e28a0962732e210596be6bd595f6117c1ae131c69c79ce9a4b7af",
+      "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": "21fa9486ab07ab91f9dddc2d40a4b9f9e43152e0d7afe23ef1e26b041228d370",
+      "HP.Original Timeline (1991) Standalone Master Lorebook.json": "b2d7d2f4a1570da94ed540204216b16575f1dce33603bdd96e378609476a89e9"
+    }
+  },
+  "rpg_bot_loadouts": {
+    "1991_RPG_branched": [
+      "HP RPG System Lorebook",
+      "HP Universal Lorebook",
+      "HP Original Timeline (1991) Lorebook"
+    ],
+    "1890_RPG_branched": [
+      "HP RPG System Lorebook",
+      "HP Universal Lorebook",
+      "HP Hogwarts Legacy Timeline (1890) Lorebook"
+    ],
+    "Hybrid_1991_RPG_branched": [
+      "HP RPG System Lorebook",
+      "HP Universal Lorebook",
+      "HP Original Timeline (1991) Lorebook",
+      "HP Hogwarts Legacy Timeline (1890) Lorebook",
+      "HP Hybrid Timeline (1991+1890 Bridge) Lorebook"
+    ],
+    "1991_RPG_standalone": [
+      "HP RPG System Lorebook",
+      "HP Original Timeline (1991) Standalone Master Lorebook"
+    ],
+    "1890_RPG_standalone": [
+      "HP RPG System Lorebook",
+      "HP Hogwarts Legacy Timeline (1890) Standalone Master Lorebook"
+    ],
+    "Hybrid_1991_RPG_standalone": [
+      "HP RPG System Lorebook",
+      "HP Original+Legacy Timelines (1991+1890) Standalone Master Lorebook"
+    ],
+    "MHA_RPG": [
+      "MHA RPG System Lorebook",
+      "MHA Universal Lorebook"
+    ]
+  },
+  "story_bot_attachment_rule": "Story bots receive factual setting references only. RPG system lorebooks and RPG behaviour prompts are attached only to their corresponding RPG bots.",
+  "important_boundaries": {
+    "generic_prompt_setting_independent": true,
+    "hp_prompt_timeline_independent": true,
+    "six_fixed_bots_no_mode_switching": true,
+    "ancient_magic_indexes_in_shared_hp_system_lorebook": true,
+    "ancient_magic_index_presence_grants_ownership": false,
+    "non_hybrid_1991_setting_establishes_ancient_magic": false,
+    "1890_setting_establishes_ancient_magic": true,
+    "hybrid_1991_setting_establishes_ancient_magic": true,
+    "mha_prompt_self_contained": true,
+    "mha_campaign_period_is_user_selected": true,
+    "mha_quirk_reference_presence_grants_ownership": false
+  },
+  "bot_setup_documents": [
+    "Bot_Setup/RPG_File_Creation_Master_Instructions.docx",
+    "Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx",
+    "Bot_Setup/RPG_Project_Release_Notes.docx",
+    "Bot_Setup/RPG_Private_Source_and_Dependency_Mapping.docx",
+    "Bot_Setup/MHA Studio Setup.md",
+    "Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx.txt"
+  ],
+  "removed_from_new_baseline": [
+    "Proposal audit/register",
+    "Runtime regression and long-context protocol document",
+    "GoonPAI configuration/copy-pack materials",
+    "Separate Ancient Magic index-supplement document (the definitions are retained in the shared HP System Lorebook and HP behaviour prompt)",
+    "GoonPAI feature-request document"
+  ],
+  "files": [
+    {
+      "path": "Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx",
+      "size_bytes": 47872,
+      "sha256": "aaef8770f2bcd7e25192cc947c24a8e3de6b4360be877215c94c07f1a80091ee"
+    },
+    {
+      "path": "Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx.txt",
+      "size_bytes": 30904,
+      "sha256": "33e753d9473176236ba29fee563260efd1ff460e72e9b71948bba0643bcc4061"
+    },
+    {
+      "path": "Bot_Setup/MHA Studio Setup.md",
+      "size_bytes": 9615,
+      "sha256": "77a6fe707969ca0affa6884b74029817fe43b6f4a56b5018fdb3d8572ab2b559"
+    },
+    {
+      "path": "Bot_Setup/RPG_File_Creation_Master_Instructions.docx",
+      "size_bytes": 42958,
+      "sha256": "38c050eb25c4ee1c4e37a1f1a7e5b0fa5c2c5537cdf76dcafd8f707cf7d403cc"
+    },
+    {
+      "path": "Bot_Setup/RPG_File_Creation_Master_Instructions.docx.txt",
+      "size_bytes": 11767,
+      "sha256": "a92bbb35814ae7142181c8955822bb7f5a8dde612d106be66130df627eefd206"
+    },
+    {
+      "path": "Bot_Setup/RPG_Private_Source_and_Dependency_Mapping.docx",
+      "size_bytes": 42253,
+      "sha256": "e703d9155415cf24376439fcb7d03fd8f7985456f179549e07b18e90d8a84c49"
+    },
+    {
+      "path": "Bot_Setup/RPG_Private_Source_and_Dependency_Mapping.docx.txt",
+      "size_bytes": 6130,
+      "sha256": "d9294c93147f05a2f808eb3c07805d6a9595b065af56f426e4e937b5824abf22"
+    },
+    {
+      "path": "Bot_Setup/RPG_Project_Release_Notes.docx",
+      "size_bytes": 44296,
+      "sha256": "4e75470d4782f51fc3dc789f65c7fc3da21d27f92dcc13beaf873b2c01a0ccf9"
+    },
+    {
+      "path": "Bot_Setup/RPG_Project_Release_Notes.docx.txt",
+      "size_bytes": 14302,
+      "sha256": "5f58b9f06b5cc866723bd673b56c0aa33c91b9a34c0cbe4c1cb977258bd1a22a"
+    },
+    {
+      "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
+      "size_bytes": 274683,
+      "sha256": "3481030eba04371af06e354751feecd0ac3e82c3e5719314e689d7fe82ed0b7a"
+    },
+    {
+      "path": "Bots/File Prefix Key.txt",
+      "size_bytes": 130,
+      "sha256": "563e78d26c6f05577f295d5a70bba319355d2a78c1d13c9ead1840d2062cfd6b"
+    },
+    {
+      "path": "Bots/Generic/Behavior Prompts/Ge.RPG Behavior Prompt Model 1.docx",
+      "size_bytes": 168997,
+      "sha256": "736fd751f33cf7024939e744a91528e9b6ae7c31280628e2624974073cd4a628"
+    },
+    {
+      "path": "Bots/Generic/Behavior Prompts/Ge.RPG Behavior Prompt Model 1.docx.txt",
+      "size_bytes": 435362,
+      "sha256": "5ed2c400f0be87b05e7bc7863f1efd8a1c4ff018b8a23bf453f22903f2a50154"
+    },
+    {
+      "path": "Bots/Generic/Deployment Lorebooks/Ge.RPG System Lorebook.json",
+      "size_bytes": 637023,
+      "sha256": "9483064e8088105151860f6b78a15f6ba0dd3012a636ee677f95735a17176c54"
+    },
+    {
+      "path": "Bots/Harry Potter/Behavior Prompts/HP.RPG Behavior Prompt Model 1.docx",
+      "size_bytes": 210462,
+      "sha256": "a73e094417e6fcf122e5dcbe67b3de634ca69e8dafa15389e99df02632e896a0"
+    },
+    {
+      "path": "Bots/Harry Potter/Behavior Prompts/HP.RPG Behavior Prompt Model 1.docx.txt",
+      "size_bytes": 577064,
+      "sha256": "97a2a6eae3bf734f11257630f91eee4727b35ce10bd7b08264e8578deb5969fe"
+    },
+    {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Hogwarts Legacy Timeline (1890) Lorebook.json",
+      "size_bytes": 356967,
+      "sha256": "33f49e6be0c45bd4de3cad8936f469d047d09ac3c0f4117df39bc1acb94669bd"
+    },
+    {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json",
+      "size_bytes": 52094,
+      "sha256": "816012250bbb437a4898f275360c0bb92b709a16af55ed036147d2ab2e020282"
+    },
+    {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Original Timeline (1991) Lorebook.json",
+      "size_bytes": 117373,
+      "sha256": "c60546aa47647db3dba77db3cfcaf19193d0ba1a60ec5314b20fdce8740455cd"
+    },
+    {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.RPG System Lorebook.json",
+      "size_bytes": 865287,
+      "sha256": "4b3c0c0fd7367fefd0a1aa7baa9d7a03d9fed504c6b200e3c9944fb80663aafc"
+    },
+    {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Universal Lorebook.json",
+      "size_bytes": 761521,
+      "sha256": "2a51b81198fcf14cd873b4236243b0748f8d15e89c8ec54063a167de2fbd1a5b"
+    },
+    {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/Lorebook_Split_Manifest.json",
+      "size_bytes": 4573,
+      "sha256": "7fe7c0b79f0b6562904a8679e3eadac5ebe059cbf1c613912fdf4383f7fad37c"
+    },
+    {
+      "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
+      "size_bytes": 1479498,
+      "sha256": "a74fc86750b8c2dd5e41acce5775fa5e88b3c4520b21689ab05acf22fe37bae8"
+    },
+    {
+      "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
+      "size_bytes": 752419,
+      "sha256": "497830c68525f2781d0f67e3570cf104d5925acc9f0d01115bf90de9dd9a3a34"
+    },
+    {
+      "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
+      "size_bytes": 1812988,
+      "sha256": "d0fc970ba1eb39822d717184425265f4f94e5556fab35db58a3a149dad239287"
+    },
+    {
+      "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
+      "size_bytes": 1084684,
+      "sha256": "e144364a41fc77e9e123facf40c7443b5634939065a390cd7c9f82ca9b7a6469"
+    },
+    {
+      "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
+      "size_bytes": 1674466,
+      "sha256": "bb038ff5293a8b441d14361ec40c7076ce45c2c226ecf4e05f67a2b0d3d304eb"
+    },
+    {
+      "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
+      "size_bytes": 948502,
+      "sha256": "57a16fbe83c00311f3e7791cd9f74cf29026f8fb3aad6afc2f2da736c465e254"
+    },
+    {
+      "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json",
+      "size_bytes": 1120064,
+      "sha256": "45bd9b8722c75b4e897c7231cfff332b6981f936291df53684c68ffb1911e870"
+    },
+    {
+      "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Original Timeline (1991) Standalone Master Lorebook.json",
+      "size_bytes": 881390,
+      "sha256": "7fd243225ba4155a16075e94c1096d36b25bde9634e32436b05b1dca0ac97c50"
+    },
+    {
+      "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json",
+      "size_bytes": 1250040,
+      "sha256": "7052e789d84ec50f26ce5f5cdbda98c6c4c9ac8ce4e72e9f3b38a65bc8072092"
+    },
+    {
+      "path": "Bots/Lorebook Entry Prefix Key.txt",
+      "size_bytes": 194,
+      "sha256": "80e9dbb848e628573e4815e736d37d3804b9a619e3a4d920dd16322f8f016025"
+    },
+    {
+      "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Behavior Prompt Model 1.docx",
+      "size_bytes": 158991,
+      "sha256": "6f02135ad9c24d7e3416fb1facd2ef2dde32b456a29ec2159be1ed0fad196f0c"
+    },
+    {
+      "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Behavior Prompt Model 1.docx.txt",
+      "size_bytes": 414464,
+      "sha256": "6ea742e30ab335fd7770b3ec7ca6399ccd5ae483279016ceae095f6db4ce390d"
+    },
+    {
+      "path": "Bots/My Hero Academia/Chat Theme/MHA.Chat Theme Background Sources.md",
+      "size_bytes": 2902,
+      "sha256": "e2b2f1862d68d6f71845351cbe6174186015e15e2d94d5b0350afe2af4baf793"
+    },
+    {
+      "path": "Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css",
+      "size_bytes": 6662,
+      "sha256": "4e5168c6263e7aeeefb26eeb69c94bcd0f976dd28c4aaaaf19fc488e5545fda2"
+    },
+    {
+      "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.RPG System Lorebook.json",
+      "size_bytes": 643624,
+      "sha256": "b649ad8ed8db8b94cb041e3564ac4f1aaf1c3d43cf093cf15a8457c3a3e0e2e2"
+    },
+    {
+      "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.Universal Lorebook.json",
+      "size_bytes": 411135,
+      "sha256": "9acf0c129a00aca1cc08db7f1afe15aae7632db082abbc4ed68e7d29c331e1b6"
+    },
+    {
+      "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
+      "size_bytes": 1230636,
+      "sha256": "a1728cf663506938c4c5cb0665d68960d1dfe80d2c3aa44f39e9e4f5eaa0ccbd"
+    },
+    {
+      "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
+      "size_bytes": 533897,
+      "sha256": "ee96607c308a35ea6c8e94b6181d8341ae000b5ce4095c7961bcb6448e39b692"
+    },
+    {
+      "path": "QA_Tools/README.md",
+      "size_bytes": 1834,
+      "sha256": "dd5a4afa7c30c1c98a6ea8e55874e20117502a6e7ebd5a625904bb05e7588384"
+    },
+    {
+      "path": "QA_Tools/run_release_qa.py",
+      "size_bytes": 33568,
+      "sha256": "6fe16bc2a4bede4616404255bea802c67b54dd2f01d7a78b753fb4352e4f6292"
+    }
+  ],
+  "qa_policy": {
+    "max_lorebook_entry_characters": 12000,
+    "max_lorebook_entry_name_characters": 200,
+    "note": "Deployment system_prompt fields in every bot card must not exceed 24,000 characters. Source behaviour-prompt DOCX files are authoring masters and are not deployed card prompts.",
+    "max_deployment_prompt_characters": 24000
+  },
+  "mha_setting_lorebooks": {
+    "manifest_type": "MHA factual setting-lorebook architecture",
+    "purpose": "Records the single integrated MHA factual reference and the source attachment rule.",
+    "architecture_rules": {
+      "system_lorebook_is_separate": true,
+      "single_integrated_setting_reference": true,
+      "campaign_period_selected_per_bot_or_chat": true,
+      "story_bots_receive_system_lorebook": false,
+      "rpg_bots_receive_system_lorebook": true,
+      "timeline_split_required": false,
+      "duplicate_standalone_master_required": false,
+      "canon_reference_through": "Manga extended epilogue, chapter 431"
+    },
+    "setting_reference": {
+      "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.Universal Lorebook.json",
+      "entries": 258,
+      "intended_for": [
+        "MHA Story",
+        "MHA RPG"
+      ]
+    },
+    "shared_mechanics_lorebook": {
+      "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.RPG System Lorebook.json",
+      "entries": 165,
+      "attached_to": [
+        "MHA RPG"
+      ],
+      "contains_shared_indexes": [
+        "24a Reference Quirk Technique Index",
+        "24b Reference Physical Mastery Index",
+        "24c Reference Support Equipment Index",
+        "MHA Quirk/hero rules and ownership modules"
+      ]
+    },
+    "bot_loadouts": {
+      "MHA_Story": [
+        "MHA Universal Lorebook"
+      ],
+      "MHA_RPG": [
+        "MHA RPG System Lorebook",
+        "MHA Universal Lorebook"
+      ]
+    },
+    "important_boundaries": {
+      "mha_prompt_self_contained": true,
+      "mha_rpg_system_lorebook_self_contained": true,
+      "mha_quirkless_start_supported": true,
+      "quirk_reference_presence_grants_ownership": false,
+      "mha_mana_not_applicable": "0/0; Quirks use Stamina and established physical-condition rules",
+      "later_canon_knowledge_in_earlier_campaigns": false,
+      "canon_events_are_mandatory": false
+    },
+    "entry_counts": {
+      "MHA.RPG System Lorebook.json": 165,
+      "MHA.Universal Lorebook.json": 258
+    },
+    "file_sha256": {
+      "MHA.RPG System Lorebook.json": "b649ad8ed8db8b94cb041e3564ac4f1aaf1c3d43cf093cf15a8457c3a3e0e2e2",
+      "MHA.Universal Lorebook.json": "9acf0c129a00aca1cc08db7f1afe15aae7632db082abbc4ed68e7d29c331e1b6"
+    },
+    "coverage": {
+      "total_entries": 258,
+      "coverage_areas": [
+        "core Quirk society, inheritance, law and public regulation",
+        "individual profiles for all named U.A. Class 1-A and Class 1-B students",
+        "U.A. faculty, support students, Big Three and named staff",
+        "professional heroes, sidekicks, agencies and hero rankings",
+        "all One For All holders, vestiges and inherited Quirk factors",
+        "League of Villains, Meta Liberation Army, Paranormal Liberation Front and named lieutenants",
+        "Shie Hassaikai leadership and Eight Bullets",
+        "families, civilians, police and supporting characters",
+        "hero schools, cities, agencies, prisons, hospitals and training facilities",
+        "Quirk Singularity, heteromorph discrimination, Quirkless stigma, Trigger and Quirk suppression",
+        "major canon arcs, post-war reform, adult epilogue and timeline knowledge gates",
+        "official My Hero Academia: Vigilantes spin-off, its key characters and Naruhata setting"
+      ],
+      "canon_source_basis": [
+        "Original My Hero Academia manga through Volume 42 and extended Chapter 431 epilogue",
+        "Official anime character index used to cross-check major character groups and school rosters",
+        "Official My Hero Academia: Vigilantes spin-off as separately scoped prequel material"
+      ]
+    },
+    "source_references": [
+      {
+        "title": "Official My Hero Academia anime character index",
+        "url": "https://heroaca.com/character/"
+      },
+      {
+        "title": "Shueisha / S-MANGA My Hero Academia Volume 42",
+        "url": "https://www.s-manga.net/items/contents.html?jdcn=08X10000000055591900"
+      },
+      {
+        "title": "VIZ official My Hero Academia manga page",
+        "url": "https://www.viz.com/my-hero-academia"
+      },
+      {
+        "title": "VIZ official My Hero Academia: Vigilantes series page",
+        "url": "https://www.viz.com/shonenjump/chapters/my-hero-academia-vigilantes"
+      },
+      {
+        "title": "VIZ My Hero Academia: Vigilantes overview and central cast",
+        "url": "https://www.viz.com/blog/posts/unmasking-the-my-hero-academia-spin-off"
+      },
+      {
+        "title": "VIZ My Hero Academia: Vigilantes Volume 1",
+        "url": "https://www.viz.com/manga-books/manga/my-hero-academia-vigilantes-volume-1-0/product/5559"
+      }
+    ]
+  },
+  "mha_bot_exports": {
+    "format": "chara_card_v2",
+    "image_policy": "No image/avatar is embedded in either card export; the card picture is intentionally left unassigned for manual selection.",
+    "bots": {
+      "MHA_Story": {
+        "name": "My Hero Academia — Story",
+        "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
+        "attachments": [
+          "MHA Universal Lorebook"
+        ],
+        "alternate_greetings": 9,
+        "character_book_entries": 258,
+        "trackers": [
+          "bonds",
+          "world",
+          "cast",
+          "choices"
+        ],
+        "universal_lorebook_entries": 258,
+        "system_prompt_characters": 5999,
+        "alternate_greeting_characters": [
+          2026,
+          2073,
+          2005,
+          2116,
+          2118,
+          2088,
+          2022,
+          2172,
+          1745
+        ],
+        "creator_notes_characters": 8395,
+        "first_message_characters": 2171,
+        "example_dialogue_characters": 1845,
+        "scenario_characters": 815,
+        "personality_characters": 624,
+        "avatar_embedded": false,
+        "studio_settings_companion": "Bot_Setup/MHA Studio Setup.md",
+        "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
+        "recommended_models": {
+          "primary": "K3 (Moonshot)",
+          "alternative": "GLM 5.3 (Zhipu)"
+        },
+        "soundtrack": {
+          "track": "Quintuble",
+          "artist": "Yuki Hayashi",
+          "service": "SoundCloud",
+          "url": "https://m.soundcloud.com/yukihayashiofficial/quintuble?in=yukihayashiofficial%2Fsets%2Fmy-hero-academia-season-7-1"
+        },
+        "sheet_mode": "disabled_for_story",
+        "sheet_tracker_enabled": false,
+        "sheet_field_guidance": "Character Sheet tracker OFF, matching existing Story bots. Bonds, Scene/World, People/Cast and Choices ON. Extra Sheet Entries, Custom Blocks and Starting Values empty.",
+        "studio_metadata_status": "Studio-only values are intentionally omitted from V2 JSON; apply and verify manually using the Studio copy pack.",
+        "size_bytes": 533897,
+        "sha256": "ee96607c308a35ea6c8e94b6181d8341ae000b5ce4095c7961bcb6448e39b692",
+        "studio_tags": [
+          "action",
+          "adventure",
+          "comedy",
+          "drama",
+          "mystery",
+          "scenario",
+          "slice-of-life",
+          "school",
+          "superhero",
+          "anime"
+        ],
+        "studio_tag_count": 10,
+        "studio_tagline": "Open-ended, character-driven My Hero Academia Story Mode. Choose your place in hero society and let the world respond.",
+        "studio_lorebook_summary_characters": 472,
+        "studio_settings_status": "Manual Studio values; intentionally excluded from the import JSON."
+      },
+      "MHA_RPG": {
+        "name": "My Hero Academia — RPG",
+        "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
+        "attachments": [
+          "MHA RPG System Lorebook",
+          "MHA Universal Lorebook"
+        ],
+        "alternate_greetings": 9,
+        "character_book_entries": 423,
+        "trackers": [
+          "sheet",
+          "bonds",
+          "world",
+          "cast",
+          "choices"
+        ],
+        "universal_lorebook_entries": 258,
+        "rpg_system_lorebook_entries": 165,
+        "system_prompt_characters": 14210,
+        "alternate_greeting_characters": [
+          2044,
+          1988,
+          1965,
+          1915,
+          1891,
+          2000,
+          1838,
+          2112,
+          1719
+        ],
+        "creator_notes_characters": 8712,
+        "first_message_characters": 2253,
+        "example_dialogue_characters": 1729,
+        "scenario_characters": 777,
+        "personality_characters": 672,
+        "avatar_embedded": false,
+        "studio_settings_companion": "Bot_Setup/MHA Studio Setup.md",
+        "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
+        "recommended_models": {
+          "primary": "GLM 5.3 (Zhipu)",
+          "alternative": "K3 (Moonshot)"
+        },
+        "soundtrack": {
+          "track": "16. HERO A",
+          "artist": "Composer: Yuki Hayashi; uploader: Raijin Senkei",
+          "service": "SoundCloud",
+          "url": "https://m.soundcloud.com/raijin-senkei/16-hero-a"
+        },
+        "sheet_mode": "default_rpg_tracker_no_custom_entries",
+        "sheet_tracker_enabled": true,
+        "sheet_field_guidance": "Character Sheet ON with Bonds, Scene/World, People/Cast and Choices ON, matching existing RPG bots. Extra Sheet Entries, Custom Blocks and Starting Values empty; the MHA RPG prompt/System Lorebook maintain canonical state.",
+        "studio_metadata_status": "Studio-only values are intentionally omitted from V2 JSON; apply and verify manually using the Studio copy pack.",
+        "size_bytes": 1230636,
+        "sha256": "a1728cf663506938c4c5cb0665d68960d1dfe80d2c3aa44f39e9e4f5eaa0ccbd",
+        "studio_tags": [
+          "action",
+          "adventure",
+          "comedy",
+          "drama",
+          "mystery",
+          "scenario",
+          "slice-of-life",
+          "school",
+          "superhero",
+          "anime",
+          "RPG",
+          "Game"
+        ],
+        "studio_tag_count": 12,
+        "studio_tagline": "An always-on My Hero Academia RPG. Train your Quirk, master your skills, and shape hero society through play.",
+        "studio_lorebook_summary_characters": 514,
+        "studio_settings_status": "Manual Studio values; intentionally excluded from the import JSON."
+      }
+    },
+    "studio_setup_file": "Bot_Setup/MHA Studio Setup.md",
+    "studio_settings_policy": {
+      "reader_custom_api_key_access": true,
+      "note": "This is a Studio-side permission. It is recorded in MHA Studio Setup.md and must be applied or verified in the platform; it is not a standard Character Card V2 field.",
+      "safe_rating": true,
+      "private_visibility": true,
+      "allow_remixing": false,
+      "public_definition": false,
+      "public_lorebook_visibility": false,
+      "avatar_embedded": false,
+      "tracker_sheet": "OFF for Story and ON for RPG; Bonds, Scene/World, People/Cast and Choices ON for both. Extra Sheet Entries, Custom Blocks and Starting Values are empty for both."
+    },
+    "card_completeness_update": {
+      "story_alternate_greetings": 9,
+      "rpg_alternate_greetings": 9,
+      "story_tags": 10,
+      "rpg_tags": 12,
+      "all_greeting_endings": "Narrative/out-of-dialogue player-facing invitation; no greeting ends on a spoken character line.",
+      "first_message_and_example_dialogue": "Both end with a natural answerable player opening outside spoken dialogue.",
+      "character_sheet": "Exact established tracker pattern: Story Character Sheet OFF with the other four trackers ON; RPG all five ON. No Extra Sheet Entries, Custom Blocks or Starting Values for either bot.",
+      "lorebook_summaries": "Manual Studio summaries only; deliberately omitted from data.character_book.description and all other import JSON fields.",
+      "creator_notes": "Styled HTML with Georgia/serif typography; Studio Look controls separately specified.",
+      "studio_controls": "Taglines, top-level tags, Look, soundtrack, models, Lorebook summaries, trackers/Character Sheets and reader API-key access are specified in MHA Studio Setup.md and intentionally excluded from import JSON."
+    },
+    "studio_import_policy": {
+      "policy": "Manual Studio values are not serialized into import card JSON.",
+      "excluded_from_card_json": [
+        "data.tags",
+        "data.character_book.description",
+        "data.extensions.goonpai (entire object)"
+      ],
+      "manual_after_import_controls": [
+        "tagline",
+        "bot-level tags and order",
+        "Look/font/palette",
+        "Character Sheet and tracker switches",
+        "Lorebook summary",
+        "rating and visibility",
+        "remixing/full-definition/public-Lorebook visibility",
+        "recommended runtime models",
+        "SoundCloud theme song",
+        "reader-supplied API-key permission"
+      ],
+      "manual_values_source": "Bot_Setup/MHA Studio Setup.md",
+      "preserve_in_card_json": [
+        "character_book.entries and each entry’s keys/tags/content",
+        "creator_notes styled HTML",
+        "standard Character Card V2 fields",
+        "standard depth_prompt extension"
+      ],
+      "avatar_policy": "intentionally_unassigned"
+    }
+  },
+  "deployment_prompt_audit": {
+    "limit_characters": 24000,
+    "field": "data.system_prompt",
+    "scope": "All deployed chara_card_v2 JSON exports; source authoring DOCX files are excluded.",
+    "bots": [
+      {
+        "name": "Harry Potter 1991 — RPG",
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
+        "system_prompt_characters": 20635,
+        "max_characters": 24000,
+        "within_limit": true
+      },
+      {
+        "name": "Harry Potter 1991 — Story",
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
+        "system_prompt_characters": 7157,
+        "max_characters": 24000,
+        "within_limit": true
+      },
+      {
+        "name": "Harry Potter Hybrid 1991 — RPG",
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
+        "system_prompt_characters": 22127,
+        "max_characters": 24000,
+        "within_limit": true
+      },
+      {
+        "name": "Harry Potter Hybrid 1991 — Story",
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
+        "system_prompt_characters": 7498,
+        "max_characters": 24000,
+        "within_limit": true
+      },
+      {
+        "name": "Hogwarts Legacy 1890 — RPG",
+        "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
+        "system_prompt_characters": 22049,
+        "max_characters": 24000,
+        "within_limit": true
+      },
+      {
+        "name": "Hogwarts Legacy 1890 — Story",
+        "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
+        "system_prompt_characters": 7704,
+        "max_characters": 24000,
+        "within_limit": true
+      },
+      {
+        "name": "My Hero Academia — RPG",
+        "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
+        "system_prompt_characters": 14210,
+        "max_characters": 24000,
+        "within_limit": true
+      },
+      {
+        "name": "My Hero Academia — Story",
+        "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
+        "system_prompt_characters": 5999,
+        "max_characters": 24000,
+        "within_limit": true
+      }
+    ]
+  },
+  "chat_themes": {
+    "architecture": "One shared theme per franchise, applied to both Story and RPG bots.",
+    "development_queue_note": "Complete the current franchise development queue themes before returning to Harry Potter themes.",
+    "themes": {
+      "my_hero_academia": {
+        "franchise": "My Hero Academia",
+        "shared_by": [
+          "My Hero Academia — Story",
+          "My Hero Academia — RPG"
+        ],
+        "css_path": "Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css",
+        "background_sources_path": "Bots/My Hero Academia/Chat Theme/MHA.Chat Theme Background Sources.md",
+        "background_images_packaged": [],
+        "background_image_candidates": [
+          {
+            "title": "U.A. High School at Sunset",
+            "creator": "BackgroundsAcademia",
+            "source": "https://www.deviantart.com/backgroundsacademia/art/BNHA-Background-UA-at-Sunset-958001178",
+            "status": "Source-only; redistribution permission not verified."
+          },
+          {
+            "title": "U.A. High School Main Building",
+            "credit": "My Hero Academia (Funimation), via The Daily Fandom",
+            "source": "https://thedailyfandom.org/which-fictional-school-would-you-attend/",
+            "image": "https://storage.googleapis.com/stateless-thedailyfandom-org/2020/09/bf30f653-u.a._main_building.png",
+            "status": "Source-only; no redistribution licence shown."
+          },
+          {
+            "title": "Class 1-A ensemble wallpaper",
+            "creator": "accipite",
+            "source": "https://wallpapers.com/wallpapers/my-hero-academia-aesthetic-2200-x-1236-wallpaper-uagnx713xg1lphw4.html",
+            "status": "Free with attribution according to source page; image contains title/name labels and requires visible credit."
+          }
+        ],
+        "image_generation": "Not used; theme images must be existing sourced artwork unless the user explicitly requests generated artwork."
+      }
+    }
+  }
+}

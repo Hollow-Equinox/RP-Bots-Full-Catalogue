@@ -1,0 +1,41 @@
+Private Source & Dependency Map
+Internal project-maintenance reference. Not a bot upload, not a runtime dependency, and not a public-facing lorebook.
+Purpose and privacy boundary
+This document identifies which source files own which rules and how the Generic/HP prompts, shared mechanics Lorebooks, factual setting Lorebooks and standalone masters relate. It is version-neutral: it does not own release numbers, entry counts, hashes or current file status. Those values belong in the manifests.
+This map is private QA/support documentation only. No deployed prompt or lorebook may instruct a model to consult this file, a hidden source map, a private parity table or an unavailable document to execute a rule.
+1. Source ownership map
+
+2. Cross-prompt ownership and parity
+The Generic prompt is the setting-neutral source. Every shared improvement is assessed for relevant HP and MHA adaptations and recorded in the applicable change specification. Use “Both prompts” only when a change is genuinely shared by the Generic and HP prompts. MHA-specific changes are documented separately for the MHA prompt; use “Both prompts” only when the same change genuinely applies to the Generic and HP prompt targets.
+The HP prompt owns its setting-specific procedures. The MHA prompt independently owns its Quirk, hero, academic, licensing and social procedures. Each setting-specific system is assessed for a setting-neutral Generic equivalent where meaningful; canon facts remain within their own setting.
+The HP prompt is not a patch layer that assumes the Generic prompt is present. Each prompt remains independently complete for its declared role.
+The exact active era is a bot/setting-loadout decision, not a property of the general HP behaviour prompt.
+3. Shared mechanics and reference-index dependencies
+Detailed executable mechanics and all indexes needed by RPG bots belong in their shared System Lorebook. Prompts may retain a complete reference copy for independent readability, but the RPG bots must also receive the same indexes through the attached System Lorebook.
+
+4. Ancient Magic decision dependency
+The HP prompt and HP System Lorebook share the same conditional architecture. The System Lorebook’s eligibility entry is the executable mechanics authority; the behaviour prompt carries the same decision sequence and knowledge safeguards.
+Check a campaign-wide prohibition first. If present, Ancient Magic is not established anywhere.
+Determine whether campaign history establishes Ancient Magic through the Player Persona, Chat Persona or active selected setting Lorebook.
+Check whether the player character has an explicit personal assignment. It may grant personal attunement without establishing public knowledge or wider campaign history, unless globally prohibited.
+If campaign Ancient Magic is established, apply default player attunement only if the Player Persona/current direct instruction does not opt out or assign a different Nature. A current direct instruction overrides conflicting persona data for that run.
+Apply personal opt-out/permanent prohibition separately from global prohibition. A self-only opt-out does not remove campaign Ancient Magic or other characters’ possible access.
+Keep perception, control, historical knowledge, public recognition and ownership separate. Indexed Ability/Mastery entries require individual acquisition/grant.
+5. HP setting architecture
+
+Attach the HP RPG System Lorebook to the three HP RPG bots only. Story bots receive factual setting references only.
+Choose either the branched books or the corresponding standalone master for each bot. Never attach both architectures together.
+For Hybrid, 1991 is the active present; 1890 material is historical reference. HBR.000 and its synthesis/knowledge boundaries must remain intact.
+Universal material is intended to be represented in the three standalone masters. 1991 material belongs in the 1991 and Hybrid masters; 1890 material belongs in the 1890 and Hybrid masters; Bridge configuration/provenance material belongs in Hybrid. Exact-name matches are locators only, not proof that content is identical.
+When syncing setting material, compare IDs, names, activation, constant flags, keys, tags, priority, insertion order and actual content. Preserve intentional same-title period variants and investigate unmatched or divergent entries rather than blindly overwriting.
+6. Private source-map maintenance rules
+This map is descriptive only. It does not define runtime rules and must never be referenced by deployed prompts or lorebooks as a required source.
+Keep model/version numbers, exact counts, filenames that contain model numbers, hashes and current release status in the manifests, not here.
+Update this map only when file ownership, dependency architecture, index placement, setting architecture or the relationship between source roles changes.
+Keep source provenance and private crosswalk details out of public bot fields and deployed Lorebook entries.
+7. My Hero Academia source ownership and attachment model
+MHA RPG behaviour prompt — owns the self-contained RPG execution rules plus the MHA Quirk, hero, academic, licensing, professional, and social procedures. It does not depend on the Generic or HP behaviour prompts.
+MHA RPG System Lorebook — shared executable mechanics and Quirk/hero-system modules for the MHA RPG bot only. It is not attached to MHA Story bots.
+MHA Universal Lorebook — the single factual reference for the MHA setting, characters, places, institutions, canon chronology, and knowledge boundaries. Story and RPG bots may both receive it. It contains no RPG formulas or progression mechanics.
+MHA loadouts — Story: MHA Universal Lorebook only. RPG: MHA RPG System Lorebook + MHA Universal Lorebook. Do not attach the MHA RPG System Lorebook to Story bots.
+MHA continuity — one integrated manga reference through the extended epilogue; choose the active campaign period separately. The single reference replaces the need for separate branched timeline and standalone-master copies in this initial source set. Preserve spoiler and character-knowledge boundaries.
