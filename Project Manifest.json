@@ -25,6 +25,14 @@
       "text_sha256": "5abeb05ff4fa12cf82c3e0446380757ae1dc11e48c51d85eea92ae14c5b60fdf",
       "text_size_bytes": 387109,
       "source_format_status": "UTF-8 authoring source is committed as .docx.txt. The binary .docx companion is not included in this release."
+    },
+    "genshin_impact": {
+      "path": "Bots/Genshin Impact/Behavior Prompts/GI.RPG Behavior Prompt Model 1.docx.txt",
+      "internal_title": "Genshin Impact RPG Behavior Prompt Model 1",
+      "based_on": "Setting-independent RPG Behavior Prompt Model 33 with Genshin-specific setting integration",
+      "sha256": "9224b8c85326c6361ca831bcf38e9411f5729733cce36fc66142d2d467236089",
+      "size_bytes": 438179,
+      "source_format_status": "UTF-8 authoring source committed as .docx.txt; this source is not a GoonPAI attachment."
     }
   },
   "system_lorebooks": {
@@ -77,6 +85,18 @@
       ],
       "sha256": "257816435a391ee8489182278576d6c9aa7135f07a1e70532ef1352c97ac6aa3",
       "size_bytes": 571130
+    },
+    "genshin_impact": {
+      "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
+      "model": "1",
+      "entries": 164,
+      "sha256": "f1e031c05ae8d2088638b749fd1e0ba73752de60a99dc52b01eb86f5aec1678b",
+      "size_bytes": 679607,
+      "indexes": [
+        "Setting-independent RPG mechanics modules",
+        "Genshin Vision and elemental access modules",
+        "Genshin equipment, campaign and progression boundaries"
+      ]
     }
   },
   "hp_setting_lorebooks": {
@@ -266,7 +286,8 @@
     "Bot Setup/RPG Private Source and Dependency Mapping.docx",
     "Bot Setup/MHA Studio Setup.md",
     "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
-    "Bot Setup/JJK Studio Setup.md"
+    "Bot Setup/JJK Studio Setup.md",
+    "Bot Setup/Genshin Studio Setup.md"
   ],
   "removed_from_new_baseline": [
     "Proposal audit/register",
@@ -510,6 +531,36 @@
       "path": "Bot Setup/JJK Studio Setup.md",
       "size_bytes": 9084,
       "sha256": "c887b0d289ac1cebac71f5c202d38a4f08068c55c5c8db5a70dcfc89300af530"
+    },
+    {
+      "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
+      "size_bytes": 214276,
+      "sha256": "e748e15ba1c3898dfb7e885031e4ae8cdc7947f6fb7ef0be0e5cf495a2ad4c74"
+    },
+    {
+      "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
+      "size_bytes": 679607,
+      "sha256": "f1e031c05ae8d2088638b749fd1e0ba73752de60a99dc52b01eb86f5aec1678b"
+    },
+    {
+      "path": "Bots/Genshin Impact/Behavior Prompts/GI.RPG Behavior Prompt Model 1.docx.txt",
+      "size_bytes": 438179,
+      "sha256": "9224b8c85326c6361ca831bcf38e9411f5729733cce36fc66142d2d467236089"
+    },
+    {
+      "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
+      "size_bytes": 267400,
+      "sha256": "48e109c4c1457354ed07a44327342e0f9e916561f43a23966476a7c7bd888df6"
+    },
+    {
+      "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
+      "size_bytes": 988606,
+      "sha256": "33771dc85075bc0e5b9e250e25902226216911b19cf6d30c66072ee75d0c1a18"
+    },
+    {
+      "path": "Bot Setup/Genshin Studio Setup.md",
+      "size_bytes": 7995,
+      "sha256": "70641730555cd7e09c401e7327fc55d2f5bbc8e5bab7e3bb7a4cf5dd07d5f843"
     }
   ],
   "qa_policy": {
@@ -1146,5 +1197,190 @@
       }
     },
     "story_attachment_rule": "Story receives the JJK Universal Lorebook only. RPG receives both the JJK RPG System Lorebook and the JJK Universal Lorebook."
+  },
+  "gi_setting_lorebooks": {
+    "manifest_type": "Genshin Impact factual setting-lorebook architecture",
+    "purpose": "One integrated factual Teyvat reference shared by Story and RPG; RPG mechanics remain a separate Lorebook.",
+    "architecture_rules": {
+      "system_lorebook_is_separate": true,
+      "single_integrated_setting_reference": true,
+      "campaign_period_selected_per_bot_or_chat": true,
+      "story_bots_receive_system_lorebook": false,
+      "rpg_bots_receive_system_lorebook": true,
+      "seven_nations": true,
+      "nod_krai_is_not_an_eighth_nation": true,
+      "canonical_reference_boundary": "Genshin Impact Version 7.2 (4 November 2026)"
+    },
+    "setting_reference": {
+      "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
+      "entries": 130,
+      "intended_for": [
+        "Genshin Impact — Story",
+        "Genshin Impact — RPG"
+      ],
+      "sha256": "e748e15ba1c3898dfb7e885031e4ae8cdc7947f6fb7ef0be0e5cf495a2ad4c74",
+      "size_bytes": 214276
+    },
+    "shared_mechanics_lorebook": {
+      "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
+      "entries": 164,
+      "attached_to": [
+        "Genshin Impact — RPG"
+      ],
+      "sha256": "f1e031c05ae8d2088638b749fd1e0ba73752de60a99dc52b01eb86f5aec1678b",
+      "size_bytes": 679607
+    },
+    "bot_loadouts": {
+      "Genshin_Story": [
+        "Genshin Universal Lorebook"
+      ],
+      "Genshin_RPG": [
+        "Genshin Impact RPG System Lorebook",
+        "Genshin Universal Lorebook"
+      ]
+    },
+    "important_boundaries": {
+      "factual_reference_does_not_grant_vision_or_ability_ownership": true,
+      "vision_and_delusion_are_distinct": true,
+      "traveler_multi_element_resonance_is_special_case": true,
+      "adventure_rank_does_not_map_to_rpg_tier_or_level": true,
+      "wishes_and_gacha_are_not_default_in_world_acquisition": true,
+      "campaign_period_is_user_selected": true,
+      "nod_krai_is_not_a_separate_archon_nation": true,
+      "version_7_2_is_reference_boundary_not_mandatory_start": true
+    }
+  },
+  "gi_bot_exports": {
+    "format": "chara_card_v2",
+    "image_policy": "No image/avatar is embedded in either card export; picture intentionally left unassigned for separate selection.",
+    "bots": {
+      "Genshin_Story": {
+        "name": "Genshin Impact — Story",
+        "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
+        "attachments": [
+          "Genshin Universal Lorebook"
+        ],
+        "alternate_greetings": 9,
+        "character_book_entries": 130,
+        "universal_lorebook_entries": 130,
+        "system_prompt_characters": 3747,
+        "alternate_greeting_characters": [
+          541,
+          615,
+          630,
+          544,
+          587,
+          601,
+          683,
+          652,
+          672
+        ],
+        "creator_notes_characters": 2360,
+        "first_message_characters": 1443,
+        "example_dialogue_characters": 806,
+        "scenario_characters": 288,
+        "personality_characters": 501,
+        "avatar_embedded": false,
+        "studio_settings_companion": "Bot Setup/Genshin Studio Setup.md",
+        "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
+        "recommended_models": {
+          "primary": "K3 (Moonshot)",
+          "alternative": "GLM 5.3 (Zhipu)"
+        },
+        "soundtrack": {
+          "track": "Genshin Impact OST — Main Theme",
+          "artist": "Yu-Peng Chen; London Philharmonic Orchestra; SoundCloud uploader Goldielou",
+          "service": "SoundCloud",
+          "url": "https://soundcloud.com/goldielou2/genshin-impact-ost-main-theme"
+        },
+        "sheet_mode": "disabled_for_story",
+        "sheet_tracker_enabled": false,
+        "sheet_field_guidance": "Character Sheet OFF; Bonds, Scene/World, People/Cast and Choices ON. Extra Sheet Entries, Custom Blocks and Starting Values empty.",
+        "studio_tags": [
+          "action",
+          "adventure",
+          "comedy",
+          "drama",
+          "fantasy",
+          "magical",
+          "mystery",
+          "scenario",
+          "slice-of-life",
+          "anime"
+        ],
+        "studio_tag_count": 10,
+        "studio_tagline": "Open-ended, character-driven Genshin Impact Story Mode. Explore Teyvat, choose your path, and let the world respond.",
+        "studio_lorebook_summary_characters": 368,
+        "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
+        "size_bytes": 267400,
+        "sha256": "48e109c4c1457354ed07a44327342e0f9e916561f43a23966476a7c7bd888df6"
+      },
+      "Genshin_RPG": {
+        "name": "Genshin Impact — RPG",
+        "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
+        "attachments": [
+          "Genshin Impact RPG System Lorebook",
+          "Genshin Universal Lorebook"
+        ],
+        "alternate_greetings": 9,
+        "character_book_entries": 294,
+        "universal_lorebook_entries": 130,
+        "rpg_system_lorebook_entries": 164,
+        "system_prompt_characters": 5516,
+        "alternate_greeting_characters": [
+          622,
+          577,
+          568,
+          562,
+          616,
+          565,
+          585,
+          600,
+          631
+        ],
+        "creator_notes_characters": 2389,
+        "first_message_characters": 1584,
+        "example_dialogue_characters": 563,
+        "scenario_characters": 249,
+        "personality_characters": 413,
+        "avatar_embedded": false,
+        "studio_settings_companion": "Bot Setup/Genshin Studio Setup.md",
+        "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
+        "recommended_models": {
+          "primary": "GLM 5.3 (Zhipu)",
+          "alternative": "K3 (Moonshot)"
+        },
+        "soundtrack": {
+          "track": "Genshin Impact OST — Liyue Battle Theme II",
+          "artist": "SoundCloud uploader Phirito",
+          "service": "SoundCloud",
+          "url": "https://soundcloud.com/phirito/genshin-impact-original-soundtrack-combatdomain-theme-13-liyue-battle-theme-ii"
+        },
+        "sheet_mode": "default_rpg_tracker_no_custom_entries",
+        "sheet_tracker_enabled": true,
+        "sheet_field_guidance": "Character Sheet ON with Bonds, Scene/World, People/Cast and Choices ON. Extra Sheet Entries, Custom Blocks and Starting Values empty.",
+        "studio_tags": [
+          "action",
+          "adventure",
+          "comedy",
+          "drama",
+          "fantasy",
+          "magical",
+          "mystery",
+          "scenario",
+          "slice-of-life",
+          "anime",
+          "RPG",
+          "Game"
+        ],
+        "studio_tag_count": 12,
+        "studio_tagline": "An always-on Genshin Impact RPG. Build your character, master your abilities, and shape Teyvat through play.",
+        "studio_lorebook_summary_characters": 465,
+        "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
+        "size_bytes": 988606,
+        "sha256": "33771dc85075bc0e5b9e250e25902226216911b19cf6d30c66072ee75d0c1a18"
+      }
+    },
+    "story_attachment_rule": "Story receives the Genshin Universal Lorebook only. RPG receives the Genshin Impact RPG System Lorebook and the Genshin Universal Lorebook."
   }
 }
