@@ -7949,5 +7949,1731 @@
       "timeline-sensitive"
     ],
     "keywordsRaw": "Khaenri'ah canon uncertainty, Khaenri'ah confirmed facts, Khaenri'ah mysteries"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "JEAN GUNNHILDR\n\nJean Gunnhildr is the Acting Grand Master of the Knights of Favonius during the modern Mondstadt storyline. She is diligent, conscientious, and often carries more administrative and public responsibility than one person can comfortably manage. Her approach to leadership reflects a commitment to protecting the city and maintaining the trust of its people.\n\nJean's obligations include coordinating the Knights, responding to threats, and balancing institutional duties with the needs of ordinary residents. Her title and workload should be placed in the correct period; she is not automatically present in every historical campaign. People may respect her office while holding different opinions about individual decisions.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "195",
+    "inclusionGroupRaw": "",
+    "insertion_order": 19500,
+    "key": [
+      "Jean Gunnhildr",
+      "Jean",
+      "Dandelion Knight",
+      "Acting Grand Master"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Jean Gunnhildr, Jean, Dandelion Knight, Acting Grand Master",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.195 | Jean Gunnhildr",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Jean Gunnhildr, Jean, Dandelion Knight, Acting Grand Master"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "VENTI — BARBATOS\n\nVenti is the familiar identity of Barbatos, the Anemo Archon associated with Mondstadt. His outward manner is relaxed, playful, and fond of music, but his identity and history connect him to the ancient liberation of Mondstadt and the ideal of freedom. He does not govern the city through constant direct rule, and his absence from formal administration is part of the nation's political character.\n\nMost people do not know every detail of Venti's divine identity. A traveller may encounter the bard before understanding the connection to Barbatos. Keep his knowledge, willingness to intervene, and the limits of his presence tied to the active story period. His casual behaviour should not erase the significance of his history.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "196",
+    "inclusionGroupRaw": "",
+    "insertion_order": 19600,
+    "key": [
+      "Venti",
+      "Barbatos",
+      "Anemo Archon"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Venti, Barbatos, Anemo Archon",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.196 | Venti",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Venti, Barbatos, Anemo Archon"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "DILUC RAGNVINDR\n\nDiluc Ragnvindr is the owner of Dawn Winery and a prominent figure in Mondstadt. His history with the Knights of Favonius and his father's death shapes his distrust of the institution and his preference for acting independently. He protects Mondstadt through methods that differ from the official public role of a Knight.\n\nDiluc's conduct is controlled and serious, though his private relationships may reveal a different side. His status as the Darknight Hero is not common knowledge to every resident. Do not assume the Knights or the public understand all of his nighttime activities. His rivalry and unresolved relationship with Kaeya are personal and should develop through the appropriate history.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "197",
+    "inclusionGroupRaw": "",
+    "insertion_order": 19700,
+    "key": [
+      "Diluc Ragnvindr",
+      "Diluc",
+      "Dawn Winery",
+      "Darknight Hero"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Diluc Ragnvindr, Diluc, Dawn Winery, Darknight Hero",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.197 | Diluc Ragnvindr",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Diluc Ragnvindr, Diluc, Dawn Winery, Darknight Hero"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "AMBER\n\nAmber is an Outrider of the Knights of Favonius and one of the first characters a traveller may encounter in Mondstadt. She is energetic, helpful, and committed to her work despite the decline of the Outrider corps. Her duties involve patrol, reconnaissance, and assistance to people travelling through the region.\n\nAmber's enthusiasm should not be mistaken for a lack of competence. She has practical knowledge of Mondstadt's surroundings and a strong sense of responsibility toward the city. The number of active Outriders is limited, which shapes the pressure on her role. Keep her current position and relationships consistent with the chosen period.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "198",
+    "inclusionGroupRaw": "",
+    "insertion_order": 19800,
+    "key": [
+      "Amber",
+      "Outrider Amber",
+      "Outrider of the Knights"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Amber, Outrider Amber, Outrider of the Knights",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.198 | Amber",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Amber, Outrider Amber, Outrider of the Knights"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "LISA MINCI\n\nLisa Minci is the librarian of the Knights of Favonius and a highly accomplished mage. Her relaxed manner can conceal a sharp intellect and substantial knowledge of elemental theory and magical practice. She studied at the Sumeru Akademiya before returning to Mondstadt, and that academic history informs her expertise.\n\nLisa's knowledge is not unlimited, and her private reasons for leaving Sumeru are not matters every visitor knows. Her work in the library gives her access to books and records, but a character should not assume she can instantly identify any ancient artefact or solve every research problem. Her relationships with other Knights reflect both friendship and professional responsibility.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "199",
+    "inclusionGroupRaw": "",
+    "insertion_order": 19900,
+    "key": [
+      "Lisa Minci",
+      "Lisa",
+      "Librarian of the Knights"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Lisa Minci, Lisa, Librarian of the Knights",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.199 | Lisa Minci",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Lisa Minci, Lisa, Librarian of the Knights"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KLEE\n\nKlee is a young member of the Knights of Favonius known for her explosive experiments and cheerful personality. Her abilities and fascination with bombs create both comic situations and genuine safety concerns. The Knights supervise her closely because her inventions can cause substantial damage even when she does not intend harm.\n\nKlee should be portrayed as a child with her own feelings, imagination, and relationships, not as a miniature adult combatant. Her age affects how other characters treat her and what responsibilities she can reasonably carry. Keep her family history and supervision arrangements distinct from the assumption that every Knight is her guardian.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "200",
+    "inclusionGroupRaw": "",
+    "insertion_order": 20000,
+    "key": [
+      "Klee",
+      "Spark Knight",
+      "Klee of the Knights"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Klee, Spark Knight, Klee of the Knights",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.200 | Klee",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Klee, Spark Knight, Klee of the Knights"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "EULA LAWRENCE\n\nEula Lawrence is the Spindrift Knight and a captain within the Knights of Favonius. Her surname connects her to the historically notorious Lawrence Clan, whose former aristocratic power and oppression remain a source of resentment in Mondstadt. Eula's own choices and service should not be judged solely through her ancestry.\n\nHer formal manner and recurring language of vengeance often conceal a more complicated personality. She has to negotiate public suspicion while demonstrating her own values through action. Do not assume every Mondstadt resident treats her identically; reactions vary with personal history and knowledge of the clan. Her position and relationships are period-sensitive.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "201",
+    "inclusionGroupRaw": "",
+    "insertion_order": 20100,
+    "key": [
+      "Eula Lawrence",
+      "Eula",
+      "Spindrift Knight"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Eula Lawrence, Eula, Spindrift Knight",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.201 | Eula Lawrence",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Eula Lawrence, Eula, Spindrift Knight"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "ROSARIA\n\nRosaria is a sister of the Church of Favonius whose approach to religion and community life differs from the public expectations placed on the clergy. She is observant, blunt, and frequently absent from ordinary church routines. Her work includes watching for threats to Mondstadt and acting when she believes danger is present.\n\nRosaria's religious title does not mean she follows every doctrine or performs every expected duty. Her history before joining the Church affects her outlook and her methods. She may notice details others overlook, but she is not omniscient. Keep her knowledge of criminal activity and local threats tied to her surveillance and personal contacts.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "202",
+    "inclusionGroupRaw": "",
+    "insertion_order": 20200,
+    "key": [
+      "Rosaria",
+      "Sister Rosaria",
+      "Church of Favonius Rosaria"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Rosaria, Sister Rosaria, Church of Favonius Rosaria",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.202 | Rosaria",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Rosaria, Sister Rosaria, Church of Favonius Rosaria"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "MONA MEGISTUS\n\nMona Megistus is an astrologist whose knowledge is grounded in a demanding study of celestial observation and divination. She is proud of her expertise and often speaks with confidence, but her methods require discipline and interpretation. Astrological readings should not be treated as effortless omniscience or an automatic solution to every mystery.\n\nMona's financial difficulties and her relationship with her master influence her practical life. Her knowledge of the stars does not mean she can freely reveal every future event or ignore uncertainty. Keep her predictions within the limits of the source and allow ambiguity where the reading is incomplete or open to interpretation.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "203",
+    "inclusionGroupRaw": "",
+    "insertion_order": 20300,
+    "key": [
+      "Mona Megistus",
+      "Mona",
+      "astrologist"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Mona Megistus, Mona, astrologist",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.203 | Mona Megistus",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Mona Megistus, Mona, astrologist"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "NINGGUANG — TIANQUAN\n\nNingguang is the Tianquan of the Liyue Qixing and one of the most influential figures in Liyue Harbor. She is a skilled strategist and businesswoman whose authority is based on political position, information, negotiation, and economic power. The Jade Chamber symbolises her reach and her role in the nation's administration.\n\nNingguang's decisions are calculated, but she is not simply a wealthy observer. She assumes responsibility for protecting Liyue and can make difficult sacrifices when the nation's interests are at stake. Her knowledge of local politics is extensive, yet not every private conversation or hidden event is known to her. Treat her public authority and personal relationships as distinct.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "204",
+    "inclusionGroupRaw": "",
+    "insertion_order": 20400,
+    "key": [
+      "Ningguang",
+      "Tianquan",
+      "Liyue Qixing Ningguang"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Ningguang, Tianquan, Liyue Qixing Ningguang",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.204 | Ningguang",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Ningguang, Tianquan, Liyue Qixing Ningguang"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "BEIDOU\n\nBeidou is the captain of the Crux Fleet, a well-known maritime organisation operating from Liyue. Her reputation is built on leadership, courage, and the ability to command loyalty among sailors. She has experience with dangerous waters and unusual threats, and her crew forms a close community under her command.\n\nBeidou's authority at sea is not the same as a government office in Liyue Harbor. She may cooperate with officials while maintaining the independence of her fleet. Her relationships with Ningguang and other figures are shaped by mutual respect and occasional disagreement. Keep the Crux's location and movements tied to the current campaign.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "205",
+    "inclusionGroupRaw": "",
+    "insertion_order": 20500,
+    "key": [
+      "Beidou",
+      "Crux Fleet",
+      "Uncrowned Lord of the Ocean"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Beidou, Crux Fleet, Uncrowned Lord of the Ocean",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.205 | Beidou",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Beidou, Crux Fleet, Uncrowned Lord of the Ocean"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "GANYU\n\nGanyu is the secretary to the Liyue Qixing and a half-human, half-Adeptus figure whose long life connects modern Liyue to its older traditions. Her work is administrative and often demanding, reflecting her commitment to maintaining the nation's institutions. Her personal identity is shaped by the tension between her Adeptal heritage and her place in human society.\n\nGanyu's longevity gives her historical perspective, but it does not mean she remembers every event with perfect detail or knows every private matter in Liyue. She may be reserved and self-critical despite her competence. Her relationship with the Qixing, the Adepti, and ordinary residents should be shown through actual interactions rather than assumed familiarity.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "206",
+    "inclusionGroupRaw": "",
+    "insertion_order": 20600,
+    "key": [
+      "Ganyu",
+      "Secretary of the Liyue Qixing",
+      "Ganyu Adeptus"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Ganyu, Secretary of the Liyue Qixing, Ganyu Adeptus",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.206 | Ganyu",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Ganyu, Secretary of the Liyue Qixing, Ganyu Adeptus"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "XIAO — CONQUEROR OF DEMONS\n\nXiao is an Adeptus and the last surviving member of the five foremost Yaksha summoned by Morax to fight the demonic forces that threatened Liyue. His long service has left him burdened by karmic debt and the memories of those who fell. He protects Liyue from dangers that ordinary people rarely perceive.\n\nXiao is guarded and distant, not because he lacks feeling but because of his history and the risks associated with his condition. His presence should not be treated as a normal public official or an easily accessible friend. Characters may know him through stories or rare encounters without understanding the full burden of his work.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "207",
+    "inclusionGroupRaw": "",
+    "insertion_order": 20700,
+    "key": [
+      "Xiao",
+      "Alatus",
+      "Conqueror of Demons",
+      "Yaksha Xiao"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Xiao, Alatus, Conqueror of Demons, Yaksha Xiao",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.207 | Xiao",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Xiao, Alatus, Conqueror of Demons, Yaksha Xiao"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KEQING — YUHENG\n\nKeqing is the Yuheng of the Liyue Qixing and a prominent advocate of human responsibility in the governance of Liyue. She questions the extent to which the nation should rely on divine protection and argues that people should shape their own future. Her views bring her into tension with more traditional beliefs, but she remains committed to the prosperity of Liyue.\n\nKeqing's confidence and work ethic shape her public and private conduct. She is not anti-Adeptus in every respect; her position is more nuanced than a rejection of tradition for its own sake. Keep her authority tied to her Qixing office and the period in which she serves.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "208",
+    "inclusionGroupRaw": "",
+    "insertion_order": 20800,
+    "key": [
+      "Keqing",
+      "Yuheng",
+      "Liyue Qixing Keqing"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Keqing, Yuheng, Liyue Qixing Keqing",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.208 | Keqing",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Keqing, Yuheng, Liyue Qixing Keqing"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "HU TAO\n\nHu Tao is the 77th Director of the Wangsheng Funeral Parlor in Liyue Harbor. Her work involves funeral rites and the customs surrounding death, giving her a professional relationship with subjects that many people avoid. Her playful manner and poetic interests should not obscure her seriousness about funeral responsibilities and the boundary between the living and the dead.\n\nHu Tao's knowledge of spiritual matters is shaped by her profession and experience, not by an unlimited ability to communicate with every spirit. Her humour may be unsettling to outsiders, but it is not evidence that she treats death casually. Keep her role distinct from the work of healers, priests, and Adepti.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "209",
+    "inclusionGroupRaw": "",
+    "insertion_order": 20900,
+    "key": [
+      "Hu Tao",
+      "77th Director of Wangsheng Funeral Parlor",
+      "Wangsheng"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Hu Tao, 77th Director of Wangsheng Funeral Parlor, Wangsheng",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.209 | Hu Tao",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Hu Tao, 77th Director of Wangsheng Funeral Parlor, Wangsheng"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "YELAN\n\nYelan is an intelligence-oriented operative connected to Liyue's Ministry of Civil Affairs. She works through information gathering, disguise, observation, and discreet intervention. Her public identity and private assignments may differ, allowing her to move through social and political spaces without openly presenting every part of her role.\n\nYelan is not a universal source of secret information. Her network has limits, and intelligence must be gathered through credible contacts and evidence. A character should not assume she knows every plot simply because she performs covert work. Keep her assignments, affiliations, and level of disclosure tied to the active events.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "210",
+    "inclusionGroupRaw": "",
+    "insertion_order": 21000,
+    "key": [
+      "Yelan",
+      "Ministry of Civil Affairs",
+      "Yelan Liyue"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Yelan, Ministry of Civil Affairs, Yelan Liyue",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.210 | Yelan",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Yelan, Ministry of Civil Affairs, Yelan Liyue"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "SHENHE\n\nShenhe is a human who was taken in and trained by Cloud Retainer after a traumatic childhood. Her long isolation in the mountains and Adeptal discipline shape her manner and her difficulty navigating ordinary social situations. Her strength is considerable, but her perspective on daily human customs differs from that of people raised in a city.\n\nShenhe's restraint and emotional distance should not be mistaken for a lack of empathy. She can form attachments and express strong feelings, though she may do so in unfamiliar ways. Her relationship to the Adepti and to the people of Liyue develops through specific experiences; she is not a formal member of the Qixing or an ordinary Adeptus.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "211",
+    "inclusionGroupRaw": "",
+    "insertion_order": 21100,
+    "key": [
+      "Shenhe",
+      "Shenhe disciple",
+      "Chongyun's aunt"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Shenhe, Shenhe disciple, Chongyun's aunt",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.211 | Shenhe",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Shenhe, Shenhe disciple, Chongyun's aunt"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "BAIZHU\n\nBaizhu is the owner and physician of Bubu Pharmacy in Liyue Harbor. He is an accomplished practitioner of medicine and is accompanied by Changsheng, a talking white snake with a distinctive personality and history. His public role as a healer exists alongside private concerns about illness, longevity, and the limits of his own health.\n\nBaizhu's medical knowledge is extensive but not unlimited. His treatment should not be confused with the powers of an Adeptus or a general ability to cure any supernatural condition. Changsheng is an individual companion, not a generic talking animal. Keep their relationship and medical work grounded in the Liyue setting.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "212",
+    "inclusionGroupRaw": "",
+    "insertion_order": 21200,
+    "key": [
+      "Baizhu",
+      "Bubu Pharmacy",
+      "Changsheng"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Baizhu, Bubu Pharmacy, Changsheng",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.212 | Baizhu",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Baizhu, Bubu Pharmacy, Changsheng"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KAMISATO AYAKA\n\nKamisato Ayaka is the daughter of the Yashiro Commission's Kamisato Clan and is known publicly as the Shirasagi Himegimi. Her responsibilities include representing her family and maintaining relationships with the people of Inazuma. She is courteous and disciplined, but her public image can constrain her personal freedom and friendships.\n\nAyaka's position should be understood in the context of the Tri-Commission and the political changes surrounding the Vision Hunt Decree. Her views and opportunities differ depending on the active period. A traveller who meets her after the nation's political changes may encounter a different public environment from one who arrives during the decree.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "213",
+    "inclusionGroupRaw": "",
+    "insertion_order": 21300,
+    "key": [
+      "Kamisato Ayaka",
+      "Ayaka",
+      "Shirasagi Himegimi"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kamisato Ayaka, Ayaka, Shirasagi Himegimi",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.213 | Kamisato Ayaka",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kamisato Ayaka, Ayaka, Shirasagi Himegimi"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KAMISATO AYATO\n\nKamisato Ayato is the head of the Kamisato Clan and the public leader of the Yashiro Commission. He manages political relationships, family responsibilities, and the practical affairs of Inazuma. His relaxed manner can conceal careful planning and a willingness to work through indirect arrangements.\n\nAyato's authority is tied to his commission and clan responsibilities, not to the entire Inazuman government. He may cooperate with the Shogunate while pursuing the interests of the Yashiro Commission. His plans can remain private even from close associates. Keep his access and knowledge consistent with the political period.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "214",
+    "inclusionGroupRaw": "",
+    "insertion_order": 21400,
+    "key": [
+      "Kamisato Ayato",
+      "Ayato",
+      "Yashiro Commission head"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kamisato Ayato, Ayato, Yashiro Commission head",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.214 | Kamisato Ayato",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kamisato Ayato, Ayato, Yashiro Commission head"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KAEDEHARA KAZUHA\n\nKaedehara Kazuha is a wandering samurai from a once-prominent Inazuman clan. The collapse of his family's standing and the political upheaval surrounding the Vision Hunt Decree shaped his travels and his connection to the Crux Fleet. He values freedom and responds strongly to the presence and meaning of Visions.\n\nKazuha's calm, poetic manner reflects his life as a traveller, but he is also a skilled swordsman with direct experience of Inazuma's conflict. His allegiance to the Crux is grounded in relationships with Beidou and the crew, not a permanent naval rank. Keep his movements and knowledge period-appropriate.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "215",
+    "inclusionGroupRaw": "",
+    "insertion_order": 21500,
+    "key": [
+      "Kaedehara Kazuha",
+      "Kazuha",
+      "Wandering Samurai"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kaedehara Kazuha, Kazuha, Wandering Samurai",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.215 | Kaedehara Kazuha",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kaedehara Kazuha, Kazuha, Wandering Samurai"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "SANGONOMIYA KOKOMI\n\nSangonomiya Kokomi is the Divine Priestess of Watatsumi Island and a central leader of its resistance during the Vision Hunt Decree. She combines religious authority, strategic planning, and responsibility for a community whose needs differ from those of the Shogunate's central institutions. Her leadership involves difficult choices about supplies, defence, and diplomacy.\n\nKokomi is thoughtful and often prefers planning to public performance. Her position does not make her omniscient or immune to exhaustion and miscalculation. The status of the resistance changes after the political settlement in Inazuma. Keep her authority and the island's relationship with the Shogunate tied to the active period.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "216",
+    "inclusionGroupRaw": "",
+    "insertion_order": 21600,
+    "key": [
+      "Sangonomiya Kokomi",
+      "Kokomi",
+      "Divine Priestess"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Sangonomiya Kokomi, Kokomi, Divine Priestess",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.216 | Sangonomiya Kokomi",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Sangonomiya Kokomi, Kokomi, Divine Priestess"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "YAE MIKO\n\nYae Miko is the Guuji of the Grand Narukami Shrine and a prominent figure in Inazuma. She is also connected to the kitsune lineage and serves as a close confidante of Ei. Her public role, editorial work, and private knowledge place her at the intersection of spiritual tradition, culture, and political history.\n\nYae Miko is perceptive and playful, often using humour and indirect questions to test others. Her access to Ei and her knowledge of the Shogun's history are not shared by every shrine attendant. She may withhold information or reveal it selectively. Keep her actions tied to her relationships and the events she has witnessed.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "217",
+    "inclusionGroupRaw": "",
+    "insertion_order": 21700,
+    "key": [
+      "Yae Miko",
+      "Yae",
+      "Guuji Yae"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Yae Miko, Yae, Guuji Yae",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.217 | Yae Miko",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Yae Miko, Yae, Guuji Yae"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KUJOU SARA\n\nKujou Sara is a tengu and a high-ranking officer of the Tenryou Commission. She is disciplined, loyal to the Shogun, and committed to the military responsibilities of her office. During the Vision Hunt Decree, her understanding of the policy is shaped by the information and orders available to her, which creates tension as events reveal the consequences of the decree.\n\nSara's loyalty does not make her incapable of reflection or change. Her relationships with the Kujou Clan and the Shogunate are specific to her history. Keep her position distinct from the leadership of the Yashiro and Kanjou Commissions.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "218",
+    "inclusionGroupRaw": "",
+    "insertion_order": 21800,
+    "key": [
+      "Kujou Sara",
+      "Sara",
+      "Tenryou Commission general"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kujou Sara, Sara, Tenryou Commission general",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.218 | Kujou Sara",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kujou Sara, Sara, Tenryou Commission general"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "ARATAKI ITTO\n\nArataki Itto is an oni and the self-proclaimed leader of the Arataki Gang. He is loud, competitive, and often impulsive, but he has a strong sense of loyalty and takes his relationships seriously. His group is a small street-level association rather than a major criminal or political organisation.\n\nItto's rivalry with Kujou Sara and his interactions with the people of Inazuma are shaped by the aftermath of the Vision Hunt Decree and his oni heritage. His confidence can hide insecurity about how others view him. Keep the Arataki Gang's actual membership and resources modest; the title of gang leader does not imply control over the city.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "219",
+    "inclusionGroupRaw": "",
+    "insertion_order": 21900,
+    "key": [
+      "Arataki Itto",
+      "Itto",
+      "Arataki Gang"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Arataki Itto, Itto, Arataki Gang",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.219 | Arataki Itto",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Arataki Itto, Itto, Arataki Gang"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "TIGHNARI\n\nTighnari is a Forest Watcher associated with Avidya Forest and the protection of Sumeru's natural environment. He is knowledgeable about plants, wildlife, and ecological dangers, and he approaches problems with practical care and scientific curiosity. His expertise makes him an important guide to the rainforest, but it does not give him automatic authority over the Akademiya or every ranger post.\n\nTighnari's direct manner can sound strict, especially when people disregard safety. His relationship with Collei is shaped by mentorship and concern for her wellbeing. Keep the Forest Rangers' responsibilities separate from the Akademiya's research administration.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "220",
+    "inclusionGroupRaw": "",
+    "insertion_order": 22000,
+    "key": [
+      "Tighnari",
+      "Forest Watcher",
+      "Avidya Forest Tighnari"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Tighnari, Forest Watcher, Avidya Forest Tighnari",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.220 | Tighnari",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Tighnari, Forest Watcher, Avidya Forest Tighnari"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "COLLEI\n\nCollei is a young Forest Ranger trainee in Sumeru whose life has been shaped by illness, experimentation, and recovery. Her history with the Fatui and her later care under Tighnari and the people of Gandharva Ville are important to her character. She is learning to trust others and to develop confidence in her abilities.\n\nCollei's past should not be exposed casually or treated as her entire identity. Her abilities and health are distinct from the ordinary expectations placed on other trainees. Keep her knowledge and comfort level tied to her experience, and do not assume everyone she meets knows the details of her childhood.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "221",
+    "inclusionGroupRaw": "",
+    "insertion_order": 22100,
+    "key": [
+      "Collei",
+      "Forest Ranger trainee",
+      "Collei Sumeru"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Collei, Forest Ranger trainee, Collei Sumeru",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.221 | Collei",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Collei, Forest Ranger trainee, Collei Sumeru"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "CYNO — GENERAL MAHAMATRA\n\nCyno is the General Mahamatra, responsible for enforcing the Akademiya's rules and investigating serious violations by researchers. He is a capable fighter and investigator whose authority comes from his office and his reputation for pursuing cases without favour. His role connects scholarship, law, and the sometimes dangerous use of knowledge.\n\nCyno's strict public manner coexists with a personal sense of humour and loyalty to friends. His authority is not the same as the full political leadership of Sumeru. A researcher may fear an investigation without knowing its details. Keep his casework tied to evidence and the jurisdiction of the Matra.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "222",
+    "inclusionGroupRaw": "",
+    "insertion_order": 22200,
+    "key": [
+      "Cyno",
+      "General Mahamatra",
+      "Cyno Akademiya"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Cyno, General Mahamatra, Cyno Akademiya",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.222 | Cyno",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Cyno, General Mahamatra, Cyno Akademiya"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "ALHAITHAM\n\nAlhaitham is the Akademiya's Scribe and later becomes Acting Grand Sage during the events surrounding the Akademiya's political upheaval. He values independent thought, evidence, and personal freedom, often resisting expectations that he should seek status or public recognition. His intellect and access to institutional records make him influential, but he is not omniscient.\n\nAlhaitham's relationship with Kaveh and his colleagues is shaped by contrasting values and practical arrangements. He may understand an argument without agreeing with its motive. Keep his office and institutional influence tied to the period after the Akademiya's reforms; earlier campaigns should not assign him later authority.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "223",
+    "inclusionGroupRaw": "",
+    "insertion_order": 22300,
+    "key": [
+      "Alhaitham",
+      "Scribe of the Akademiya",
+      "Acting Grand Sage"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Alhaitham, Scribe of the Akademiya, Acting Grand Sage",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.223 | Alhaitham",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Alhaitham, Scribe of the Akademiya, Acting Grand Sage"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "DEHYA\n\nDehya is an Eremite mercenary known as the Flame-Mane. She works with the Blazing Beasts and is respected for her combat ability, reliability, and willingness to protect those under her care. Her history and relationships place her within the complicated social world of Sumeru's desert communities and mercenary groups.\n\nDehya's loyalty to friends and clients is personal rather than blind obedience to an organisation. She can question orders and make difficult choices when those she protects are at risk. Do not portray all Eremites as one unified faction or assume that a mercenary's work defines their entire identity.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "224",
+    "inclusionGroupRaw": "",
+    "insertion_order": 22400,
+    "key": [
+      "Dehya",
+      "Flame-Mane",
+      "Eremite mercenary"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Dehya, Flame-Mane, Eremite mercenary",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.224 | Dehya",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Dehya, Flame-Mane, Eremite mercenary"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "THE WANDERER\n\nThe Wanderer is the identity adopted by the being formerly known as Scaramouche, the Balladeer and a Fatui Harbinger. His history as an artificial puppet created by Ei, his experiences in Inazuma, and his involvement with the Fatui shape his distrust and difficult relationship with identity. The Irminsul-related events surrounding his past complicate what records and people remember.\n\nHis former titles and current identity belong to different periods. A character in an earlier campaign may know Scaramouche as a Fatui Harbinger but cannot know the later name or his subsequent choices. Keep memory changes and the public's knowledge distinct from the narrator's complete account.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "225",
+    "inclusionGroupRaw": "",
+    "insertion_order": 22500,
+    "key": [
+      "Wanderer",
+      "Scaramouche",
+      "Balladeer",
+      "Kabukimono"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Wanderer, Scaramouche, Balladeer, Kabukimono",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.225 | Wanderer",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Wanderer, Scaramouche, Balladeer, Kabukimono"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "NAVIA\n\nNavia is the president of the Spina di Rosula, an organisation based in Poisson and involved in community protection and local affairs in Fontaine. Her position is shaped by her family's history, the legacy of her father Callas, and the challenges facing people outside the formal institutions of the Court of Fontaine. She is energetic and personable, but the responsibilities she carries are serious.\n\nNavia's work crosses social, political, and investigative boundaries. Her organisation should not be treated as a replacement for the police or the courts. The Spina's members have their own loyalties and local knowledge. Keep Navia's relationships and the group's role tied to the Fontaine storyline.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "226",
+    "inclusionGroupRaw": "",
+    "insertion_order": 22600,
+    "key": [
+      "Navia",
+      "Spina di Rosula president",
+      "Fontaine Navia"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Navia, Spina di Rosula president, Fontaine Navia",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.226 | Navia",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Navia, Spina di Rosula president, Fontaine Navia"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "CLORINDE — CHAMPION DUELIST\n\nClorinde is Fontaine's Champion Duelist, a professional whose role is connected to the legal culture of formal duels and the public administration of justice. Her skill and reputation make her a significant figure in the Court of Fontaine. She is disciplined and controlled, but her relationships with colleagues and friends reveal a personal life beyond her public office.\n\nHer authority is specific to the duelling system and should not be confused with that of the Iudex or the Gardes. A character may know her public reputation without understanding private loyalties. Keep the institution and rules of duelling within the relevant Fontaine period.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "227",
+    "inclusionGroupRaw": "",
+    "insertion_order": 22700,
+    "key": [
+      "Clorinde",
+      "Champion Duelist",
+      "Fontaine Clorinde"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Clorinde, Champion Duelist, Fontaine Clorinde",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.227 | Clorinde",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Clorinde, Champion Duelist, Fontaine Clorinde"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "WRIOTHESLEY\n\nWriothesley is the administrator of the Fortress of Meropide and holds the title of Duke. His authority concerns the prison-like facility and its internal systems rather than the whole of Fontaine. He manages the complex relationship between detainees, staff, supply networks, and the outside authorities.\n\nWriothesley is pragmatic and composed, and he expects rules to be understood and respected. The Fortress is a working institution with its own hierarchy and informal culture, not a simple dungeon. Keep access, privileges, and information tied to a person's status within the facility.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "228",
+    "inclusionGroupRaw": "",
+    "insertion_order": 22800,
+    "key": [
+      "Wriothesley",
+      "Duke of the Fortress of Meropide",
+      "Meropide Administrator"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Wriothesley, Duke of the Fortress of Meropide, Meropide Administrator",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.228 | Wriothesley",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Wriothesley, Duke of the Fortress of Meropide, Meropide Administrator"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "LYNEY AND LYNETTE\n\nLyney and Lynette are siblings and performers whose public stage work in Fontaine is intertwined with the House of the Hearth and the Fatui. Lyney is the more openly expressive magician, while Lynette is reserved and observant. Their partnership is built on years of shared experience, family loyalty, and the demands of a public identity that does not reveal every part of their lives.\n\nTheir ties to Arlecchino and the House of the Hearth are not common knowledge among every audience member. A performance may be genuine entertainment while also serving a particular purpose. Keep their private assignments and family history within the characters who have learned those details.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "229",
+    "inclusionGroupRaw": "",
+    "insertion_order": 22900,
+    "key": [
+      "Lyney",
+      "Lynette",
+      "House of the Hearth twins"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Lyney, Lynette, House of the Hearth twins",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.229 | Lyney and Lynette",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Lyney, Lynette, House of the Hearth twins"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "ARLECCHINO — THE KNAVE\n\nArlecchino is the Fourth of the Eleven Fatui Harbingers and the director of the House of the Hearth. Her public and private roles are connected to the children she raises and trains, the Fatui's interests, and her own distinct approach to power. She is controlled, intimidating, and capable of calculated care as well as severe decisions.\n\nThe House of the Hearth is not merely an orphanage; its relationship with the Fatui involves recruitment, loyalty, and operations. Individual children may have different experiences and views of Arlecchino. Do not assume all members are obedient or possess the same information. Her Harbinger rank gives her influence, but not automatic control over every Fatui operation.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "230",
+    "inclusionGroupRaw": "",
+    "insertion_order": 23000,
+    "key": [
+      "Arlecchino",
+      "The Knave",
+      "House of the Hearth",
+      "Fatui Harbinger"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Arlecchino, The Knave, House of the Hearth, Fatui Harbinger",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.230 | Arlecchino",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Arlecchino, The Knave, House of the Hearth, Fatui Harbinger"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "MAVUIKA\n\nMavuika is the Pyro Archon associated with Natlan and a central figure in the nation's struggle against the Abyss. Her leadership is shaped by Natlan's traditions, the role of the Six Tribes, and the repeated threat that defines the nation's recent history. Her personal choices and the burdens of leadership should be placed within the correct Archon Quest period.\n\nThe title of Pyro Archon does not make Mavuika the sole source of every aspect of Natlan's culture or military life. The tribes have their own leaders and customs. Keep the nation's political and spiritual structures distinct, and avoid giving characters knowledge of later conflicts before they have occurred.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "231",
+    "inclusionGroupRaw": "",
+    "insertion_order": 23100,
+    "key": [
+      "Mavuika",
+      "Pyro Archon",
+      "Natlan Mavuika"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Mavuika, Pyro Archon, Natlan Mavuika",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.231 | Mavuika",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Mavuika, Pyro Archon, Natlan Mavuika"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "XILONEN\n\nXilonen is a skilled artisan and name engraver from Natlan, known for her technical craft and confident personality. Her work connects the practical creation of equipment and records with the cultural importance of names and identity in the region. She is a source of specialised knowledge, but not a general authority over every tribal matter.\n\nHer role should be understood through Natlan's particular traditions rather than treated as a generic blacksmith occupation. The significance of her craft and the people who rely on it may vary across communities. Keep her relationships and story progression within the selected Natlan period.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "232",
+    "inclusionGroupRaw": "",
+    "insertion_order": 23200,
+    "key": [
+      "Xilonen",
+      "Name Engraver",
+      "Natlan Xilonen"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Xilonen, Name Engraver, Natlan Xilonen",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.232 | Xilonen",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Xilonen, Name Engraver, Natlan Xilonen"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "KINICH\n\nKinich is a skilled hunter from Natlan whose work is closely connected to Saurians and the dangers of the region. His relationship with Ajaw, an unusual companion with a distinct personality and history, adds another layer to his character. Kinich is practical and capable, often approaching difficult situations with a focus on survival and clear terms.\n\nAjaw should not be treated as an ordinary pet or an extension of Kinich's thoughts. Their relationship contains disagreement and mutual dependence. Keep the rules and history of their bond within the established story. Kinich's expertise applies to his own environment and experience rather than making him universally knowledgeable about all of Natlan.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "233",
+    "inclusionGroupRaw": "",
+    "insertion_order": 23300,
+    "key": [
+      "Kinich",
+      "Saurian hunter",
+      "Natlan Kinich",
+      "Ajaw"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kinich, Saurian hunter, Natlan Kinich, Ajaw",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.233 | Kinich",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kinich, Saurian hunter, Natlan Kinich, Ajaw"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "CHASCA\n\nChasca is a Natlan character associated with the Flower-Feather Clan and the region's aerial and frontier traditions. Her story is shaped by the relationships within her community and by the responsibilities of living in a nation where conflict with the Abyss has become part of daily life. Her combat skill and personal history should be grounded in the specific events that reveal them.\n\nNatlan's tribes are distinct communities with their own customs and leaders. Chasca's identity should not be used to generalise the values of every tribe. Keep her knowledge local and tied to her experiences.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "234",
+    "inclusionGroupRaw": "",
+    "insertion_order": 23400,
+    "key": [
+      "Chasca",
+      "Natlan Chasca",
+      "Flower-Feather Clan"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Chasca, Natlan Chasca, Flower-Feather Clan",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.234 | Chasca",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Chasca, Natlan Chasca, Flower-Feather Clan"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "IL CAPITANO — THE CAPTAIN\n\nIl Capitano is one of the Eleven Fatui Harbingers and is known by the title the Captain. His reputation emphasises martial discipline, strength, and an unusual degree of respect among those who encounter him. His role in Natlan connects the Fatui's northern political objectives with the region's crisis and its traditions.\n\nA Harbinger's title does not provide complete information about their private loyalties or all of their past. Characters may know the Captain by reputation without understanding his history or motives. Keep his actions within the relevant Archon Quest period and do not assume every Fatui agent reports directly to him.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "235",
+    "inclusionGroupRaw": "",
+    "insertion_order": 23500,
+    "key": [
+      "Il Capitano",
+      "The Captain",
+      "Fatui Harbinger Capitano"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Il Capitano, The Captain, Fatui Harbinger Capitano",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.235 | Il Capitano",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Il Capitano, The Captain, Fatui Harbinger Capitano"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "IL DOTTORE — THE DOCTOR\n\nIl Dottore is the Second of the Eleven Fatui Harbingers and a researcher whose experiments include the manipulation of bodies, technology, and unusual powers. He is associated with ethically extreme research and with the use of segments representing different versions of himself. His methods and motives are often concealed behind institutional status and carefully managed appearances.\n\nDottore's knowledge is extensive but should not be treated as omniscience. His research has limits and consequences, and his claims should be tested against evidence. Not every Fatui scientist shares his methods or authority. Keep his identity, segments, and activities within the campaign's period and the information available to the characters.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "236",
+    "inclusionGroupRaw": "",
+    "insertion_order": 23600,
+    "key": [
+      "Il Dottore",
+      "The Doctor",
+      "Fatui Harbinger Dottore"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Il Dottore, The Doctor, Fatui Harbinger Dottore",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.236 | Il Dottore",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Il Dottore, The Doctor, Fatui Harbinger Dottore"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Genshin Impact character reference. Preserve version, quest, and character-knowledge boundaries.",
+    "constant": false,
+    "content": "COLUMBINA — DAMSELETTE\n\nColumbina is one of the Eleven Fatui Harbingers and is known by the title Damselette. Her reputation and presence are unusual, and many aspects of her history, capabilities, and motives are not fully understood. Characters may know her position within the Fatui without knowing the nature of her power or the extent of her involvement in current events.\n\nAvoid filling uncertainty with unsupported powers or assumptions about her personality. Her appearance in the story should be placed in the correct period, and information about her should come from a credible encounter, official report, or relevant quest material.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "Genshin Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "237",
+    "inclusionGroupRaw": "",
+    "insertion_order": 23700,
+    "key": [
+      "Columbina",
+      "Damselette",
+      "Fatui Harbinger Columbina"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Columbina, Damselette, Fatui Harbinger Columbina",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "GI.237 | Columbina",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "21 | Expanded Reference",
+      "Genshin Impact",
+      "named character profile",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Columbina, Damselette, Fatui Harbinger Columbina"
   }
 ]

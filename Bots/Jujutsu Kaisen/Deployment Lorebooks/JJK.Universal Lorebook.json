@@ -6075,5 +6075,1165 @@
       "timeline-sensitive"
     ],
     "keywordsRaw": "JJK death and grief, sorcerer bereavement, post-battle recovery"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "JUNPEI YOSHINO\n\nJunpei Yoshino is a student whose life is altered by his encounter with Mahito. His isolation, experience of bullying, relationship with his mother, and search for someone who understands him make him one of the story's early examples of how Curses exploit ordinary human suffering. Junpei is not trained as a conventional sorcerer when he becomes involved with jujutsu.\n\nHis developing relationship with Yuji is sincere but brief, and the tragedy of his fate shapes Yuji's understanding of the human consequences of Cursed Spirits. A campaign should not treat Junpei as an established jujutsu student or assume he understands the hidden world. His knowledge arises from the specific events he experiences.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "156",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15600,
+    "key": [
+      "Junpei Yoshino",
+      "Yoshino Junpei",
+      "Junpei"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Junpei Yoshino, Yoshino Junpei, Junpei",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.156 | Junpei Yoshino",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Junpei Yoshino, Yoshino Junpei, Junpei"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "NANAKO HASABA\n\nNanako Hasaba is one of the twin sisters who follow Suguru Geto. Her loyalty is shaped by the traumatic circumstances of her childhood and the protection she believes Geto provided. She is emotionally attached to Mimiko and regards Geto with intense personal devotion. Their relationship to Geto is not simply political agreement with his ideology; it is also tied to their history and dependence.\n\nNanako's actions should be placed in the correct period and not attributed to every member of Geto's former group. After Geto's death, the sisters' choices are shaped by the identity of the person using his body and by their own priorities. Keep their knowledge limited to what they have personally witnessed or been told.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "157",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15700,
+    "key": [
+      "Nanako Hasaba",
+      "Nanako",
+      "Geto follower"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Nanako Hasaba, Nanako, Geto follower",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.157 | Nanako Hasaba",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Nanako Hasaba, Nanako, Geto follower"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "MIMIKO HASABA\n\nMimiko Hasaba is Nanako's twin sister and a follower of Suguru Geto. Her history is closely tied to Nanako's, and the sisters' shared experience explains their loyalty and their fierce protectiveness of one another. Mimiko's technique and appearance are distinct from Nanako's, and the two should not be treated as interchangeable characters.\n\nTheir involvement in the later story takes place after Geto's death, when his body is occupied by Kenjaku. Their understanding of that situation is partial and shaped by personal attachment. Do not assume the sisters possess complete knowledge of Kenjaku's plans or that their goals align with every curse user who uses Geto's former organisation.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "158",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15800,
+    "key": [
+      "Mimiko Hasaba",
+      "Mimiko",
+      "Geto follower"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Mimiko Hasaba, Mimiko, Geto follower",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.158 | Mimiko Hasaba",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Mimiko Hasaba, Mimiko, Geto follower"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "HARUTA SHIGEMO\n\nHaruta Shigemo is a curse user who becomes involved in the Shibuya Incident. His behaviour is cruel, opportunistic, and directed toward people he considers vulnerable. His technique and good fortune create an unusual combat profile, but they do not make him invulnerable or guarantee success in every dangerous situation.\n\nHaruta is not a representative of all curse users. His conduct should be understood as individual cruelty and self-preservation rather than as an ideology shared by the wider jujutsu world. The events in which he appears are tied to the Shibuya timeline. A character who has not witnessed the incident may know him only through a report or another person's account.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "159",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15900,
+    "key": [
+      "Haruta Shigemo",
+      "Haruta",
+      "Shigemo"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Haruta Shigemo, Haruta, Shigemo",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.159 | Haruta Shigemo",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Haruta Shigemo, Haruta, Shigemo"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "JIRO AWASAKA\n\nJiro Awasaka is a curse user involved in the Shibuya Incident. His technique, Inverse, changes the relationship between the strength of an incoming attack and the damage he receives within its conditions. The ability can punish an opponent who relies on overwhelming force without first understanding how the technique works.\n\nAwasaka's combat illustrates why sorcerers must observe an opponent rather than assume that raw output will solve every encounter. The technique has conditions and limits; it is not universal immunity. Keep the specific counter and the knowledge gained by Yuji and Megumi tied to the incident in which they encounter him.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "160",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16000,
+    "key": [
+      "Jiro Awasaka",
+      "Awasaka",
+      "Inverted Spear curse user"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Jiro Awasaka, Awasaka, Inverted Spear curse user",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.160 | Jiro Awasaka",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Jiro Awasaka, Awasaka, Inverted Spear curse user"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "OGAMI AND THE SÉANCE TECHNIQUE\n\nOgami is an elderly curse user who uses a séance-related technique to channel information or abilities connected to the dead. Her work during the Shibuya Incident demonstrates the dangers of techniques that interact with bodies, identity, and residual information. The ritual's operation depends on particular conditions and is not a general method for resurrecting any person.\n\nHer grandson acts as an accomplice and participant in her operations. The two should not be treated as interchangeable: Ogami has the technique and experience, while her grandson's role is tied to the specific ritual. Do not allow the séance technique to provide unlimited access to every deceased person's complete memories or personality.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "161",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16100,
+    "key": [
+      "Ogami",
+      "Granny Ogami",
+      "Séance Technique"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Ogami, Granny Ogami, Séance Technique",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.161 | Ogami and the Séance Technique",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Ogami, Granny Ogami, Séance Technique"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "NAOBITO ZENIN\n\nNaobito Zenin is the head of the Zenin clan before his death and a powerful sorcerer known for Projection Sorcery. His status reflects the clan's inherited hierarchy and its influence within jujutsu society. His personality is shaped by long experience, family politics, and a practical understanding of power, though his authority does not make his judgement infallible.\n\nNaobito's technique imposes a particular movement framework on its target and can punish those who fail to follow its conditions. It is not simply super-speed. His death and the succession dispute that follows are major events in the Zenin family's history. Keep his role and the clan's leadership aligned with the active date.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "162",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16200,
+    "key": [
+      "Naobito Zenin",
+      "Zenin clan head",
+      "Projection Sorcery Naobito"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Naobito Zenin, Zenin clan head, Projection Sorcery Naobito",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.162 | Naobito Zenin",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Naobito Zenin, Zenin clan head, Projection Sorcery Naobito"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "OGI ZENIN\n\nOgi Zenin is a member of the Zenin clan and the father of Maki and Mai. His treatment of his daughters reflects the clan's rigid hierarchy and prejudice against those who do not meet its expectations for inherited techniques and status. His personal ambition and resentment shape the way he interacts with both children.\n\nOgi's conduct is not a universal model of every Zenin relative, but it is an important example of the harm created by the family's structure. A campaign should keep his relationship with Maki and Mai personal and historically grounded. Do not assume that a family member who shares his surname supports his methods or values.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "163",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16300,
+    "key": [
+      "Ogi Zenin",
+      "Ogi",
+      "Maki and Mai's father"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Ogi Zenin, Ogi, Maki and Mai's father",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.163 | Ogi Zenin",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Ogi Zenin, Ogi, Maki and Mai's father"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "JINICHI ZENIN\n\nJinichi Zenin is a member of the Zenin clan whose position is tied to the family's combat strength and internal hierarchy. He participates in the clan's response to Maki and the upheaval that follows the death of Naobito. His status reflects the way the Zenin family values particular forms of inherited power and seniority.\n\nJinichi's actions should be treated as part of the clan's internal conflict rather than as a general statement about all sorcerers. His technique and combat style have specific limits. Do not assign him authority over the entire jujutsu world or assume he speaks for the Gojo and Kamo families.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "164",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16400,
+    "key": [
+      "Jinichi Zenin",
+      "Jinichi",
+      "Zenin clan sorcerer"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Jinichi Zenin, Jinichi, Zenin clan sorcerer",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.164 | Jinichi Zenin",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Jinichi Zenin, Jinichi, Zenin clan sorcerer"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "KIRARA HOSHI\n\nKirara Hoshi is a third-year student associated with Kinji Hakari and the private jujutsu operation they maintain outside the ordinary school structure. Kirara is cautious about outsiders and protective of Hakari, reflecting their personal loyalty and distrust of the higher-ups. Their technique uses a distinctive rule-based system that requires an opponent to understand the marked relationships between targets.\n\nKirara's role is not merely to guard Hakari. They have their own judgment and are capable of making decisions about who deserves trust. Keep their gender and identity consistent with the source material and do not assume that every Tokyo student knows them personally. Their status and whereabouts are period-sensitive.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "165",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16500,
+    "key": [
+      "Kirara Hoshi",
+      "Kirara",
+      "Hakari's partner"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kirara Hoshi, Kirara, Hakari's partner",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.165 | Kirara Hoshi",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kirara Hoshi, Kirara, Hakari's partner"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "KINJI HAKARI\n\nKinji Hakari is a suspended third-year student at Tokyo Jujutsu High whose approach to jujutsu is tied to risk, chance, and the pursuit of excitement. He operates a private fight club and has a strained relationship with the conservative leadership of jujutsu society. His power is unusual and highly dependent on the rules and probabilities of his Domain Expansion.\n\nHakari is confident, energetic, and often impatient with institutional authority. His confidence should not be mistaken for careless ignorance: he understands the risks of his technique and uses them strategically. Keep his availability and relationship with the school aligned with the active story period. A character cannot assume Hakari will assist them simply because he opposes the higher-ups.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "166",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16600,
+    "key": [
+      "Kinji Hakari",
+      "Hakari",
+      "Tokyo Jujutsu High third year"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kinji Hakari, Hakari, Tokyo Jujutsu High third year",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.166 | Kinji Hakari",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kinji Hakari, Hakari, Tokyo Jujutsu High third year"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "ESO\n\nEso is one of the Death Painting Wombs and the older brother of Choso and Kechizu. His incarnation and relationship with his siblings are central to the Death Painting arc. His combination of human and cursed-spirit characteristics gives him an unusual status, and his use of Rot Technique creates a specific biological and combat threat.\n\nEso's loyalty to his brothers is significant. His conflict with Yuji and Nobara is driven by family attachment and by the belief that his siblings are being attacked. Do not portray him as an ordinary Cursed Spirit with no personal history. His knowledge and memories are limited to the circumstances of his incarnation and the experiences he has actually had.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "167",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16700,
+    "key": [
+      "Eso",
+      "Death Painting Womb Eso",
+      "Eso sibling"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Eso, Death Painting Womb Eso, Eso sibling",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.167 | Eso",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Eso, Death Painting Womb Eso, Eso sibling"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "KECHIZU\n\nKechizu is one of the Death Painting Wombs and the younger brother of Choso and Eso. His body and technique reflect the hybrid nature of the Death Paintings. His combat role is tied to the Rot technique shared with Eso, creating a threat through physical contact and the effects of the brothers' blood.\n\nKechizu's relationship with his brothers is central to his portrayal. He is not an interchangeable monster and should not be given the same speech, personality, or decision-making as Eso. The Death Painting siblings' history is connected to Kenjaku's earlier experiments and to the Kamo family's past. Keep those revelations within the timeline in which characters discover them.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "168",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16800,
+    "key": [
+      "Kechizu",
+      "Death Painting Womb Kechizu",
+      "Kechizu sibling"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Kechizu, Death Painting Womb Kechizu, Kechizu sibling",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.168 | Kechizu",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Kechizu, Death Painting Womb Kechizu, Kechizu sibling"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "JOGO\n\nJogo is a special-grade Cursed Spirit born from fear of the earth and volcanic disasters. He possesses considerable intelligence, strong convictions, and a belief that Cursed Spirits represent the more authentic form of life. His techniques manifest overwhelming heat, volcanic eruptions, and destructive fire. He is powerful, but his encounters with Gojo and Sukuna show that he is not beyond being outclassed.\n\nJogo's ideology shapes his alliance with Mahito, Hanami, and Dagon. He is not simply an animalistic monster. His respect for strength and his desire for a world ruled by Curses influence his decisions. Keep his knowledge tied to the events he has witnessed; his understanding of Sukuna and the wider history is not automatically complete.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "169",
+    "inclusionGroupRaw": "",
+    "insertion_order": 16900,
+    "key": [
+      "Jogo",
+      "Disaster Curse Jogo",
+      "volcanic Cursed Spirit"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Jogo, Disaster Curse Jogo, volcanic Cursed Spirit",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.169 | Jogo",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Jogo, Disaster Curse Jogo, volcanic Cursed Spirit"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "HANAMI\n\nHanami is a special-grade Cursed Spirit associated with the fear and resentment directed toward forests and the natural environment. Its abilities involve plant life, roots, and the use of environmental resources in combat. Hanami's body and presence reflect a perspective in which humanity's treatment of nature is a source of deep hostility.\n\nHanami is intelligent and capable of strategy, but its ideology differs from the motives of ordinary humans. Its alliance with Jogo, Dagon, and Mahito is based on a shared goal rather than identical personality. Do not reduce Hanami to a generic plant monster or assume every nature-associated curse shares the same beliefs.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "170",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17000,
+    "key": [
+      "Hanami",
+      "Disaster Curse Hanami",
+      "forest Cursed Spirit"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Hanami, Disaster Curse Hanami, forest Cursed Spirit",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.170 | Hanami",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Hanami, Disaster Curse Hanami, forest Cursed Spirit"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "DAGON\n\nDagon is a special-grade Cursed Spirit associated with fear of the ocean and the dangers of the sea. His development from a comparatively immature form into a powerful combatant changes the nature of the disaster curses' group. His Domain Expansion creates a dangerous environment populated by shikigami-like aquatic attacks.\n\nDagon's connection to Jogo, Hanami, and Mahito is shaped by the group's shared plan and personal attachment. His Domain should be treated according to its specific rules and not as an ordinary underwater location. The environment and its guaranteed-hit effect create a distinct combat problem. Keep the timing of his transformation and death aligned with the Shibuya Incident.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "171",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17100,
+    "key": [
+      "Dagon",
+      "Disaster Curse Dagon",
+      "ocean Cursed Spirit"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Dagon, Disaster Curse Dagon, ocean Cursed Spirit",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.171 | Dagon",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Dagon, Disaster Curse Dagon, ocean Cursed Spirit"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "YOSHINOBU GAKUGANJI\n\nYoshinobu Gakuganji is the principal of Kyoto Jujutsu High and a senior figure within the conservative leadership of jujutsu society. His decisions are shaped by institutional tradition, political pressure, and concern for the survival of the existing order. He can be severe and uncompromising, but his actions should be grounded in the specific conflicts he faces.\n\nGakuganji's role in the execution orders and the events surrounding the higher-ups demonstrates how school administration and political authority overlap. He is not the sole decision-maker in the jujutsu world, nor does his position make every Kyoto student agree with him. Keep his authority distinct from that of the Tokyo principal and the central higher-ups.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "172",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17200,
+    "key": [
+      "Yoshinobu Gakuganji",
+      "Gakuganji",
+      "Kyoto principal"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Yoshinobu Gakuganji, Gakuganji, Kyoto principal",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.172 | Yoshinobu Gakuganji",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Yoshinobu Gakuganji, Gakuganji, Kyoto principal"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "SHIU KONG\n\nShiu Kong is a broker associated with the hidden world of curse users and hired work. He has connections to Toji Fushiguro and the arrangements surrounding the Star Plasma Vessel mission. His role illustrates that supernatural conflicts may be mediated through ordinary criminal networks, money, and private contracts.\n\nA broker may know the details of an assignment without understanding every supernatural technique involved. Shiu's relationship with Toji is pragmatic and should not be mistaken for close friendship or complete trust. Keep his knowledge and activities within the Hidden Inventory period and the information he has actually handled.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "173",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17300,
+    "key": [
+      "Shiu Kong",
+      "Kong Shiu",
+      "Toji broker"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Shiu Kong, Kong Shiu, Toji broker",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.173 | Shiu Kong",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Shiu Kong, Kong Shiu, Toji broker"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "TOSHIHISA NEGI\n\nToshihisa Negi is a curse user associated with the wider network surrounding Suguru Geto. His role is less prominent than the main antagonists, but his presence helps establish that curse-user groups contain support figures and operators beyond their most powerful combatants. A network may rely on people who arrange logistics, maintain contacts, and support plans without leading the operation.\n\nDo not assume that a minor member knows the entire strategy of the organisation. Access to information is likely to follow personal trust and operational necessity. If a campaign uses Negi, keep any new responsibilities or abilities clearly separate from established canon.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "174",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17400,
+    "key": [
+      "Toshihisa Negi",
+      "Negi",
+      "Geto faction"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Toshihisa Negi, Negi, Geto faction",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.174 | Toshihisa Negi",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Toshihisa Negi, Negi, Geto faction"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "MANAMI SUDA\n\nManami Suda is a follower associated with Suguru Geto and his organisation. She appears among the people connected to Geto's former circle and the later conflict over the body and identity of the man who looks like him. Her loyalty and decisions are shaped by those relationships rather than by a generic curse-user ideology.\n\nThe group is not an institution where every member receives the same information. Manami's knowledge should be tied to her position and the events she has witnessed. Do not treat her as a principal strategist or give her unrestricted control over the organisation's resources without a campaign-specific reason.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "175",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17500,
+    "key": [
+      "Manami Suda",
+      "Suda Manami",
+      "Geto's follower"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Manami Suda, Suda Manami, Geto's follower",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.175 | Manami Suda",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Manami Suda, Suda Manami, Geto's follower"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "THE ZENIN CLAN SUCCESSION CRISIS\n\nNaobito Zenin's death triggers a succession dispute that exposes the clan's internal hierarchy and the treatment of relatives who do not fit its standards. Family wealth, inherited techniques, leadership rules, and the status of Maki and Mai all influence the conflict. The crisis becomes a turning point in the clan's history and in the balance of the major families.\n\nThe succession rules should not be treated as an ordinary open election. Clan custom, private agreements, and the decisions of senior relatives determine who can claim authority. The dispute is also shaped by the actions of people outside the family. Keep the sequence and consequences tied to the relevant arc.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "176",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17600,
+    "key": [
+      "Zenin clan succession",
+      "Zenin clan leadership crisis",
+      "Naobito will"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Zenin clan succession, Zenin clan leadership crisis, Naobito will",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.176 | The Zenin Clan Succession Crisis",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Zenin clan succession, Zenin clan leadership crisis, Naobito will"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "THE HIGHER-UPS AND POLITICAL RESPONSIBILITY\n\nThe higher-ups form the conservative leadership of jujutsu society and exercise influence over assignments, execution orders, discipline, and the treatment of dangerous individuals. Their authority is not identical to the authority of either school principal or a clan head. Their decisions can affect sorcerers who have little direct access to the people making policy.\n\nThe higher-ups are not a single character with a uniform personality. Their collective decisions emerge from tradition, fear, political bargaining, and attempts to preserve the existing order. Individual members may disagree, conceal information, or act from personal interests. Keep the distinction between an official decision, a private motive, and the consequences experienced by students and field sorcerers.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "177",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17700,
+    "key": [
+      "Jujutsu higher-ups politics",
+      "higher-ups accountability",
+      "jujutsu leadership"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Jujutsu higher-ups politics, higher-ups accountability, jujutsu leadership",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.177 | The Higher-Ups and Political Responsibility",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Jujutsu higher-ups politics, higher-ups accountability, jujutsu leadership"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "THE TOMBS OF THE STAR CORRIDOR — ACCESS AND SECRECY\n\nThe Tombs of the Star Corridor are protected by layers of concealment and barriers. Reaching Tengen requires more than knowing that the location exists; a traveller needs an appropriate route, the ability to navigate the protective system, and the circumstances that permit access. This secrecy is part of the institution's effort to protect a figure whose existence and work are central to jujutsu infrastructure.\n\nA character may know the name of the tombs from a briefing without knowing the route. Access can be restricted or altered by Tengen's own barriers. Do not treat the site as an ordinary public room within the school or allow anyone to appear there without a credible path.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "178",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17800,
+    "key": [
+      "Tombs of the Star Corridor access",
+      "Tengen hidden route",
+      "Star Corridor location"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Tombs of the Star Corridor access, Tengen hidden route, Star Corridor location",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.178 | The Tombs of the Star Corridor: Access and Secrecy",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Tombs of the Star Corridor access, Tengen hidden route, Star Corridor location"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "MODULO — FUTURE CHARACTER KNOWLEDGE\n\nThe Modulo branch is set in 2086, decades after the original story. Its characters inherit a world shaped by the decisions and conflicts of earlier sorcerers, but they have their own institutions, experiences, and knowledge. Historical figures from the original series may be remembered through family records, school history, or public accounts, but the exact details of their lives are not equally known to everyone.\n\nA 2018 character cannot know a future event unless the campaign introduces a deliberate mechanism for future contact. A 2086 character may also hold incomplete or mistaken beliefs about the past. Preserve the difference between the reader's knowledge of the original manga and the information available to people living in the future.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "179",
+    "inclusionGroupRaw": "",
+    "insertion_order": 17900,
+    "key": [
+      "Modulo future knowledge",
+      "2086 character knowledge",
+      "Modulo timeline spoilers"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Modulo future knowledge, 2086 character knowledge, Modulo timeline spoilers",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.179 | Jujutsu Kaisen Modulo: Future Character Knowledge",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Modulo future knowledge, 2086 character knowledge, Modulo timeline spoilers"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "CURSED ENERGY AND CIVILIAN TECHNOLOGY\n\nJujutsu society uses ordinary modern technology alongside barriers, Cursed Tools, and specialised techniques. Mobile phones, vehicles, medical devices, surveillance equipment, and everyday infrastructure continue to matter even when a supernatural event occurs. A technique may interfere with technology, but the effect should be established rather than assumed.\n\nCursed Energy does not automatically make a device supernatural. A normal camera may record an event only if its sensors can perceive the relevant phenomenon, and a barrier may block or distort signals depending on its design. Sorcerers use technology for coordination and investigation, but sensitive information may be kept off ordinary networks. Keep the mundane and supernatural systems distinct.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "180",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18000,
+    "key": [
+      "cursed energy technology",
+      "ordinary technology and Cursed Energy",
+      "jujutsu technology"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "cursed energy technology, ordinary technology and Cursed Energy, jujutsu technology",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.180 | Cursed Energy and Civilian Technology",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "cursed energy technology, ordinary technology and Cursed Energy, jujutsu technology"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "CURSED SPIRITS AND THE MEANING OF EXORCISM\n\nExorcism is the process by which sorcerers eliminate Cursed Spirits and neutralise the threat they pose. The act is operationally necessary in a world where Curses can kill civilians, but intelligent spirits may also express beliefs and motives that complicate the moral language used by humans. The existence of intelligence does not remove the danger or make every curse harmless.\n\nDifferent sorcerers may hold different attitudes toward the work. Some view exorcism as a duty, others as a profession, and others struggle with the emotional burden of killing beings that can speak or reason. Do not turn every encounter into a philosophical debate; the immediate safety of civilians remains important. Keep individual spirit behaviour separate from general assumptions about the origin of Cursed Energy.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "181",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18100,
+    "key": [
+      "Cursed Spirit exorcism ethics",
+      "exorcism meaning JJK",
+      "Cursed Spirit destruction"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Cursed Spirit exorcism ethics, exorcism meaning JJK, Cursed Spirit destruction",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.181 | Cursed Spirits and the Meaning of Exorcism",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Cursed Spirit exorcism ethics, exorcism meaning JJK, Cursed Spirit destruction"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "JUJUTSU SCHOOLS — STUDENT RECORDS AND SECRECY\n\nJujutsu schools maintain information about students, assignments, techniques, injuries, and institutional decisions. These records are important because students may be deployed into dangerous environments and because the higher-ups can exert influence over their status. The existence of a record does not mean every teacher or student can access it.\n\nA student may have a public reputation while private details remain confidential. Family technique records, medical information, and mission debriefings should be shared only when there is a reason. Keep a character's knowledge tied to the records they have read or the conversations they have been part of. Avoid giving an entire class automatic access to the personal history of every member.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "182",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18200,
+    "key": [
+      "jujutsu student records",
+      "school confidentiality",
+      "sorcerer records"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "jujutsu student records, school confidentiality, sorcerer records",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.182 | Jujutsu Schools: Student Records and Secrecy",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "jujutsu student records, school confidentiality, sorcerer records"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "YUTA OKKOTSU — COPY TECHNIQUE AND CONDITIONS\n\nYuta's innate technique allows him to copy other Cursed Techniques under specific conditions and with the support of Rika. The existence of Copy does not mean Yuta can reproduce every technique instantly, permanently, or without limitation. The method of access, storage, and use is connected to his relationship with the later Rika manifestation and the conditions shown in the story.\n\nA character who sees Yuta use a copied technique may not understand how he acquired it or whether he can use it again. Keep the source of each copied technique, the relevant conditions, and the time limit of full manifestation distinct. Do not allow Copy to become an unrestricted power that removes the uniqueness and limitations of every other sorcerer's ability.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "183",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18300,
+    "key": [
+      "Yuta Copy technique conditions",
+      "Copy cursed technique",
+      "Yuta cursed technique"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Yuta Copy technique conditions, Copy cursed technique, Yuta cursed technique",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.183 | Yuta's Copy Technique and Conditions",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "Yuta Copy technique conditions, Copy cursed technique, Yuta cursed technique"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Expanded factual Jujutsu Kaisen reference. Keep campaign chronology and character knowledge period-appropriate.",
+    "constant": false,
+    "content": "JUJUTSU KAISEN — HISTORICAL AND MODERN BRANCHES\n\nThe setting supports several distinct periods: the Heian era, the Hidden Inventory events of 2006, Jujutsu Kaisen 0 in 2017, the main story in 2018, and the 2086 Modulo future. These periods share a supernatural framework but differ in their institutions, technology, active characters, and what the public or sorcerers know.\n\nA campaign should select a period and keep later events from leaking backward. A Heian character cannot reference modern school policy, and a 2006 character cannot know the outcome of the Culling Game. The future branch inherits the historical record but introduces new people and conditions. When a campaign deliberately diverges, record the divergence clearly rather than mixing incompatible versions.",
+    "enabled": true,
+    "extensions": {
+      "goonpai_book": "JJK Universal Lorebook"
+    },
+    "groupWeight": 100,
+    "id": "184",
+    "inclusionGroupRaw": "",
+    "insertion_order": 18400,
+    "key": [
+      "JJK historical campaigns",
+      "JJK timeline branches",
+      "Heian Hidden Inventory 2018"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "JJK historical campaigns, JJK timeline branches, Heian Hidden Inventory 2018",
+    "matchWholeWords": false,
+    "minMessages": 0,
+    "name": "LORE | JJK.184 | Jujutsu Kaisen: Historical and Modern Branches",
+    "prioritizeInclusion": false,
+    "priority": 1000,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "15 | Expanded Reference",
+      "JJK canon",
+      "character and institutional detail",
+      "timeline-sensitive"
+    ],
+    "keywordsRaw": "JJK historical campaigns, JJK timeline branches, Heian Hidden Inventory 2018"
   }
 ]
