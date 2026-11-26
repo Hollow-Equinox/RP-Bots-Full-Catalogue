@@ -24,7 +24,7 @@ Open-ended, character-driven Jujutsu Kaisen Story Mode. Explore jujutsu society 
 **Show full definition:** OFF  
 **Show Lorebook entries publicly:** OFF
 
-**Tags — add these ten selectable tags in this order; do not substitute unrelated tags if one is no longer available:**
+**Tags — add these nine known selectable tags in this order; leave the remaining Story tag slot unused rather than substituting an unrelated category:**
 ```text
 action
 adventure
@@ -35,7 +35,6 @@ scenario
 slice-of-life
 school
 anime
-supernatural
 ```
 
 ### Look and typography
@@ -107,7 +106,7 @@ An always-on Jujutsu Kaisen RPG. Develop your jujutsu, master Cursed Energy, and
 **Show full definition:** OFF  
 **Show Lorebook entries publicly:** OFF
 
-**Tags — add these twelve selectable tags in this order; RPG and Game occupy the final two positions:**
+**Tags — add these eleven selectable tags in this order; RPG and Game occupy the final two positions. Leave the remaining non-reserved slot unused:**
 ```text
 action
 adventure
@@ -118,7 +117,6 @@ scenario
 slice-of-life
 school
 anime
-supernatural
 RPG
 Game
 ```
@@ -189,7 +187,7 @@ After importing each JSON, open Studio and verify the visible controls:
 - [ ] `data.character_book.description` is absent; paste the correct summary into `char_book_summary`.
 - [ ] `data.extensions.goonpai` is absent; no Studio-only setting depends on it.
 - [ ] Paste the correct tagline into `char_tagline`.
-- [ ] Add the correct tags in the specified order and count; verify the selected tags exist in the live picker.
+- [ ] Add the listed tags in the specified order; leave the noted unused slots empty.
 - [ ] Name font is Serif; name colour and both accents match the palette.
 - [ ] Creator's Notes retain the complete Georgia/serif HTML styling.
 - [ ] The SoundCloud track appears as the selected song.
