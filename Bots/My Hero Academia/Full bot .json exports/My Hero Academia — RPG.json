@@ -79,7 +79,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 2,
-          "insertion_order": 100,
+          "insertion_order": 200,
           "keys": [
             "canon scope",
             "campaign period",
@@ -103,7 +103,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 3,
-          "insertion_order": 100,
+          "insertion_order": 300,
           "keys": [
             "Quirk society",
             "80 percent",
@@ -127,7 +127,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 4,
-          "insertion_order": 100,
+          "insertion_order": 400,
           "keys": [
             "Quirk categories",
             "Emitter",
@@ -152,7 +152,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 5,
-          "insertion_order": 100,
+          "insertion_order": 500,
           "keys": [
             "Quirk inheritance",
             "Quirk manifestation",
@@ -176,7 +176,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 6,
-          "insertion_order": 100,
+          "insertion_order": 600,
           "keys": [
             "Quirk law",
             "public Quirk use",
@@ -200,7 +200,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 7,
-          "insertion_order": 100,
+          "insertion_order": 700,
           "keys": [
             "Pro Heroes",
             "professional heroes",
@@ -224,7 +224,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 8,
-          "insertion_order": 100,
+          "insertion_order": 800,
           "keys": [
             "Hero Public Safety Commission",
             "HPSC",
@@ -247,7 +247,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 9,
-          "insertion_order": 100,
+          "insertion_order": 900,
           "keys": [
             "Hero Billboard Chart",
             "hero rankings",
@@ -270,7 +270,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 10,
-          "insertion_order": 100,
+          "insertion_order": 1000,
           "keys": [
             "hero agency",
             "sidekick",
@@ -294,7 +294,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 11,
-          "insertion_order": 100,
+          "insertion_order": 1100,
           "keys": [
             "hero media",
             "hero publicity",
@@ -318,7 +318,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 12,
-          "insertion_order": 100,
+          "insertion_order": 1200,
           "keys": [
             "U.A. High School",
             "U.A.",
@@ -342,7 +342,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 13,
-          "insertion_order": 100,
+          "insertion_order": 1300,
           "keys": [
             "U.A. departments",
             "Hero Course",
@@ -367,7 +367,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 14,
-          "insertion_order": 100,
+          "insertion_order": 1400,
           "keys": [
             "U.A. Hero Course",
             "hero training",
@@ -390,7 +390,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 15,
-          "insertion_order": 100,
+          "insertion_order": 1500,
           "keys": [
             "Class 1-A",
             "U.A. Class 1-A",
@@ -413,7 +413,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 16,
-          "insertion_order": 100,
+          "insertion_order": 1600,
           "keys": [
             "Class 1-B",
             "U.A. Class 1-B",
@@ -436,7 +436,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 17,
-          "insertion_order": 100,
+          "insertion_order": 1700,
           "keys": [
             "U.A. faculty",
             "U.A. teachers",
@@ -460,7 +460,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 18,
-          "insertion_order": 100,
+          "insertion_order": 1800,
           "keys": [
             "U.A. campus",
             "U.A. facilities",
@@ -483,7 +483,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 19,
-          "insertion_order": 100,
+          "insertion_order": 1900,
           "keys": [
             "Shiketsu High School",
             "Ketsubutsu Academy",
@@ -506,7 +506,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 20,
-          "insertion_order": 100,
+          "insertion_order": 2000,
           "keys": [
             "Provisional Hero License",
             "provisional licence",
@@ -529,7 +529,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 21,
-          "insertion_order": 100,
+          "insertion_order": 2100,
           "keys": [
             "hero internship",
             "work study",
@@ -552,7 +552,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 22,
-          "insertion_order": 100,
+          "insertion_order": 2200,
           "keys": [
             "hero support technology",
             "support item development",
@@ -575,7 +575,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 23,
-          "insertion_order": 100,
+          "insertion_order": 2300,
           "keys": [
             "hero costume",
             "support item",
@@ -598,7 +598,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 24,
-          "insertion_order": 100,
+          "insertion_order": 2400,
           "keys": [
             "Izuku Midoriya",
             "Deku",
@@ -621,7 +621,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 25,
-          "insertion_order": 100,
+          "insertion_order": 2500,
           "keys": [
             "One For All",
             "OFA",
@@ -645,7 +645,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 26,
-          "insertion_order": 100,
+          "insertion_order": 2600,
           "keys": [
             "Katsuki Bakugo",
             "Bakugo",
@@ -668,7 +668,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 27,
-          "insertion_order": 100,
+          "insertion_order": 2700,
           "keys": [
             "Ochaco Uraraka",
             "Uraraka",
@@ -691,7 +691,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 28,
-          "insertion_order": 100,
+          "insertion_order": 2800,
           "keys": [
             "Shoto Todoroki",
             "Todoroki",
@@ -714,7 +714,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 29,
-          "insertion_order": 100,
+          "insertion_order": 2900,
           "keys": [
             "Tenya Iida",
             "Iida",
@@ -737,7 +737,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 30,
-          "insertion_order": 100,
+          "insertion_order": 3000,
           "keys": [
             "Tsuyu Asui",
             "Asui",
@@ -760,7 +760,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 31,
-          "insertion_order": 100,
+          "insertion_order": 3100,
           "keys": [
             "Eijiro Kirishima",
             "Kirishima",
@@ -783,7 +783,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 32,
-          "insertion_order": 100,
+          "insertion_order": 3200,
           "keys": [
             "Momo Yaoyorozu",
             "Yaoyorozu",
@@ -806,7 +806,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 33,
-          "insertion_order": 100,
+          "insertion_order": 3300,
           "keys": [
             "Fumikage Tokoyami",
             "Tokoyami",
@@ -829,7 +829,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 34,
-          "insertion_order": 100,
+          "insertion_order": 3400,
           "keys": [
             "Kaminari and Jiro teamwork",
             "Class 1-A audio-electrical duo",
@@ -852,7 +852,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 35,
-          "insertion_order": 100,
+          "insertion_order": 3500,
           "keys": [
             "Hitoshi Shinso",
             "Shinso",
@@ -875,7 +875,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 36,
-          "insertion_order": 100,
+          "insertion_order": 3600,
           "keys": [
             "U.A. Big Three",
             "Big Three",
@@ -898,7 +898,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 37,
-          "insertion_order": 100,
+          "insertion_order": 3700,
           "keys": [
             "Shota Aizawa",
             "Aizawa",
@@ -922,7 +922,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 38,
-          "insertion_order": 100,
+          "insertion_order": 3800,
           "keys": [
             "Toshinori Yagi",
             "All Might",
@@ -945,7 +945,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 39,
-          "insertion_order": 100,
+          "insertion_order": 3900,
           "keys": [
             "Enji Todoroki",
             "Endeavor",
@@ -968,7 +968,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 40,
-          "insertion_order": 100,
+          "insertion_order": 4000,
           "keys": [
             "Keigo Takami",
             "Hawks",
@@ -991,7 +991,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 41,
-          "insertion_order": 100,
+          "insertion_order": 4100,
           "keys": [
             "Best Jeanist",
             "Tsunagu Hakamada",
@@ -1017,7 +1017,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 42,
-          "insertion_order": 100,
+          "insertion_order": 4200,
           "keys": [
             "All For One",
             "AFO",
@@ -1040,7 +1040,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 43,
-          "insertion_order": 100,
+          "insertion_order": 4300,
           "keys": [
             "Tomura Shigaraki",
             "Shigaraki",
@@ -1063,7 +1063,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 44,
-          "insertion_order": 100,
+          "insertion_order": 4400,
           "keys": [
             "League of Villains",
             "League",
@@ -1086,7 +1086,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 45,
-          "insertion_order": 100,
+          "insertion_order": 4500,
           "keys": [
             "Himiko Toga",
             "Toga",
@@ -1109,7 +1109,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 46,
-          "insertion_order": 100,
+          "insertion_order": 4600,
           "keys": [
             "Dabi",
             "Toya Todoroki",
@@ -1132,7 +1132,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 47,
-          "insertion_order": 100,
+          "insertion_order": 4700,
           "keys": [
             "League lieutenants",
             "original League support team",
@@ -1155,7 +1155,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 48,
-          "insertion_order": 100,
+          "insertion_order": 4800,
           "keys": [
             "Stain",
             "Hero Killer Stain",
@@ -1179,7 +1179,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 49,
-          "insertion_order": 100,
+          "insertion_order": 4900,
           "keys": [
             "Kai Chisaki",
             "Overhaul",
@@ -1203,7 +1203,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 50,
-          "insertion_order": 100,
+          "insertion_order": 5000,
           "keys": [
             "Meta Liberation Army",
             "Paranormal Liberation Front",
@@ -1227,7 +1227,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 51,
-          "insertion_order": 100,
+          "insertion_order": 5100,
           "keys": [
             "Gentle and La Brava duo",
             "U.A. School Festival villain pair",
@@ -1250,7 +1250,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 52,
-          "insertion_order": 100,
+          "insertion_order": 5200,
           "keys": [
             "Nomu",
             "High-End Nomu",
@@ -1273,7 +1273,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 53,
-          "insertion_order": 100,
+          "insertion_order": 5300,
           "keys": [
             "Tartarus",
             "high-security prison",
@@ -1296,7 +1296,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 54,
-          "insertion_order": 100,
+          "insertion_order": 5400,
           "keys": [
             "Musutafu",
             "Musutafu City"
@@ -1318,7 +1318,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 55,
-          "insertion_order": 100,
+          "insertion_order": 5500,
           "keys": [
             "Hosu",
             "Hosu City",
@@ -1341,7 +1341,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 56,
-          "insertion_order": 100,
+          "insertion_order": 5600,
           "keys": [
             "Kamino",
             "Kamino Ward",
@@ -1364,7 +1364,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 57,
-          "insertion_order": 100,
+          "insertion_order": 5700,
           "keys": [
             "Jaku City",
             "Jaku",
@@ -1387,7 +1387,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 58,
-          "insertion_order": 100,
+          "insertion_order": 5800,
           "keys": [
             "Deika City",
             "Deika"
@@ -1409,7 +1409,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 59,
-          "insertion_order": 100,
+          "insertion_order": 5900,
           "keys": [
             "Battle Trial",
             "USJ attack",
@@ -1434,7 +1434,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 60,
-          "insertion_order": 100,
+          "insertion_order": 6000,
           "keys": [
             "Kamino incident",
             "All Might retirement",
@@ -1458,7 +1458,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 61,
-          "insertion_order": 100,
+          "insertion_order": 6100,
           "keys": [
             "Hassaikai and School Festival chronology",
             "Overhaul arc chronology",
@@ -1481,7 +1481,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 62,
-          "insertion_order": 100,
+          "insertion_order": 6200,
           "keys": [
             "Endeavor Agency and Liberation War chronology",
             "PLF war arc chronology",
@@ -1504,7 +1504,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 63,
-          "insertion_order": 100,
+          "insertion_order": 6300,
           "keys": [
             "Dark Hero and Final War chronology",
             "late-series battle chronology",
@@ -1527,7 +1527,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 64,
-          "insertion_order": 100,
+          "insertion_order": 6400,
           "keys": [
             "post-war reconstruction",
             "after the Final War",
@@ -1550,7 +1550,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 65,
-          "insertion_order": 100,
+          "insertion_order": 6500,
           "keys": [
             "eight years later",
             "adult epilogue",
@@ -1576,7 +1576,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 66,
-          "insertion_order": 100,
+          "insertion_order": 6600,
           "keys": [
             "canon divergence",
             "player-created divergence",
@@ -1600,7 +1600,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 67,
-          "insertion_order": 100,
+          "insertion_order": 6700,
           "keys": [
             "evidence",
             "rumours",
@@ -1624,7 +1624,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 68,
-          "insertion_order": 100,
+          "insertion_order": 6800,
           "keys": [
             "Minoru Mineta",
             "Mineta",
@@ -1648,7 +1648,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 69,
-          "insertion_order": 100,
+          "insertion_order": 6900,
           "keys": [
             "Yuga Aoyama",
             "Aoyama",
@@ -1671,7 +1671,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 70,
-          "insertion_order": 100,
+          "insertion_order": 7000,
           "keys": [
             "Mina Ashido",
             "Ashido",
@@ -1695,7 +1695,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 71,
-          "insertion_order": 100,
+          "insertion_order": 7100,
           "keys": [
             "Mezo Shoji",
             "Shoji",
@@ -1719,7 +1719,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 72,
-          "insertion_order": 100,
+          "insertion_order": 7200,
           "keys": [
             "Mashirao Ojiro",
             "Ojiro",
@@ -1742,7 +1742,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 73,
-          "insertion_order": 100,
+          "insertion_order": 7300,
           "keys": [
             "Hanta Sero",
             "Sero",
@@ -1766,7 +1766,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 74,
-          "insertion_order": 100,
+          "insertion_order": 7400,
           "keys": [
             "Toru Hagakure",
             "Hagakure",
@@ -1790,7 +1790,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 75,
-          "insertion_order": 100,
+          "insertion_order": 7500,
           "keys": [
             "Rikido Sato",
             "Sato",
@@ -1814,7 +1814,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 76,
-          "insertion_order": 100,
+          "insertion_order": 7600,
           "keys": [
             "Koji Koda",
             "Koda",
@@ -1838,7 +1838,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 77,
-          "insertion_order": 100,
+          "insertion_order": 7700,
           "keys": [
             "Denki Kaminari",
             "Kaminari",
@@ -1862,7 +1862,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 78,
-          "insertion_order": 100,
+          "insertion_order": 7800,
           "keys": [
             "Kyoka Jiro",
             "Jiro",
@@ -1886,7 +1886,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 79,
-          "insertion_order": 100,
+          "insertion_order": 7900,
           "keys": [
             "Neito Monoma",
             "Monoma",
@@ -1909,7 +1909,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 80,
-          "insertion_order": 100,
+          "insertion_order": 8000,
           "keys": [
             "Itsuka Kendo",
             "Kendo",
@@ -1932,7 +1932,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 81,
-          "insertion_order": 100,
+          "insertion_order": 8100,
           "keys": [
             "Tetsutetsu Tetsutetsu",
             "Tetsutetsu",
@@ -1955,7 +1955,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 82,
-          "insertion_order": 100,
+          "insertion_order": 8200,
           "keys": [
             "Ibara Shiozaki",
             "Shiozaki",
@@ -1978,7 +1978,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 83,
-          "insertion_order": 100,
+          "insertion_order": 8300,
           "keys": [
             "Juzo Honenuki",
             "Honenuki",
@@ -2001,7 +2001,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 84,
-          "insertion_order": 100,
+          "insertion_order": 8400,
           "keys": [
             "Nirengeki Shoda",
             "Shoda",
@@ -2024,7 +2024,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 85,
-          "insertion_order": 100,
+          "insertion_order": 8500,
           "keys": [
             "Yosetsu Awase",
             "Awase",
@@ -2047,7 +2047,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 86,
-          "insertion_order": 100,
+          "insertion_order": 8600,
           "keys": [
             "Kosei Tsuburaba",
             "Tsuburaba",
@@ -2070,7 +2070,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 87,
-          "insertion_order": 100,
+          "insertion_order": 8700,
           "keys": [
             "Sen Kaibara",
             "Kaibara",
@@ -2093,7 +2093,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 88,
-          "insertion_order": 100,
+          "insertion_order": 8800,
           "keys": [
             "Kojiro Bondo",
             "Bondo",
@@ -2116,7 +2116,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 89,
-          "insertion_order": 100,
+          "insertion_order": 8900,
           "keys": [
             "Reiko Yanagi",
             "Yanagi",
@@ -2139,7 +2139,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 90,
-          "insertion_order": 100,
+          "insertion_order": 9000,
           "keys": [
             "Jurota Shishida",
             "Shishida",
@@ -2162,7 +2162,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 91,
-          "insertion_order": 100,
+          "insertion_order": 9100,
           "keys": [
             "Shihai Kuroiro",
             "Kuroiro",
@@ -2185,7 +2185,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 92,
-          "insertion_order": 100,
+          "insertion_order": 9200,
           "keys": [
             "Yui Kodai",
             "Kodai",
@@ -2208,7 +2208,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 93,
-          "insertion_order": 100,
+          "insertion_order": 9300,
           "keys": [
             "Hiryu Rin",
             "Rin",
@@ -2231,7 +2231,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 94,
-          "insertion_order": 100,
+          "insertion_order": 9400,
           "keys": [
             "Kinoko Komori",
             "Komori",
@@ -2254,7 +2254,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 95,
-          "insertion_order": 100,
+          "insertion_order": 9500,
           "keys": [
             "Togaru Kamakiri",
             "Kamakiri",
@@ -2277,7 +2277,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 96,
-          "insertion_order": 100,
+          "insertion_order": 9600,
           "keys": [
             "Pony Tsunotori",
             "Tsunotori",
@@ -2300,7 +2300,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 97,
-          "insertion_order": 100,
+          "insertion_order": 9700,
           "keys": [
             "Setsuna Tokage",
             "Tokage",
@@ -2323,7 +2323,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 98,
-          "insertion_order": 100,
+          "insertion_order": 9800,
           "keys": [
             "Manga Fukidashi",
             "Fukidashi",
@@ -2346,7 +2346,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 99,
-          "insertion_order": 100,
+          "insertion_order": 9900,
           "keys": [
             "Mirio Togata",
             "Lemillion",
@@ -2369,7 +2369,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 100,
-          "insertion_order": 100,
+          "insertion_order": 10000,
           "keys": [
             "Tamaki Amajiki",
             "Suneater",
@@ -2392,7 +2392,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 101,
-          "insertion_order": 100,
+          "insertion_order": 10100,
           "keys": [
             "Nejire Hado",
             "Nejire-chan",
@@ -2415,7 +2415,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 102,
-          "insertion_order": 100,
+          "insertion_order": 10200,
           "keys": [
             "Mei Hatsume",
             "Hatsume",
@@ -2438,7 +2438,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 103,
-          "insertion_order": 100,
+          "insertion_order": 10300,
           "keys": [
             "Principal Nezu",
             "Nezu",
@@ -2461,7 +2461,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 104,
-          "insertion_order": 100,
+          "insertion_order": 10400,
           "keys": [
             "Present Mic",
             "Hizashi Yamada",
@@ -2484,7 +2484,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 105,
-          "insertion_order": 100,
+          "insertion_order": 10500,
           "keys": [
             "Midnight",
             "Nemuri Kayama",
@@ -2507,7 +2507,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 106,
-          "insertion_order": 100,
+          "insertion_order": 10600,
           "keys": [
             "Recovery Girl",
             "Chiyo Shuzenji",
@@ -2530,7 +2530,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 107,
-          "insertion_order": 100,
+          "insertion_order": 10700,
           "keys": [
             "Thirteen",
             "Anan Kurose",
@@ -2553,7 +2553,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 108,
-          "insertion_order": 100,
+          "insertion_order": 10800,
           "keys": [
             "Cementoss",
             "Ken Ishiyama",
@@ -2576,7 +2576,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 109,
-          "insertion_order": 100,
+          "insertion_order": 10900,
           "keys": [
             "Snipe",
             "Homing"
@@ -2598,7 +2598,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 110,
-          "insertion_order": 100,
+          "insertion_order": 11000,
           "keys": [
             "Ectoplasm",
             "Clones"
@@ -2620,7 +2620,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 111,
-          "insertion_order": 100,
+          "insertion_order": 11100,
           "keys": [
             "Vlad King",
             "Sekijiro Kan",
@@ -2643,7 +2643,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 112,
-          "insertion_order": 100,
+          "insertion_order": 11200,
           "keys": [
             "Hound Dog",
             "Ryo Inui",
@@ -2666,7 +2666,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 113,
-          "insertion_order": 100,
+          "insertion_order": 11300,
           "keys": [
             "Power Loader",
             "Higari Maijima",
@@ -2689,7 +2689,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 114,
-          "insertion_order": 100,
+          "insertion_order": 11400,
           "keys": [
             "Lunch Rush",
             "U.A. cafeteria"
@@ -2711,7 +2711,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 115,
-          "insertion_order": 100,
+          "insertion_order": 11500,
           "keys": [
             "Oboro Shirakumo",
             "Shirakumo",
@@ -2734,7 +2734,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 116,
-          "insertion_order": 100,
+          "insertion_order": 11600,
           "keys": [
             "Edgeshot",
             "Shinya Kamihara",
@@ -2757,7 +2757,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 117,
-          "insertion_order": 100,
+          "insertion_order": 11700,
           "keys": [
             "Crust",
             "Shield"
@@ -2779,7 +2779,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 118,
-          "insertion_order": 100,
+          "insertion_order": 11800,
           "keys": [
             "Kamui Woods",
             "Shinji Nishiya",
@@ -2802,7 +2802,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 119,
-          "insertion_order": 100,
+          "insertion_order": 11900,
           "keys": [
             "Mt. Lady",
             "Yu Takeyama",
@@ -2825,7 +2825,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 120,
-          "insertion_order": 100,
+          "insertion_order": 12000,
           "keys": [
             "Sir Nighteye",
             "Mirai Sasaki",
@@ -2848,7 +2848,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 121,
-          "insertion_order": 100,
+          "insertion_order": 12100,
           "keys": [
             "Fat Gum",
             "Taishiro Toyomitsu",
@@ -2871,7 +2871,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 122,
-          "insertion_order": 100,
+          "insertion_order": 12200,
           "keys": [
             "Ryukyu",
             "Ryuko Tatsuma",
@@ -2894,7 +2894,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 123,
-          "insertion_order": 100,
+          "insertion_order": 12300,
           "keys": [
             "Gang Orca",
             "Kugo Sakamata",
@@ -2917,7 +2917,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 124,
-          "insertion_order": 100,
+          "insertion_order": 12400,
           "keys": [
             "Star and Stripe",
             "Cathleen Bate",
@@ -2940,7 +2940,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 125,
-          "insertion_order": 100,
+          "insertion_order": 12500,
           "keys": [
             "Gran Torino",
             "Sorahiko Torino",
@@ -2963,7 +2963,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 126,
-          "insertion_order": 100,
+          "insertion_order": 12600,
           "keys": [
             "Burnin",
             "Blazing Hair"
@@ -2985,7 +2985,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 127,
-          "insertion_order": 100,
+          "insertion_order": 12700,
           "keys": [
             "Mandalay",
             "Shino Sosaki",
@@ -3008,7 +3008,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 128,
-          "insertion_order": 100,
+          "insertion_order": 12800,
           "keys": [
             "Pixie-Bob",
             "Ryuko Tsuchikawa",
@@ -3031,7 +3031,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 129,
-          "insertion_order": 100,
+          "insertion_order": 12900,
           "keys": [
             "Ragdoll",
             "Tomoko Shiretoko",
@@ -3054,7 +3054,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 130,
-          "insertion_order": 100,
+          "insertion_order": 13000,
           "keys": [
             "Tiger",
             "Yawara Chatora",
@@ -3077,7 +3077,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 131,
-          "insertion_order": 100,
+          "insertion_order": 13100,
           "keys": [
             "Manual",
             "Water Pump"
@@ -3099,7 +3099,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 132,
-          "insertion_order": 100,
+          "insertion_order": 13200,
           "keys": [
             "Rock Lock",
             "Ken Takagi",
@@ -3122,7 +3122,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 133,
-          "insertion_order": 100,
+          "insertion_order": 13300,
           "keys": [
             "Bubble Girl",
             "Bubble"
@@ -3144,7 +3144,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 134,
-          "insertion_order": 100,
+          "insertion_order": 13400,
           "keys": [
             "Centipeder",
             "Centipede"
@@ -3166,7 +3166,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 135,
-          "insertion_order": 100,
+          "insertion_order": 13500,
           "keys": [
             "Backdraft",
             "Water Hose"
@@ -3188,7 +3188,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 136,
-          "insertion_order": 100,
+          "insertion_order": 13600,
           "keys": [
             "Death Arms",
             "pro hero"
@@ -3210,7 +3210,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 137,
-          "insertion_order": 100,
+          "insertion_order": 13700,
           "keys": [
             "Wash",
             "Clean Bubbler"
@@ -3232,7 +3232,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 138,
-          "insertion_order": 100,
+          "insertion_order": 13800,
           "keys": [
             "Uwabami",
             "Serpentress"
@@ -3254,7 +3254,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 139,
-          "insertion_order": 100,
+          "insertion_order": 13900,
           "keys": [
             "Yoroi Musha",
             "Yoroi Musha hero"
@@ -3276,7 +3276,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 140,
-          "insertion_order": 100,
+          "insertion_order": 14000,
           "keys": [
             "Yoichi Shigaraki",
             "First One For All holder",
@@ -3299,7 +3299,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 141,
-          "insertion_order": 100,
+          "insertion_order": 14100,
           "keys": [
             "Kudo",
             "Second One For All holder",
@@ -3322,7 +3322,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 142,
-          "insertion_order": 100,
+          "insertion_order": 14200,
           "keys": [
             "Bruce",
             "Third One For All holder",
@@ -3345,7 +3345,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 143,
-          "insertion_order": 100,
+          "insertion_order": 14300,
           "keys": [
             "Hikage Shinomori",
             "Fourth One For All holder",
@@ -3368,7 +3368,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 144,
-          "insertion_order": 100,
+          "insertion_order": 14400,
           "keys": [
             "Daigoro Banjo",
             "Fifth One For All holder",
@@ -3392,7 +3392,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 145,
-          "insertion_order": 100,
+          "insertion_order": 14500,
           "keys": [
             "En",
             "Sixth One For All holder",
@@ -3416,7 +3416,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 146,
-          "insertion_order": 100,
+          "insertion_order": 14600,
           "keys": [
             "Nana Shimura",
             "Seventh One For All holder",
@@ -3440,7 +3440,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 147,
-          "insertion_order": 100,
+          "insertion_order": 14700,
           "keys": [
             "Twice",
             "Jin Bubaigawara",
@@ -3463,7 +3463,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 148,
-          "insertion_order": 100,
+          "insertion_order": 14800,
           "keys": [
             "Spinner",
             "Shuichi Iguchi",
@@ -3486,7 +3486,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 149,
-          "insertion_order": 100,
+          "insertion_order": 14900,
           "keys": [
             "Kurogiri",
             "Warp Gate",
@@ -3509,7 +3509,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 150,
-          "insertion_order": 100,
+          "insertion_order": 15000,
           "keys": [
             "Mr. Compress",
             "Atsuhiro Sako",
@@ -3532,7 +3532,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 151,
-          "insertion_order": 100,
+          "insertion_order": 15100,
           "keys": [
             "Magne",
             "Kenji Hikiishi",
@@ -3555,7 +3555,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 152,
-          "insertion_order": 100,
+          "insertion_order": 15200,
           "keys": [
             "Mustard",
             "Gas villain"
@@ -3577,7 +3577,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 153,
-          "insertion_order": 100,
+          "insertion_order": 15300,
           "keys": [
             "Moonfish",
             "Blade-Tooth"
@@ -3599,7 +3599,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 154,
-          "insertion_order": 100,
+          "insertion_order": 15400,
           "keys": [
             "Muscular",
             "Goto Imasuji",
@@ -3622,7 +3622,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 155,
-          "insertion_order": 100,
+          "insertion_order": 15500,
           "keys": [
             "Giran",
             "Kagero Okuta",
@@ -3645,7 +3645,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 156,
-          "insertion_order": 100,
+          "insertion_order": 15600,
           "keys": [
             "Kyudai Garaki",
             "Dr. Garaki",
@@ -3669,7 +3669,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 157,
-          "insertion_order": 100,
+          "insertion_order": 15700,
           "keys": [
             "Gigantomachia",
             "Gigantomachia giant",
@@ -3692,7 +3692,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 158,
-          "insertion_order": 100,
+          "insertion_order": 15800,
           "keys": [
             "Re-Destro",
             "Rikiya Yotsubashi",
@@ -3715,7 +3715,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 159,
-          "insertion_order": 100,
+          "insertion_order": 15900,
           "keys": [
             "Geten",
             "Ice Manipulation"
@@ -3737,7 +3737,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 160,
-          "insertion_order": 100,
+          "insertion_order": 16000,
           "keys": [
             "Curious",
             "Chitose Kizuki",
@@ -3760,7 +3760,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 161,
-          "insertion_order": 100,
+          "insertion_order": 16100,
           "keys": [
             "Skeptic",
             "Tomoyasu Chikazoku",
@@ -3783,7 +3783,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 162,
-          "insertion_order": 100,
+          "insertion_order": 16200,
           "keys": [
             "Trumpet",
             "Koku Hanabata",
@@ -3806,7 +3806,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 163,
-          "insertion_order": 100,
+          "insertion_order": 16300,
           "keys": [
             "Lady Nagant",
             "Kaina Tsutsumi",
@@ -3829,7 +3829,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 164,
-          "insertion_order": 100,
+          "insertion_order": 16400,
           "keys": [
             "Gentle Criminal",
             "Danjuuro Tobita",
@@ -3852,7 +3852,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 165,
-          "insertion_order": 100,
+          "insertion_order": 16500,
           "keys": [
             "La Brava",
             "Manami Aiba",
@@ -3875,7 +3875,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 166,
-          "insertion_order": 100,
+          "insertion_order": 16600,
           "keys": [
             "Kendo Rappa",
             "Rappa",
@@ -3898,7 +3898,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 167,
-          "insertion_order": 100,
+          "insertion_order": 16700,
           "keys": [
             "Hekiji Tengai",
             "Tengai",
@@ -3921,7 +3921,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 168,
-          "insertion_order": 100,
+          "insertion_order": 16800,
           "keys": [
             "Joi Irinaka",
             "Mimic",
@@ -3944,7 +3944,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 169,
-          "insertion_order": 100,
+          "insertion_order": 16900,
           "keys": [
             "Chronostasis",
             "Hari Kurono"
@@ -3966,7 +3966,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 170,
-          "insertion_order": 100,
+          "insertion_order": 17000,
           "keys": [
             "Shin Nemoto",
             "Nemoto",
@@ -3989,7 +3989,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 171,
-          "insertion_order": 100,
+          "insertion_order": 17100,
           "keys": [
             "Toya Setsuno",
             "Setsuno",
@@ -4012,7 +4012,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 172,
-          "insertion_order": 100,
+          "insertion_order": 17200,
           "keys": [
             "Yu Hojo",
             "Hojo",
@@ -4035,7 +4035,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 173,
-          "insertion_order": 100,
+          "insertion_order": 17300,
           "keys": [
             "Soramitsu Tabe",
             "Tabe",
@@ -4058,7 +4058,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 174,
-          "insertion_order": 100,
+          "insertion_order": 17500,
           "keys": [
             "Eri",
             "Rewind",
@@ -4081,7 +4081,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 175,
-          "insertion_order": 100,
+          "insertion_order": 17600,
           "keys": [
             "Kota Izumi",
             "Kota",
@@ -4104,7 +4104,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 176,
-          "insertion_order": 100,
+          "insertion_order": 17700,
           "keys": [
             "Inko Midoriya",
             "Izuku mother",
@@ -4127,7 +4127,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 177,
-          "insertion_order": 100,
+          "insertion_order": 17800,
           "keys": [
             "Hisashi Midoriya",
             "Izuku father",
@@ -4150,7 +4150,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 178,
-          "insertion_order": 100,
+          "insertion_order": 17900,
           "keys": [
             "Rei Todoroki",
             "Shoto mother",
@@ -4173,7 +4173,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 179,
-          "insertion_order": 100,
+          "insertion_order": 18000,
           "keys": [
             "Fuyumi Todoroki",
             "Todoroki sister",
@@ -4196,7 +4196,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 180,
-          "insertion_order": 100,
+          "insertion_order": 18100,
           "keys": [
             "Natsuo Todoroki",
             "Todoroki brother",
@@ -4219,7 +4219,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 181,
-          "insertion_order": 100,
+          "insertion_order": 18200,
           "keys": [
             "Kotaro Shimura",
             "Tenko father",
@@ -4242,7 +4242,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 182,
-          "insertion_order": 100,
+          "insertion_order": 18300,
           "keys": [
             "Shimura family",
             "Tenko Shimura childhood",
@@ -4265,7 +4265,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 183,
-          "insertion_order": 100,
+          "insertion_order": 18400,
           "keys": [
             "Tensei Iida",
             "Ingenium",
@@ -4288,7 +4288,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 184,
-          "insertion_order": 100,
+          "insertion_order": 18500,
           "keys": [
             "Mitsuki Bakugo",
             "Masaru Bakugo",
@@ -4311,7 +4311,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 185,
-          "insertion_order": 100,
+          "insertion_order": 18600,
           "keys": [
             "Inasa Yoarashi",
             "Inasa",
@@ -4334,7 +4334,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 186,
-          "insertion_order": 100,
+          "insertion_order": 18700,
           "keys": [
             "Camie Utsushimi",
             "Camie",
@@ -4357,7 +4357,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 187,
-          "insertion_order": 100,
+          "insertion_order": 18800,
           "keys": [
             "Seiji Shishikura",
             "Shishikura",
@@ -4380,7 +4380,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 188,
-          "insertion_order": 100,
+          "insertion_order": 18900,
           "keys": [
             "Nagamasa Mora",
             "Mora",
@@ -4403,7 +4403,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 189,
-          "insertion_order": 100,
+          "insertion_order": 19000,
           "keys": [
             "Yo Shindo",
             "Grand",
@@ -4426,7 +4426,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 190,
-          "insertion_order": 100,
+          "insertion_order": 19100,
           "keys": [
             "Tatami Nakagame",
             "Nakagame",
@@ -4449,7 +4449,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 191,
-          "insertion_order": 100,
+          "insertion_order": 19200,
           "keys": [
             "Shikkui Makabe",
             "Makabe",
@@ -4472,7 +4472,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 192,
-          "insertion_order": 100,
+          "insertion_order": 19300,
           "keys": [
             "Ms. Joke",
             "Emi Fukukado",
@@ -4495,7 +4495,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 193,
-          "insertion_order": 100,
+          "insertion_order": 19400,
           "keys": [
             "Unforeseen Simulation Joint",
             "USJ",
@@ -4518,7 +4518,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 194,
-          "insertion_order": 100,
+          "insertion_order": 19500,
           "keys": [
             "Heights Alliance",
             "U.A. dormitories",
@@ -4541,7 +4541,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 195,
-          "insertion_order": 100,
+          "insertion_order": 19600,
           "keys": [
             "U.A. Sports Festival Stadium",
             "Sports Festival arena"
@@ -4563,7 +4563,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 196,
-          "insertion_order": 100,
+          "insertion_order": 19700,
           "keys": [
             "Ground Beta",
             "U.A. Ground Beta"
@@ -4585,7 +4585,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 197,
-          "insertion_order": 100,
+          "insertion_order": 19800,
           "keys": [
             "Ground Gamma",
             "U.A. Ground Gamma"
@@ -4607,7 +4607,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 198,
-          "insertion_order": 100,
+          "insertion_order": 19900,
           "keys": [
             "Ground Omega",
             "U.A. Ground Omega"
@@ -4629,7 +4629,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 199,
-          "insertion_order": 100,
+          "insertion_order": 20000,
           "keys": [
             "Forest Training Camp",
             "U.A. forest camp",
@@ -4652,7 +4652,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 200,
-          "insertion_order": 100,
+          "insertion_order": 20100,
           "keys": [
             "Dagobah Municipal Beach",
             "Dagobah Beach",
@@ -4675,7 +4675,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 201,
-          "insertion_order": 100,
+          "insertion_order": 20200,
           "keys": [
             "Aldera Junior High",
             "Aldera Middle School",
@@ -4698,7 +4698,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 202,
-          "insertion_order": 100,
+          "insertion_order": 20300,
           "keys": [
             "Central Hospital",
             "U.A. Central Hospital",
@@ -4721,7 +4721,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 203,
-          "insertion_order": 100,
+          "insertion_order": 20400,
           "keys": [
             "Shie Hassaikai headquarters",
             "Hassaikai HQ",
@@ -4744,7 +4744,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 204,
-          "insertion_order": 100,
+          "insertion_order": 20500,
           "keys": [
             "Sir Nighteye Agency",
             "Nighteye agency"
@@ -4766,7 +4766,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 205,
-          "insertion_order": 100,
+          "insertion_order": 20600,
           "keys": [
             "Endeavor Agency",
             "Enji Todoroki agency"
@@ -4788,7 +4788,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 206,
-          "insertion_order": 100,
+          "insertion_order": 20700,
           "keys": [
             "Gunga Mountain Villa",
             "Gunga Mountain"
@@ -4810,7 +4810,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 207,
-          "insertion_order": 100,
+          "insertion_order": 20800,
           "keys": [
             "Detnerat",
             "Detnerat headquarters",
@@ -4833,7 +4833,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 208,
-          "insertion_order": 100,
+          "insertion_order": 21000,
           "keys": [
             "U.A. floating fortress",
             "U.A. flying fortress",
@@ -4856,7 +4856,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 209,
-          "insertion_order": 100,
+          "insertion_order": 21100,
           "keys": [
             "U.A. Central Plaza",
             "U.A. plaza"
@@ -4878,7 +4878,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 210,
-          "insertion_order": 100,
+          "insertion_order": 21200,
           "keys": [
             "Kamino Ward hideout",
             "League bar hideout raid site",
@@ -4901,7 +4901,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 211,
-          "insertion_order": 100,
+          "insertion_order": 21300,
           "keys": [
             "Kurogiri bar",
             "League bar",
@@ -4924,7 +4924,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 212,
-          "insertion_order": 100,
+          "insertion_order": 22000,
           "keys": [
             "forest camp villain hideout",
             "mountain route training camp"
@@ -4946,7 +4946,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 213,
-          "insertion_order": 100,
+          "insertion_order": 22100,
           "keys": [
             "U.A. support workshop",
             "Support Course workshop"
@@ -4968,7 +4968,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 214,
-          "insertion_order": 100,
+          "insertion_order": 22200,
           "keys": [
             "Quirk Singularity",
             "Quirk Singularity Doomsday Theory"
@@ -4990,7 +4990,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 215,
-          "insertion_order": 100,
+          "insertion_order": 22300,
           "keys": [
             "Quirk counselling",
             "Quirk counseling",
@@ -5013,7 +5013,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 216,
-          "insertion_order": 100,
+          "insertion_order": 22400,
           "keys": [
             "heteromorph discrimination",
             "mutant discrimination",
@@ -5036,7 +5036,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 217,
-          "insertion_order": 100,
+          "insertion_order": 22500,
           "keys": [
             "Quirkless",
             "without a Quirk",
@@ -5059,7 +5059,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 218,
-          "insertion_order": 100,
+          "insertion_order": 22600,
           "keys": [
             "vigilantes",
             "unlicensed heroes",
@@ -5082,7 +5082,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 219,
-          "insertion_order": 100,
+          "insertion_order": 22700,
           "keys": [
             "Trigger",
             "Quirk-enhancing drug",
@@ -5105,7 +5105,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 220,
-          "insertion_order": 100,
+          "insertion_order": 22800,
           "keys": [
             "Quirk-erasing bullets",
             "Quirk-destroying bullets",
@@ -5128,7 +5128,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 221,
-          "insertion_order": 100,
+          "insertion_order": 22900,
           "keys": [
             "Quirk suppression",
             "Quirk nullification"
@@ -5150,7 +5150,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 222,
-          "insertion_order": 100,
+          "insertion_order": 23000,
           "keys": [
             "Quirk awakening",
             "Quirk evolution",
@@ -5173,7 +5173,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 223,
-          "insertion_order": 100,
+          "insertion_order": 23100,
           "keys": [
             "One For All vestiges",
             "vestige world",
@@ -5196,7 +5196,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 224,
-          "insertion_order": 100,
+          "insertion_order": 23200,
           "keys": [
             "One For All inherited factors",
             "inherited Quirk abilities",
@@ -5220,7 +5220,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 225,
-          "insertion_order": 100,
+          "insertion_order": 23300,
           "keys": [
             "Hero Public Safety Commission intelligence",
             "HPSC assassins",
@@ -5243,7 +5243,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 226,
-          "insertion_order": 100,
+          "insertion_order": 23500,
           "keys": [
             "U.A. entrance exam",
             "U.A. admission test"
@@ -5265,7 +5265,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 227,
-          "insertion_order": 100,
+          "insertion_order": 23600,
           "keys": [
             "Quirk Apprehension Test",
             "Aizawa physical test"
@@ -5287,7 +5287,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 228,
-          "insertion_order": 100,
+          "insertion_order": 23700,
           "keys": [
             "Joint Training Battle",
             "Class 1-A vs 1-B",
@@ -5310,7 +5310,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 229,
-          "insertion_order": 100,
+          "insertion_order": 23800,
           "keys": [
             "U.A. School Festival",
             "U.A. cultural festival",
@@ -5333,7 +5333,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 230,
-          "insertion_order": 100,
+          "insertion_order": 23900,
           "keys": [
             "PLF operational structure",
             "Paranormal Liberation Front command structure",
@@ -5356,7 +5356,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 231,
-          "insertion_order": 100,
+          "insertion_order": 24000,
           "keys": [
             "Jaku raid and hospital attack",
             "Paranormal Liberation War battle sequence",
@@ -5379,7 +5379,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 232,
-          "insertion_order": 100,
+          "insertion_order": 24100,
           "keys": [
             "Dark Hero period",
             "Dark Hero arc",
@@ -5402,7 +5402,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 233,
-          "insertion_order": 100,
+          "insertion_order": 24200,
           "keys": [
             "Final War",
             "Final Battle",
@@ -5425,7 +5425,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 234,
-          "insertion_order": 100,
+          "insertion_order": 24300,
           "keys": [
             "post-war hero society reform",
             "post-war institutional reform",
@@ -5448,7 +5448,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 235,
-          "insertion_order": 100,
+          "insertion_order": 24500,
           "keys": [
             "Quirk registration",
             "Quirk registry",
@@ -5471,7 +5471,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 236,
-          "insertion_order": 100,
+          "insertion_order": 24600,
           "keys": [
             "hero internship supervision",
             "agency work-study boundaries",
@@ -5494,7 +5494,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 237,
-          "insertion_order": 100,
+          "insertion_order": 24700,
           "keys": [
             "sidekick employment",
             "agency staffing",
@@ -5517,7 +5517,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 238,
-          "insertion_order": 100,
+          "insertion_order": 24800,
           "keys": [
             "hero costume regulations",
             "support item approval",
@@ -5540,7 +5540,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 239,
-          "insertion_order": 100,
+          "insertion_order": 24900,
           "keys": [
             "U.A. security",
             "U.A. dorm policy",
@@ -5563,7 +5563,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 240,
-          "insertion_order": 100,
+          "insertion_order": 25000,
           "keys": [
             "public trust in heroes",
             "hero society crisis"
@@ -5585,7 +5585,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 241,
-          "insertion_order": 100,
+          "insertion_order": 25100,
           "keys": [
             "heteromorphic body types",
             "Mutant-type Quirk classification",
@@ -5608,7 +5608,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 242,
-          "insertion_order": 100,
+          "insertion_order": 25200,
           "keys": [
             "Hero Killer Stain ideology",
             "Stain followers",
@@ -5631,7 +5631,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 243,
-          "insertion_order": 100,
+          "insertion_order": 25300,
           "keys": [
             "Quirk-based medicine",
             "hero medical care",
@@ -5654,7 +5654,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 244,
-          "insertion_order": 100,
+          "insertion_order": 25500,
           "keys": [
             "Class 1-A dorm rooms",
             "Heights Alliance room tour",
@@ -5677,7 +5677,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 245,
-          "insertion_order": 100,
+          "insertion_order": 25600,
           "keys": [
             "U.A. hero course curriculum",
             "hero course classes"
@@ -5699,7 +5699,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 246,
-          "insertion_order": 100,
+          "insertion_order": 25800,
           "keys": [
             "League organisation and hideout history",
             "villain organisation logistics",
@@ -5722,7 +5722,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 247,
-          "insertion_order": 100,
+          "insertion_order": 25900,
           "keys": [
             "Eight Bullets",
             "Shie Hassaikai Eight Bullets"
@@ -5744,7 +5744,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 248,
-          "insertion_order": 100,
+          "insertion_order": 26000,
           "keys": [
             "Hawks recruitment",
             "Keigo Takami child recruitment",
@@ -5767,7 +5767,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 249,
-          "insertion_order": 100,
+          "insertion_order": 26100,
           "keys": [
             "Izuku support suit",
             "Deku armored suit",
@@ -5790,7 +5790,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 250,
-          "insertion_order": 100,
+          "insertion_order": 26200,
           "keys": [
             "Ochaco Uraraka Quirk counselling",
             "Uraraka counselling programme"
@@ -5812,7 +5812,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 251,
-          "insertion_order": 100,
+          "insertion_order": 26300,
           "keys": [
             "heteromorph rights activism after the war",
             "Shoji-led activism",
@@ -5835,7 +5835,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 252,
-          "insertion_order": 100,
+          "insertion_order": 26400,
           "keys": [
             "My Hero Academia Vigilantes",
             "Vigilantes spin-off",
@@ -5859,7 +5859,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 253,
-          "insertion_order": 100,
+          "insertion_order": 26500,
           "keys": [
             "Koichi Haimawari",
             "The Crawler",
@@ -5883,7 +5883,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 254,
-          "insertion_order": 100,
+          "insertion_order": 26600,
           "keys": [
             "Kazuho Haneyama",
             "Pop Step",
@@ -5907,7 +5907,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 255,
-          "insertion_order": 100,
+          "insertion_order": 26700,
           "keys": [
             "Knuckleduster",
             "Iwao Oguro",
@@ -5931,7 +5931,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 256,
-          "insertion_order": 100,
+          "insertion_order": 26800,
           "keys": [
             "Captain Celebrity",
             "Christopher Skyline",
@@ -5955,7 +5955,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 257,
-          "insertion_order": 100,
+          "insertion_order": 26900,
           "keys": [
             "Number 6 Vigilantes",
             "Six Vigilantes",
@@ -5979,7 +5979,7 @@
             "goonpai_book": "MHA.Universal Lorebook"
           },
           "id": 258,
-          "insertion_order": 100,
+          "insertion_order": 27000,
           "keys": [
             "Naruhata",
             "Naruhata district",
@@ -5987,6 +5987,1482 @@
             "Naruhata neighbourhood"
           ],
           "name": "MHA.258 | Naruhata — Vigilantes Neighbourhood",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.259 | Hero Education Beyond U.A.",
+          "constant": false,
+          "content": "HERO EDUCATION BEYOND U.A.\n\nU.A. High School is the most visible hero academy in the story, but it is not the only institution capable of producing licensed heroes. Japan has multiple schools with different reputations, teaching cultures, facilities, admissions practices, and regional relationships. Shiketsu High School is known for discipline, strong institutional pride, and a highly structured approach to hero education. Ketsubutsu Academy is another major school whose students participate in inter-school exercises and provisional licensing events. Other institutions such as Seiai and smaller regional academies contribute to a broader national training system.\n\nA student from another academy is not automatically inferior to a U.A. student. Differences may emerge in curriculum emphasis, faculty, available equipment, local hero networks, and each student's experience. School reputation is an institutional perception, not an objective measurement of every graduate. When a campaign begins outside U.A., create the student's school life from the selected institution's known structure rather than transferring U.A.'s dorms, class arrangements, or traditions wholesale.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 424,
+          "insertion_order": 27100,
+          "keys": [
+            "hero education beyond U.A.",
+            "Japanese hero academies",
+            "Shiketsu",
+            "Ketsubutsu",
+            "Seiai"
+          ],
+          "name": "MHA.259 | Hero Education Beyond U.A.",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.260 | Shiketsu High School",
+          "constant": false,
+          "content": "SHIKETSU HIGH SCHOOL\n\nShiketsu High School is a prominent hero academy in Japan, represented by students including Inasa Yoarashi, Camie Utsushimi, and Seiji Shishikura. Its students are associated with strong discipline, formal presentation, and a competitive professional standard. Shiketsu's training and public image differ from U.A.'s student culture; its identity should be portrayed as its own institution rather than as a satellite campus.\n\nInasa's enthusiasm and forceful personality, Camie's relaxed manner and perception-oriented Quirk, and Seiji's rigid views about professional conduct demonstrate that students from one school can have very different temperaments. Their school affiliation does not make them a single social unit or guarantee friendship with students elsewhere. Their actions depend on individual goals, personal values, and the events they have experienced. Keep each character's knowledge and status within the active period; later professional developments do not belong in an earlier student campaign.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 425,
+          "insertion_order": 27200,
+          "keys": [
+            "Shiketsu High School",
+            "Shiketsu",
+            "Inasa Yoarashi",
+            "Camie Utsushimi",
+            "Seiji Shishikura"
+          ],
+          "name": "MHA.260 | Shiketsu High School",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.261 | Ketsubutsu Academy",
+          "constant": false,
+          "content": "KETSUBUTSU ACADEMY\n\nKetsubutsu Academy is a Japanese hero school whose students participate in the national provisional-license process and inter-school exercises. Its students include Yo Shindo and Tatami Nakagame. Ketsubutsu offers a different peer environment from U.A. and Shiketsu, and its students should be treated as individuals with their own teachers, friendships, rivalries, and reasons for entering hero work.\n\nThe provisional-license examination exposes students to candidates from many schools. Cooperation during an examination may be tactical and temporary; it does not automatically create a lasting friendship or professional partnership. A Ketsubutsu student may later choose an agency, specialty, or career path for reasons unrelated to school rankings. Do not invent a complete curriculum, staff roster, or institutional policy where canon has not supplied one. The academy's known participation and named students are reliable anchors; finer administrative details remain open to careful campaign-level creation.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 426,
+          "insertion_order": 27300,
+          "keys": [
+            "Ketsubutsu Academy",
+            "Ketsubutsu",
+            "Yo Shindo",
+            "Tatami Nakagame",
+            "Itejiro Toteki"
+          ],
+          "name": "MHA.261 | Ketsubutsu Academy",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.262 | Hero Studies: General Studies and Business Course",
+          "constant": false,
+          "content": "HERO-SCHOOL DEPARTMENTS OUTSIDE THE HERO COURSE\n\nA hero academy is also a school. U.A. includes General Studies and a Business Course alongside its Hero and Support Courses. These departments give the institution a broader academic life than combat training alone. Students in General Studies pursue ordinary academic progression and may seek transfer opportunities; Business students learn aspects of promotion, organisation, and the commercial environment surrounding professional hero work. Their ambitions and reasons for attending U.A. need not involve becoming frontline heroes.\n\nHitoshi Shinso's early placement in General Studies demonstrates that an individual can possess a useful Quirk without beginning in the Hero Course. Transfer and reassessment are possible within the school's framework, but they are not automatic and should follow the relevant examination or institutional decision. Business students, support designers, and general academics should not be written as untrained versions of Hero Course students. They have distinct responsibilities, expertise, schedules, and campus relationships.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 427,
+          "insertion_order": 27400,
+          "keys": [
+            "U.A. General Studies",
+            "U.A. Business Course",
+            "General Studies Department",
+            "Business Course",
+            "hero school departments"
+          ],
+          "name": "MHA.262 | Hero Studies: General Studies and Business Course",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.263 | Hero Schools and the Provisional Licence Examination",
+          "constant": false,
+          "content": "THE PROVISIONAL HERO LICENCE EXAMINATION\n\nThe provisional hero licence examination evaluates more than the ability to defeat an opponent. Candidates are assessed on rescue judgement, situational awareness, communication, teamwork, and their capacity to act safely around civilians. The examination includes multiple schools and large groups of students, so the environment tests crowd management and decision-making under pressure as well as Quirk application.\n\nA provisional licence is a restricted professional credential, not the same as full professional standing. It gives an eligible student authority to perform certain forms of hero activity under the applicable rules and supervision. Passing does not make a student immune from discipline or guarantee mastery of their Quirk. Failing does not prove that a student lacks heroic potential; it identifies areas requiring further training or reassessment. Keep the precise examination rules attached to the relevant story period instead of assuming every campaign uses the same event, participants, or result.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 428,
+          "insertion_order": 27500,
+          "keys": [
+            "Provisional Hero License Examination",
+            "provisional licensing exam",
+            "hero license exam",
+            "licensing candidates"
+          ],
+          "name": "MHA.263 | Hero Schools and the Provisional Licence Examination",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.264 | Police and Hero Cooperation",
+          "constant": false,
+          "content": "POLICE AND PROFESSIONAL HERO COOPERATION\n\nProfessional heroes and the police have related but distinct responsibilities. Heroes are public-facing emergency responders and combat specialists whose authority is regulated; police investigate crimes, collect evidence, question witnesses, maintain custody, and pursue legal processes. A hero may intervene during a dangerous incident, but that does not make the hero the investigator, prosecutor, or judge of every resulting case.\n\nCooperation can involve perimeter control, evacuation, witness protection, suspect containment, evidence preservation, and the transfer of a scene to the appropriate authority. A hero's popularity does not confer unlimited police powers. Police officers may disagree with a hero's tactics, question the reliability of a public account, or insist that evidence be preserved even when the public wants an immediate conclusion. Do not treat all officers as interchangeable background figures; detectives, patrol officers, forensic staff, and senior officials have different jobs. Specific legal procedure should be described cautiously when the manga has not detailed it.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 429,
+          "insertion_order": 27600,
+          "keys": [
+            "Japanese police",
+            "police investigations",
+            "hero police cooperation",
+            "detectives",
+            "law enforcement"
+          ],
+          "name": "MHA.264 | Police and Hero Cooperation",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.265 | Emergency Services and Civilian Rescue",
+          "constant": false,
+          "content": "EMERGENCY SERVICES AND CIVILIAN RESCUE\n\nHero society depends on more than professional heroes. Fire services, ambulance crews, hospital staff, municipal workers, evacuation coordinators, utility crews, and civilian volunteers remain essential during fires, structural collapses, floods, transport incidents, and large-scale attacks. A hero may create an opening or neutralise a threat, but rescue still requires triage, safe access, communication, transport, shelter, and follow-up care.\n\nA Quirk can help with rescue without being suited to direct combat. Conversely, a powerful offensive Quirk may be dangerous in a crowded environment. Emergency work should account for unstable structures, secondary hazards, smoke, panic, blocked routes, damaged utilities, and the possibility that responders themselves need assistance. Avoid resolving a mass-casualty situation through a single heroic action. The setting's central distinction between winning a fight and protecting people is expressed most clearly in the work that continues after the immediate threat has been stopped.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 430,
+          "insertion_order": 27700,
+          "keys": [
+            "firefighters",
+            "ambulance services",
+            "civilian rescue",
+            "disaster response",
+            "emergency services"
+          ],
+          "name": "MHA.265 | Emergency Services and Civilian Rescue",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.266 | Hero Agencies: Internal Organisation",
+          "constant": false,
+          "content": "HERO AGENCIES AND INTERNAL ORGANISATION\n\nA professional hero agency is both an operational team and a workplace. It may coordinate patrols, dispatch, case intake, intelligence, public appearances, training, sidekick assignments, equipment maintenance, legal compliance, and administrative work. The exact staffing model varies with the agency's size, the hero's specialty, local demand, and available resources. A small office should not be assumed to have the same capabilities as a major national agency.\n\nThe lead hero carries public responsibility, but staff members contribute planning, logistics, research, communications, and field support. Sidekicks may develop their own professional identities and areas of expertise. Interns and work-study students have narrower duties and require appropriate supervision. Agency prestige can affect access to resources and public attention, but it does not guarantee ethical conduct, accurate information, or success in every operation. Use the named agency and character references for established details; create additional staff only as campaign-original characters.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 431,
+          "insertion_order": 27800,
+          "keys": [
+            "hero agency structure",
+            "agency operations",
+            "agency staff",
+            "agency administration",
+            "hero office"
+          ],
+          "name": "MHA.266 | Hero Agencies: Internal Organisation",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.267 | Sidekicks and Support Personnel",
+          "constant": false,
+          "content": "SIDEKICKS AND SUPPORT PERSONNEL\n\nSidekicks are licensed professional heroes who work with or under a lead hero, commonly within an agency. They can patrol, investigate, rescue, coordinate other responders, train, and undertake combat assignments suited to their experience. Their contribution is not merely to stand behind the principal hero. A team may rely on a sidekick's specialised Quirk, judgement, local knowledge, or ability to coordinate several tasks at once.\n\nSupport personnel may be licensed heroes, administrative employees, analysts, technicians, or other staff. Their legal status and permitted duties should not be conflated. An assistant without a hero licence does not gain field authority just because they work for an agency. A student intern is not interchangeable with an employed sidekick. Team hierarchy may influence command during an incident, but competent agencies still rely on communication and situational judgement rather than treating every order as infallible.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 432,
+          "insertion_order": 27900,
+          "keys": [
+            "sidekick",
+            "hero sidekicks",
+            "agency assistants",
+            "hero support staff",
+            "professional hero team"
+          ],
+          "name": "MHA.267 | Sidekicks and Support Personnel",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.268 | Hero Rankings: Public Meaning and Limits",
+          "constant": false,
+          "content": "THE HERO BILLBOARD CHART — PUBLIC MEANING AND LIMITS\n\nThe Hero Billboard Chart JP is a public ranking institution that reflects the standing of professional heroes. Its significance is cultural as well as professional: it shapes public discussion, sponsorship, media attention, expectations, and the perceived prestige of agencies. A high rank can provide visibility and influence, but it is not a direct measure of moral worth, technical skill, or the ability to resolve every emergency.\n\nRanking can reflect several dimensions of public service and reputation rather than a single contest score. The public sees only part of the work behind the result. A quiet rescue specialist may be highly effective without receiving the same attention as a dramatic combat hero. Public standing can shift after scandals, failures, retirements, victories, or changes in society. Keep the chart appropriate to the active campaign period; later rankings and professional identities must not be inserted into earlier scenes.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 433,
+          "insertion_order": 28000,
+          "keys": [
+            "Hero Billboard Chart",
+            "hero ranking system",
+            "top hero rankings",
+            "Billboard Chart"
+          ],
+          "name": "MHA.268 | Hero Rankings: Public Meaning and Limits",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.269 | Hero Media and Public Relations",
+          "constant": false,
+          "content": "HERO MEDIA AND PUBLIC RELATIONS\n\nProfessional hero work is conducted in a society where public confidence matters. News outlets, interviews, public appearances, agency announcements, sponsorships, social media, and official statements influence how people understand hero activity. Media coverage can help circulate warnings and missing-person information, but it can also simplify complicated incidents, amplify rumours, or turn a serious event into a popularity contest.\n\nA public statement is not the same as an investigative finding. An agency may release verified facts, withhold details to protect an operation, or decline to comment while an inquiry continues. Reporters have different standards and motives; do not make every journalist a hostile caricature or a reliable source. Public opinion may differ between survivors, neighbourhood residents, students, hero fans, and people harmed by institutional failures. Reputation should be local and audience-dependent rather than a universal score that every person shares.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 434,
+          "insertion_order": 28100,
+          "keys": [
+            "hero media",
+            "hero interviews",
+            "public relations",
+            "hero press conferences",
+            "news coverage"
+          ],
+          "name": "MHA.269 | Hero Media and Public Relations",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.270 | Hero Law: Public Use of Quirks",
+          "constant": false,
+          "content": "PUBLIC USE OF QUIRKS AND LEGAL RESTRICTIONS\n\nQuirks are widely present, but that does not mean every person may use one freely in public or use it to impose harm on another person. The legal framework restricts unauthorised Quirk use, with important distinctions for licensed professional activity, permitted training, emergencies, and legitimate self-defence. A Quirk's existence is not itself a licence to act as a hero.\n\nThe precise legal question depends on purpose, circumstances, danger, proportionality, location, and the person's status. A student exercising a Quirk during an authorised lesson is not in the same position as a civilian using it to assault someone. A spontaneous rescue may involve urgent facts that are later examined by authorities. Do not reduce the setting's law to an absolute rule that all public Quirk use is always prosecuted, nor to the opposite assumption that useful intent removes all restrictions. Preserve the difference between a lawful intervention, an emergency exception, an institutional disciplinary issue, and an unlawful act.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 435,
+          "insertion_order": 28200,
+          "keys": [
+            "Quirk use in public",
+            "Quirk use law",
+            "unauthorised Quirk use",
+            "self defence Quirk law"
+          ],
+          "name": "MHA.270 | Hero Law: Public Use of Quirks",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.271 | Hero Licensing: Scope and Accountability",
+          "constant": false,
+          "content": "HERO LICENSING AND PROFESSIONAL ACCOUNTABILITY\n\nA professional hero licence defines who may carry out regulated hero activity and under what conditions. It is not a blanket exemption from criminal law, institutional oversight, or professional standards. Student permits and provisional licences are narrower than full professional status. The holder's responsibilities include appropriate conduct, public safety, and compliance with the rules governing the relevant assignment.\n\nLicensing status should be tracked precisely. A student, provisional licence holder, active professional, suspended hero, retired hero, and unlicensed vigilante occupy different positions. A character can possess a strong Quirk but lack legal authority to use it as a hero. A retired hero may retain experience and influence without retaining the same operational role. An agency cannot make an unlicensed person a lawful sidekick merely by employing them. When a campaign creates a legal dispute, identify the actual act, the person's status, and the authority responsible rather than inventing a universal punishment.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 436,
+          "insertion_order": 28300,
+          "keys": [
+            "hero licence",
+            "professional hero licence",
+            "licensing authority",
+            "hero authorization",
+            "licensing status"
+          ],
+          "name": "MHA.271 | Hero Licensing: Scope and Accountability",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.272 | Hero Hospitals and Quirk Medicine",
+          "constant": false,
+          "content": "HOSPITALS AND QUIRK-RELATED MEDICINE\n\nMedical care in a Quirk society must address both ordinary injuries and conditions created or complicated by Quirk use. Hospitals may treat burns, fractures, organ damage, exhaustion, neurological effects, toxic exposure, and trauma, while specialist staff study unusual Quirk-related physiology. Recovery Girl's healing ability is distinctive and does not replace the medical profession. Central Hospital and other clinical institutions provide care at scales and levels of specialisation that a school nurse or agency medic cannot simply reproduce.\n\nA patient's Quirk may complicate diagnosis, treatment, or rehabilitation. Some abilities create unusual tissue changes; others produce strain, metabolic demands, or risks that require careful monitoring. A healer's power has limits and may not restore a patient to perfect condition without cost. Medical treatment does not erase psychological trauma, loss, or the need for rehabilitation. Do not make every hospital visit instantaneous or assume a medical professional knows the full mechanism of every Quirk.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 437,
+          "insertion_order": 28400,
+          "keys": [
+            "hero hospitals",
+            "Quirk medicine",
+            "Quirk-related injuries",
+            "Recovery Girl",
+            "Central Hospital"
+          ],
+          "name": "MHA.272 | Hero Hospitals and Quirk Medicine",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.273 | Quirk Counselling and Developmental Support",
+          "constant": false,
+          "content": "QUIRK COUNSELLING AND DEVELOPMENTAL SUPPORT\n\nQuirk counselling concerns the social, emotional, and practical challenges that can arise as children discover and learn to control their abilities. A child's first manifestation may be frightening, painful, embarrassing, or disruptive to family life. Counselling can help a child understand their Quirk, practise safe control, discuss social stigma, and build confidence without defining their identity solely through the ability.\n\nThe manga's treatment of Eri and the later Ochaco Uraraka Quirk-counselling initiative illustrates why the subject extends beyond combat training. A child may need trauma-informed care, accessible facilities, family guidance, and protection from exploitation. A counselling programme should not be portrayed as a device that instantly resolves a complex history. A Quirk's physical operation, the child's understanding of it, and the social response to it are related but separate issues. Do not assume every Quirk-bearing child has access to equally good support or that all manifestations are easy to categorise.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 438,
+          "insertion_order": 28500,
+          "keys": [
+            "Quirk counselling",
+            "child Quirk counselling",
+            "Quirk development counselling",
+            "Quirk control support"
+          ],
+          "name": "MHA.273 | Quirk Counselling and Developmental Support",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.274 | Support-Item Industry and Technical Standards",
+          "constant": false,
+          "content": "THE HERO SUPPORT-ITEM INDUSTRY\n\nHero support technology is developed through a network of designers, manufacturers, school workshops, agencies, and specialist technicians. Equipment can extend a hero's safe operating range, protect vulnerable areas, carry tools, support mobility, or accommodate a Quirk's specific demands. Design depends on materials, fit, power supply, maintenance, environmental conditions, and the user's actual movement patterns.\n\nA support item is not a limitless enhancement. It may fail, require charging, need replacement parts, impose weight or mobility costs, or become unsafe when used outside its design envelope. A costume designed for one user may be unsuitable for another even when their Quirks appear similar. Mei Hatsume's inventions demonstrate technical ambition and iterative prototyping, while U.A.'s Support Course provides an institutional context for student engineering. Do not treat an untested prototype as a certified production device, and do not assume the support industry can create any requested effect without materials, time, testing, and approval.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 439,
+          "insertion_order": 28600,
+          "keys": [
+            "hero support item industry",
+            "support companies",
+            "support equipment engineering",
+            "Power Loader",
+            "Mei Hatsume"
+          ],
+          "name": "MHA.274 | Support-Item Industry and Technical Standards",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.275 | Hero Costume Maintenance and Field Readiness",
+          "constant": false,
+          "content": "HERO COSTUMES — MAINTENANCE AND FIELD READINESS\n\nA hero costume serves practical and symbolic purposes. It may protect the user, accommodate a Quirk, carry equipment, provide identification, or help civilians recognise a responder. Its usefulness depends on material choice, fit, mobility, climate, expected hazards, and how the wearer actually uses their ability. A costume can be damaged by heat, impact, chemicals, abrasion, or repeated stress. Field readiness therefore includes inspection and repair rather than assuming equipment remains pristine after every battle.\n\nA costume change can reflect professional growth or a newly understood limitation, but it should not arbitrarily remove a Quirk's inherent drawback. Modifications need a plausible designer, materials, testing, and time. A damaged costume may expose the wearer to injury or prevent a particular technique from being used safely. Agency equipment budgets and workshop access vary. The story may introduce original support technicians and suppliers, but their work should fit the technological level and established rules of the setting.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 440,
+          "insertion_order": 28700,
+          "keys": [
+            "hero costume maintenance",
+            "costume repair",
+            "support gear inspection",
+            "hero equipment checks"
+          ],
+          "name": "MHA.275 | Hero Costume Maintenance and Field Readiness",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.276 | Quirk Research and Ethical Limits",
+          "constant": false,
+          "content": "QUIRK RESEARCH AND ETHICAL LIMITS\n\nScientific study of Quirks involves genetics, physiology, medical observation, psychology, technology, and the social effects of widespread superhuman abilities. Research can support diagnosis, safe training, treatment, and public policy. It can also be abused through coercion, experimentation, trafficking, or attempts to manipulate Quirk factors. The existence of a research programme does not make its methods ethical or its conclusions reliable.\n\nThe Quirk factor is a useful concept for understanding how abilities are embodied, inherited, and affected by certain technologies. It should not be treated as a fully mapped code that can explain every Quirk with certainty. The Quirk Singularity Doomsday Theory is a debated hypothesis about increasing complexity and power across generations, not an established prediction that every child will inevitably become uncontrollable. Distinguish peer-reviewed findings, institutional claims, villain research, and speculative theory.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 441,
+          "insertion_order": 28800,
+          "keys": [
+            "Quirk research",
+            "Quirk factor research",
+            "Quirk experimentation",
+            "Quirk science ethics"
+          ],
+          "name": "MHA.276 | Quirk Research and Ethical Limits",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.277 | Quirkless People and Social Identity",
+          "constant": false,
+          "content": "QUIRKLESS PEOPLE AND SOCIAL IDENTITY\n\nPeople without Quirks are a minority in the modern setting, but they remain ordinary members of society with varied skills, ambitions, relationships, and social positions. Being Quirkless does not mean being physically weak, unintelligent, unable to contribute, or automatically excluded from every profession. Some individuals experience stigma, bullying, or assumptions that they cannot participate in hero culture; others build fulfilling lives outside the hero profession.\n\nIzuku Midoriya's childhood illustrates the social pressure that can surround a Quirkless diagnosis in a Quirk-centred culture. It should not be treated as a universal biography for every Quirkless character. A custom character may have different family support, educational experiences, medical circumstances, and ambitions. Quirklessness also has a different significance in periods when the prevalence and social meaning of Quirks vary. Keep individual identity separate from assumptions about worth or destiny.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 442,
+          "insertion_order": 28900,
+          "keys": [
+            "Quirkless people",
+            "Quirkless discrimination",
+            "Quirkless identity",
+            "Quirkless population"
+          ],
+          "name": "MHA.277 | Quirkless People and Social Identity",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.278 | Heteromorph Rights and Social Discrimination",
+          "constant": false,
+          "content": "HETEROMORPH BODIES AND SOCIAL DISCRIMINATION\n\nHeteromorphic Quirks produce visible or enduring changes to a person's body. Those differences can affect accessibility, clothing, housing, employment, public transport, medical care, and social treatment. Discrimination may be overt, institutional, or expressed through apparently ordinary assumptions about appearance and behaviour. The experience is not uniform: some people are accepted, some face persistent hostility, and some navigate environments designed without their needs in mind.\n\nThe events surrounding Spinner and the post-war heteromorph rights movement reveal that public treatment of mutant-type Quirks is a social and political issue, not just a matter of combat strength. A character's body does not determine personality, morality, or affiliation with a movement. Campaigns set before later reforms must not assume those reforms have already happened. In post-war settings, rebuilding trust and changing institutional practice require sustained effort; one speech or public victory does not erase accumulated discrimination.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 443,
+          "insertion_order": 29000,
+          "keys": [
+            "heteromorph rights",
+            "mutant Quirks",
+            "heteromorph discrimination",
+            "heteromorph social movement"
+          ],
+          "name": "MHA.278 | Heteromorph Rights and Social Discrimination",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.279 | Vigilantism and Unlicensed Intervention",
+          "constant": false,
+          "content": "VIGILANTES AND UNLICENSED INTERVENTION\n\nVigilantism describes people who intervene in dangerous situations without the full legal authority or professional structure of licensed heroes. The reasons vary: personal conviction, lack of access to official help, local threats, distrust of institutions, or a desire to protect a neighbourhood. The legal risk is real even when a vigilante's intention is protective. Their actions may also endanger witnesses, compromise evidence, or make an incident harder for licensed responders to manage.\n\nMy Hero Academia: Vigilantes presents a street-level view of this problem through Koichi Haimawari, Pop Step, and Knuckleduster. Their circumstances differ from the large-scale agency operations of the main series. Do not assume that an unlicensed intervention will be celebrated or tolerated by authorities simply because it succeeds. Nor should every vigilante be portrayed as a villain. Keep Vigilantes' chronology and characters within the selected continuity and period.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 444,
+          "insertion_order": 29100,
+          "keys": [
+            "vigilantism",
+            "unlicensed hero work",
+            "vigilantes",
+            "illegal hero activity"
+          ],
+          "name": "MHA.279 | Vigilantism and Unlicensed Intervention",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.280 | Detention, Tartarus, and Custody",
+          "constant": false,
+          "content": "DETENTION AND HIGH-SECURITY CUSTODY\n\nTartarus is a high-security detention facility associated with the containment of exceptionally dangerous villains. It is not a normal prison and should not be used as a generic destination for every arrest. Custody requires transport, secure procedures, and staff capable of managing the detainee's particular Quirk and threat profile. Other detention arrangements may exist for lower-risk offenders or people awaiting legal decisions.\n\nA prison's security design cannot be assumed to neutralise every possible Quirk. Restraints, suppression technology, environmental controls, and staff procedures each have limits. A detainee may still have legal rights and a history that needs to be examined. The escape or fall of a major institution can have wider consequences for public confidence, emergency response, and the balance of power between heroes and villains. Keep the facility's status and personnel aligned with the active story period.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 445,
+          "insertion_order": 29200,
+          "keys": [
+            "Tartarus",
+            "hero society prisons",
+            "villain detention",
+            "high security custody"
+          ],
+          "name": "MHA.280 | Detention, Tartarus, and Custody",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.281 | International Hero Systems",
+          "constant": false,
+          "content": "INTERNATIONAL HERO SOCIETY\n\nProfessional hero work is not confined to Japan. Other countries have their own licensing frameworks, agencies, public expectations, and approaches to Quirk regulation. A visiting hero may operate under international cooperation or a specific authorisation rather than automatically possessing unrestricted authority in Japan. The existence of a globally known hero does not mean every nation's system is identical to the Japanese one.\n\nStar and Stripe demonstrates the scale and public visibility that an American top hero can possess, while Captain Celebrity and the Vigilantes material provide another view of overseas hero work. Other nations may have different agency structures, emergency priorities, and cultural expectations. Do not invent a full international regulatory code from one character's biography. A campaign set outside Japan should identify the location and establish the local system deliberately, using known canon details where available and clearly marking any original institution as campaign-created.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 446,
+          "insertion_order": 29300,
+          "keys": [
+            "international heroes",
+            "overseas Pro Heroes",
+            "global hero society",
+            "hero systems abroad"
+          ],
+          "name": "MHA.281 | International Hero Systems",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.282 | All Might's Legacy in Public Life",
+          "constant": false,
+          "content": "ALL MIGHT'S LEGACY AND THE SYMBOL OF PEACE\n\nAll Might's public role as the Symbol of Peace shaped the expectations placed on professional heroes and the emotional security of ordinary civilians. His presence was not only a record of victories; it influenced how people understood safety, deterrence, and the relationship between one exceptional individual and the wider system. His decline and retirement therefore created a social vacuum as well as a change in the rankings.\n\nThe setting does not imply that one hero can permanently substitute for strong institutions, reliable emergency services, or public participation. The reliance on All Might exposed vulnerabilities that became more visible during later crises. Different characters interpret his legacy differently: some admire his self-sacrifice, some criticise the concentration of responsibility, and some use his image as a standard they cannot meet. Keep his public status distinct from his private relationships and the knowledge held by those who know his history.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 447,
+          "insertion_order": 29400,
+          "keys": [
+            "All Might legacy",
+            "Symbol of Peace",
+            "All Might retirement",
+            "public trust after All Might"
+          ],
+          "name": "MHA.282 | All Might's Legacy in Public Life",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.283 | Post-War Reconstruction and Institutional Reform",
+          "constant": false,
+          "content": "POST-WAR RECONSTRUCTION AND INSTITUTIONAL REFORM\n\nThe defeat of the major villain forces does not instantly restore society. The Final War leaves damaged infrastructure, displaced civilians, grief, injuries, disrupted schools, strained hospitals, and questions about how institutions failed. Rebuilding includes physical reconstruction, victim support, legal review, changes to hero education, and public debate about what should be expected of professional heroes and ordinary citizens.\n\nThe epilogue's social changes are gradual and uneven. A community may recover at a different pace from another; a repaired building does not mean relationships or public trust have been repaired. Some people may support new approaches, while others remain suspicious or exhausted. The later reform efforts and Quirk-counselling initiatives should be placed only in campaigns that reach the appropriate period. Do not treat the post-war society as a perfect utopia or a simple return to the conditions before the conflict.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 448,
+          "insertion_order": 29500,
+          "keys": [
+            "post-war reconstruction",
+            "hero society reform",
+            "post-war U.A.",
+            "rebuilding after the Final War"
+          ],
+          "name": "MHA.283 | Post-War Reconstruction and Institutional Reform",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.284 | Eight Years Later: Professional Class 1-A",
+          "constant": false,
+          "content": "CLASS 1-A EIGHT YEARS LATER\n\nThe extended epilogue provides a later view of the former Class 1-A students after graduation, when they have entered professional life. Their paths are no longer defined by a shared homeroom or the daily routines of U.A. Each has developed a career, working style, responsibilities, and relationship to the public. Some may collaborate through agencies or large-scale incidents, but adulthood creates separate schedules and professional obligations.\n\nUse the individual character entries for established hero names, relationships, and later circumstances. Do not reduce every former classmate to a single team that is always together. Professional specialisation, location, workload, injury, public duties, and personal choices shape how often they meet. An earlier student-period campaign must not import their later status. This eight-years-later snapshot is a separate point in the chronology and should be treated as such.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 449,
+          "insertion_order": 29600,
+          "keys": [
+            "Class 1-A adult heroes",
+            "eight years later",
+            "Class 1-A pro hero careers",
+            "adult epilogue heroes"
+          ],
+          "name": "MHA.284 | Eight Years Later: Professional Class 1-A",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.285 | Izuku Midoriya: Post-War Teaching and Hero Return",
+          "constant": false,
+          "content": "IZUKU MIDORIYA IN THE EXTENDED EPILOGUE\n\nThe extended epilogue shows Izuku Midoriya in adult life, with responsibilities and opportunities different from those he held as a student. His relationship with hero work evolves after the Final War and the loss of the power he once carried through One For All. His experience gives him a perspective on teaching, mentoring, and the social value of heroes beyond raw combat output.\n\nLater developments allow him to return to active hero work with a support suit created through the efforts of people who know him. The suit is a distinct piece of engineered equipment, not proof that One For All has simply returned or that every function of the former Quirk is reproduced without limitation. Keep the distinction between his historical power, his adult profession, and the technology that enables his return. Earlier campaigns must preserve what Midoriya actually possessed at that point in the chronology.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 450,
+          "insertion_order": 29700,
+          "keys": [
+            "adult Izuku Midoriya",
+            "Deku teacher",
+            "Midoriya adult hero suit",
+            "Deku epilogue"
+          ],
+          "name": "MHA.285 | Izuku Midoriya: Post-War Teaching and Hero Return",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.286 | Hero Work Studies and Internships: Boundaries",
+          "constant": false,
+          "content": "INTERNSHIPS AND WORK STUDIES — STUDENT BOUNDARIES\n\nHero internships and work studies expose students to professional practice, but they do not erase the distinction between a student and a licensed hero. Placement depends on eligibility, agency capacity, supervision, safety, and the educational purpose of the activity. A student may observe, train, assist, or participate in an authorised operation within the limits of their status.\n\nAn agency's reputation does not make every placement educational or safe. Supervisors remain responsible for giving appropriate direction and for recognising when a student is out of their depth. Students may learn different skills from patrol, rescue, investigation, support design, or public communication. A campaign should track where the student is placed, who supervises them, what tasks are allowed, and whether a particular incident has changed the arrangement. Do not treat an internship as an automatic permanent position or an unrestricted licence.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 451,
+          "insertion_order": 29800,
+          "keys": [
+            "hero internship boundaries",
+            "work study supervision",
+            "student hero placement",
+            "agency internship"
+          ],
+          "name": "MHA.286 | Hero Work Studies and Internships: Boundaries",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.287 | Hero Agencies and Neighbourhood Relationships",
+          "constant": false,
+          "content": "AGENCIES AND THEIR LOCAL COMMUNITIES\n\nA hero agency's reputation is partly built through repeated contact with the communities it serves. Local residents may know which heroes patrol their streets, how quickly an agency responds, whether it communicates clearly, and whether it respects neighbourhood concerns. These relationships can be more important to everyday safety than national rankings or headline battles.\n\nCommunities are not homogeneous. Shopkeepers, school staff, commuters, children, elderly residents, and people previously harmed by hero activity may respond differently to the same agency. A hero who is admired in one district may be unknown elsewhere. Reliable community work includes listening, explaining hazards, protecting privacy, and following up after an incident. Do not assume that a single rescue creates universal trust or that every resident wants to interact with a hero.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 452,
+          "insertion_order": 29900,
+          "keys": [
+            "hero patrol areas",
+            "agency neighbourhood",
+            "local hero reputation",
+            "community hero relationships"
+          ],
+          "name": "MHA.287 | Hero Agencies and Neighbourhood Relationships",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.288 | Quirk-Related Medical Consent and Privacy",
+          "constant": false,
+          "content": "QUIRK MEDICAL RECORDS, CONSENT, AND PRIVACY\n\nQuirk-related medical information can reveal sensitive details about a person's body, family inheritance, limitations, or potential vulnerability. A medical examination or Quirk assessment should therefore be treated as a clinical interaction, not as public information available to classmates, heroes, employers, or the media. Consent, professional confidentiality, and the person's age and circumstances matter.\n\nInstitutions may need limited information for legitimate safety or educational reasons, but that does not grant unrestricted access to every detail. A school may need to know how to respond to a student's dangerous manifestation; an agency may need to understand equipment compatibility; a hospital may need a medical history. These are different purposes and should not automatically disclose the same records. Avoid inventing a universal database that every institution can search freely. Distinguish official registration, school records, private medical files, and rumours.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 453,
+          "insertion_order": 30000,
+          "keys": [
+            "Quirk medical privacy",
+            "Quirk diagnosis confidentiality",
+            "medical records Quirks",
+            "Quirk examination consent"
+          ],
+          "name": "MHA.288 | Quirk-Related Medical Consent and Privacy",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.289 | Quirk Support for Accessibility",
+          "constant": false,
+          "content": "ACCESSIBILITY AND ADAPTIVE SUPPORT IN A QUIRK SOCIETY\n\nA Quirk can create accessibility needs as well as advantages. A person may have unusual body proportions, sensory differences, mobility challenges, environmental requirements, or risks triggered by ordinary surroundings. Schools, agencies, transport systems, hospitals, and public buildings may need adaptations. The availability and quality of those adaptations vary; widespread Quirks do not mean every environment is automatically accessible.\n\nAdaptive support can include modified uniforms, safe training spaces, communication aids, mobility equipment, protective materials, and changes to how tasks are performed. The appropriate solution depends on the individual rather than a stereotype about their Quirk category. A person may need accommodation in one context and no assistance in another. Do not assume that a heteromorphic or transformation-type body is inherently impaired, or that a visually unusual Quirk always creates a disability.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 454,
+          "insertion_order": 30100,
+          "keys": [
+            "Quirk accessibility",
+            "disability accommodation Quirks",
+            "adaptive equipment",
+            "accessible hero education"
+          ],
+          "name": "MHA.289 | Quirk Support for Accessibility",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.290 | Quirk Awakening: Public Knowledge and Evidence",
+          "constant": false,
+          "content": "QUIRK AWAKENING AND PUBLIC INTERPRETATION\n\nQuirk awakenings and major changes in ability are rare enough to attract attention, and their causes are not always understood by observers. A dramatic new application may reflect an awakening, a technique the user had not previously demonstrated, improved control, or an unusual circumstance. A witness can describe what they saw without correctly identifying the underlying mechanism.\n\nPublic and media discussion may use simplified labels, but those labels should not replace evidence. A reported awakening does not grant a character a general permission to develop any new power that would be convenient. Established Quirk limits, personal history, biological effects, and the specific conditions of the event still matter. Keep the distinction between a recognised canon event, an expert hypothesis, a person's own interpretation, and a campaign-original development.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 455,
+          "insertion_order": 30200,
+          "keys": [
+            "Quirk awakening public knowledge",
+            "Quirk breakthrough reports",
+            "Quirk evolution claims",
+            "Quirk development evidence"
+          ],
+          "name": "MHA.290 | Quirk Awakening: Public Knowledge and Evidence",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.291 | Detnerat and Support Technology Corporations",
+          "constant": false,
+          "content": "DETNERAT AND THE COMMERCIAL QUIRK INDUSTRY\n\nDetnerat represents the corporate side of a society where Quirks, support devices, and public identity can become sources of commercial power. The company is associated with Re-Destro and with the ideology and operations of the Meta Liberation Army. Its public-facing business activity and its hidden political or criminal purpose should be distinguished rather than treated as the same thing.\n\nThe wider support industry includes legitimate design, manufacture, repair, testing, and sales. Some products may be adapted to a specific user's needs; others are mass-market goods. Corporate claims can be influenced by profit, secrecy, or an attempt to control public opinion. Do not assume every equipment maker is connected to Detnerat, or that every commercial support item is a weapon. A campaign should identify a firm's actual role and the evidence available to the characters.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 456,
+          "insertion_order": 30300,
+          "keys": [
+            "Detnerat",
+            "support technology corporations",
+            "Re-Destro company",
+            "Quirk equipment industry"
+          ],
+          "name": "MHA.291 | Detnerat and Support Technology Corporations",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.292 | Hero Public Safety Commission: Oversight and Intelligence",
+          "constant": false,
+          "content": "HERO PUBLIC SAFETY COMMISSION — OVERSIGHT AND INTELLIGENCE\n\nThe Hero Public Safety Commission coordinates and oversees aspects of professional hero society and handles dangerous cases that require high-level planning or intelligence work. It operates at an institutional level and can exert significant influence over the careers and activities of professional heroes. Its decisions affect licensing, public confidence, and the relationship between heroes and state authority.\n\nThe Commission is not a universal police service and should not be written as directly commanding every local operation. Its members have their own judgement, political incentives, and possible conflicts of interest. The organisation's secretive operations, recruitment practices, and actions surrounding Hawks and Lady Nagant reveal the ethical risks of concentrating oversight and covert power in a single institution. Preserve the distinction between what the public believes the Commission does, what its authorised staff know, and what particular characters have discovered.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 457,
+          "insertion_order": 30400,
+          "keys": [
+            "Hero Public Safety Commission oversight",
+            "HPSC intelligence",
+            "Commission authority",
+            "Commission operations"
+          ],
+          "name": "MHA.292 | Hero Public Safety Commission: Oversight and Intelligence",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.293 | Hero Society: Public Responsibility and Civilian Participation",
+          "constant": false,
+          "content": "CIVILIAN PARTICIPATION AND THE SOCIAL CONTRACT\n\nHero society is not sustainable if ordinary people are treated as passive spectators waiting for a professional hero to solve every problem. Civilians can contribute through warning others, evacuation, first aid, accurate reporting, community support, and cooperation with emergency personnel. This does not make every civilian a hero, nor does it mean people should be expected to confront dangerous villains without training.\n\nThe story repeatedly questions the separation between professional hero work and the responsibilities of wider society. Public trust can fail when people feel abandoned, ignored, or used as scenery in a conflict between powerful individuals. Meaningful civic participation includes recognising when a situation is unsafe and seeking appropriate help. Do not turn social responsibility into victim-blaming: the person harmed by a villain is not responsible for the attack simply because they could not stop it.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 458,
+          "insertion_order": 30500,
+          "keys": [
+            "civilian participation in hero society",
+            "public responsibility",
+            "ordinary citizens rescue",
+            "hero society social contract"
+          ],
+          "name": "MHA.293 | Hero Society: Public Responsibility and Civilian Participation",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.294 | The Final War: Civilian and Institutional Aftermath",
+          "constant": false,
+          "content": "THE FINAL WAR — CIVILIAN AND INSTITUTIONAL AFTERMATH\n\nThe Final War is a national crisis with consequences extending beyond the combatants. The destruction of infrastructure, emergency evacuations, overwhelmed hospitals, damaged neighbourhoods, and the public's exposure to previously hidden threats affect daily life long after the battle ends. The loss of prominent figures and the collapse of familiar institutions also create uncertainty about who can provide protection.\n\nSurvivors may face grief, disability, displacement, lost income, disrupted education, or mistrust of official assurances. Rebuilding is therefore not a single victory scene. It requires local planning, funding, skilled labour, medical care, accessible housing, public communication, and accountability. Different districts may recover at different speeds. Keep individual civilian stories grounded and avoid treating the whole country as having one uniform reaction.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 459,
+          "insertion_order": 30600,
+          "keys": [
+            "Final War civilian aftermath",
+            "post-Final War consequences",
+            "war damage My Hero Academia",
+            "evacuation aftermath"
+          ],
+          "name": "MHA.294 | The Final War: Civilian and Institutional Aftermath",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.295 | The Extended Epilogue: Campaign Knowledge Boundary",
+          "constant": false,
+          "content": "EXTENDED EPILOGUE — CAMPAIGN KNOWLEDGE BOUNDARY\n\nThe extended final-volume epilogue adds a later snapshot beyond the original ending and follows the former students into adult life. It supplies additional information about later relationships, professional circumstances, and the social world after the Final War. Those facts belong to the epilogue period and should not become knowledge available to characters whose campaign occurs earlier.\n\nA narrator may know the later chronology while an in-world character does not. A student in the early U.A. period cannot act on an adult hero's future career, and an agency employee cannot know a private event merely because it appears in the reader's source material. Treat the epilogue as a distinct point on the continuity map, not as a universal present. If a campaign deliberately diverges before that period, later outcomes are not predetermined.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 460,
+          "insertion_order": 30700,
+          "keys": [
+            "MHA extended epilogue knowledge boundary",
+            "Chapter 431 More",
+            "postscript epilogue",
+            "future spoilers"
+          ],
+          "name": "MHA.295 | The Extended Epilogue: Campaign Knowledge Boundary",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.296 | Hero Name, Public Identity, and Civilian Privacy",
+          "constant": false,
+          "content": "HERO NAMES AND CIVILIAN IDENTITY\n\nProfessional heroes often use hero names that are part of their public identity, but the relationship between a hero name and a civilian identity varies. Some names are openly associated with a person; other information is less widely known or protected for safety. Public appearances do not automatically reveal family relationships, home addresses, medical history, or every aspect of a hero's private life.\n\nThe setting does not use a universal secret-identity rule in which every hero hides their civilian name. Equally, a public-facing hero's name is not permission to expose unrelated personal information. A character may recognise a hero from media without knowing them personally. A criminal may know a civilian identity through investigation, coincidence, or an established relationship, but this requires a credible information path. Keep public reputation, legal identity, and private knowledge distinct.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 461,
+          "insertion_order": 30800,
+          "keys": [
+            "hero name",
+            "civilian identity",
+            "secret identity",
+            "hero identity privacy"
+          ],
+          "name": "MHA.296 | Hero Name, Public Identity, and Civilian Privacy",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.297 | Hero Agency Contracts and Employment",
+          "constant": false,
+          "content": "HERO EMPLOYMENT AND AGENCY AGREEMENTS\n\nProfessional hero work involves employment, contracts, schedules, equipment budgets, liability, and duties to an agency or public institution. A sidekick may have an employment relationship with a lead hero or agency, while an intern or work-study student participates under a narrower educational arrangement. Sponsorship and media work may create additional commitments that are separate from field assignments.\n\nThe precise terms of a hero's contract are not generally detailed in the source material, so do not invent a standard national salary, universal shift pattern, or identical employment clause for all agencies. A campaign may establish original terms when needed, but those should be treated as local details rather than canon facts. A hero can change agencies or retire, but professional transitions may affect reputation, ongoing cases, and relationships. An employment dispute should be handled as a real institutional problem, not resolved automatically by the hero's popularity.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 462,
+          "insertion_order": 30900,
+          "keys": [
+            "hero employment contracts",
+            "agency employment",
+            "sidekick contracts",
+            "hero salary and professional work"
+          ],
+          "name": "MHA.297 | Hero Agency Contracts and Employment",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.298 | Quirk Suppression and Erasure: Institutional Context",
+          "constant": false,
+          "content": "QUIRK SUPPRESSION AND ERASURE INSTITUTIONAL CONTEXT\n\nQuirk suppression can arise from innate Quirks such as Erasure or from specialised technologies developed through highly unusual research. These methods have different mechanisms, availability, reliability, and ethical implications. Aizawa's Erasure depends on its own activation conditions and cannot be treated as a permanent, universal switch that removes any person's Quirk at will.\n\nQuirk-erasing bullets and related experiments represent a major breach of ethical and legal boundaries. They are not ordinary support equipment and their existence does not imply that police, hospitals, or hero agencies have access to a safe, reversible version. Some forms of suppression may be temporary or conditional; others may cause lasting harm. Track who possesses the technology, what evidence supports its function, and what a character has actually experienced. Do not generalise one experimental weapon into a routine law-enforcement tool.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 463,
+          "insertion_order": 31000,
+          "keys": [
+            "Quirk suppression institutional context",
+            "Erasure Quirk",
+            "Quirk-erasing bullets",
+            "Quirk cancellation"
+          ],
+          "name": "MHA.298 | Quirk Suppression and Erasure: Institutional Context",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.299 | Hero Work: Evidence and Incident Reports",
+          "constant": false,
+          "content": "HERO INCIDENT REPORTS AND EVIDENCE PRESERVATION\n\nA major hero incident may produce witness statements, dispatch logs, surveillance footage, medical records, damaged equipment, environmental traces, and agency reports. These materials can disagree or contain gaps. The first public account is not necessarily the most accurate, particularly when witnesses were frightened, visibility was poor, or several events happened at once.\n\nHeroes may record what they observed, while investigators determine which evidence is admissible and how it fits into a broader case. An agency's own report can be incomplete or influenced by reputation concerns. Preserve the difference between an observation, an inference, a rumour, and a confirmed finding. Do not let a character identify a culprit from one ambiguous detail without sufficient support. A good investigation may involve correcting an early mistake rather than simply confirming the first suspicion.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 464,
+          "insertion_order": 31100,
+          "keys": [
+            "hero incident report",
+            "hero operation report",
+            "evidence after villain incident",
+            "crime scene preservation"
+          ],
+          "name": "MHA.299 | Hero Work: Evidence and Incident Reports",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.300 | Hero Society: Retirement and Loss of Professional Capacity",
+          "constant": false,
+          "content": "RETIREMENT, INJURY, AND THE END OF A HERO CAREER\n\nProfessional hero careers can change through age, injury, disability, family obligations, public scandal, loss of a licence, or a decision to pursue another role. Retirement is not necessarily a failure or a disappearance from society. A former hero may teach, mentor, consult, work in administration, support a community, or choose a private life.\n\nThe effect of an injury depends on the person and the demands of their Quirk. A hero may continue field work with adaptations, but this should not be assumed possible in every case. The loss of a familiar public figure can affect an agency's staff, local communities, and other heroes who relied on them. Keep retirement and professional status tied to a particular period; a character's later role should not be imported into an earlier campaign.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 465,
+          "insertion_order": 31200,
+          "keys": [
+            "hero retirement",
+            "retired heroes",
+            "injured heroes",
+            "professional hero career end"
+          ],
+          "name": "MHA.300 | Hero Society: Retirement and Loss of Professional Capacity",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.301 | Hero Society: Public Safety Versus Individual Freedom",
+          "constant": false,
+          "content": "PUBLIC SAFETY, CIVIL LIBERTIES, AND QUIRK REGULATION\n\nQuirk regulation attempts to protect people from harm, but broad restrictions can also affect privacy, personal autonomy, and the ability to use a person's natural characteristics in daily life. A balanced account should recognise both the risk created by dangerous abilities and the risk of treating every Quirk user as a potential offender. The same legal rule can be experienced differently by a licensed professional, a child, a person with a visible heteromorphic Quirk, and someone whose ability is difficult to control.\n\nThe story's institutional conflicts invite debate rather than a single simplistic answer. Safety procedures may be necessary in a particular context, while excessive surveillance or coercive treatment can cause new harms. A hero's good intentions do not automatically justify any method, and public criticism does not prove that a responder acted wrongly. When a campaign explores reform, ground the dispute in specific conduct, affected people, and evidence.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 466,
+          "insertion_order": 31300,
+          "keys": [
+            "hero public safety versus freedom",
+            "Quirk regulation ethics",
+            "hero oversight debate",
+            "civil liberties Quirk society"
+          ],
+          "name": "MHA.301 | Hero Society: Public Safety Versus Individual Freedom",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.302 | U.A. Security and Student Welfare",
+          "constant": false,
+          "content": "U.A. SECURITY AND STUDENT WELFARE\n\nU.A. is both an educational institution and a site that has been targeted by serious threats. Its security procedures change in response to incidents, and the campus includes restricted areas, monitored facilities, dormitory rules, and staff oversight. Security should not erase ordinary school life: students still need privacy, rest, food, classes, friendships, and opportunities to develop independence.\n\nA protective measure may be necessary but can also create tension if students feel confined or treated as suspects. Staff have responsibilities for safeguarding, emergency planning, and communication with families. A dangerous incident may prompt changes to campus access or student residence arrangements, but the details are period-sensitive. Do not treat U.A.'s security as either perfect or nonexistent. Show how a specific measure works and what limitations remain.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 467,
+          "insertion_order": 31400,
+          "keys": [
+            "U.A. student welfare",
+            "U.A. safeguarding",
+            "school security",
+            "Hogwarts? no"
+          ],
+          "name": "MHA.302 | U.A. Security and Student Welfare",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.303 | Hero Education: Rescue, Ethics, and Decision-Making",
+          "constant": false,
+          "content": "RESCUE ETHICS AND PROFESSIONAL DECISION-MAKING\n\nHero education teaches that stopping an opponent is only one part of protecting people. Rescue work requires judging hazards, locating civilians, choosing routes, communicating with other responders, and deciding when an apparently heroic action would make conditions worse. A student may need to restrain an impulse to pursue a villain if a person remains in immediate danger.\n\nEthical decisions can be difficult when objectives conflict: protect a witness, prevent structural collapse, contain a suspect, or keep responders safe. The correct action depends on evidence and circumstances rather than a fixed dramatic formula. A hero who succeeds in combat can still make a poor rescue decision; a student who cannot defeat an enemy may nonetheless save lives through sound judgement. Portray the consequences of choices and the training required to improve them.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 468,
+          "insertion_order": 31500,
+          "keys": [
+            "hero rescue ethics",
+            "rescue training",
+            "hero education ethics",
+            "saving civilians priority"
+          ],
+          "name": "MHA.303 | Hero Education: Rescue, Ethics, and Decision-Making",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.304 | U.A. Graduate Networks and Professional Mentorship",
+          "constant": false,
+          "content": "U.A. GRADUATES AND PROFESSIONAL MENTORSHIP\n\nGraduates of U.A. enter a professional environment where alumni connections can provide advice, referrals, and opportunities, but they do not guarantee success. A former teacher may remain a mentor, a senior hero may recommend an agency placement, and classmates may collaborate when their schedules and goals align. Each graduate still has to build a reputation and demonstrate competence in their own work.\n\nMentorship is not the same as ownership or control. A mentor may offer training, honest criticism, and support while allowing the younger hero to make decisions. Agency hierarchies and personal relationships can complicate that process. Keep a character's actual contacts distinct from the broader fact that they attended U.A. An alumnus does not automatically know every student or have influence over every department.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 469,
+          "insertion_order": 31600,
+          "keys": [
+            "U.A. graduate network",
+            "hero alumni",
+            "professional mentorship",
+            "U.A. alumni"
+          ],
+          "name": "MHA.304 | U.A. Graduate Networks and Professional Mentorship",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.305 | Hero Public Safety Commission: Hawks and Covert Recruitment",
+          "constant": false,
+          "content": "HAWKS AND COVERT RECRUITMENT\n\nKeigo Takami's recruitment and training by the Hero Public Safety Commission reveal a darker side of the institution's intelligence work. His public image as a relaxed, highly capable hero contrasts with the discipline and covert expectations placed on him from a young age. His position requires navigating public duties, secrecy, and personal judgement under institutional pressure.\n\nThe Commission's use of young recruits raises ethical questions about consent, responsibility, and the limits of state authority. Hawks is not simply a willing employee with ordinary duties, nor does his history explain every action he takes. His decisions should be grounded in his individual character, the information he has, and the specific operation. Keep the details of his recruitment and covert work private unless the active period and character knowledge support disclosure.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 470,
+          "insertion_order": 31700,
+          "keys": [
+            "Hawks Commission recruitment",
+            "Keigo Takami recruitment",
+            "covert hero intelligence",
+            "Commission child recruitment"
+          ],
+          "name": "MHA.305 | Hero Public Safety Commission: Hawks and Covert Recruitment",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.306 | Hero Society: Public Memory of the Final War",
+          "constant": false,
+          "content": "PUBLIC MEMORY AND COMMEMORATION AFTER THE FINAL WAR\n\nLarge-scale conflict leaves a public memory that can be preserved through memorials, ceremonies, school lessons, journalism, survivor testimony, and private family traditions. People may disagree about what should be remembered, whose sacrifice receives recognition, and whether public commemoration acknowledges the people who were harmed. A memorial is not a substitute for compensation, care, or institutional accountability.\n\nThe post-war period may include anniversaries, memorial events, community rebuilding projects, and renewed interest in the people who protected others. The emotional meaning of these events differs between survivors, families, heroes, students, and civilians who experienced the conflict from a distance. Avoid assuming that every person reacts with pride or closure. Some may grieve, some may feel anger, and some may wish to move on without public attention.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 471,
+          "insertion_order": 31800,
+          "keys": [
+            "public memory Final War",
+            "war memorials",
+            "victims remembrance",
+            "post-war memorial"
+          ],
+          "name": "MHA.306 | Hero Society: Public Memory of the Final War",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.307 | Hero Society: Villain Rehabilitation and Reintegration",
+          "constant": false,
+          "content": "REHABILITATION AND REINTEGRATION AFTER VILLAIN ACTIVITY\n\nRehabilitation is a distinct issue from arrest, sentencing, public forgiveness, and the restoration of professional trust. A person who has committed serious harm may require legal accountability, medical or psychological care, education, and sustained evidence of changed behaviour. Victims and affected communities are not obligated to forgive, and public sympathy does not erase the consequences of past actions.\n\nThe setting's treatment of villains challenges institutions to consider the social conditions that contributed to harm without denying individual responsibility. Rehabilitation programmes should not be portrayed as instant or universal solutions. A person may be willing to change but still face legal restrictions or distrust; another may exploit a programme without sincere reform. Keep the particular case, the harm caused, and the rights of all affected people in view.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 472,
+          "insertion_order": 31900,
+          "keys": [
+            "villain rehabilitation",
+            "former villain reintegration",
+            "criminal rehabilitation Quirks",
+            "post-war rehabilitation"
+          ],
+          "name": "MHA.307 | Hero Society: Villain Rehabilitation and Reintegration",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.308 | Hero Work and Quirk Compatibility Assessments",
+          "constant": false,
+          "content": "QUIRK COMPATIBILITY AND OCCUPATIONAL ASSESSMENT\n\nA Quirk's usefulness depends partly on the work environment and the user's training. An ability suited to search and rescue may be less useful in close combat; an ability that excels in one environment may create hazards in another. Occupational assessment can consider physical demands, likely risks, control, stamina, accessibility, and whether suitable equipment or a team role is available.\n\nAssessment should not become a rigid judgement of a person's worth. Students may discover new applications through safe experimentation and mentorship. A person who does not fit the conventional image of a hero may still contribute through logistics, investigation, medical work, support engineering, education, or community service. Avoid assuming a Quirk's name reveals its full capabilities or that a single test predicts a lifetime career.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 473,
+          "insertion_order": 32000,
+          "keys": [
+            "Quirk compatibility assessment",
+            "hero work assessment",
+            "Quirk fitness evaluation",
+            "Quirk occupational suitability"
+          ],
+          "name": "MHA.308 | Hero Work and Quirk Compatibility Assessments",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.309 | Hero Agencies: Dispatch and Patrol Coordination",
+          "constant": false,
+          "content": "DISPATCH AND PATROL COORDINATION\n\nAgencies organise patrol coverage and respond to calls through communications and dispatch procedures. A report may come from a civilian, police officer, emergency service, another hero, or an automated alert. Dispatch staff must assess the urgency, location, available responders, and possible hazards before assigning a team. The first description may be incomplete or wrong.\n\nA patrol hero can be diverted from one task to another, but doing so may leave another area uncovered. Large incidents require coordination across agencies and public services. Communication can fail because of damaged infrastructure, interference, panic, or conflicting instructions. A hero may not arrive immediately simply because the plot needs them. Track location, travel time, assignment, and the information the responder has received.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 474,
+          "insertion_order": 32100,
+          "keys": [
+            "hero dispatch",
+            "patrol coordination",
+            "agency dispatch",
+            "hero callouts"
+          ],
+          "name": "MHA.309 | Hero Agencies: Dispatch and Patrol Coordination",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.310 | Hero Society: Quirk-Related Family Support",
+          "constant": false,
+          "content": "FAMILIES AND QUIRK MANIFESTATION\n\nA child's Quirk can shape family routines, expectations, and relationships. Parents may need guidance on safe handling, access to specialist care, or how to discuss a difficult manifestation without making the child feel defined by it. Inherited traits can create comparisons between siblings or pressure to meet a family expectation, but inheritance does not determine personality or guarantee a particular outcome.\n\nThe Todoroki family provides a major example of how ambition and parental control can turn a child's Quirk into a source of harm. Other families may have supportive, indifferent, or complicated responses. Do not generalise one abusive household into the standard experience of all Quirk-bearing children. A custom character's family history should be established individually, including who knows about their ability, how it manifested, and what support they received.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 475,
+          "insertion_order": 32200,
+          "keys": [
+            "Quirk family support",
+            "Quirk inheritance family",
+            "Quirk child family life",
+            "family Quirk manifestation"
+          ],
+          "name": "MHA.310 | Hero Society: Quirk-Related Family Support",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.311 | Hero Society: Public Education About Quirk Safety",
+          "constant": false,
+          "content": "PUBLIC EDUCATION AND QUIRK SAFETY\n\nIn a society where most people have Quirks, public education includes practical awareness of how to live safely around a wide range of abilities. Schools, families, medical professionals, and public agencies may teach basic first aid, safe boundaries, emergency reporting, and respect for people with unusual bodies or needs. The specific curriculum varies by age and institution.\n\nSafety education does not replace professional hero training. Civilians should not be expected to restrain a dangerous villain or use a Quirk beyond their ability. A useful lesson may teach a student to recognise when a Quirk is out of control, move away from a hazard, or summon help. Avoid assuming all citizens are trained in combat simply because Quirks are common.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 476,
+          "insertion_order": 32300,
+          "keys": [
+            "Quirk safety education",
+            "civilian Quirk safety",
+            "school Quirk education",
+            "Quirk first aid"
+          ],
+          "name": "MHA.311 | Hero Society: Public Education About Quirk Safety",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.312 | Hero Society: Public Trust and Accountability",
+          "constant": false,
+          "content": "PUBLIC TRUST AND HERO ACCOUNTABILITY\n\nPublic trust in professional heroes is earned through reliable service, transparent communication, and accountability when something goes wrong. A hero may make a difficult decision under pressure, but the public and the institutions responsible for oversight can still examine the outcome. A celebrated record does not make someone immune from criticism, and a single mistake does not always define an entire career.\n\nAccountability may include internal reviews, police investigations, licensing consequences, compensation, public explanations, or changes in training. Each process has a distinct role. The Commission, police, agency, courts, and media are not interchangeable. A campaign should identify who has authority to review a particular act and what information is available. Preserve disagreement and uncertainty while evidence is gathered rather than deciding that the most popular account must be true.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 477,
+          "insertion_order": 32400,
+          "keys": [
+            "public trust in heroes",
+            "hero accountability",
+            "hero misconduct",
+            "hero oversight"
+          ],
+          "name": "MHA.312 | Hero Society: Public Trust and Accountability",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.313 | Hero Society: The Meaning of a Hero",
+          "constant": false,
+          "content": "THE MEANING OF A HERO IN DAILY LIFE\n\nThe setting repeatedly tests the idea that a hero is defined by more than combat success or public recognition. Courage can involve protecting a stranger, admitting a mistake, remaining with a frightened person, or doing uncelebrated work after a disaster. Some people make a profession of heroism; others act with compassion without seeking a licence, title, or audience.\n\nThe distinction does not erase the legal and practical requirements of professional hero work. A good intention is not automatically a safe intervention, and courage does not remove the need for training. The story's recurring ethical question is how a person responds to someone in need and whether institutions make that response possible. Use this theme to inform character conflict without turning every scene into a speech about heroism.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 478,
+          "insertion_order": 32500,
+          "keys": [
+            "meaning of a hero",
+            "hero identity",
+            "heroism beyond combat",
+            "saving versus winning"
+          ],
+          "name": "MHA.313 | Hero Society: The Meaning of a Hero",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.314 | Hero Society: Student Protection and Media Exposure",
+          "constant": false,
+          "content": "STUDENT HEROES AND PUBLIC EXPOSURE\n\nHero students may become recognisable through school events, public rescues, examinations, internships, or major incidents. Media attention can create opportunity but also risk: students may be approached by reporters, targeted by villains, or pressured to maintain a public image before they have chosen a professional identity. Schools and guardians have responsibilities to protect minors and manage the consequences of exposure.\n\nA student appearing in a news report does not mean their entire life is public property. Private family details, medical information, and unverified allegations should remain protected. Different students may respond to attention with pride, anxiety, avoidance, or strategic public engagement. Keep the scale of attention plausible for the event and distinguish local recognition from national celebrity.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 479,
+          "insertion_order": 32600,
+          "keys": [
+            "student hero media exposure",
+            "U.A. student privacy",
+            "student hero public attention",
+            "young heroes media"
+          ],
+          "name": "MHA.314 | Hero Society: Student Protection and Media Exposure",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.315 | Hero Society: The Relationship Between School and Agency",
+          "constant": false,
+          "content": "SCHOOLS AND HERO AGENCIES\n\nHero schools and professional agencies interact through internships, work studies, guest instruction, recruitment, and professional networks. These connections can help a student understand different career paths, but they must preserve the school's educational responsibility and the agency's duty of care. A popular hero cannot bypass school rules simply because they want a particular student on their team.\n\nA placement may expose a student to patrol, rescue, investigation, media work, or equipment practice. The agency's needs and the student's learning objectives may not always align. Teachers can question whether a placement is suitable, while students may discover that a prestigious agency's culture does not fit them. Preserve the difference between an offer, a temporary placement, a paid role, and a long-term career contract.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 480,
+          "insertion_order": 32700,
+          "keys": [
+            "school agency relationship",
+            "U.A. hero agency partnerships",
+            "school placements",
+            "professional education"
+          ],
+          "name": "MHA.315 | Hero Society: The Relationship Between School and Agency",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.316 | Hero Society: Records of Villain Incidents",
+          "constant": false,
+          "content": "VILLAIN INCIDENT RECORDS AND PUBLIC STATISTICS\n\nAuthorities may maintain records of villain incidents, arrests, damage, injuries, and patterns of criminal activity. Such records can support prevention, resource allocation, and investigation, but they are not perfect accounts of all crime. Some incidents go unreported, some are misclassified, and some information is withheld during an active case.\n\nA ranking or statistic may hide differences between regions, threat types, and reporting practices. A high number of recorded incidents does not necessarily mean a community is inherently more dangerous. Data should be interpreted alongside local context and evidence. Characters may encounter reports or public dashboards, but they should not have access to confidential records without a plausible role or permission.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 481,
+          "insertion_order": 32800,
+          "keys": [
+            "villain incident records",
+            "criminal case records",
+            "hero crime statistics",
+            "incident database"
+          ],
+          "name": "MHA.316 | Hero Society: Records of Villain Incidents",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.317 | Hero Society: Support for Families of Heroes",
+          "constant": false,
+          "content": "FAMILIES AND THE COST OF HERO WORK\n\nProfessional hero work affects families through irregular schedules, injury risk, public exposure, relocation, and the emotional burden of waiting during dangerous incidents. A hero's relatives may be proud of their work, worried about their safety, frustrated by absences, or uncomfortable with public attention. Their response depends on their own values and circumstances.\n\nAgencies and public services may provide practical support in some circumstances, but the source material does not establish a universal benefits system covering every hero family. Do not invent standard compensation or automatic protective details. Family members are not merely background motivation for the hero; they have their own lives and boundaries. A relative's knowledge of an operation should be based on what was actually shared with them.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 482,
+          "insertion_order": 32900,
+          "keys": [
+            "hero family support",
+            "families of injured heroes",
+            "hero work family impact",
+            "hero dependants"
+          ],
+          "name": "MHA.317 | Hero Society: Support for Families of Heroes",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.318 | Hero Society: Transition from Student to Professional",
+          "constant": false,
+          "content": "THE TRANSITION FROM STUDENT TO PROFESSIONAL HERO\n\nGraduation is a change in responsibility, not an instant transformation into an expert. A new professional must learn agency procedures, public accountability, case management, and the consequences of independent decisions. Skills developed at school remain important, but field work introduces pressures that examinations cannot fully simulate.\n\nFormer classmates may take different routes, specialise in different areas, or join different agencies. Some may continue studying, enter support work, or delay full professional activity. A student campaign should not assume the adult epilogue outcomes. A later campaign should use the established professional identities while allowing room for individual growth and original events.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 483,
+          "insertion_order": 33000,
+          "keys": [
+            "student to professional hero transition",
+            "hero graduation",
+            "new professional heroes",
+            "graduating hero students"
+          ],
+          "name": "MHA.318 | Hero Society: Transition from Student to Professional",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MHA.319 | Hero Society: Quirk-Inheritance and Family Records",
+          "constant": false,
+          "content": "QUIRK INHERITANCE AND FAMILY RECORDS\n\nQuirk inheritance is influenced by family traits, but the relationship between parents' abilities and a child's eventual Quirk is not a simple guarantee. Families may discuss similarities, combinations, and unusual manifestations, while medical specialists may record relevant history. These records can be useful for care and training, but they do not provide a complete prediction of future ability.\n\nFamily histories can also be private or contested. A person may not know a biological parent's Quirk, may be estranged from relatives, or may have received incomplete information. Do not assume every school or agency possesses a full family pedigree. Treat inherited traits as one part of a character's biology and history, not as a deterministic script for personality, morality, or destiny.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MHA.Universal Lorebook"
+          },
+          "id": 484,
+          "insertion_order": 33100,
+          "keys": [
+            "Quirk inheritance family records",
+            "Quirk genetics records",
+            "Quirk factor family history",
+            "Quirk pedigree"
+          ],
+          "name": "MHA.319 | Hero Society: Quirk-Inheritance and Family Records",
           "position": "before_char",
           "secondary_keys": [],
           "selective": false,

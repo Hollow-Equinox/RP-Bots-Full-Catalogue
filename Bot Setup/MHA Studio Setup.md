@@ -56,7 +56,7 @@ anime
 
 **Lorebook summary** (`char_book_summary`; maximum 600 characters)
 ```text
-Factual My Hero Academia setting reference with 258 entries, covering manga continuity through the extended Chapter 431 epilogue, Quirk society, hero education and licensing, U.A. and other schools, professional hero agencies, police and emergency services, villains and criminal organisations, named characters and families, locations, historical events, and the post-war reconstruction period. Vigilantes material is separately identified as optional prequel continuity.
+Factual My Hero Academia setting reference with 319 entries, covering manga continuity through the extended Chapter 431 epilogue, Quirk society, hero education and licensing, U.A. and other schools, professional hero agencies, police and emergency services, villains and criminal organisations, named characters and families, locations, historical events, and the post-war reconstruction period. Vigilantes material is separately identified as optional prequel continuity.
 ```
 
 This summary is a Studio field only. It is deliberately absent from the import JSON. Keep **Show Lorebook entries publicly** OFF; the summary and the actual entry contents have separate visibility controls.
@@ -137,7 +137,7 @@ Game
 
 **Lorebook summary** (`char_book_summary`; maximum 600 characters)
 ```text
-Combined RPG deployment reference with 423 entries across two complementary books: the 165-entry MHA RPG System Lorebook governs character creation, attributes, Quirk techniques, training, progression, combat, injury, recovery, equipment, inventory, resources, quests, relationships, and campaign-state procedures; the 258-entry MHA Universal Lorebook supplies factual setting, character, faction, institution, location, and chronology information. The two books serve different purposes and must both be attached.
+Combined RPG deployment reference with 484 entries across two complementary books: the 165-entry MHA RPG System Lorebook governs character creation, attributes, Quirk techniques, training, progression, combat, injury, recovery, equipment, inventory, resources, quests, relationships, and campaign-state procedures; the 319-entry MHA Universal Lorebook supplies factual setting, character, faction, institution, location, and chronology information. The two books serve different purposes and must both be attached.
 ```
 
 This summary is a Studio field only and is deliberately absent from the import JSON. Keep **Show Lorebook entries publicly** OFF. Attach both the MHA RPG System Lorebook and the MHA Universal Lorebook; do not expose their entries or trigger keys publicly.

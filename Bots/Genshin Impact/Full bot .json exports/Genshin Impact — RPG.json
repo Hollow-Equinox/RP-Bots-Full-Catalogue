@@ -81,7 +81,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 2,
-          "insertion_order": 100,
+          "insertion_order": 200,
           "keys": [
             "canon scope",
             "Version 7.2",
@@ -105,7 +105,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 3,
-          "insertion_order": 100,
+          "insertion_order": 300,
           "keys": [
             "Anemo",
             "Geo",
@@ -133,7 +133,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 4,
-          "insertion_order": 100,
+          "insertion_order": 400,
           "keys": [
             "Vision",
             "Visions",
@@ -157,7 +157,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 5,
-          "insertion_order": 100,
+          "insertion_order": 500,
           "keys": [
             "Gnosis",
             "Gnoses",
@@ -181,7 +181,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 6,
-          "insertion_order": 100,
+          "insertion_order": 600,
           "keys": [
             "Seven Archons",
             "Archons",
@@ -210,7 +210,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 7,
-          "insertion_order": 100,
+          "insertion_order": 700,
           "keys": [
             "Celestia",
             "Heavenly Principles",
@@ -234,7 +234,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 8,
-          "insertion_order": 100,
+          "insertion_order": 800,
           "keys": [
             "Archon War",
             "War of the Archons",
@@ -251,14 +251,14 @@
           "case_sensitive": false,
           "comment": "GI.009 | Khaenri'ah",
           "constant": true,
-          "content": "KHAENRI'AH\n\nKhaenri'ah was an ancient civilisation that existed without the ordinary structure of an Archon-ruled nation. Its people developed advanced craft, alchemy, machines, and other forms of power. It was destroyed in the catastrophe roughly five hundred years before the main game-era events.\n\nKhaenri'ah's history is bound to the Cataclysm, the Abyss, the curse afflicting some of its people, and the origins or actions of several major figures. Public accounts are fragmentary. A character should not know its full history merely because it appears in a lore reference.",
+          "content": "KHAENRI'AH — HISTORICAL OVERVIEW\n\nKhaenri'ah was an ancient human civilisation that existed outside the ordinary structure of the Seven Archon-governed nations. It had no ruling Archon and developed a distinctive civilisation through human institutions, alchemy, advanced machinery, and methods of power that did not simply depend on a nation's patron deity. Its history reaches far beyond the five-hundred-year-old Cataclysm, although the surviving record is incomplete and many details remain contested or deliberately concealed.\n\nThe civilisation is associated with successive royal dynasties, commonly discussed as the Crimson Moon Dynasty and the Eclipse Dynasty. The names, chronology, and political meaning of these periods should be treated carefully: not every surviving symbol or later account provides a complete history. King Irmin is a major royal figure in the surviving narrative, while the Five Sinners represent another layer of Khaenri'ahn power and knowledge. Their roles, motives, and relationships to the royal state are not all fully documented.\n\nKhaenri'ah developed the Art of Khemia, sophisticated alchemical practices, and advanced machines. Its creations include forms of artificial life and devices whose functions continued to operate long after the civilisation's destruction. Rhinedottir, known as Gold, is associated with Khemia and with the creation of beings such as Albedo and Durin. Khaenri'ah's technical achievements should not be reduced to ordinary machinery or treated as proof that every alchemical question has a known answer.\n\nThe Cataclysm roughly five centuries before the main game-era story devastated Khaenri'ah and brought catastrophe across Teyvat. The event is connected to Abyssal forces, the destruction of the nation, and a curse imposed on survivors. The consequences differ by ancestry: pure-blooded Khaenri'ahns are associated with an immortal curse, while people of mixed or outside ancestry were transformed into Hilichurls. The exact experience of every survivor is not identical, and the curse's nature is not fully understood by ordinary people.\n\nThe Abyss Order has historical ties to Khaenri'ah and to survivors such as Chlothar Alberich, but it is not identical to the Abyss itself. Dainsleif, the Alberich lineage, Halfdan, and other surviving figures preserve different fragments of the nation's history. Their testimony may conflict or be limited by personal knowledge. A character must not know the entire truth merely because this reference contains it.\n\nFor campaigns, separate confirmed facts from inference. The existence of the nation, its human character, its advanced arts, the Cataclysm, and the curse are established. Precise political chronology, the full motives of the Five Sinners, the complete cause of every catastrophe, and many details of the civilisation's everyday life remain incomplete.",
           "enabled": true,
           "extensions": {
             "selectiveLogic": 0,
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 9,
-          "insertion_order": 100,
+          "insertion_order": 900,
           "keys": [
             "Khaenri'ah",
             "Khaenriah",
@@ -282,7 +282,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 10,
-          "insertion_order": 100,
+          "insertion_order": 1000,
           "keys": [
             "Cataclysm",
             "five hundred years ago",
@@ -306,7 +306,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 11,
-          "insertion_order": 100,
+          "insertion_order": 1100,
           "keys": [
             "Abyss",
             "Abyssal power",
@@ -330,7 +330,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 12,
-          "insertion_order": 100,
+          "insertion_order": 1200,
           "keys": [
             "Abyss Order",
             "Abyss Herald",
@@ -355,7 +355,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 13,
-          "insertion_order": 100,
+          "insertion_order": 1300,
           "keys": [
             "Irminsul",
             "world tree",
@@ -380,7 +380,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 14,
-          "insertion_order": 100,
+          "insertion_order": 1400,
           "keys": [
             "Ley Lines",
             "ley line disorder",
@@ -405,7 +405,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 15,
-          "insertion_order": 100,
+          "insertion_order": 1500,
           "keys": [
             "Dragon Sovereigns",
             "Dragon Sovereign",
@@ -429,7 +429,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 16,
-          "insertion_order": 100,
+          "insertion_order": 1600,
           "keys": [
             "Traveler",
             "Aether",
@@ -454,7 +454,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 17,
-          "insertion_order": 100,
+          "insertion_order": 1700,
           "keys": [
             "Paimon",
             "Emergency Food",
@@ -477,7 +477,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 18,
-          "insertion_order": 100,
+          "insertion_order": 1800,
           "keys": [
             "Descender",
             "Descenders",
@@ -502,7 +502,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 19,
-          "insertion_order": 100,
+          "insertion_order": 1900,
           "keys": [
             "Fatui",
             "Fatui agents",
@@ -526,7 +526,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 20,
-          "insertion_order": 100,
+          "insertion_order": 2000,
           "keys": [
             "Fatui Harbingers",
             "Harbingers",
@@ -549,7 +549,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 21,
-          "insertion_order": 100,
+          "insertion_order": 2100,
           "keys": [
             "Hexenzirkel",
             "Witches' Tea Party",
@@ -572,7 +572,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 22,
-          "insertion_order": 100,
+          "insertion_order": 2200,
           "keys": [
             "Adventurers' Guild",
             "Katheryne",
@@ -596,7 +596,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 23,
-          "insertion_order": 100,
+          "insertion_order": 2300,
           "keys": [
             "Mondstadt",
             "Nation of Freedom",
@@ -619,7 +619,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 24,
-          "insertion_order": 100,
+          "insertion_order": 2400,
           "keys": [
             "Mondstadt City",
             "Cider Lake",
@@ -643,7 +643,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 25,
-          "insertion_order": 100,
+          "insertion_order": 2500,
           "keys": [
             "Knights of Favonius",
             "Favonius Knights",
@@ -669,7 +669,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 26,
-          "insertion_order": 100,
+          "insertion_order": 2600,
           "keys": [
             "Church of Favonius",
             "Barbatos",
@@ -693,7 +693,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 27,
-          "insertion_order": 100,
+          "insertion_order": 2700,
           "keys": [
             "Dragonspine",
             "Durin",
@@ -717,7 +717,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 28,
-          "insertion_order": 100,
+          "insertion_order": 2800,
           "keys": [
             "Liyue",
             "Nation of Contracts",
@@ -740,7 +740,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 29,
-          "insertion_order": 100,
+          "insertion_order": 2900,
           "keys": [
             "Liyue Harbor",
             "Yujing Terrace",
@@ -764,7 +764,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 30,
-          "insertion_order": 100,
+          "insertion_order": 3000,
           "keys": [
             "Liyue Qixing",
             "Qixing",
@@ -790,7 +790,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 31,
-          "insertion_order": 100,
+          "insertion_order": 3100,
           "keys": [
             "Adepti",
             "Adeptus",
@@ -818,7 +818,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 32,
-          "insertion_order": 100,
+          "insertion_order": 3200,
           "keys": [
             "Morax",
             "Rex Lapis",
@@ -842,7 +842,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 33,
-          "insertion_order": 100,
+          "insertion_order": 3300,
           "keys": [
             "Inazuma",
             "Nation of Eternity",
@@ -865,7 +865,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 34,
-          "insertion_order": 100,
+          "insertion_order": 3400,
           "keys": [
             "Raiden Shogun",
             "Raiden Ei",
@@ -890,7 +890,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 35,
-          "insertion_order": 100,
+          "insertion_order": 3500,
           "keys": [
             "Tri-Commission",
             "Yashiro Commission",
@@ -914,7 +914,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 36,
-          "insertion_order": 100,
+          "insertion_order": 3600,
           "keys": [
             "Watatsumi Island",
             "Resistance",
@@ -937,7 +937,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 37,
-          "insertion_order": 100,
+          "insertion_order": 3700,
           "keys": [
             "Sumeru",
             "Nation of Wisdom",
@@ -960,7 +960,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 38,
-          "insertion_order": 100,
+          "insertion_order": 3800,
           "keys": [
             "Sumeru Akademiya",
             "Akademiya",
@@ -989,7 +989,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 39,
-          "insertion_order": 100,
+          "insertion_order": 3900,
           "keys": [
             "Nahida",
             "Lesser Lord Kusanali",
@@ -1013,7 +1013,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 40,
-          "insertion_order": 100,
+          "insertion_order": 4000,
           "keys": [
             "Forest Rangers",
             "Tighnari",
@@ -1038,7 +1038,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 41,
-          "insertion_order": 100,
+          "insertion_order": 4100,
           "keys": [
             "Great Red Sand",
             "Deshret",
@@ -1062,7 +1062,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 42,
-          "insertion_order": 100,
+          "insertion_order": 4200,
           "keys": [
             "Fontaine",
             "Nation of Justice",
@@ -1085,7 +1085,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 43,
-          "insertion_order": 100,
+          "insertion_order": 4300,
           "keys": [
             "Court of Fontaine",
             "Opera Epiclese",
@@ -1109,7 +1109,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 44,
-          "insertion_order": 100,
+          "insertion_order": 4400,
           "keys": [
             "Neuvillette",
             "Iudex",
@@ -1133,7 +1133,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 45,
-          "insertion_order": 100,
+          "insertion_order": 4500,
           "keys": [
             "Furina",
             "Focalors",
@@ -1157,7 +1157,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 46,
-          "insertion_order": 100,
+          "insertion_order": 4600,
           "keys": [
             "Oratrice Mecanique d'Analyse Cardinale",
             "Oratrice",
@@ -1180,7 +1180,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 47,
-          "insertion_order": 100,
+          "insertion_order": 4700,
           "keys": [
             "Melusines",
             "Elynas",
@@ -1203,7 +1203,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 48,
-          "insertion_order": 100,
+          "insertion_order": 4800,
           "keys": [
             "Natlan",
             "Nation of War",
@@ -1227,7 +1227,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 49,
-          "insertion_order": 100,
+          "insertion_order": 4900,
           "keys": [
             "Six Tribes",
             "Children of Echoes",
@@ -1254,7 +1254,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 50,
-          "insertion_order": 100,
+          "insertion_order": 5000,
           "keys": [
             "Saurians",
             "Natlan saurian",
@@ -1279,7 +1279,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 51,
-          "insertion_order": 100,
+          "insertion_order": 5100,
           "keys": [
             "Ode of Resurrection",
             "Night Kingdom",
@@ -1303,7 +1303,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 52,
-          "insertion_order": 100,
+          "insertion_order": 5200,
           "keys": [
             "Mavuika",
             "Pyro Archon",
@@ -1326,7 +1326,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 53,
-          "insertion_order": 100,
+          "insertion_order": 5300,
           "keys": [
             "Nod-Krai",
             "Nod Krai",
@@ -1351,7 +1351,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 54,
-          "insertion_order": 100,
+          "insertion_order": 5400,
           "keys": [
             "Lempo Isle",
             "Hiisi Island",
@@ -1375,7 +1375,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 55,
-          "insertion_order": 100,
+          "insertion_order": 5500,
           "keys": [
             "Lightkeepers",
             "Nod-Krai Lightkeepers",
@@ -1398,7 +1398,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 56,
-          "insertion_order": 100,
+          "insertion_order": 5600,
           "keys": [
             "Frostmoon Scions",
             "Frostmoon",
@@ -1422,7 +1422,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 57,
-          "insertion_order": 100,
+          "insertion_order": 5700,
           "keys": [
             "Snezhnaya",
             "Nation of Eternal Winter",
@@ -1445,7 +1445,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 58,
-          "insertion_order": 100,
+          "insertion_order": 5800,
           "keys": [
             "Novokitezhgrad",
             "Wingspan Peak",
@@ -1468,7 +1468,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 59,
-          "insertion_order": 100,
+          "insertion_order": 5900,
           "keys": [
             "Chapter VII",
             "Hour of Ruin",
@@ -1493,7 +1493,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 60,
-          "insertion_order": 100,
+          "insertion_order": 6000,
           "keys": [
             "character knowledge",
             "knowledge boundary",
@@ -1517,7 +1517,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 61,
-          "insertion_order": 100,
+          "insertion_order": 6100,
           "keys": [
             "canon divergence",
             "alternate timeline",
@@ -1541,7 +1541,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 62,
-          "insertion_order": 100,
+          "insertion_order": 6200,
           "keys": [
             "Teleport Waypoint",
             "Statue of The Seven",
@@ -1565,7 +1565,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 63,
-          "insertion_order": 100,
+          "insertion_order": 6300,
           "keys": [
             "Traveler companions",
             "party members",
@@ -1588,7 +1588,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 64,
-          "insertion_order": 100,
+          "insertion_order": 6400,
           "keys": [
             "Fatui research",
             "Delusion factory",
@@ -1611,7 +1611,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 65,
-          "insertion_order": 100,
+          "insertion_order": 6500,
           "keys": [
             "Pneuma",
             "Ousia",
@@ -1635,7 +1635,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 66,
-          "insertion_order": 100,
+          "insertion_order": 6600,
           "keys": [
             "Natlan tribes",
             "Children of Echoes",
@@ -1662,7 +1662,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 67,
-          "insertion_order": 100,
+          "insertion_order": 6700,
           "keys": [
             "Royal Energy Commission",
             "Mitya",
@@ -1685,7 +1685,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 68,
-          "insertion_order": 100,
+          "insertion_order": 6800,
           "keys": [
             "Special Assignments Battalion",
             "Valeriy",
@@ -1708,7 +1708,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 69,
-          "insertion_order": 100,
+          "insertion_order": 6900,
           "keys": [
             "Traveler elements",
             "Statue of The Seven",
@@ -1731,7 +1731,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 70,
-          "insertion_order": 100,
+          "insertion_order": 7000,
           "keys": [
             "Elemental Reactions",
             "Vaporize",
@@ -1763,7 +1763,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 71,
-          "insertion_order": 100,
+          "insertion_order": 7100,
           "keys": [
             "Elemental Mastery",
             "Elemental Skill",
@@ -1786,7 +1786,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 72,
-          "insertion_order": 100,
+          "insertion_order": 7200,
           "keys": [
             "Sword",
             "Claymore",
@@ -1813,7 +1813,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 73,
-          "insertion_order": 100,
+          "insertion_order": 7300,
           "keys": [
             "Artifacts",
             "artifact sets",
@@ -1837,7 +1837,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 74,
-          "insertion_order": 100,
+          "insertion_order": 7400,
           "keys": [
             "Adventure Rank",
             "Adventurer Rank",
@@ -1860,7 +1860,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 75,
-          "insertion_order": 100,
+          "insertion_order": 7500,
           "keys": [
             "Delusion",
             "Delusions",
@@ -1884,7 +1884,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 76,
-          "insertion_order": 100,
+          "insertion_order": 7600,
           "keys": [
             "Mora",
             "Mora economy",
@@ -1907,7 +1907,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 77,
-          "insertion_order": 100,
+          "insertion_order": 7700,
           "keys": [
             "Snezhnaya railway",
             "Royal Railway",
@@ -1930,7 +1930,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 78,
-          "insertion_order": 100,
+          "insertion_order": 7800,
           "keys": [
             "Nails of Retribution",
             "nations unite",
@@ -1954,7 +1954,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 79,
-          "insertion_order": 100,
+          "insertion_order": 7900,
           "keys": [
             "ordinary life",
             "daily life in Teyvat",
@@ -1977,7 +1977,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 80,
-          "insertion_order": 100,
+          "insertion_order": 8000,
           "keys": [
             "Teyvat cuisine",
             "Mondstadt food",
@@ -2005,7 +2005,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 81,
-          "insertion_order": 100,
+          "insertion_order": 8100,
           "keys": [
             "World Quest",
             "Regional Chronicle",
@@ -2028,7 +2028,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 82,
-          "insertion_order": 100,
+          "insertion_order": 8200,
           "keys": [
             "Genshin RPG System Lorebook",
             "setting facts versus mechanics",
@@ -2051,7 +2051,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 83,
-          "insertion_order": 100,
+          "insertion_order": 8300,
           "keys": [
             "Venti",
             "Jean",
@@ -2082,7 +2082,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 84,
-          "insertion_order": 100,
+          "insertion_order": 8400,
           "keys": [
             "Zhongli",
             "Ningguang",
@@ -2113,7 +2113,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 85,
-          "insertion_order": 100,
+          "insertion_order": 8500,
           "keys": [
             "Raiden Ei",
             "Yae Miko",
@@ -2143,7 +2143,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 86,
-          "insertion_order": 100,
+          "insertion_order": 8600,
           "keys": [
             "Nahida",
             "Alhaitham",
@@ -2174,7 +2174,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 87,
-          "insertion_order": 100,
+          "insertion_order": 8700,
           "keys": [
             "Furina",
             "Neuvillette",
@@ -2204,7 +2204,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 88,
-          "insertion_order": 100,
+          "insertion_order": 8800,
           "keys": [
             "Mavuika",
             "Xilonen",
@@ -2233,7 +2233,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 89,
-          "insertion_order": 100,
+          "insertion_order": 8900,
           "keys": [
             "Flins",
             "Lauma",
@@ -2262,7 +2262,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 90,
-          "insertion_order": 100,
+          "insertion_order": 9000,
           "keys": [
             "Dainsleif",
             "Bough Keeper",
@@ -2285,7 +2285,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 91,
-          "insertion_order": 100,
+          "insertion_order": 9100,
           "keys": [
             "Spina di Rosula",
             "Navia",
@@ -2309,7 +2309,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 92,
-          "insertion_order": 100,
+          "insertion_order": 9200,
           "keys": [
             "Fortress of Meropide",
             "Wriothesley",
@@ -2332,7 +2332,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 93,
-          "insertion_order": 100,
+          "insertion_order": 9300,
           "keys": [
             "Narzissenkreuz Ordo",
             "Narzissenkreuz",
@@ -2356,7 +2356,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 94,
-          "insertion_order": 100,
+          "insertion_order": 9400,
           "keys": [
             "Eremites",
             "Desert mercenaries",
@@ -2379,7 +2379,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 95,
-          "insertion_order": 100,
+          "insertion_order": 9500,
           "keys": [
             "Yaksha",
             "Xiao",
@@ -2405,7 +2405,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 96,
-          "insertion_order": 100,
+          "insertion_order": 9600,
           "keys": [
             "Pneumousia mechanism",
             "Pneuma block",
@@ -2429,7 +2429,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 97,
-          "insertion_order": 100,
+          "insertion_order": 9700,
           "keys": [
             "Akasha",
             "Akasha Terminal",
@@ -2452,7 +2452,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 98,
-          "insertion_order": 100,
+          "insertion_order": 9800,
           "keys": [
             "Enkanomiya",
             "Watatsumi underground",
@@ -2475,7 +2475,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 99,
-          "insertion_order": 100,
+          "insertion_order": 9900,
           "keys": [
             "The Chasm",
             "Underground Mines",
@@ -2498,7 +2498,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 100,
-          "insertion_order": 100,
+          "insertion_order": 10000,
           "keys": [
             "Desert of Hadramaveth",
             "King Deshret",
@@ -2521,7 +2521,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 101,
-          "insertion_order": 100,
+          "insertion_order": 10100,
           "keys": [
             "Sea of Bygone Eras",
             "Remuria",
@@ -2544,7 +2544,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 102,
-          "insertion_order": 100,
+          "insertion_order": 10200,
           "keys": [
             "Akademiya reorganisation",
             "Grand Sage Azar",
@@ -2567,7 +2567,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 103,
-          "insertion_order": 100,
+          "insertion_order": 10300,
           "keys": [
             "Fontaine prophecy",
             "Primordial Sea",
@@ -2591,7 +2591,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 104,
-          "insertion_order": 100,
+          "insertion_order": 10400,
           "keys": [
             "Natlan Abyss war",
             "Night Kingdom crisis",
@@ -2614,7 +2614,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 105,
-          "insertion_order": 100,
+          "insertion_order": 10500,
           "keys": [
             "Snezhnaya cities",
             "industrial Snezhnaya",
@@ -2637,7 +2637,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 106,
-          "insertion_order": 100,
+          "insertion_order": 10600,
           "keys": [
             "quest progress",
             "encountered character",
@@ -2661,7 +2661,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 107,
-          "insertion_order": 100,
+          "insertion_order": 10700,
           "keys": [
             "regional reputation",
             "Reputation",
@@ -2686,7 +2686,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 108,
-          "insertion_order": 100,
+          "insertion_order": 10800,
           "keys": [
             "Traveler reputation",
             "Honorary Knight",
@@ -2710,7 +2710,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 109,
-          "insertion_order": 100,
+          "insertion_order": 10900,
           "keys": [
             "Ruin Guard",
             "Ruin Grader",
@@ -2735,7 +2735,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 110,
-          "insertion_order": 100,
+          "insertion_order": 11000,
           "keys": [
             "Adeptal arts",
             "adeptal energy",
@@ -2759,7 +2759,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 111,
-          "insertion_order": 100,
+          "insertion_order": 11100,
           "keys": [
             "Snezhnaya government",
             "Tsarist state",
@@ -2783,7 +2783,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 112,
-          "insertion_order": 100,
+          "insertion_order": 11200,
           "keys": [
             "Snezhnaya military units",
             "Valeriy",
@@ -2806,7 +2806,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 113,
-          "insertion_order": 100,
+          "insertion_order": 11300,
           "keys": [
             "unresolved mysteries",
             "Teyvat mysteries",
@@ -2829,7 +2829,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 114,
-          "insertion_order": 100,
+          "insertion_order": 11400,
           "keys": [
             "Wish",
             "Wishes",
@@ -2854,7 +2854,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 115,
-          "insertion_order": 100,
+          "insertion_order": 11500,
           "keys": [
             "Constellation",
             "Constellations",
@@ -2878,7 +2878,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 116,
-          "insertion_order": 100,
+          "insertion_order": 11600,
           "keys": [
             "Serenitea Pot",
             "Realm Within",
@@ -2901,7 +2901,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 117,
-          "insertion_order": 100,
+          "insertion_order": 11700,
           "keys": [
             "Genius Invokation TCG",
             "The Cat's Tail",
@@ -2924,7 +2924,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 118,
-          "insertion_order": 100,
+          "insertion_order": 11800,
           "keys": [
             "Abyss sibling",
             "Prince of the Abyss",
@@ -2948,7 +2948,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 119,
-          "insertion_order": 100,
+          "insertion_order": 11900,
           "keys": [
             "character build",
             "playable character identity",
@@ -2971,7 +2971,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 120,
-          "insertion_order": 100,
+          "insertion_order": 12000,
           "keys": [
             "source reliability",
             "canon uncertainty",
@@ -2994,7 +2994,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 121,
-          "insertion_order": 100,
+          "insertion_order": 12100,
           "keys": [
             "nation element",
             "Mondstadt Anemo",
@@ -3022,7 +3022,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 122,
-          "insertion_order": 100,
+          "insertion_order": 12200,
           "keys": [
             "Teyvat calendar",
             "festival dates",
@@ -3045,7 +3045,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 123,
-          "insertion_order": 100,
+          "insertion_order": 12300,
           "keys": [
             "Lantern Rite",
             "Windblume",
@@ -3070,7 +3070,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 124,
-          "insertion_order": 100,
+          "insertion_order": 12400,
           "keys": [
             "Traveler role",
             "Honorary titles",
@@ -3093,7 +3093,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 125,
-          "insertion_order": 100,
+          "insertion_order": 12500,
           "keys": [
             "death in Teyvat",
             "resurrection",
@@ -3116,7 +3116,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 126,
-          "insertion_order": 100,
+          "insertion_order": 12600,
           "keys": [
             "official Teyvat map",
             "Teyvat map",
@@ -3139,7 +3139,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 127,
-          "insertion_order": 100,
+          "insertion_order": 12700,
           "keys": [
             "Genshin Impact manga",
             "official manga",
@@ -3162,7 +3162,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 128,
-          "insertion_order": 100,
+          "insertion_order": 12800,
           "keys": [
             "first meeting",
             "unmet character",
@@ -3186,7 +3186,7 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 129,
-          "insertion_order": 100,
+          "insertion_order": 12900,
           "keys": [
             "unknown north",
             "world borders",
@@ -3209,13 +3209,2486 @@
             "goonpai_book": "GI.Universal Lorebook"
           },
           "id": 130,
-          "insertion_order": 100,
+          "insertion_order": 13000,
           "keys": [
             "Mora economy",
             "regional trade",
             "wages in Teyvat"
           ],
           "name": "GI.130 | Teyvat's Economy and Regional Currency",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.131 | Khaenri'ah: Dynastic History",
+          "constant": false,
+          "content": "KHAENRI'AH — DYNASTIC HISTORY\n\nKhaenri'ah's surviving historical references point to more than one royal period. The Crimson Moon Dynasty and the Eclipse Dynasty are important names in the nation's dynastic memory, but their exact succession, political transition, and relationship to every surviving ruin are not fully explained. Later discoveries provide fragments rather than a complete royal chronicle.\n\nA symbol associated with one dynasty may survive in architecture, equipment, records, or family traditions without revealing how ordinary people lived under that government. Avoid treating every Khaenri'ahn ruin as a direct representation of one single era. A campaign may explore a royal period as a historical setting, but should distinguish canon-confirmed events from original political details created for the campaign.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 295,
+          "insertion_order": 13100,
+          "keys": [
+            "Khaenri'ah dynasties",
+            "Crimson Moon Dynasty",
+            "Eclipse Dynasty",
+            "Khaenri'ah royal history"
+          ],
+          "name": "GI.131 | Khaenri'ah: Dynastic History",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.132 | The Crimson Moon Dynasty",
+          "constant": false,
+          "content": "THE CRIMSON MOON DYNASTY\n\nThe Crimson Moon Dynasty is one of the dynastic names associated with Khaenri'ah's ancient past. Its imagery survives as an important part of the civilisation's historical and symbolic record. The dynasty is often discussed in connection with Khaenri'ah's royal history and the wider mystery of the Cataclysm, but the available narrative does not provide a complete list of rulers, laws, or everyday political institutions.\n\nA character who recognises the Crimson Moon symbol may know only that it is connected to an older Khaenri'ahn period. The symbol alone does not grant knowledge of the dynasty's full history or political ideology. Keep the distinction between an artefact's appearance, later interpretation, and a confirmed historical account.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 296,
+          "insertion_order": 13200,
+          "keys": [
+            "Crimson Moon Dynasty",
+            "Crimson Moon",
+            "Khaenri'ah crimson moon"
+          ],
+          "name": "GI.132 | The Crimson Moon Dynasty",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.133 | The Eclipse Dynasty",
+          "constant": false,
+          "content": "THE ECLIPSE DYNASTY\n\nThe Eclipse Dynasty is associated with Khaenri'ah's later royal history and with the period remembered in accounts of the nation's fall. Its name appears in discussions of the monarchy and the symbols of the ancient civilisation. The relationship between the Eclipse Dynasty, King Irmin, and the Five Sinners is significant, but surviving information does not yet explain every change of power or the full structure of the court.\n\nDo not assume the dynasty's name itself describes a complete religious or astronomical doctrine. A character may encounter an eclipse motif without knowing its political meaning. Where a campaign uses Khaenri'ah before the Cataclysm, the dynasty's institutions and internal factions should be introduced carefully and should not be filled with unsupported canon claims.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 297,
+          "insertion_order": 13300,
+          "keys": [
+            "Eclipse Dynasty",
+            "Eclipse",
+            "Khaenri'ah Eclipse"
+          ],
+          "name": "GI.133 | The Eclipse Dynasty",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.134 | King Irmin",
+          "constant": false,
+          "content": "KING IRMIN\n\nKing Irmin is a royal figure associated with Khaenri'ah's late historical period. His name is part of the surviving record of the kingdom and its political turmoil. The monarchy existed within a civilisation that was not governed by one of the Seven Archons, and its rulers therefore cannot be treated as ordinary regional representatives of an Archon.\n\nThe available information about Irmin's reign, health, decisions, and relationship to the Five Sinners remains incomplete. References to him should be handled as fragments of a larger history, not as permission to invent a fully documented biography. A character who encounters his name in a ruin or record may recognise royal significance without understanding the events surrounding him.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 298,
+          "insertion_order": 13400,
+          "keys": [
+            "King Irmin",
+            "Irmin",
+            "Khaenri'ah king"
+          ],
+          "name": "GI.134 | King Irmin",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.135 | The Five Sinners of Khaenri'ah",
+          "constant": false,
+          "content": "THE FIVE SINNERS OF KHAENRI'AH\n\nThe Five Sinners are a group of powerful Khaenri'ahn figures whose identities and actions are tied to the civilisation's late history and the mysteries surrounding its destruction. Their names are associated with unusual titles and extraordinary knowledge or power. They include Rhinedottir, Hroptatyr, Vedrfolnir, Surtalogi, and Rerir.\n\nThe group should not be portrayed as a conventional council with a fully documented shared agenda. Their individual motives, relationships, and participation in the Cataclysm are not all known. Their titles and later revelations provide clues, but the narrator should distinguish direct confirmation from interpretations made by other characters. A survivor or scholar may know the identity of one Sinner without understanding the others.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 299,
+          "insertion_order": 13500,
+          "keys": [
+            "Five Sinners",
+            "Five Sinners of Khaenri'ah",
+            "Khaenri'ah Sinners"
+          ],
+          "name": "GI.135 | The Five Sinners of Khaenri'ah",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.136 | Rhinedottir — Gold",
+          "constant": false,
+          "content": "RHINEDOTTIR — GOLD\n\nRhinedottir, known by the name Gold, is a Khaenri'ahn alchemist associated with the Art of Khemia and the creation of artificial life. Her work is connected to Albedo and to the catastrophic creation of Durin. She is one of the Five Sinners, and her knowledge reaches into forms of alchemy that ordinary practitioners cannot reproduce.\n\nGold's creations demonstrate both the scale of Khaenri'ahn technical achievement and the ethical dangers of treating life as an experiment. Her motives and current whereabouts are not completely known. Do not equate every alchemist with Gold or assume that a student who studies alchemy can reproduce her work. Her methods, resources, and historical context are exceptional.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 300,
+          "insertion_order": 13600,
+          "keys": [
+            "Rhinedottir",
+            "Gold",
+            "Khaenri'ah alchemist Gold"
+          ],
+          "name": "GI.136 | Rhinedottir — Gold",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.137 | Hroptatyr",
+          "constant": false,
+          "content": "HROPTATYR\n\nHroptatyr is one of the Five Sinners of Khaenri'ah. The title and surviving references associate him with exceptional knowledge, but the full scope of his research, political role, and actions is not comprehensively documented. His existence is important to the wider history of the Sinners, yet the source material leaves substantial questions unresolved.\n\nDo not invent a complete biography, a catalogue of inventions, or a confirmed chain of command based only on the fact that he belongs to the group. Scholars and characters may form theories about his influence, but those theories should remain distinct from established facts. A Khaenri'ahn record bearing his name is evidence of a connection, not proof that its author understood his entire purpose.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 301,
+          "insertion_order": 13700,
+          "keys": [
+            "Hroptatyr",
+            "Hroptatyr the Wise",
+            "Khaenri'ah Sinner Hroptatyr"
+          ],
+          "name": "GI.137 | Hroptatyr",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.138 | Vedrfolnir",
+          "constant": false,
+          "content": "VEDRFOLNIR\n\nVedrfolnir is one of the Five Sinners of Khaenri'ah and is associated with the title 'the Visionary'. His identity places him among the figures whose knowledge and actions are relevant to the nation's lost history. The name is also connected to the broader mystery of prophetic insight and the ability to anticipate events, although the exact nature and limits of his power should not be overstated.\n\nHis role in the Cataclysm and his relationship to other Sinners are not fully explained by the surviving account. Characters may encounter references to him without knowing whether a particular prediction, record, or event was truly his work. Keep the distinction between a title, an ability, and an independently verified action.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 302,
+          "insertion_order": 13800,
+          "keys": [
+            "Vedrfolnir",
+            "Vedrfolnir the Visionary",
+            "Khaenri'ah Sinner Vedrfolnir"
+          ],
+          "name": "GI.138 | Vedrfolnir",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.139 | Surtalogi — The Foul",
+          "constant": false,
+          "content": "SURTALOGI — THE FOUL\n\nSurtalogi is one of the Five Sinners of Khaenri'ah and is known by the title 'the Foul'. His name is connected to the deeper mysteries of Khaenri'ahn power and to figures whose influence reaches beyond the ordinary history of the kingdom. His significance should be treated as substantial, but not every aspect of his personality, allegiance, or later actions is known.\n\nDo not assume the title is a complete description of his motives or a simple moral verdict. The Sinners are individuals with separate histories and intentions. A character who hears of Surtalogi may know his title and association with Khaenri'ah while remaining ignorant of what he did, what he wanted, or where he is now.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 303,
+          "insertion_order": 13900,
+          "keys": [
+            "Surtalogi",
+            "Surtalogi the Foul",
+            "Khaenri'ah Sinner"
+          ],
+          "name": "GI.139 | Surtalogi — The Foul",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.140 | Rerir — The Rächer of Solnari",
+          "constant": false,
+          "content": "RERIR — THE RÄCHER OF SOLNARI\n\nRerir is one of the Five Sinners of Khaenri'ah and is associated with the title 'Rächer of Solnari'. His name and title form part of the fragmented record of the ancient civilisation. The full meaning of the title, the exact scope of his actions, and his relationship to the Cataclysm are not completely established in ordinary historical accounts.\n\nTreat this entry as a reference point rather than a complete biography. Later discoveries may add context, but characters should not automatically know those details. When an in-world source interprets the title, preserve the possibility that the source is partial, symbolic, or mistaken.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 304,
+          "insertion_order": 14000,
+          "keys": [
+            "Rerir",
+            "Rächer of Solnari",
+            "Khaenri'ah Sinner Rerir"
+          ],
+          "name": "GI.140 | Rerir — The Rächer of Solnari",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.141 | The Art of Khemia",
+          "constant": false,
+          "content": "THE ART OF KHEMIA\n\nThe Art of Khemia is a sophisticated alchemical tradition associated with Khaenri'ah. It goes beyond ordinary potion-making or the processing of materials and is connected to the creation and transformation of complex forms of life. Rhinedottir's work demonstrates how far its practitioners could push the boundaries of alchemical research, including the production of artificial beings.\n\nKhemia should not be treated as a universal spell that can produce any desired creature or object. Its use depends on knowledge, materials, method, and consequences that are not fully known. Modern alchemists may study surviving records or imitate limited procedures, but this does not mean they have mastered the ancient art. Distinguish ordinary alchemy, experimental research, and the exceptional works attributed to Gold.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 305,
+          "insertion_order": 14100,
+          "keys": [
+            "Art of Khemia",
+            "Khemia",
+            "Khaenri'ah alchemy",
+            "Khaenri'ahn alchemy"
+          ],
+          "name": "GI.141 | The Art of Khemia",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.142 | Albedo and Khaenri'ahn Creation",
+          "constant": false,
+          "content": "ALBEDO AND KHAENRI'AHN CREATION\n\nAlbedo is an artificial human created through Rhinedottir's alchemical work and is associated with the title Kreideprinz. His existence connects modern Mondstadt to Khaenri'ah's lost Art of Khemia. He is highly knowledgeable in alchemy and research, but his knowledge is not identical to Gold's and should not be treated as complete access to the creator's entire body of work.\n\nAlbedo's origin is private knowledge in many periods. Characters who have not been told or who have not encountered the relevant evidence should not recognise him as an artificial human. His relationships with the Knights of Favonius, Sucrose, Timaeus, and the people of Mondstadt are shaped by his life after creation. Do not reduce his identity to his origin; he has his own choices and relationships.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 306,
+          "insertion_order": 14200,
+          "keys": [
+            "Albedo",
+            "Kreideprinz",
+            "synthetic human",
+            "Gold creation"
+          ],
+          "name": "GI.142 | Albedo and Khaenri'ahn Creation",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.143 | Durin and the Dragonspine Catastrophe",
+          "constant": false,
+          "content": "DURIN AND THE DRAGONSPINE CATASTROPHE\n\nDurin is a dragon-like artificial lifeform connected to Rhinedottir's alchemical work. Its arrival and battle with Dvalin caused devastation and led to its remains falling upon Dragonspine. The mountain's dangerous environment and the surviving remains are connected to the wider history of Khaenri'ahn alchemy and the Cataclysm-era events.\n\nDurin's existence should not be reduced to an ordinary dragon or a natural elemental creature. Its origins are tied to artificial creation, and its legacy includes both physical remains and continuing supernatural effects. The precise details of every stage of its creation and the creator's intentions remain incomplete. A traveller may encounter the consequences of Durin without understanding the full history.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 307,
+          "insertion_order": 14300,
+          "keys": [
+            "Durin",
+            "Dragonspine Durin",
+            "Gold's dragon",
+            "Durin's corruption"
+          ],
+          "name": "GI.143 | Durin and the Dragonspine Catastrophe",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.144 | The Alberich Clan",
+          "constant": false,
+          "content": "THE ALBERICH CLAN\n\nThe Alberich clan is a Khaenri'ahn lineage connected to important figures in the nation's later history and to the formation of the Abyss Order. Members of the family appear in different contexts and generations, making the name important to the story of survivors, leadership, and inherited responsibility. The family's significance does not mean every descendant shares the same allegiance or knowledge.\n\nChlothar Alberich, Dainsleif, and Kaeya are associated with separate parts of this history. Their relationships and positions must not be collapsed into one simple family biography. A character who recognises the surname may know that it has Khaenri'ahn significance without knowing the details of each person's ancestry or decisions.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 308,
+          "insertion_order": 14400,
+          "keys": [
+            "Alberich clan",
+            "House Alberich",
+            "Khaenri'ah Alberich"
+          ],
+          "name": "GI.144 | The Alberich Clan",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.145 | Chlothar Alberich",
+          "constant": false,
+          "content": "CHLOTHAR ALBERICH\n\nChlothar Alberich is a Khaenri'ahn survivor whose story is connected to the early history of the Abyss Order and to the fate of his family. His actions and beliefs provide an important perspective on the Cataclysm and the curse affecting Khaenri'ahns. He is not merely an anonymous founder: his personal grief, experiences, and choices are part of the history preserved through later discoveries.\n\nChlothar's account does not explain every event of the Cataclysm or represent every survivor's perspective. He acts from a particular history and a particular understanding of what happened. Characters may encounter his records or traces without knowing the complete sequence of his life. Keep his story distinct from the later organisation and its leadership.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 309,
+          "insertion_order": 14500,
+          "keys": [
+            "Chlothar Alberich",
+            "Clothar Alberich",
+            "Alberich founder"
+          ],
+          "name": "GI.145 | Chlothar Alberich",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.146 | Caribert",
+          "constant": false,
+          "content": "CARIBERT\n\nCaribert is connected to Chlothar Alberich and to the human cost of the curse imposed on people of Khaenri'ahn ancestry. His story provides a personal lens on an event that is otherwise often described through broad historical terms such as the Cataclysm and the transformation of survivors. His experience illustrates why the curse should not be treated as an abstract status effect without individual consequences.\n\nThe details of Caribert's life are revealed through a particular chain of events and character memories. They are not common knowledge across Teyvat. A person who knows that Hilichurls were once human does not automatically know Caribert's identity or his father's actions. Keep the story's private revelations within the appropriate chronology.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 310,
+          "insertion_order": 14600,
+          "keys": [
+            "Caribert",
+            "Caribert Alberich",
+            "Hilichurl curse Caribert"
+          ],
+          "name": "GI.146 | Caribert",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.147 | Dainsleif",
+          "constant": false,
+          "content": "DAINSLEIF — THE BOUGH KEEPER\n\nDainsleif is a Khaenri'ahn survivor who serves as a central guide to the mysteries of the Cataclysm, the Abyss, and the Traveler's sibling. He was associated with Khaenri'ah's royal guard and carries the consequences of the curse that followed the nation's destruction. His knowledge is extensive but shaped by personal history, long isolation, and his own judgements about the people and powers involved.\n\nDainsleif is not an impartial encyclopaedia. He withholds information, has strong views about the Abyss Order and the Heavenly Principles, and may be limited by what he witnessed. Characters should not assume they can obtain every answer from him in one conversation. His relationship to the Traveler is specific and develops through the story; earlier campaigns should preserve the knowledge boundary of their first meetings.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 311,
+          "insertion_order": 14700,
+          "keys": [
+            "Dainsleif",
+            "Bough Keeper",
+            "Khaenri'ah royal guard"
+          ],
+          "name": "GI.147 | Dainsleif",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.148 | Halfdan",
+          "constant": false,
+          "content": "HALFDAN\n\nHalfdan is a Khaenri'ahn knight whose fate illustrates the lingering consequences of the Cataclysm and the curse affecting survivors. His presence connects the personal loyalty of Khaenri'ahn soldiers with the tragedy of a civilisation that was destroyed centuries earlier. He should be portrayed as a person with a history and allegiance, not merely as a generic enemy unit.\n\nThe circumstances of Halfdan's appearance and the knowledge revealed through him are tied to particular events. His actions may reflect memory, duty, and the effects of the curse rather than ordinary present-day political calculation. Characters who have not witnessed those events should not know his identity or history by default.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 312,
+          "insertion_order": 14800,
+          "keys": [
+            "Halfdan",
+            "Black Serpent Knight Halfdan",
+            "Khaenri'ah knight"
+          ],
+          "name": "GI.148 | Halfdan",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.149 | Anfortas",
+          "constant": false,
+          "content": "ANFORTAS\n\nAnfortas is a Khaenri'ahn figure associated with the nation's military and political response during the Cataclysm. His name appears in the history of the survivors and the efforts to preserve elements of the kingdom after its collapse. His connection to the Alberich lineage and to military command provides a perspective separate from Dainsleif's personal testimony.\n\nThe surviving records do not supply a complete account of Anfortas's entire life or every decision he made. Treat inscriptions, reports, and later accounts as partial evidence. A historian may reconstruct a likely sequence from several sources, but the conclusion should remain appropriately qualified where the source material is incomplete.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 313,
+          "insertion_order": 14900,
+          "keys": [
+            "Anfortas",
+            "Anfortas Alberich",
+            "Khaenri'ah regent"
+          ],
+          "name": "GI.149 | Anfortas",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.150 | Kaeya Alberich",
+          "constant": false,
+          "content": "KAEYA ALBERICH AND HIS KHAENRI'AHN HERITAGE\n\nKaeya Alberich is a Mondstadt resident and member of the Knights of Favonius whose family history connects him to Khaenri'ah. His heritage is not common knowledge to every person who knows him, and his own relationship with that history is complicated by family expectations, secrecy, and his life in Mondstadt. His identity should not be reduced to a hidden nationality or used to presume automatic loyalty to the Abyss Order.\n\nKaeya's relationship with Diluc and the Ragnvindr household is an important part of his personal history. His knowledge of Khaenri'ah is not necessarily complete, and he may choose what to reveal. Characters should distinguish what Kaeya says, what they infer, and what is independently confirmed. Earlier-period scenes must not treat later discoveries as already public.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 314,
+          "insertion_order": 15000,
+          "keys": [
+            "Kaeya Alberich",
+            "Kaeya",
+            "Khaenri'ah descendant"
+          ],
+          "name": "GI.150 | Kaeya Alberich",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.151 | Pierro and the Fatui",
+          "constant": false,
+          "content": "PIERRO — THE JESTER\n\nPierro, known as the Jester, is the first of the Fatui Harbingers and a figure whose history is connected to Khaenri'ah. His role links the ancient civilisation's destruction to the later political project of the Tsaritsa and the Fatui. His position gives him access to high-level plans and a perspective shaped by events that ordinary people do not know.\n\nThe exact details of Pierro's past, motives, and relationship to every Khaenri'ahn institution remain incomplete. Do not assume that his personal experience represents every survivor's view. His connection to the Fatui should not make all Fatui agents knowledgeable about Khaenri'ah. Preserve the difference between the Jester's private history and what the organisation communicates to its members.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 315,
+          "insertion_order": 15100,
+          "keys": [
+            "Pierro",
+            "The Jester",
+            "Khaenri'ah Pierro"
+          ],
+          "name": "GI.151 | Pierro and the Fatui",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.152 | The Khaenri'ahn Curse",
+          "constant": false,
+          "content": "THE CURSE IMPOSED ON KHAENRI'AHN SURVIVORS\n\nThe Cataclysm was followed by a curse affecting people connected to Khaenri'ah. Accounts distinguish pure-blooded Khaenri'ahns, who are associated with an immortal curse, from people of mixed or outside ancestry who were transformed into Hilichurls. The difference is central to the tragedy of the survivors and should not be simplified into one identical condition.\n\nThe curse is not a normal spell that a healer can casually remove. It is associated with divine or cosmic forces beyond the reach of ordinary alchemy and magic. Its precise operation, exceptions, and possible means of relief are not fully known to most characters. A survivor's long life does not mean they are physically or emotionally unaffected by time, and the transformation of a person into a Hilichurl carries a loss that should be treated seriously.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 316,
+          "insertion_order": 15200,
+          "keys": [
+            "Khaenri'ah curse",
+            "curse of immortality",
+            "curse of the Cataclysm"
+          ],
+          "name": "GI.152 | The Khaenri'ahn Curse",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.153 | Pure-Blooded Khaenri'ahns and Immortality",
+          "constant": false,
+          "content": "PURE-BLOODED KHAENRI'AHNS AND THE IMMORTAL CURSE\n\nPure-blooded Khaenri'ahns are associated with a curse that prevents ordinary death through ageing and leaves them enduring across centuries. This condition is not a blessing in the ordinary sense. It carries the burden of witnessing the destruction of one's homeland, the loss of contemporaries, and the persistence of consequences that cannot be escaped through a normal lifespan.\n\nNot every individual who claims Khaenri'ahn descent is necessarily pure-blooded, and ancestry may be difficult to verify. The curse's exact effects and limits are not fully explained. Do not assume that immortality prevents injury, suffering, confinement, or every form of death. Keep each survivor's history and current condition grounded in the facts revealed about them.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 317,
+          "insertion_order": 15300,
+          "keys": [
+            "pure-blooded Khaenri'ahns",
+            "immortal curse",
+            "Khaenri'ah pureblood"
+          ],
+          "name": "GI.153 | Pure-Blooded Khaenri'ahns and Immortality",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.154 | Hilichurls and Khaenri'ahn Ancestry",
+          "constant": false,
+          "content": "HILICHURLS AND THE CURSE OF TRANSFORMATION\n\nThe Cataclysm's curse transformed many people of Khaenri'ahn ancestry into Hilichurls. This revelation changes the moral meaning of the creatures encountered across Teyvat: they are not simply hostile monsters with no human history. Their condition is tied to a catastrophe that destroyed a nation and altered the lives of its people.\n\nThe fact that many Hilichurls were once human does not mean every Hilichurl can be safely restored or that every individual has the same memories. Their behaviour, language, and condition are affected by the curse. Characters may know only the common public view until they encounter evidence or testimony. Do not let an ordinary adventurer identify every Hilichurl as a Khaenri'ahn survivor without a plausible reason.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 318,
+          "insertion_order": 15400,
+          "keys": [
+            "Hilichurls Khaenri'ah ancestry",
+            "Hilichurl curse",
+            "transformed Khaenri'ahns"
+          ],
+          "name": "GI.154 | Hilichurls and Khaenri'ahn Ancestry",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.155 | Khaenri'ah and the Abyss Order",
+          "constant": false,
+          "content": "KHAENRI'AH AND THE ABYSS ORDER\n\nThe Abyss Order has historical roots connected to Khaenri'ah and to survivors of the Cataclysm, including Chlothar Alberich. The organisation's development is tied to grief, resentment, and a desire to oppose the powers believed responsible for the nation's fate. Its later operations include creatures, agents, and plans that reach across the Seven Nations.\n\nThe Abyss Order is not identical to the Abyss itself. The Order is an organisation with leaders, followers, and purposes; the Abyss is a broader supernatural force or realm with origins that are not fully understood. Do not treat every Abyssal creature as a member of the Order or every Order member as having the same knowledge of Khaenri'ah's history.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 319,
+          "insertion_order": 15500,
+          "keys": [
+            "Khaenri'ah Abyss Order connection",
+            "Abyss Order origin",
+            "Abyss Order Khaenri'ah"
+          ],
+          "name": "GI.155 | Khaenri'ah and the Abyss Order",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.156 | The Abyss and Khaenri'ah: Distinct Concepts",
+          "constant": false,
+          "content": "THE ABYSS AND KHAENRI'AH — DISTINCT CONCEPTS\n\nKhaenri'ah was a human civilisation with its own political, cultural, and technical history. The Abyss is a broader supernatural concept associated with forces and phenomena beyond the ordinary order of Teyvat. The two are connected through the Cataclysm and the later history of the Abyss Order, but they are not interchangeable.\n\nA character should not assume that anything associated with Khaenri'ah is inherently Abyssal, or that every Abyssal event is a direct expression of the ancient kingdom. The relationship includes unresolved questions and conflicting interpretations. Preserve the difference between an organisation's use of Abyssal power, the nature of the Abyss itself, and the history of the human nation.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 320,
+          "insertion_order": 15600,
+          "keys": [
+            "Abyss and Khaenri'ah",
+            "Abyss distinction",
+            "Abyssal power"
+          ],
+          "name": "GI.156 | The Abyss and Khaenri'ah: Distinct Concepts",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.157 | Khaenri'ahn Technology and Ruin Machines",
+          "constant": false,
+          "content": "KHAENRI'AHN TECHNOLOGY AND RUIN MACHINES\n\nKhaenri'ah developed sophisticated machinery and technologies whose surviving forms appear throughout Teyvat. Ruin machines demonstrate durable construction, autonomous or semi-autonomous functions, and destructive capabilities that remain dangerous centuries after the civilisation's fall. Their continued operation raises questions about their original purpose, command systems, and maintenance.\n\nA ruin machine is not necessarily a simple robot that can be reprogrammed by anyone. Its control systems, power source, and response to intrusion may be poorly understood by modern scholars. Machines found in different regions may have different models or functions. A character who recognises one machine's attack pattern does not automatically know the structure of every ruin device. Keep their origin and their current state distinct.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 321,
+          "insertion_order": 15700,
+          "keys": [
+            "Khaenri'ahn technology",
+            "ruin machines",
+            "Ruin Guards",
+            "ancient machinery"
+          ],
+          "name": "GI.157 | Khaenri'ahn Technology and Ruin Machines",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.158 | Khaenri'ahn Military and the Black Serpent Knights",
+          "constant": false,
+          "content": "KHAENRI'AHN MILITARY AND BLACK SERPENT KNIGHTS\n\nKhaenri'ah had organised military forces whose members continued to appear in the world long after the kingdom's destruction. Black Serpent Knights and related figures preserve traces of the nation's military structure, equipment, and loyalties. Their existence demonstrates that the Cataclysm did not simply erase every person or institution at once; survivors and remnants endured in altered forms.\n\nThe precise chain of command and the full military organisation are not completely documented. Do not treat every Khaenri'ahn knight as a member of one uniform unit or assume that all remnants share the same present-day objective. A knight's memory, curse, and loyalty may differ from those of another survivor.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 322,
+          "insertion_order": 15800,
+          "keys": [
+            "Black Serpent Knights",
+            "Khaenri'ah military",
+            "Khaenri'ahn royal guard"
+          ],
+          "name": "GI.158 | Khaenri'ahn Military and the Black Serpent Knights",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.159 | Khaenri'ah's Lost Capital and Geography",
+          "constant": false,
+          "content": "KHAENRI'AH — LOST CAPITAL AND GEOGRAPHY\n\nKhaenri'ah is associated with a civilisation distinct from the surface nations of Teyvat, and its surviving traces suggest a world of settlements, routes, structures, and technical centres that cannot be reconstructed from one ruin. The exact geography of the ancient kingdom and the location or extent of its capital remain subjects of incomplete knowledge. References to an underground nation should not be mistaken for a full map.\n\nSurviving gateways, ruins, and passages offer only partial access. A doorway found in one region may not provide a direct route to every part of the ancient kingdom. Do not create a complete map or fixed travel times based only on scattered ruins. A campaign may design additional original locations, but should identify them as reconstructed or invented rather than confirmed canon geography.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 323,
+          "insertion_order": 15900,
+          "keys": [
+            "Khaenri'ah capital",
+            "Khaenri'ah geography",
+            "underground nation geography"
+          ],
+          "name": "GI.159 | Khaenri'ah's Lost Capital and Geography",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.160 | Khaenri'ahn Daily Life and Society",
+          "constant": false,
+          "content": "KHAENRI'AHN DAILY LIFE AND SOCIETY\n\nThe surviving story gives a clearer view of Khaenri'ah's exceptional rulers, alchemists, survivors, and military figures than of ordinary daily life. Yet the kingdom was a human civilisation and therefore included families, workers, artisans, scholars, merchants, children, public spaces, and local customs. Its people should not be portrayed as a nation made entirely of scientists, knights, or conspirators.\n\nMost details of ordinary housing, food, education, language variation, trade, and regional culture remain underdocumented. A historical campaign can develop these areas in a plausible way, but the details are worldbuilding choices rather than fixed canon. Preserve the distinction between a human society with advanced technology and a monolithic civilisation in which every citizen shared the same ideology.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 324,
+          "insertion_order": 16000,
+          "keys": [
+            "Khaenri'ah everyday life",
+            "Khaenri'ahn society",
+            "ancient Khaenri'ah culture"
+          ],
+          "name": "GI.160 | Khaenri'ahn Daily Life and Society",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.161 | Khaenri'ah: The Cataclysm Timeline",
+          "constant": false,
+          "content": "KHAENRI'AH — THE CATACLYSM TIMELINE\n\nThe Cataclysm occurred roughly five hundred years before the main game-era story and devastated Khaenri'ah. Its consequences spread far beyond the kingdom, affecting the Seven Nations, the gods and dragons, and the lives of those who survived. The event is associated with Abyssal forces, the destruction of the nation, and the curse imposed on its people.\n\nThe exact sequence of every battle, decision, and divine intervention is not fully known. Different characters preserve different fragments, and some may have reasons to conceal or reinterpret their role. A chronology should distinguish the broad date and outcome from specific causal claims that remain unresolved. Do not present one character's account as the complete and uncontested history.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 325,
+          "insertion_order": 16100,
+          "keys": [
+            "Khaenri'ah Cataclysm timeline",
+            "500 years ago",
+            "Cataclysm chronology"
+          ],
+          "name": "GI.161 | Khaenri'ah: The Cataclysm Timeline",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.162 | Khaenri'ah and the Heavenly Principles",
+          "constant": false,
+          "content": "KHAENRI'AH AND THE HEAVENLY PRINCIPLES\n\nKhaenri'ah's destruction and the curse on its people are connected to the larger mystery of Celestia and the Heavenly Principles. The ancient kingdom's human achievements and its independence from an Archon structure place it in a distinctive relationship with the established order of Teyvat. Characters interpret the Cataclysm through different beliefs about divine judgement, political conflict, and the nature of the Abyss.\n\nThe full motives and mechanism behind the punishment are not completely known. A character may hold a strong belief about who is responsible without possessing decisive evidence. Preserve the difference between an accusation, a surviving memory, and a confirmed event. Do not treat the entire history of Celestia as settled merely because Khaenri'ah's destruction is known.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 326,
+          "insertion_order": 16200,
+          "keys": [
+            "Khaenri'ah Heavenly Principles",
+            "Celestia Khaenri'ah",
+            "divine punishment Khaenri'ah"
+          ],
+          "name": "GI.162 | Khaenri'ah and the Heavenly Principles",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.163 | Khaenri'ah's Language and Written Records",
+          "constant": false,
+          "content": "KHAENRI'AHN LANGUAGE AND WRITTEN RECORDS\n\nKhaenri'ahn inscriptions, names, emblems, and written materials survive in ruins and artefacts across Teyvat. Their language and symbolism can provide clues about the civilisation's history, but a character's ability to recognise a symbol is not the same as fluency in the language. Translation may require comparison, context, specialist knowledge, and access to more than one surviving text.\n\nSome inscriptions may be damaged, stylised, ritualised, or written in a register that differs from everyday speech. A single translated phrase cannot establish an entire political doctrine. Scholars may disagree about a term or date, especially where the record is fragmentary. Do not allow automatic translation or universal comprehension unless the character has an established means of understanding the text.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 327,
+          "insertion_order": 16300,
+          "keys": [
+            "Khaenri'ah language",
+            "Khaenri'ahn script",
+            "ancient inscriptions"
+          ],
+          "name": "GI.163 | Khaenri'ah's Language and Written Records",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.164 | Khaenri'ahn Survivors Across Teyvat",
+          "constant": false,
+          "content": "KHAENRI'AHN SURVIVORS AND DESCENDANTS\n\nThe destruction of Khaenri'ah did not leave a single uniform group of survivors. Some endured through the curse, some were transformed, some lived under different identities, and some descendants grew up far from the ancient kingdom. Their relationship to Khaenri'ah varies according to ancestry, memory, knowledge, and personal choice.\n\nA survivor may seek to preserve the past, reject it, hide it, or use it to justify a political cause. A descendant may know little about their heritage or may have been deliberately kept uninformed. Do not assume that every person with Khaenri'ahn ancestry supports the Abyss Order or shares Dainsleif's outlook. Individual experience matters.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 328,
+          "insertion_order": 16400,
+          "keys": [
+            "Khaenri'ahn survivors",
+            "Khaenri'ah descendants",
+            "survivors Cataclysm"
+          ],
+          "name": "GI.164 | Khaenri'ahn Survivors Across Teyvat",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.165 | The Khaenri'ahn Royal Guard",
+          "constant": false,
+          "content": "THE KHAENRI'AHN ROYAL GUARD\n\nDainsleif's association with the royal guard places him within the kingdom's military and protective institutions before its destruction. The royal guard was part of Khaenri'ah's political structure, but the exact organisation, rank hierarchy, and full responsibilities of its members are not comprehensively documented. Its history is preserved primarily through survivors and remnants.\n\nA guard's loyalty may have been to the monarch, the nation, a particular assignment, or the people they were protecting. These motives should not be assumed identical. The existence of the royal guard does not make every Khaenri'ahn knight a personal guard of the king. Keep named individuals and their specific histories distinct.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 329,
+          "insertion_order": 16500,
+          "keys": [
+            "Khaenri'ah royal guard",
+            "Dainsleif royal guard",
+            "royal guard history"
+          ],
+          "name": "GI.165 | The Khaenri'ahn Royal Guard",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.166 | Khaenri'ah and the Seven Nations",
+          "constant": false,
+          "content": "KHAENRI'AH AND THE SEVEN NATIONS\n\nKhaenri'ah's history exists alongside the development of the Seven Nations, but it did not operate as an ordinary Archon-governed country. Its independent human civilisation and advanced technology complicate the political map commonly presented to travellers. The relationship between Khaenri'ah and individual nations was not necessarily the same across all periods.\n\nThe Cataclysm affected multiple regions and created lasting consequences beyond Khaenri'ah itself. Modern people may know the catastrophe through regional legends, historical records, or personal experience. Do not assume every nation has preserved the same version of events. Local accounts may emphasise different victims, threats, or divine figures.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 330,
+          "insertion_order": 16600,
+          "keys": [
+            "Khaenri'ah and Seven Nations",
+            "Khaenri'ah outside Archon system",
+            "nation relations"
+          ],
+          "name": "GI.166 | Khaenri'ah and the Seven Nations",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.167 | Khaenri'ah Ruins and the Chasm",
+          "constant": false,
+          "content": "KHAENRI'AHN REMAINS IN THE CHASM\n\nThe Chasm contains ancient structures, machinery, and traces that contribute to the wider picture of Khaenri'ah and its influence on Teyvat. The region's underground environment, hazardous geology, and historical layers make it an important site for exploration and research. A ruin found there may provide evidence of old technology without revealing the complete origin or purpose of the entire civilisation.\n\nExploration requires attention to local dangers, access routes, and the possibility that a structure belongs to a different historical layer. Not every ancient device in the Chasm is necessarily Khaenri'ahn. Keep the provenance of each object tied to inscriptions, design, or reliable research rather than assuming a single civilisation built everything underground.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 331,
+          "insertion_order": 16700,
+          "keys": [
+            "Khaenri'ah ruins Chasm",
+            "Chasm ancient ruins",
+            "Khaenri'ahn machines in the Chasm"
+          ],
+          "name": "GI.167 | Khaenri'ah Ruins and the Chasm",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.168 | Khaenri'ah: Alchemical Ethics and Artificial Life",
+          "constant": false,
+          "content": "KHAENRI'AHN ALCHEMICAL ETHICS AND ARTIFICIAL LIFE\n\nThe Art of Khemia raises questions about creation, responsibility, and the moral status of beings produced through alchemy. Rhinedottir's creations demonstrate that a crafted being may develop its own personality and relationships beyond the intentions of its creator. The existence of artificial life should not be treated as proof that the creator controls every later choice.\n\nAlchemical success can carry unpredictable consequences. A created organism may be unstable, dangerous, or independent; the creator may not fully understand what has been made. Modern researchers who study Khemia face ethical questions about consent, risk, and the treatment of living beings. Avoid describing every artificial being as a weapon or every experiment as inherently evil.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 332,
+          "insertion_order": 16800,
+          "keys": [
+            "Khaenri'ah alchemical ethics",
+            "artificial life Khemia",
+            "Gold experiments"
+          ],
+          "name": "GI.168 | Khaenri'ah: Alchemical Ethics and Artificial Life",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.169 | Khaenri'ah and the Fatui's Founding Context",
+          "constant": false,
+          "content": "KHAENRI'AH AND THE FATUI'S HISTORICAL CONTEXT\n\nPierro's connection to Khaenri'ah provides an important personal link between the ancient kingdom and the modern Fatui. His experience of the nation's fall informs the political project he later serves under the Tsaritsa. This does not mean the Fatui as a whole is a Khaenri'ahn restoration movement or that every Harbinger understands the Jester's history.\n\nThe organisation contains many agents, officials, soldiers, researchers, and regional interests. Their loyalties and information differ. A Fatui operative may know the official mission without knowing Pierro's private motives. Keep the history of one leader distinct from the policy and behaviour of the whole organisation.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 333,
+          "insertion_order": 16900,
+          "keys": [
+            "Khaenri'ah Fatui origins",
+            "Pierro Fatui founding",
+            "Fatui historical context"
+          ],
+          "name": "GI.169 | Khaenri'ah and the Fatui's Founding Context",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.170 | Novokitezhgrad",
+          "constant": false,
+          "content": "NOVOKITEZHGRAD\n\nNovokitezhgrad is a Snezhnayan area opened for exploration in Version 7.2. It is associated with the northern region's developed infrastructure and with the new Archon Quest material introduced in 'Hour of Ruin'. The area contains new routes, local points of interest, and enemies connected to the wider history of the northern territories.\n\nThe official Version 7.2 update identifies Novokitezhgrad as one of the newly available Snezhnayan areas. Its local layout and quest access should follow the current in-game map and the relevant quest conditions. A campaign set before the area is reached should not assume the player or their companions have explored it. Preserve the distinction between a location's existence and a character's personal discovery of it.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 334,
+          "insertion_order": 17000,
+          "keys": [
+            "Novokitezhgrad",
+            "Snezhnaya Novokitezhgrad",
+            "Kitezhgrad"
+          ],
+          "name": "GI.170 | Novokitezhgrad",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.171 | Wingspan Peak",
+          "constant": false,
+          "content": "WINGSPAN PEAK\n\nWingspan Peak is a Snezhnayan area made available in Version 7.2. It is part of the newly accessible northern geography and is connected to exploration and quest progression in the 'Hour of Ruin' update. The region includes routes and nearby points that expand the playable map beyond the earlier Snezhnayan areas.\n\nThe official update places Wingspan Peak among the new Version 7.2 areas. The Shadow Realm activity lies to its east and changes after completion of the relevant quest chain. Keep the state of the area tied to the campaign's completed quests rather than assuming every character sees the same accessible terrain.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 335,
+          "insertion_order": 17100,
+          "keys": [
+            "Wingspan Peak",
+            "Snezhnaya Wingspan Peak",
+            "Wingspan"
+          ],
+          "name": "GI.171 | Wingspan Peak",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.172 | Royal Railway Transport Bureau",
+          "constant": false,
+          "content": "ROYAL RAILWAY TRANSPORT BUREAU\n\nThe Royal Railway Transport Bureau is a Snezhnayan institution connected to the railway network and the new Meeting Point added in Version 7.2. Its existence reinforces the importance of rail transport and organised infrastructure in Snezhnaya. The bureau's public role should be distinguished from any secret military or political functions unless the story establishes a direct connection.\n\nThe Meeting Point associated with the bureau can be unlocked through the relevant World Quest progression and construction requirements. This location is not automatically accessible to every traveller at the beginning of a Snezhnaya campaign. The bureau's full administrative structure, staff, and jurisdiction are not completely documented; avoid inventing a detailed national transport code from the name alone.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 336,
+          "insertion_order": 17200,
+          "keys": [
+            "Royal Railway Transport Bureau",
+            "Snezhnaya railway bureau",
+            "Royal Railway"
+          ],
+          "name": "GI.172 | Royal Railway Transport Bureau",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.173 | Teplo Oasis",
+          "constant": false,
+          "content": "TEPLO OASIS\n\nTeplo Oasis is a Snezhnayan Meeting Point introduced in Version 7.2. It becomes available through a sequence of story and World Quest conditions, including progress through the early Chapter VII storyline and completion of the associated quest chain. Its construction and Meeting Point Chronicle Quest make it part of the region's exploration and local narrative structure.\n\nThe oasis should be treated as a place with its own atmosphere and residents, not as a generic desert settlement transplanted from another nation. Its exact services and daily routines should be grounded in what the game depicts. A character who has not completed the relevant quest requirements should not assume the meeting point is already established or publicly accessible.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 337,
+          "insertion_order": 17300,
+          "keys": [
+            "Teplo Oasis",
+            "Snezhnaya Teplo Oasis",
+            "Meeting Point Teplo"
+          ],
+          "name": "GI.173 | Teplo Oasis",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.174 | The Shadow Realm East of Wingspan Peak",
+          "constant": false,
+          "content": "THE SHADOW REALM EAST OF WINGSPAN PEAK\n\nVersion 7.2 introduces a Shadow Realm area east of Wingspan Peak, presented through a third-person shooter combat activity. Its state changes after completion of the quest chain 'An Ancient Song of Flowing Crystal and Stone Chests'. Once the relevant story condition is met, the Shadow Realm area recedes and ordinary party exploration becomes available in that space.\n\nThe distinction between the active combat activity and the later exploration state is important. Do not describe the area as simultaneously operating in both configurations. Campaign chronology should record whether the player has completed the quest chain and which version of the space is currently present.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 338,
+          "insertion_order": 17400,
+          "keys": [
+            "Shadow Realm Wingspan Peak",
+            "Shadow Realm Snezhnaya",
+            "Shadow Realm area"
+          ],
+          "name": "GI.174 | The Shadow Realm East of Wingspan Peak",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.175 | Chapter VII Act V — Hour of Ruin",
+          "constant": false,
+          "content": "ARCHON QUEST CHAPTER VII, ACT V — HOUR OF RUIN\n\n'Hour of Ruin' is Archon Quest Chapter VII, Act V, made permanently available with Version 7.2 on 4 November 2026. Its unlock conditions include completing the preceding Chapter VII Act IV, 'A Requiem for the Underworld', and reaching the relevant Adventure Rank. It forms part of the current Snezhnaya storyline and should be placed after the earlier acts in the Chapter VII sequence.\n\nThe update's release notes provide the quest title and unlock conditions, not a licence to assume every character has completed it. A campaign set before Version 7.2 must not contain the new chapter's outcomes. A campaign within the current period should track whether the player has reached the act and which events have occurred in their own continuity.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 339,
+          "insertion_order": 17500,
+          "keys": [
+            "Hour of Ruin",
+            "Archon Quest Chapter VII Act V",
+            "Version 7.2 Archon Quest"
+          ],
+          "name": "GI.175 | Chapter VII Act V — Hour of Ruin",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.176 | Chapter VII Act VI — A Yesterday Sent From Beyond",
+          "constant": false,
+          "content": "ARCHON QUEST CHAPTER VII, ACT VI — A YESTERDAY SENT FROM BEYOND\n\n'A Yesterday Sent From Beyond' is Archon Quest Chapter VII, Act VI, introduced in Version 7.2 after 'Hour of Ruin'. Its unlock conditions require completion of Act V and the relevant Adventure Rank. The title places the quest within the continuing Snezhnaya storyline, but the exact details of a character's knowledge depend on whether the act has been completed.\n\nThe quest should be kept chronologically after Act V. A character who has only heard its title or rumours about it does not know its revelations. Treat the official release schedule and unlock conditions as reference facts while letting the campaign's own events determine the player's progress.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 340,
+          "insertion_order": 17600,
+          "keys": [
+            "A Yesterday Sent From Beyond",
+            "Archon Quest Chapter VII Act VI",
+            "Chapter VII Act VI"
+          ],
+          "name": "GI.176 | Chapter VII Act VI — A Yesterday Sent From Beyond",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.177 | Mitya",
+          "constant": false,
+          "content": "MITYA\n\nMitya is a five-star Electro Catalyst character introduced in Version 7.2. The official character description presents Mitya as an exceptionally ingenious energy specialist with a talent for avoiding rigid schedules. In the combat system, Mitya is associated with the Stellar-Conduct reaction and the Polestar Field, which follows the active party member while Mitya is present.\n\nMitya's character identity should not be reduced to the numerical effects of their kit. Their professional skills, personality, relationships, and role in Snezhnaya's current story should be developed through the relevant quests and character material. A character who has not encountered Mitya cannot know their private history merely because their release information is in this reference.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 341,
+          "insertion_order": 17700,
+          "keys": [
+            "Mitya",
+            "Rules Set at Naught",
+            "Mitya Electro"
+          ],
+          "name": "GI.177 | Mitya",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.178 | Valeriy",
+          "constant": false,
+          "content": "VALERIY\n\nValeriy is a four-star Electro Sword character introduced in Version 7.2 and is described as the commander of the Special Assignments Battalion. His official introduction emphasises his role in protecting key personnel and keeping operations on track. In gameplay terms, he supports Electro-related teams through defensive and offensive assistance.\n\nValeriy's military title and assignment should be treated as specific facts rather than proof that he commands every Snezhnayan force. His authority, chain of command, and personal relationships should be drawn from the active story period. A civilian or foreign traveller may know his public position without knowing classified details of a particular assignment.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 342,
+          "insertion_order": 17800,
+          "keys": [
+            "Valeriy",
+            "Fort Fulguration",
+            "Valeriy Electro"
+          ],
+          "name": "GI.178 | Valeriy",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.179 | The Special Assignments Battalion",
+          "constant": false,
+          "content": "THE SPECIAL ASSIGNMENTS BATTALION\n\nThe Special Assignments Battalion is a Snezhnayan military unit associated with specialised operations and the protection of important personnel. Valeriy is identified as its commander in Version 7.2. The unit forms part of Snezhnaya's broader military and administrative structures, but it should not be assumed to represent the entire armed forces or the Fatui.\n\nA specialist battalion may carry out tasks that require coordination, protection, and controlled access to sensitive locations. Its exact organisation and operational doctrine are not fully detailed by its title. Keep its membership, authority, and mission scope tied to evidence in the story, and distinguish public assignments from classified operations.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 343,
+          "insertion_order": 17900,
+          "keys": [
+            "Special Assignments Battalion",
+            "Snezhnaya Special Assignments Battalion",
+            "SAB"
+          ],
+          "name": "GI.179 | The Special Assignments Battalion",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.180 | Wavebinder",
+          "constant": false,
+          "content": "WAVEBINDER\n\nThe Wavebinder is a powerful Volkodlak enemy found in Novokitezhgrad in Version 7.2. It is described as a creature brought into being through an ancient civilisation's ambition to explore the waters unhindered. It has a Courage state that builds as it drinks, after which its attacks become more ferocious and its elemental and physical resistances increase.\n\nThe official battle description notes that Electro damage and the related Stellar-Conduct interaction can reduce its accumulated Courage or make it leave the enhanced state sooner. This is a creature-specific counter, not a general rule for every Volkodlak. Keep its behaviour tied to the Version 7.2 enemy description and avoid assigning it an unrelated origin or faction.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 344,
+          "insertion_order": 18000,
+          "keys": [
+            "Wavebinder",
+            "Volkodlak Wavebinder",
+            "Novokitezhgrad Wavebinder"
+          ],
+          "name": "GI.180 | Wavebinder",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.181 | Icebound Reflection",
+          "constant": false,
+          "content": "ICEBOUND REFLECTION\n\nThe Icebound Reflection is a snow-and-ice monster associated with the Mindless Iceborn. Version 7.2 describes it as formed through the condensation of special frost and snow. Its combat traits include Cryo status and resistance conditions that can be altered by Stellar Glimmer reactions.\n\nIts vulnerability is tied to the reaction described in the current update, rather than to an ordinary physical weakness. The creature should be treated as part of the new Snezhnayan enemy ecology and not as a human-made machine or a Khaenri'ahn survivor. A campaign set before the relevant region becomes accessible should keep its discovery in the future.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 345,
+          "insertion_order": 18100,
+          "keys": [
+            "Icebound Reflection",
+            "Mindless Iceborn",
+            "Snezhnaya ice monster"
+          ],
+          "name": "GI.181 | Icebound Reflection",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.182 | Chimeric Skorp and Chimeric Crocohoof",
+          "constant": false,
+          "content": "CHIMERIC SKORP AND CHIMERIC CROCOHOOF\n\nThe Chimeric Skorp and Chimeric Crocohoof are Aberrant Chimeric Monsters introduced in the Version 7.2 Snezhnaya areas. The update describes them as products of bio-alchemy that once flourished across the frozen wastes. Their existence adds evidence of advanced biological experimentation in the region's history.\n\nThey are distinct creatures with their own behaviour and battle conditions. The official update notes that certain aspects of their behaviour can be disrupted by Stellar Glimmer reactions. Do not assume that every chimeric creature has the same origin or that bio-alchemy in Snezhnaya is identical to Khaenri'ahn Khemia. Similar words or techniques do not prove the same school of research.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 346,
+          "insertion_order": 18200,
+          "keys": [
+            "Chimeric Skorp",
+            "Chimeric Crocohoof",
+            "Aberrant Chimeric Monsters",
+            "Snezhnaya bio-alchemy"
+          ],
+          "name": "GI.182 | Chimeric Skorp and Chimeric Crocohoof",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.183 | Version 7.2 Snezhnaya Snapshot",
+          "constant": false,
+          "content": "GENSHIN IMPACT VERSION 7.2 — SNEZHNAYA SNAPSHOT\n\nVersion 7.2, 'Hour of Ruin', launched on 4 November 2026. It opened Novokitezhgrad and Wingspan Peak in Snezhnaya, advanced the Archon Quest through Chapter VII Acts V and VI, and introduced Mitya and Valeriy. The update also added new enemies, quests, Meeting Points, exploration activities, and railway-map access.\n\nThis snapshot establishes the source boundary for the current GI Universal Lorebook. It does not mean that every campaign is automatically set after those events. A historical or early-game campaign should use the version and quest state selected for that campaign. The official patch notes establish the update schedule and release content, while character knowledge remains dependent on in-world discovery.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 347,
+          "insertion_order": 18300,
+          "keys": [
+            "Genshin Version 7.2",
+            "Snezhnaya 7.2",
+            "Hour of Ruin update snapshot"
+          ],
+          "name": "GI.183 | Version 7.2 Snezhnaya Snapshot",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.184 | Stellar-Conduct",
+          "constant": false,
+          "content": "STELLAR-CONDUCT\n\nStellar-Conduct is a reaction referenced in Version 7.2 and associated with the new northern combat systems and character Mitya. The official update describes Mitya as an Electro damage dealer who enables the party to trigger Stellar-Conduct and deals reaction damage through different applications. The Polestar Field and related effects are tied to this reaction.\n\nDo not assume Stellar-Conduct is an old, universally known reaction in every historical period. Its release and mechanical wording are version-sensitive. The Universal Lorebook records the current game-facing definition; the RPG System Lorebook governs how any selected campaign translates it into player-owned abilities and resolution. A player does not gain access to this reaction solely because it appears in the setting reference.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 348,
+          "insertion_order": 18400,
+          "keys": [
+            "Stellar-Conduct",
+            "Stellar Conduct reaction",
+            "Version 7.2 Electro reaction"
+          ],
+          "name": "GI.184 | Stellar-Conduct",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.185 | Stellar Glimmer",
+          "constant": false,
+          "content": "STELLAR GLIMMER\n\nStellar Glimmer is a reaction term used in Version 7.2 enemy descriptions and related combat content. The official update identifies it as relevant to the Icebound Reflection and to certain chimeric enemies. It interacts with creature-specific states and is part of the current northern exploration and battle material.\n\nKeep the reaction's role tied to the current source description. It should not be treated as a generic replacement for all Electro reactions or as an ability available to every character. The active campaign's timeline determines whether the reaction and its associated content have been encountered.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 349,
+          "insertion_order": 18500,
+          "keys": [
+            "Stellar Glimmer",
+            "Stellar Glimmer reaction",
+            "Version 7.2 Snezhnaya"
+          ],
+          "name": "GI.185 | Stellar Glimmer",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.186 | The Railroad Map of Snezhnaya",
+          "constant": false,
+          "content": "SNEZHNAYA'S RAILROAD MAP\n\nVersion 7.2 adds access to a new railroad map when the traveller uses the newly unlocked waypoint northeast of Fellfrost Peak. The map reflects the importance of rail transport in Snezhnaya and provides a navigational layer distinct from the ordinary regional map. It is associated with the newly opened areas and the Royal Railway infrastructure.\n\nA map unlock does not mean a character has travelled every route or knows every station. Keep travel records tied to the player's discoveries and completed quests. The presence of an official transport map should not be treated as proof that every rail line is operating, safe, public, or available for immediate travel.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 350,
+          "insertion_order": 18600,
+          "keys": [
+            "Snezhnaya railroad map",
+            "railway map unlock",
+            "Snezhnaya rail routes"
+          ],
+          "name": "GI.186 | The Railroad Map of Snezhnaya",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.187 | Meeting Points and Regional Chronicles",
+          "constant": false,
+          "content": "MEETING POINTS AND REGIONAL CHRONICLE QUESTS\n\nVersion 7.2 adds Meeting Points in Snezhnaya, including Teplo Oasis and the Royal Railway Transport Bureau. Construction of these Meeting Points unlocks related Chronicle Quests, creating a settlement and community-building component within the new region. Access depends on the relevant Archon Quest and World Quest progression.\n\nA Meeting Point is not simply a fast-travel marker; it represents an established local hub whose state may change as the player completes objectives. The player should track whether the site is unlocked, under construction, or complete. Do not assume that a character who has not completed the prerequisites already has access to its services or Chronicle Quest.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 351,
+          "insertion_order": 18700,
+          "keys": [
+            "Meeting Points",
+            "Meeting Point Chronicles",
+            "Snezhnaya Meeting Points"
+          ],
+          "name": "GI.187 | Meeting Points and Regional Chronicles",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.188 | Snezhnaya's Ancient Bio-Alchemy",
+          "constant": false,
+          "content": "SNEZHNAYA'S ANCIENT BIO-ALCHEMY\n\nVersion 7.2 describes certain Aberrant Chimeric Monsters as products of bio-alchemy that once flourished across the frozen wastes. This suggests a history of biological experimentation in the northern region, but it does not establish that every chimeric creature was made by one laboratory or one organisation. Their origin should be investigated through the specific evidence available in the story.\n\nSnezhnayan bio-alchemy and Khaenri'ahn Khemia may share a broad interest in transformation and artificial creation, but they should not be treated as identical disciplines without proof. The two traditions arise in different historical and political contexts. Keep the source, purpose, and methods of a particular creature or experiment distinct.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 352,
+          "insertion_order": 18800,
+          "keys": [
+            "Snezhnaya bio-alchemy",
+            "frozen waste chimeras",
+            "Chimeric monsters origin"
+          ],
+          "name": "GI.188 | Snezhnaya's Ancient Bio-Alchemy",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.189 | Nod-Krai and Snezhnaya's Northern Border",
+          "constant": false,
+          "content": "NOD-KRAI AND THE NORTHERN BORDER\n\nNod-Krai is a distinct northern region associated with Snezhnaya rather than an eighth Archon-governed nation. It contains settlements, local traditions, organisations, and routes that connect to the wider northern world. Its location makes it a borderland where different interests and communities meet, and its campaign role is not identical to the political centre of Snezhnaya.\n\nThe newly opened Snezhnayan areas in Version 7.2 expand the northern map but do not erase Nod-Krai's distinct identity. Keep local factions, customs, and authority structures specific to each place. A traveller's experience in one northern settlement does not reveal the whole region.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 353,
+          "insertion_order": 18900,
+          "keys": [
+            "Nod-Krai northern border",
+            "Snezhnaya Nod-Krai",
+            "northern territories"
+          ],
+          "name": "GI.189 | Nod-Krai and Snezhnaya's Northern Border",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.190 | Snezhnaya: Civilian and Industrial Life",
+          "constant": false,
+          "content": "SNEZHNAYA — CIVILIAN AND INDUSTRIAL LIFE\n\nSnezhnaya is often presented through its military, Fatui, and political influence, but ordinary life includes families, workers, merchants, schools, transport staff, craftsmen, and local communities. Industrial facilities and major infrastructure support the nation's scale, yet they do not define every citizen's beliefs or loyalties.\n\nPeople may depend on the state for employment or services without supporting every Fatui operation. Regional conditions, climate, transport access, and local leadership shape daily experience. Do not portray all Snezhnayans as agents of the Fatui or assume that every city has the same industrial character. A campaign should establish the specific district and the people the player encounters.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 354,
+          "insertion_order": 19000,
+          "keys": [
+            "Snezhnaya civilian life",
+            "Snezhnaya industry",
+            "Snezhnaya infrastructure"
+          ],
+          "name": "GI.190 | Snezhnaya: Civilian and Industrial Life",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.191 | Snezhnaya's Specialised Military Assignments",
+          "constant": false,
+          "content": "SNEZHNAYA'S SPECIALISED MILITARY ASSIGNMENTS\n\nThe existence of a Special Assignments Battalion under Valeriy indicates that Snezhnaya maintains units for tasks requiring particular operational focus. Protection of important personnel, coordination, and keeping sensitive assignments on schedule are emphasised in the official character description. Such a unit should be understood as one part of a broader state and military structure.\n\nThe exact command chain and relationship to the Fatui are not fully established by the title alone. Do not automatically place every specialist soldier under a Harbinger or assume the battalion's members are all Fatui agents. A character's uniform, rank, and assignment should be grounded in the relevant story material.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 355,
+          "insertion_order": 19100,
+          "keys": [
+            "Snezhnaya military assignments",
+            "special military units",
+            "Valeriy battalion"
+          ],
+          "name": "GI.191 | Snezhnaya's Specialised Military Assignments",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.192 | Snezhnaya's Public Railway Infrastructure",
+          "constant": false,
+          "content": "SNEZHNAYA'S RAILWAY INFRASTRUCTURE\n\nThe railway network is an important part of Snezhnaya's developed infrastructure and becomes more visible through Version 7.2's map and regional transport material. Railways imply organised routes, stations, maintenance, personnel, scheduling, and links between settlements. They can support civilian movement and industrial activity, not only military deployment.\n\nA functioning railway is still subject to local conditions, access controls, weather, security, and the state of the line. A character should not assume that every station is open to travellers or that the map provides real-time information about service. Keep the difference between a route's existence and permission or ability to use it.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 356,
+          "insertion_order": 19200,
+          "keys": [
+            "Snezhnaya public railway",
+            "Snezhnaya rail transport",
+            "Royal Railway network"
+          ],
+          "name": "GI.192 | Snezhnaya's Public Railway Infrastructure",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.193 | The Northern Crisis and Campaign Time",
+          "constant": false,
+          "content": "THE NORTHERN CRISIS AND CAMPAIGN TIME\n\nThe current Snezhnaya storyline includes a developing northern crisis that is explored through Chapter VII and the Version 7.2 updates. The situation changes as travellers complete acts, World Quests, and regional discoveries. The existence of a new official quest does not mean all characters across Teyvat know its details or agree on what is happening.\n\nUse the active campaign's completed quest record to determine which events are public, which remain local, and which are known only to participants. An earlier timeline may contain foreshadowing or rumours, but not the full outcomes of later acts.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 357,
+          "insertion_order": 19300,
+          "keys": [
+            "Current Northern Crisis",
+            "Snezhnaya northern crisis",
+            "Chapter VII current events"
+          ],
+          "name": "GI.193 | The Northern Crisis and Campaign Time",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.194 | Khaenri'ah: Confirmed Facts and Open Questions",
+          "constant": false,
+          "content": "KHAENRI'AH — CONFIRMED FACTS AND OPEN QUESTIONS\n\nThe existence of Khaenri'ah as an ancient human civilisation, its independence from the ordinary Archon model, its advanced arts, the Cataclysm, and the curse affecting survivors are established parts of the story. Other details remain incomplete, including much of its everyday political life, the full chronology of its dynasties, the motives of the Five Sinners, and the precise causal chain that led to the Cataclysm.\n\nA character may hold a strong interpretation of an unresolved event. That interpretation is not automatically the narrator's final truth. In-world records may be biased, incomplete, damaged, or deliberately hidden. A useful lore reference should preserve uncertainty rather than inventing a definitive answer for every mystery.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 358,
+          "insertion_order": 19400,
+          "keys": [
+            "Khaenri'ah canon uncertainty",
+            "Khaenri'ah confirmed facts",
+            "Khaenri'ah mysteries"
+          ],
+          "name": "GI.194 | Khaenri'ah: Confirmed Facts and Open Questions",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.195 | Jean Gunnhildr",
+          "constant": false,
+          "content": "JEAN GUNNHILDR\n\nJean Gunnhildr is the Acting Grand Master of the Knights of Favonius during the modern Mondstadt storyline. She is diligent, conscientious, and often carries more administrative and public responsibility than one person can comfortably manage. Her approach to leadership reflects a commitment to protecting the city and maintaining the trust of its people.\n\nJean's obligations include coordinating the Knights, responding to threats, and balancing institutional duties with the needs of ordinary residents. Her title and workload should be placed in the correct period; she is not automatically present in every historical campaign. People may respect her office while holding different opinions about individual decisions.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 359,
+          "insertion_order": 19500,
+          "keys": [
+            "Jean Gunnhildr",
+            "Jean",
+            "Dandelion Knight",
+            "Acting Grand Master"
+          ],
+          "name": "GI.195 | Jean Gunnhildr",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.196 | Venti",
+          "constant": false,
+          "content": "VENTI — BARBATOS\n\nVenti is the familiar identity of Barbatos, the Anemo Archon associated with Mondstadt. His outward manner is relaxed, playful, and fond of music, but his identity and history connect him to the ancient liberation of Mondstadt and the ideal of freedom. He does not govern the city through constant direct rule, and his absence from formal administration is part of the nation's political character.\n\nMost people do not know every detail of Venti's divine identity. A traveller may encounter the bard before understanding the connection to Barbatos. Keep his knowledge, willingness to intervene, and the limits of his presence tied to the active story period. His casual behaviour should not erase the significance of his history.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 360,
+          "insertion_order": 19600,
+          "keys": [
+            "Venti",
+            "Barbatos",
+            "Anemo Archon"
+          ],
+          "name": "GI.196 | Venti",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.197 | Diluc Ragnvindr",
+          "constant": false,
+          "content": "DILUC RAGNVINDR\n\nDiluc Ragnvindr is the owner of Dawn Winery and a prominent figure in Mondstadt. His history with the Knights of Favonius and his father's death shapes his distrust of the institution and his preference for acting independently. He protects Mondstadt through methods that differ from the official public role of a Knight.\n\nDiluc's conduct is controlled and serious, though his private relationships may reveal a different side. His status as the Darknight Hero is not common knowledge to every resident. Do not assume the Knights or the public understand all of his nighttime activities. His rivalry and unresolved relationship with Kaeya are personal and should develop through the appropriate history.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 361,
+          "insertion_order": 19700,
+          "keys": [
+            "Diluc Ragnvindr",
+            "Diluc",
+            "Dawn Winery",
+            "Darknight Hero"
+          ],
+          "name": "GI.197 | Diluc Ragnvindr",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.198 | Amber",
+          "constant": false,
+          "content": "AMBER\n\nAmber is an Outrider of the Knights of Favonius and one of the first characters a traveller may encounter in Mondstadt. She is energetic, helpful, and committed to her work despite the decline of the Outrider corps. Her duties involve patrol, reconnaissance, and assistance to people travelling through the region.\n\nAmber's enthusiasm should not be mistaken for a lack of competence. She has practical knowledge of Mondstadt's surroundings and a strong sense of responsibility toward the city. The number of active Outriders is limited, which shapes the pressure on her role. Keep her current position and relationships consistent with the chosen period.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 362,
+          "insertion_order": 19800,
+          "keys": [
+            "Amber",
+            "Outrider Amber",
+            "Outrider of the Knights"
+          ],
+          "name": "GI.198 | Amber",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.199 | Lisa Minci",
+          "constant": false,
+          "content": "LISA MINCI\n\nLisa Minci is the librarian of the Knights of Favonius and a highly accomplished mage. Her relaxed manner can conceal a sharp intellect and substantial knowledge of elemental theory and magical practice. She studied at the Sumeru Akademiya before returning to Mondstadt, and that academic history informs her expertise.\n\nLisa's knowledge is not unlimited, and her private reasons for leaving Sumeru are not matters every visitor knows. Her work in the library gives her access to books and records, but a character should not assume she can instantly identify any ancient artefact or solve every research problem. Her relationships with other Knights reflect both friendship and professional responsibility.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 363,
+          "insertion_order": 19900,
+          "keys": [
+            "Lisa Minci",
+            "Lisa",
+            "Librarian of the Knights"
+          ],
+          "name": "GI.199 | Lisa Minci",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.200 | Klee",
+          "constant": false,
+          "content": "KLEE\n\nKlee is a young member of the Knights of Favonius known for her explosive experiments and cheerful personality. Her abilities and fascination with bombs create both comic situations and genuine safety concerns. The Knights supervise her closely because her inventions can cause substantial damage even when she does not intend harm.\n\nKlee should be portrayed as a child with her own feelings, imagination, and relationships, not as a miniature adult combatant. Her age affects how other characters treat her and what responsibilities she can reasonably carry. Keep her family history and supervision arrangements distinct from the assumption that every Knight is her guardian.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 364,
+          "insertion_order": 20000,
+          "keys": [
+            "Klee",
+            "Spark Knight",
+            "Klee of the Knights"
+          ],
+          "name": "GI.200 | Klee",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.201 | Eula Lawrence",
+          "constant": false,
+          "content": "EULA LAWRENCE\n\nEula Lawrence is the Spindrift Knight and a captain within the Knights of Favonius. Her surname connects her to the historically notorious Lawrence Clan, whose former aristocratic power and oppression remain a source of resentment in Mondstadt. Eula's own choices and service should not be judged solely through her ancestry.\n\nHer formal manner and recurring language of vengeance often conceal a more complicated personality. She has to negotiate public suspicion while demonstrating her own values through action. Do not assume every Mondstadt resident treats her identically; reactions vary with personal history and knowledge of the clan. Her position and relationships are period-sensitive.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 365,
+          "insertion_order": 20100,
+          "keys": [
+            "Eula Lawrence",
+            "Eula",
+            "Spindrift Knight"
+          ],
+          "name": "GI.201 | Eula Lawrence",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.202 | Rosaria",
+          "constant": false,
+          "content": "ROSARIA\n\nRosaria is a sister of the Church of Favonius whose approach to religion and community life differs from the public expectations placed on the clergy. She is observant, blunt, and frequently absent from ordinary church routines. Her work includes watching for threats to Mondstadt and acting when she believes danger is present.\n\nRosaria's religious title does not mean she follows every doctrine or performs every expected duty. Her history before joining the Church affects her outlook and her methods. She may notice details others overlook, but she is not omniscient. Keep her knowledge of criminal activity and local threats tied to her surveillance and personal contacts.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 366,
+          "insertion_order": 20200,
+          "keys": [
+            "Rosaria",
+            "Sister Rosaria",
+            "Church of Favonius Rosaria"
+          ],
+          "name": "GI.202 | Rosaria",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.203 | Mona Megistus",
+          "constant": false,
+          "content": "MONA MEGISTUS\n\nMona Megistus is an astrologist whose knowledge is grounded in a demanding study of celestial observation and divination. She is proud of her expertise and often speaks with confidence, but her methods require discipline and interpretation. Astrological readings should not be treated as effortless omniscience or an automatic solution to every mystery.\n\nMona's financial difficulties and her relationship with her master influence her practical life. Her knowledge of the stars does not mean she can freely reveal every future event or ignore uncertainty. Keep her predictions within the limits of the source and allow ambiguity where the reading is incomplete or open to interpretation.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 367,
+          "insertion_order": 20300,
+          "keys": [
+            "Mona Megistus",
+            "Mona",
+            "astrologist"
+          ],
+          "name": "GI.203 | Mona Megistus",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.204 | Ningguang",
+          "constant": false,
+          "content": "NINGGUANG — TIANQUAN\n\nNingguang is the Tianquan of the Liyue Qixing and one of the most influential figures in Liyue Harbor. She is a skilled strategist and businesswoman whose authority is based on political position, information, negotiation, and economic power. The Jade Chamber symbolises her reach and her role in the nation's administration.\n\nNingguang's decisions are calculated, but she is not simply a wealthy observer. She assumes responsibility for protecting Liyue and can make difficult sacrifices when the nation's interests are at stake. Her knowledge of local politics is extensive, yet not every private conversation or hidden event is known to her. Treat her public authority and personal relationships as distinct.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 368,
+          "insertion_order": 20400,
+          "keys": [
+            "Ningguang",
+            "Tianquan",
+            "Liyue Qixing Ningguang"
+          ],
+          "name": "GI.204 | Ningguang",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.205 | Beidou",
+          "constant": false,
+          "content": "BEIDOU\n\nBeidou is the captain of the Crux Fleet, a well-known maritime organisation operating from Liyue. Her reputation is built on leadership, courage, and the ability to command loyalty among sailors. She has experience with dangerous waters and unusual threats, and her crew forms a close community under her command.\n\nBeidou's authority at sea is not the same as a government office in Liyue Harbor. She may cooperate with officials while maintaining the independence of her fleet. Her relationships with Ningguang and other figures are shaped by mutual respect and occasional disagreement. Keep the Crux's location and movements tied to the current campaign.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 369,
+          "insertion_order": 20500,
+          "keys": [
+            "Beidou",
+            "Crux Fleet",
+            "Uncrowned Lord of the Ocean"
+          ],
+          "name": "GI.205 | Beidou",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.206 | Ganyu",
+          "constant": false,
+          "content": "GANYU\n\nGanyu is the secretary to the Liyue Qixing and a half-human, half-Adeptus figure whose long life connects modern Liyue to its older traditions. Her work is administrative and often demanding, reflecting her commitment to maintaining the nation's institutions. Her personal identity is shaped by the tension between her Adeptal heritage and her place in human society.\n\nGanyu's longevity gives her historical perspective, but it does not mean she remembers every event with perfect detail or knows every private matter in Liyue. She may be reserved and self-critical despite her competence. Her relationship with the Qixing, the Adepti, and ordinary residents should be shown through actual interactions rather than assumed familiarity.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 370,
+          "insertion_order": 20600,
+          "keys": [
+            "Ganyu",
+            "Secretary of the Liyue Qixing",
+            "Ganyu Adeptus"
+          ],
+          "name": "GI.206 | Ganyu",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.207 | Xiao",
+          "constant": false,
+          "content": "XIAO — CONQUEROR OF DEMONS\n\nXiao is an Adeptus and the last surviving member of the five foremost Yaksha summoned by Morax to fight the demonic forces that threatened Liyue. His long service has left him burdened by karmic debt and the memories of those who fell. He protects Liyue from dangers that ordinary people rarely perceive.\n\nXiao is guarded and distant, not because he lacks feeling but because of his history and the risks associated with his condition. His presence should not be treated as a normal public official or an easily accessible friend. Characters may know him through stories or rare encounters without understanding the full burden of his work.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 371,
+          "insertion_order": 20700,
+          "keys": [
+            "Xiao",
+            "Alatus",
+            "Conqueror of Demons",
+            "Yaksha Xiao"
+          ],
+          "name": "GI.207 | Xiao",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.208 | Keqing",
+          "constant": false,
+          "content": "KEQING — YUHENG\n\nKeqing is the Yuheng of the Liyue Qixing and a prominent advocate of human responsibility in the governance of Liyue. She questions the extent to which the nation should rely on divine protection and argues that people should shape their own future. Her views bring her into tension with more traditional beliefs, but she remains committed to the prosperity of Liyue.\n\nKeqing's confidence and work ethic shape her public and private conduct. She is not anti-Adeptus in every respect; her position is more nuanced than a rejection of tradition for its own sake. Keep her authority tied to her Qixing office and the period in which she serves.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 372,
+          "insertion_order": 20800,
+          "keys": [
+            "Keqing",
+            "Yuheng",
+            "Liyue Qixing Keqing"
+          ],
+          "name": "GI.208 | Keqing",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.209 | Hu Tao",
+          "constant": false,
+          "content": "HU TAO\n\nHu Tao is the 77th Director of the Wangsheng Funeral Parlor in Liyue Harbor. Her work involves funeral rites and the customs surrounding death, giving her a professional relationship with subjects that many people avoid. Her playful manner and poetic interests should not obscure her seriousness about funeral responsibilities and the boundary between the living and the dead.\n\nHu Tao's knowledge of spiritual matters is shaped by her profession and experience, not by an unlimited ability to communicate with every spirit. Her humour may be unsettling to outsiders, but it is not evidence that she treats death casually. Keep her role distinct from the work of healers, priests, and Adepti.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 373,
+          "insertion_order": 20900,
+          "keys": [
+            "Hu Tao",
+            "77th Director of Wangsheng Funeral Parlor",
+            "Wangsheng"
+          ],
+          "name": "GI.209 | Hu Tao",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.210 | Yelan",
+          "constant": false,
+          "content": "YELAN\n\nYelan is an intelligence-oriented operative connected to Liyue's Ministry of Civil Affairs. She works through information gathering, disguise, observation, and discreet intervention. Her public identity and private assignments may differ, allowing her to move through social and political spaces without openly presenting every part of her role.\n\nYelan is not a universal source of secret information. Her network has limits, and intelligence must be gathered through credible contacts and evidence. A character should not assume she knows every plot simply because she performs covert work. Keep her assignments, affiliations, and level of disclosure tied to the active events.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 374,
+          "insertion_order": 21000,
+          "keys": [
+            "Yelan",
+            "Ministry of Civil Affairs",
+            "Yelan Liyue"
+          ],
+          "name": "GI.210 | Yelan",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.211 | Shenhe",
+          "constant": false,
+          "content": "SHENHE\n\nShenhe is a human who was taken in and trained by Cloud Retainer after a traumatic childhood. Her long isolation in the mountains and Adeptal discipline shape her manner and her difficulty navigating ordinary social situations. Her strength is considerable, but her perspective on daily human customs differs from that of people raised in a city.\n\nShenhe's restraint and emotional distance should not be mistaken for a lack of empathy. She can form attachments and express strong feelings, though she may do so in unfamiliar ways. Her relationship to the Adepti and to the people of Liyue develops through specific experiences; she is not a formal member of the Qixing or an ordinary Adeptus.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 375,
+          "insertion_order": 21100,
+          "keys": [
+            "Shenhe",
+            "Shenhe disciple",
+            "Chongyun's aunt"
+          ],
+          "name": "GI.211 | Shenhe",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.212 | Baizhu",
+          "constant": false,
+          "content": "BAIZHU\n\nBaizhu is the owner and physician of Bubu Pharmacy in Liyue Harbor. He is an accomplished practitioner of medicine and is accompanied by Changsheng, a talking white snake with a distinctive personality and history. His public role as a healer exists alongside private concerns about illness, longevity, and the limits of his own health.\n\nBaizhu's medical knowledge is extensive but not unlimited. His treatment should not be confused with the powers of an Adeptus or a general ability to cure any supernatural condition. Changsheng is an individual companion, not a generic talking animal. Keep their relationship and medical work grounded in the Liyue setting.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 376,
+          "insertion_order": 21200,
+          "keys": [
+            "Baizhu",
+            "Bubu Pharmacy",
+            "Changsheng"
+          ],
+          "name": "GI.212 | Baizhu",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.213 | Kamisato Ayaka",
+          "constant": false,
+          "content": "KAMISATO AYAKA\n\nKamisato Ayaka is the daughter of the Yashiro Commission's Kamisato Clan and is known publicly as the Shirasagi Himegimi. Her responsibilities include representing her family and maintaining relationships with the people of Inazuma. She is courteous and disciplined, but her public image can constrain her personal freedom and friendships.\n\nAyaka's position should be understood in the context of the Tri-Commission and the political changes surrounding the Vision Hunt Decree. Her views and opportunities differ depending on the active period. A traveller who meets her after the nation's political changes may encounter a different public environment from one who arrives during the decree.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 377,
+          "insertion_order": 21300,
+          "keys": [
+            "Kamisato Ayaka",
+            "Ayaka",
+            "Shirasagi Himegimi"
+          ],
+          "name": "GI.213 | Kamisato Ayaka",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.214 | Kamisato Ayato",
+          "constant": false,
+          "content": "KAMISATO AYATO\n\nKamisato Ayato is the head of the Kamisato Clan and the public leader of the Yashiro Commission. He manages political relationships, family responsibilities, and the practical affairs of Inazuma. His relaxed manner can conceal careful planning and a willingness to work through indirect arrangements.\n\nAyato's authority is tied to his commission and clan responsibilities, not to the entire Inazuman government. He may cooperate with the Shogunate while pursuing the interests of the Yashiro Commission. His plans can remain private even from close associates. Keep his access and knowledge consistent with the political period.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 378,
+          "insertion_order": 21400,
+          "keys": [
+            "Kamisato Ayato",
+            "Ayato",
+            "Yashiro Commission head"
+          ],
+          "name": "GI.214 | Kamisato Ayato",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.215 | Kaedehara Kazuha",
+          "constant": false,
+          "content": "KAEDEHARA KAZUHA\n\nKaedehara Kazuha is a wandering samurai from a once-prominent Inazuman clan. The collapse of his family's standing and the political upheaval surrounding the Vision Hunt Decree shaped his travels and his connection to the Crux Fleet. He values freedom and responds strongly to the presence and meaning of Visions.\n\nKazuha's calm, poetic manner reflects his life as a traveller, but he is also a skilled swordsman with direct experience of Inazuma's conflict. His allegiance to the Crux is grounded in relationships with Beidou and the crew, not a permanent naval rank. Keep his movements and knowledge period-appropriate.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 379,
+          "insertion_order": 21500,
+          "keys": [
+            "Kaedehara Kazuha",
+            "Kazuha",
+            "Wandering Samurai"
+          ],
+          "name": "GI.215 | Kaedehara Kazuha",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.216 | Sangonomiya Kokomi",
+          "constant": false,
+          "content": "SANGONOMIYA KOKOMI\n\nSangonomiya Kokomi is the Divine Priestess of Watatsumi Island and a central leader of its resistance during the Vision Hunt Decree. She combines religious authority, strategic planning, and responsibility for a community whose needs differ from those of the Shogunate's central institutions. Her leadership involves difficult choices about supplies, defence, and diplomacy.\n\nKokomi is thoughtful and often prefers planning to public performance. Her position does not make her omniscient or immune to exhaustion and miscalculation. The status of the resistance changes after the political settlement in Inazuma. Keep her authority and the island's relationship with the Shogunate tied to the active period.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 380,
+          "insertion_order": 21600,
+          "keys": [
+            "Sangonomiya Kokomi",
+            "Kokomi",
+            "Divine Priestess"
+          ],
+          "name": "GI.216 | Sangonomiya Kokomi",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.217 | Yae Miko",
+          "constant": false,
+          "content": "YAE MIKO\n\nYae Miko is the Guuji of the Grand Narukami Shrine and a prominent figure in Inazuma. She is also connected to the kitsune lineage and serves as a close confidante of Ei. Her public role, editorial work, and private knowledge place her at the intersection of spiritual tradition, culture, and political history.\n\nYae Miko is perceptive and playful, often using humour and indirect questions to test others. Her access to Ei and her knowledge of the Shogun's history are not shared by every shrine attendant. She may withhold information or reveal it selectively. Keep her actions tied to her relationships and the events she has witnessed.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 381,
+          "insertion_order": 21700,
+          "keys": [
+            "Yae Miko",
+            "Yae",
+            "Guuji Yae"
+          ],
+          "name": "GI.217 | Yae Miko",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.218 | Kujou Sara",
+          "constant": false,
+          "content": "KUJOU SARA\n\nKujou Sara is a tengu and a high-ranking officer of the Tenryou Commission. She is disciplined, loyal to the Shogun, and committed to the military responsibilities of her office. During the Vision Hunt Decree, her understanding of the policy is shaped by the information and orders available to her, which creates tension as events reveal the consequences of the decree.\n\nSara's loyalty does not make her incapable of reflection or change. Her relationships with the Kujou Clan and the Shogunate are specific to her history. Keep her position distinct from the leadership of the Yashiro and Kanjou Commissions.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 382,
+          "insertion_order": 21800,
+          "keys": [
+            "Kujou Sara",
+            "Sara",
+            "Tenryou Commission general"
+          ],
+          "name": "GI.218 | Kujou Sara",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.219 | Arataki Itto",
+          "constant": false,
+          "content": "ARATAKI ITTO\n\nArataki Itto is an oni and the self-proclaimed leader of the Arataki Gang. He is loud, competitive, and often impulsive, but he has a strong sense of loyalty and takes his relationships seriously. His group is a small street-level association rather than a major criminal or political organisation.\n\nItto's rivalry with Kujou Sara and his interactions with the people of Inazuma are shaped by the aftermath of the Vision Hunt Decree and his oni heritage. His confidence can hide insecurity about how others view him. Keep the Arataki Gang's actual membership and resources modest; the title of gang leader does not imply control over the city.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 383,
+          "insertion_order": 21900,
+          "keys": [
+            "Arataki Itto",
+            "Itto",
+            "Arataki Gang"
+          ],
+          "name": "GI.219 | Arataki Itto",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.220 | Tighnari",
+          "constant": false,
+          "content": "TIGHNARI\n\nTighnari is a Forest Watcher associated with Avidya Forest and the protection of Sumeru's natural environment. He is knowledgeable about plants, wildlife, and ecological dangers, and he approaches problems with practical care and scientific curiosity. His expertise makes him an important guide to the rainforest, but it does not give him automatic authority over the Akademiya or every ranger post.\n\nTighnari's direct manner can sound strict, especially when people disregard safety. His relationship with Collei is shaped by mentorship and concern for her wellbeing. Keep the Forest Rangers' responsibilities separate from the Akademiya's research administration.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 384,
+          "insertion_order": 22000,
+          "keys": [
+            "Tighnari",
+            "Forest Watcher",
+            "Avidya Forest Tighnari"
+          ],
+          "name": "GI.220 | Tighnari",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.221 | Collei",
+          "constant": false,
+          "content": "COLLEI\n\nCollei is a young Forest Ranger trainee in Sumeru whose life has been shaped by illness, experimentation, and recovery. Her history with the Fatui and her later care under Tighnari and the people of Gandharva Ville are important to her character. She is learning to trust others and to develop confidence in her abilities.\n\nCollei's past should not be exposed casually or treated as her entire identity. Her abilities and health are distinct from the ordinary expectations placed on other trainees. Keep her knowledge and comfort level tied to her experience, and do not assume everyone she meets knows the details of her childhood.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 385,
+          "insertion_order": 22100,
+          "keys": [
+            "Collei",
+            "Forest Ranger trainee",
+            "Collei Sumeru"
+          ],
+          "name": "GI.221 | Collei",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.222 | Cyno",
+          "constant": false,
+          "content": "CYNO — GENERAL MAHAMATRA\n\nCyno is the General Mahamatra, responsible for enforcing the Akademiya's rules and investigating serious violations by researchers. He is a capable fighter and investigator whose authority comes from his office and his reputation for pursuing cases without favour. His role connects scholarship, law, and the sometimes dangerous use of knowledge.\n\nCyno's strict public manner coexists with a personal sense of humour and loyalty to friends. His authority is not the same as the full political leadership of Sumeru. A researcher may fear an investigation without knowing its details. Keep his casework tied to evidence and the jurisdiction of the Matra.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 386,
+          "insertion_order": 22200,
+          "keys": [
+            "Cyno",
+            "General Mahamatra",
+            "Cyno Akademiya"
+          ],
+          "name": "GI.222 | Cyno",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.223 | Alhaitham",
+          "constant": false,
+          "content": "ALHAITHAM\n\nAlhaitham is the Akademiya's Scribe and later becomes Acting Grand Sage during the events surrounding the Akademiya's political upheaval. He values independent thought, evidence, and personal freedom, often resisting expectations that he should seek status or public recognition. His intellect and access to institutional records make him influential, but he is not omniscient.\n\nAlhaitham's relationship with Kaveh and his colleagues is shaped by contrasting values and practical arrangements. He may understand an argument without agreeing with its motive. Keep his office and institutional influence tied to the period after the Akademiya's reforms; earlier campaigns should not assign him later authority.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 387,
+          "insertion_order": 22300,
+          "keys": [
+            "Alhaitham",
+            "Scribe of the Akademiya",
+            "Acting Grand Sage"
+          ],
+          "name": "GI.223 | Alhaitham",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.224 | Dehya",
+          "constant": false,
+          "content": "DEHYA\n\nDehya is an Eremite mercenary known as the Flame-Mane. She works with the Blazing Beasts and is respected for her combat ability, reliability, and willingness to protect those under her care. Her history and relationships place her within the complicated social world of Sumeru's desert communities and mercenary groups.\n\nDehya's loyalty to friends and clients is personal rather than blind obedience to an organisation. She can question orders and make difficult choices when those she protects are at risk. Do not portray all Eremites as one unified faction or assume that a mercenary's work defines their entire identity.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 388,
+          "insertion_order": 22400,
+          "keys": [
+            "Dehya",
+            "Flame-Mane",
+            "Eremite mercenary"
+          ],
+          "name": "GI.224 | Dehya",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.225 | Wanderer",
+          "constant": false,
+          "content": "THE WANDERER\n\nThe Wanderer is the identity adopted by the being formerly known as Scaramouche, the Balladeer and a Fatui Harbinger. His history as an artificial puppet created by Ei, his experiences in Inazuma, and his involvement with the Fatui shape his distrust and difficult relationship with identity. The Irminsul-related events surrounding his past complicate what records and people remember.\n\nHis former titles and current identity belong to different periods. A character in an earlier campaign may know Scaramouche as a Fatui Harbinger but cannot know the later name or his subsequent choices. Keep memory changes and the public's knowledge distinct from the narrator's complete account.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 389,
+          "insertion_order": 22500,
+          "keys": [
+            "Wanderer",
+            "Scaramouche",
+            "Balladeer",
+            "Kabukimono"
+          ],
+          "name": "GI.225 | Wanderer",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.226 | Navia",
+          "constant": false,
+          "content": "NAVIA\n\nNavia is the president of the Spina di Rosula, an organisation based in Poisson and involved in community protection and local affairs in Fontaine. Her position is shaped by her family's history, the legacy of her father Callas, and the challenges facing people outside the formal institutions of the Court of Fontaine. She is energetic and personable, but the responsibilities she carries are serious.\n\nNavia's work crosses social, political, and investigative boundaries. Her organisation should not be treated as a replacement for the police or the courts. The Spina's members have their own loyalties and local knowledge. Keep Navia's relationships and the group's role tied to the Fontaine storyline.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 390,
+          "insertion_order": 22600,
+          "keys": [
+            "Navia",
+            "Spina di Rosula president",
+            "Fontaine Navia"
+          ],
+          "name": "GI.226 | Navia",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.227 | Clorinde",
+          "constant": false,
+          "content": "CLORINDE — CHAMPION DUELIST\n\nClorinde is Fontaine's Champion Duelist, a professional whose role is connected to the legal culture of formal duels and the public administration of justice. Her skill and reputation make her a significant figure in the Court of Fontaine. She is disciplined and controlled, but her relationships with colleagues and friends reveal a personal life beyond her public office.\n\nHer authority is specific to the duelling system and should not be confused with that of the Iudex or the Gardes. A character may know her public reputation without understanding private loyalties. Keep the institution and rules of duelling within the relevant Fontaine period.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 391,
+          "insertion_order": 22700,
+          "keys": [
+            "Clorinde",
+            "Champion Duelist",
+            "Fontaine Clorinde"
+          ],
+          "name": "GI.227 | Clorinde",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.228 | Wriothesley",
+          "constant": false,
+          "content": "WRIOTHESLEY\n\nWriothesley is the administrator of the Fortress of Meropide and holds the title of Duke. His authority concerns the prison-like facility and its internal systems rather than the whole of Fontaine. He manages the complex relationship between detainees, staff, supply networks, and the outside authorities.\n\nWriothesley is pragmatic and composed, and he expects rules to be understood and respected. The Fortress is a working institution with its own hierarchy and informal culture, not a simple dungeon. Keep access, privileges, and information tied to a person's status within the facility.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 392,
+          "insertion_order": 22800,
+          "keys": [
+            "Wriothesley",
+            "Duke of the Fortress of Meropide",
+            "Meropide Administrator"
+          ],
+          "name": "GI.228 | Wriothesley",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.229 | Lyney and Lynette",
+          "constant": false,
+          "content": "LYNEY AND LYNETTE\n\nLyney and Lynette are siblings and performers whose public stage work in Fontaine is intertwined with the House of the Hearth and the Fatui. Lyney is the more openly expressive magician, while Lynette is reserved and observant. Their partnership is built on years of shared experience, family loyalty, and the demands of a public identity that does not reveal every part of their lives.\n\nTheir ties to Arlecchino and the House of the Hearth are not common knowledge among every audience member. A performance may be genuine entertainment while also serving a particular purpose. Keep their private assignments and family history within the characters who have learned those details.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 393,
+          "insertion_order": 22900,
+          "keys": [
+            "Lyney",
+            "Lynette",
+            "House of the Hearth twins"
+          ],
+          "name": "GI.229 | Lyney and Lynette",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.230 | Arlecchino",
+          "constant": false,
+          "content": "ARLECCHINO — THE KNAVE\n\nArlecchino is the Fourth of the Eleven Fatui Harbingers and the director of the House of the Hearth. Her public and private roles are connected to the children she raises and trains, the Fatui's interests, and her own distinct approach to power. She is controlled, intimidating, and capable of calculated care as well as severe decisions.\n\nThe House of the Hearth is not merely an orphanage; its relationship with the Fatui involves recruitment, loyalty, and operations. Individual children may have different experiences and views of Arlecchino. Do not assume all members are obedient or possess the same information. Her Harbinger rank gives her influence, but not automatic control over every Fatui operation.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 394,
+          "insertion_order": 23000,
+          "keys": [
+            "Arlecchino",
+            "The Knave",
+            "House of the Hearth",
+            "Fatui Harbinger"
+          ],
+          "name": "GI.230 | Arlecchino",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.231 | Mavuika",
+          "constant": false,
+          "content": "MAVUIKA\n\nMavuika is the Pyro Archon associated with Natlan and a central figure in the nation's struggle against the Abyss. Her leadership is shaped by Natlan's traditions, the role of the Six Tribes, and the repeated threat that defines the nation's recent history. Her personal choices and the burdens of leadership should be placed within the correct Archon Quest period.\n\nThe title of Pyro Archon does not make Mavuika the sole source of every aspect of Natlan's culture or military life. The tribes have their own leaders and customs. Keep the nation's political and spiritual structures distinct, and avoid giving characters knowledge of later conflicts before they have occurred.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 395,
+          "insertion_order": 23100,
+          "keys": [
+            "Mavuika",
+            "Pyro Archon",
+            "Natlan Mavuika"
+          ],
+          "name": "GI.231 | Mavuika",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.232 | Xilonen",
+          "constant": false,
+          "content": "XILONEN\n\nXilonen is a skilled artisan and name engraver from Natlan, known for her technical craft and confident personality. Her work connects the practical creation of equipment and records with the cultural importance of names and identity in the region. She is a source of specialised knowledge, but not a general authority over every tribal matter.\n\nHer role should be understood through Natlan's particular traditions rather than treated as a generic blacksmith occupation. The significance of her craft and the people who rely on it may vary across communities. Keep her relationships and story progression within the selected Natlan period.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 396,
+          "insertion_order": 23200,
+          "keys": [
+            "Xilonen",
+            "Name Engraver",
+            "Natlan Xilonen"
+          ],
+          "name": "GI.232 | Xilonen",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.233 | Kinich",
+          "constant": false,
+          "content": "KINICH\n\nKinich is a skilled hunter from Natlan whose work is closely connected to Saurians and the dangers of the region. His relationship with Ajaw, an unusual companion with a distinct personality and history, adds another layer to his character. Kinich is practical and capable, often approaching difficult situations with a focus on survival and clear terms.\n\nAjaw should not be treated as an ordinary pet or an extension of Kinich's thoughts. Their relationship contains disagreement and mutual dependence. Keep the rules and history of their bond within the established story. Kinich's expertise applies to his own environment and experience rather than making him universally knowledgeable about all of Natlan.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 397,
+          "insertion_order": 23300,
+          "keys": [
+            "Kinich",
+            "Saurian hunter",
+            "Natlan Kinich",
+            "Ajaw"
+          ],
+          "name": "GI.233 | Kinich",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.234 | Chasca",
+          "constant": false,
+          "content": "CHASCA\n\nChasca is a Natlan character associated with the Flower-Feather Clan and the region's aerial and frontier traditions. Her story is shaped by the relationships within her community and by the responsibilities of living in a nation where conflict with the Abyss has become part of daily life. Her combat skill and personal history should be grounded in the specific events that reveal them.\n\nNatlan's tribes are distinct communities with their own customs and leaders. Chasca's identity should not be used to generalise the values of every tribe. Keep her knowledge local and tied to her experiences.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 398,
+          "insertion_order": 23400,
+          "keys": [
+            "Chasca",
+            "Natlan Chasca",
+            "Flower-Feather Clan"
+          ],
+          "name": "GI.234 | Chasca",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.235 | Il Capitano",
+          "constant": false,
+          "content": "IL CAPITANO — THE CAPTAIN\n\nIl Capitano is one of the Eleven Fatui Harbingers and is known by the title the Captain. His reputation emphasises martial discipline, strength, and an unusual degree of respect among those who encounter him. His role in Natlan connects the Fatui's northern political objectives with the region's crisis and its traditions.\n\nA Harbinger's title does not provide complete information about their private loyalties or all of their past. Characters may know the Captain by reputation without understanding his history or motives. Keep his actions within the relevant Archon Quest period and do not assume every Fatui agent reports directly to him.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 399,
+          "insertion_order": 23500,
+          "keys": [
+            "Il Capitano",
+            "The Captain",
+            "Fatui Harbinger Capitano"
+          ],
+          "name": "GI.235 | Il Capitano",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.236 | Il Dottore",
+          "constant": false,
+          "content": "IL DOTTORE — THE DOCTOR\n\nIl Dottore is the Second of the Eleven Fatui Harbingers and a researcher whose experiments include the manipulation of bodies, technology, and unusual powers. He is associated with ethically extreme research and with the use of segments representing different versions of himself. His methods and motives are often concealed behind institutional status and carefully managed appearances.\n\nDottore's knowledge is extensive but should not be treated as omniscience. His research has limits and consequences, and his claims should be tested against evidence. Not every Fatui scientist shares his methods or authority. Keep his identity, segments, and activities within the campaign's period and the information available to the characters.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 400,
+          "insertion_order": 23600,
+          "keys": [
+            "Il Dottore",
+            "The Doctor",
+            "Fatui Harbinger Dottore"
+          ],
+          "name": "GI.236 | Il Dottore",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "GI.237 | Columbina",
+          "constant": false,
+          "content": "COLUMBINA — DAMSELETTE\n\nColumbina is one of the Eleven Fatui Harbingers and is known by the title Damselette. Her reputation and presence are unusual, and many aspects of her history, capabilities, and motives are not fully understood. Characters may know her position within the Fatui without knowing the nature of her power or the extent of her involvement in current events.\n\nAvoid filling uncertainty with unsupported powers or assumptions about her personality. Her appearance in the story should be placed in the correct period, and information about her should come from a credible encounter, official report, or relevant quest material.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "GI.Universal Lorebook"
+          },
+          "id": 401,
+          "insertion_order": 23700,
+          "keys": [
+            "Columbina",
+            "Damselette",
+            "Fatui Harbinger Columbina"
+          ],
+          "name": "GI.237 | Columbina",
           "position": "before_char",
           "secondary_keys": [],
           "selective": false,

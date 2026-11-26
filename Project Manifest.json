@@ -254,6 +254,10 @@
     "JJK_RPG": [
       "JJK RPG System Lorebook",
       "JJK Universal Lorebook"
+    ],
+    "Genshin_RPG": [
+      "Genshin Impact RPG System Lorebook",
+      "Genshin Universal Lorebook"
     ]
   },
   "story_bot_attachment_rule": "Story bots receive factual setting references only. RPG system lorebooks and RPG behaviour prompts are attached only to their corresponding RPG bots.",
@@ -310,7 +314,7 @@
     {
       "path": "Bot Setup/MHA Studio Setup.md",
       "size_bytes": 9615,
-      "sha256": "77a6fe707969ca0affa6884b74029817fe43b6f4a56b5018fdb3d8572ab2b559"
+      "sha256": "7520f0fa42b1edbf47f3aac88e87755652ab22b3ad6b4d89edc2a1de8bfd9dea"
     },
     {
       "path": "Bot Setup/RPG File Creation Master Instructions.docx",
@@ -479,18 +483,18 @@
     },
     {
       "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.Universal Lorebook.json",
-      "size_bytes": 411135,
-      "sha256": "9acf0c129a00aca1cc08db7f1afe15aae7632db082abbc4ed68e7d29c331e1b6"
+      "size_bytes": 548097,
+      "sha256": "e988bcdcf5abad455484d946c10f42723927cf911150962513b964dd2e7d7d41"
     },
     {
       "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
-      "size_bytes": 949466,
-      "sha256": "4106b604e2825b1ecdb558d3a2e3858e5848b551b9f5f22173a2dd74c85c0fee"
+      "size_bytes": 1057688,
+      "sha256": "5813ab860155f8f999d76186761f788154e995216fcf34c56b9f8cbccbaa3c57"
     },
     {
       "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
-      "size_bytes": 359186,
-      "sha256": "17e2a16ce4a33ddb9aa3123a659f68a97e4afe7470bbc0fd28bd9cffe6df9c45"
+      "size_bytes": 467408,
+      "sha256": "1687f6cb0bcf7abcb09a50d1d1b8f99156719e0ef3699a30537e52cb13642704"
     },
     {
       "path": "QA Tools/README.md",
@@ -504,18 +508,18 @@
     },
     {
       "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
-      "size_bytes": 184271,
-      "sha256": "b0105131991e12a7a488cbdefc36633aac488cf29a95063226109f2d54ddf472"
+      "size_bytes": 285117,
+      "sha256": "08f70e9ec041c8b79bf0ac0cde32a74e81d95415e2506af9d789742b4e41e29"
     },
     {
       "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
-      "size_bytes": 694365,
-      "sha256": "c001d6331d7d07646a8faa09a75a3d7bfa1ba66eeb51537d96b1f5d531064337"
+      "size_bytes": 795211,
+      "sha256": "5efa3b668abf373d9e58782bbb32b46bb600b640981e0e9b56d6e2eeea680b3e"
     },
     {
       "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.Universal Lorebook.json",
-      "size_bytes": 200167,
-      "sha256": "430d79b80e9dcfeae1b8fbccefc14b2f426c7c69147bac210f387391eedebb07"
+      "size_bytes": 333012,
+      "sha256": "0c97ae05f17e5335a6fec76ae69eea62857c44d79e30520f3c54c371ddeed59b"
     },
     {
       "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.RPG System Lorebook.json",
@@ -530,12 +534,12 @@
     {
       "path": "Bot Setup/JJK Studio Setup.md",
       "size_bytes": 9084,
-      "sha256": "c887b0d289ac1cebac71f5c202d38a4f08068c55c5c8db5a70dcfc89300af530"
+      "sha256": "af532973cedfa3206003daa891c60af7d7df468fe8ca8e719404118eac4176a8"
     },
     {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
-      "size_bytes": 214275,
-      "sha256": "af9fba32b184d28a9d19db3a40ef0f6f8a500778db98e246ee744b069976c31e"
+      "size_bytes": 421516,
+      "sha256": "f9fe0fab00baa3c6c3c485acd4e94a269457bce4d704b05b3a91af88648ec8f8"
     },
     {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
@@ -549,18 +553,18 @@
     },
     {
       "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
-      "size_bytes": 184560,
-      "sha256": "e10067e55c4db6cab48ca535259262d6db1a233256c1e429f627136c2e4b626b"
+      "size_bytes": 339432,
+      "sha256": "b0f2916d9226d525024cde0aab0b59a89fbc777d8332d107cb4a495b3f1f10ba"
     },
     {
       "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
-      "size_bytes": 802358,
-      "sha256": "c98b605902a98a2a6fa178e8041fae04f2e8ef07e3da737be21c4f8a6c363594"
+      "size_bytes": 957230,
+      "sha256": "0aa8a1940dbb73efec636e1a939424dcca22013136e7b28d9d4a4dfe0a5012f0"
     },
     {
       "path": "Bot Setup/Genshin Studio Setup.md",
       "size_bytes": 8093,
-      "sha256": "8f14c3c8e7ceaa57afe085716108832eccb2b40ef1daea468738d2a933ece383"
+      "sha256": "e556dc3f3f733f6ca77165ab9dda20de9e9856ac1cc5af0757ac01d2b09bed1b"
     },
     {
       "path": "Bots/Genshin Impact/Chat Theme/GI.Chat Theme.css",
@@ -589,11 +593,13 @@
     },
     "setting_reference": {
       "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.Universal Lorebook.json",
-      "entries": 258,
+      "entries": 319,
       "intended_for": [
         "MHA Story",
         "MHA RPG"
-      ]
+      ],
+      "size_bytes": 548097,
+      "sha256": "e988bcdcf5abad455484d946c10f42723927cf911150962513b964dd2e7d7d41"
     },
     "shared_mechanics_lorebook": {
       "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.RPG System Lorebook.json",
@@ -628,14 +634,14 @@
     },
     "entry_counts": {
       "MHA.RPG System Lorebook.json": 165,
-      "MHA.Universal Lorebook.json": 258
+      "MHA.Universal Lorebook.json": 319
     },
     "file_sha256": {
       "MHA.RPG System Lorebook.json": "b649ad8ed8db8b94cb041e3564ac4f1aaf1c3d43cf093cf15a8457c3a3e0e2e2",
-      "MHA.Universal Lorebook.json": "9acf0c129a00aca1cc08db7f1afe15aae7632db082abbc4ed68e7d29c331e1b6"
+      "MHA.Universal Lorebook.json": "e988bcdcf5abad455484d946c10f42723927cf911150962513b964dd2e7d7d41"
     },
     "coverage": {
-      "total_entries": 258,
+      "total_entries": 319,
       "coverage_areas": [
         "core Quirk society, inheritance, law and public regulation",
         "individual profiles for all named U.A. Class 1-A and Class 1-B students",
@@ -648,7 +654,8 @@
         "hero schools, cities, agencies, prisons, hospitals and training facilities",
         "Quirk Singularity, heteromorph discrimination, Quirkless stigma, Trigger and Quirk suppression",
         "major canon arcs, post-war reform, adult epilogue and timeline knowledge gates",
-        "official My Hero Academia: Vigilantes spin-off, its key characters and Naruhata setting"
+        "official My Hero Academia: Vigilantes spin-off, its key characters and Naruhata setting",
+        "expanded hero education beyond U.A., licensing, police and emergency services, hospitals and Quirk medicine, support industries, public rights, agency operations, media, accountability and post-war civic recovery"
       ],
       "canon_source_basis": [
         "Original My Hero Academia manga through Volume 42 and extended Chapter 431 epilogue",
@@ -694,14 +701,14 @@
           "MHA Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 258,
+        "character_book_entries": 319,
         "trackers": [
           "bonds",
           "world",
           "cast",
           "choices"
         ],
-        "universal_lorebook_entries": 258,
+        "universal_lorebook_entries": 319,
         "system_prompt_characters": 5999,
         "alternate_greeting_characters": [
           2026,
@@ -736,8 +743,8 @@
         "sheet_tracker_enabled": false,
         "sheet_field_guidance": "Character Sheet tracker OFF, matching existing Story bots. Bonds, Scene/World, People/Cast and Choices ON. Extra Sheet Entries, Custom Blocks and Starting Values empty.",
         "studio_metadata_status": "Studio-only values are intentionally omitted from V2 JSON; apply and verify manually using the Studio copy pack.",
-        "size_bytes": 359186,
-        "sha256": "17e2a16ce4a33ddb9aa3123a659f68a97e4afe7470bbc0fd28bd9cffe6df9c45",
+        "size_bytes": 467408,
+        "sha256": "1687f6cb0bcf7abcb09a50d1d1b8f99156719e0ef3699a30537e52cb13642704",
         "studio_tags": [
           "action",
           "adventure",
@@ -763,7 +770,7 @@
           "MHA Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 423,
+        "character_book_entries": 484,
         "trackers": [
           "sheet",
           "bonds",
@@ -771,7 +778,7 @@
           "cast",
           "choices"
         ],
-        "universal_lorebook_entries": 258,
+        "universal_lorebook_entries": 319,
         "rpg_system_lorebook_entries": 165,
         "system_prompt_characters": 14210,
         "alternate_greeting_characters": [
@@ -807,8 +814,8 @@
         "sheet_tracker_enabled": true,
         "sheet_field_guidance": "Character Sheet ON with Bonds, Scene/World, People/Cast and Choices ON, matching existing RPG bots. Extra Sheet Entries, Custom Blocks and Starting Values empty; the MHA RPG prompt/System Lorebook maintain canonical state.",
         "studio_metadata_status": "Studio-only values are intentionally omitted from V2 JSON; apply and verify manually using the Studio copy pack.",
-        "size_bytes": 949466,
-        "sha256": "4106b604e2825b1ecdb558d3a2e3858e5848b551b9f5f22173a2dd74c85c0fee",
+        "size_bytes": 1057688,
+        "sha256": "5813ab860155f8f999d76186761f788154e995216fcf34c56b9f8cbccbaa3c57",
         "studio_tags": [
           "action",
           "adventure",
@@ -1064,13 +1071,13 @@
     },
     "setting_reference": {
       "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.Universal Lorebook.json",
-      "entries": 117,
+      "entries": 184,
       "intended_for": [
         "Jujutsu Kaisen — Story",
         "Jujutsu Kaisen — RPG"
       ],
-      "sha256": "430d79b80e9dcfeae1b8fbccefc14b2f426c7c69147bac210f387391eedebb07",
-      "size_bytes": 200167
+      "sha256": "0c97ae05f17e5335a6fec76ae69eea62857c44d79e30520f3c54c371ddeed59b",
+      "size_bytes": 333012
     },
     "shared_mechanics_lorebook": {
       "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.RPG System Lorebook.json",
@@ -1097,6 +1104,25 @@
       "campaign_period_is_user_selected": true,
       "modulo_future_branch_is_separate": true,
       "canon_events_are_mandatory": false
+    },
+    "entry_counts": {
+      "JJK.Universal Lorebook.json": 184,
+      "JJK.RPG System Lorebook.json": 165
+    },
+    "file_sha256": {
+      "JJK.Universal Lorebook.json": "0c97ae05f17e5335a6fec76ae69eea62857c44d79e30520f3c54c371ddeed59b",
+      "JJK.RPG System Lorebook.json": "257816435a391ee8489182278576d6c9aa7135f07a1e70532ef1352c97ac6aa3"
+    },
+    "coverage": {
+      "total_entries": 184,
+      "coverage_areas": [
+        "Cursed Energy, curses, techniques, barriers and jujutsu institutions",
+        "named sorcerers, curse users, clans, schools and supporting personnel",
+        "prequel, Hidden Inventory, Shibuya, Culling Game and Shinjuku chronology",
+        "Culling Game participants, colonies, rules, points and ritual purpose",
+        "Jujutsu Kaisen Modulo 2086 future branch, Simurians and continuity boundary",
+        "civilian concealment, mission records, medical recovery, clan politics and institutional accountability"
+      ]
     }
   },
   "jjk_bot_exports": {
@@ -1110,8 +1136,8 @@
           "JJK Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 117,
-        "universal_lorebook_entries": 117,
+        "character_book_entries": 184,
+        "universal_lorebook_entries": 184,
         "system_prompt_characters": 6531,
         "alternate_greeting_characters": [
           1208,
@@ -1160,8 +1186,8 @@
         "studio_tagline": "Open-ended, character-driven Jujutsu Kaisen Story Mode. Explore jujutsu society and let the world respond to your choices.",
         "studio_lorebook_summary_characters": 480,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 184271,
-        "sha256": "b0105131991e12a7a488cbdefc36633aac488cf29a95063226109f2d54ddf472"
+        "size_bytes": 285117,
+        "sha256": "08f70e9ec041c8b79bf0ac0cde32a74e81d95415e2506af9d789742b4e41e29"
       },
       "JJK_RPG": {
         "name": "Jujutsu Kaisen — RPG",
@@ -1171,8 +1197,8 @@
           "JJK Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 282,
-        "universal_lorebook_entries": 117,
+        "character_book_entries": 349,
+        "universal_lorebook_entries": 184,
         "rpg_system_lorebook_entries": 165,
         "system_prompt_characters": 10660,
         "alternate_greeting_characters": [
@@ -1224,8 +1250,8 @@
         "studio_tagline": "An always-on Jujutsu Kaisen RPG. Develop your jujutsu, master Cursed Energy, and shape the world through play.",
         "studio_lorebook_summary_characters": 541,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 694365,
-        "sha256": "c001d6331d7d07646a8faa09a75a3d7bfa1ba66eeb51537d96b1f5d531064337"
+        "size_bytes": 795211,
+        "sha256": "5efa3b668abf373d9e58782bbb32b46bb600b640981e0e9b56d6e2eeea680b3e"
       }
     },
     "story_attachment_rule": "Story receives the JJK Universal Lorebook only. RPG receives both the JJK RPG System Lorebook and the JJK Universal Lorebook."
@@ -1245,13 +1271,13 @@
     },
     "setting_reference": {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
-      "entries": 130,
+      "entries": 237,
       "intended_for": [
         "Genshin Impact — Story",
         "Genshin Impact — RPG"
       ],
-      "sha256": "af9fba32b184d28a9d19db3a40ef0f6f8a500778db98e246ee744b069976c31e",
-      "size_bytes": 214275
+      "sha256": "f9fe0fab00baa3c6c3c485acd4e94a269457bce4d704b05b3a91af88648ec8f8",
+      "size_bytes": 421516
     },
     "shared_mechanics_lorebook": {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
@@ -1280,6 +1306,24 @@
       "campaign_period_is_user_selected": true,
       "nod_krai_is_not_a_separate_archon_nation": true,
       "version_7_2_is_reference_boundary_not_mandatory_start": true
+    },
+    "entry_counts": {
+      "GI.Universal Lorebook.json": 237,
+      "GI.RPG System Lorebook.json": 164
+    },
+    "file_sha256": {
+      "GI.Universal Lorebook.json": "f9fe0fab00baa3c6c3c485acd4e94a269457bce4d704b05b3a91af88648ec8f8",
+      "GI.RPG System Lorebook.json": "f1e031c05ae8d2088638b749fd1e0ba73752de60a99dc52b01eb86f5aec1678b"
+    },
+    "coverage": {
+      "total_entries": 237,
+      "coverage_areas": [
+        "Seven Nations, Nod-Krai, elemental foundations and regional institutions",
+        "Khaenri'ah dynasties, Five Sinners, Khemia, survivors, curse and Abyss connections",
+        "individual named-character profiles across Mondstadt, Liyue, Inazuma, Sumeru, Fontaine and Natlan",
+        "Snezhnaya Version 7.2 locations, acts, transport, institutions, characters and enemies",
+        "Archon Quests, World Quests, ancient history, chronology and knowledge boundaries"
+      ]
     }
   },
   "gi_bot_exports": {
@@ -1293,8 +1337,8 @@
           "Genshin Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 130,
-        "universal_lorebook_entries": 130,
+        "character_book_entries": 237,
+        "universal_lorebook_entries": 237,
         "system_prompt_characters": 3747,
         "alternate_greeting_characters": [
           541,
@@ -1344,8 +1388,8 @@
         "studio_tagline": "Open-ended, character-driven Genshin Impact Story Mode. Explore Teyvat, choose your path, and let the world respond.",
         "studio_lorebook_summary_characters": 368,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 184560,
-        "sha256": "e10067e55c4db6cab48ca535259262d6db1a233256c1e429f627136c2e4b626b",
+        "size_bytes": 339432,
+        "sha256": "b0f2916d9226d525024cde0aab0b59a89fbc777d8332d107cb4a495b3f1f10ba",
         "image_candidate": {
           "title": "Genshin Impact — character ensemble promotional key visual",
           "source": "https://genshin.hoyoverse.com/ru/news/detail/158020",
@@ -1361,8 +1405,8 @@
           "Genshin Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 294,
-        "universal_lorebook_entries": 130,
+        "character_book_entries": 401,
+        "universal_lorebook_entries": 237,
         "rpg_system_lorebook_entries": 164,
         "system_prompt_characters": 5516,
         "alternate_greeting_characters": [
@@ -1415,8 +1459,8 @@
         "studio_tagline": "An always-on Genshin Impact RPG. Build your character, master your abilities, and shape Teyvat through play.",
         "studio_lorebook_summary_characters": 465,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 802358,
-        "sha256": "c98b605902a98a2a6fa178e8041fae04f2e8ef07e3da737be21c4f8a6c363594",
+        "size_bytes": 957230,
+        "sha256": "0aa8a1940dbb73efec636e1a939424dcca22013136e7b28d9d4a4dfe0a5012f0",
         "image_candidate": {
           "title": "Genshin Impact Version 7.1 — Snezhnaya ensemble key visual",
           "source": "https://prtimes.jp/main/html/rd/p/000000445.000096124.html",
@@ -1427,5 +1471,30 @@
       }
     },
     "story_attachment_rule": "Story receives the Genshin Universal Lorebook only. RPG receives the Genshin Impact RPG System Lorebook and the Genshin Universal Lorebook."
+  },
+  "latest_universal_lorebook_expansion": {
+    "date": "2026-11-26",
+    "scope": "Substantive factual-reference expansion of the MHA, JJK and Genshin Universal Lorebooks. The corresponding Story and RPG Character Card V2 exports and Studio setup copy packs have been regenerated.",
+    "universal_entry_counts": {
+      "MHA": 319,
+      "JJK": 184,
+      "Genshin": 237
+    },
+    "character_card_entry_counts": {
+      "MHA": {
+        "story": 319,
+        "rpg": 484
+      },
+      "JJK": {
+        "story": 184,
+        "rpg": 349
+      },
+      "Genshin": {
+        "story": 237,
+        "rpg": 401
+      }
+    },
+    "rpg_system_lorebooks_unchanged": true,
+    "hp_lorebooks_unchanged": "HP Universal and its timeline/standalone references were already at or above the HP reference scale; no file-size-only additions were made. Their narrower timeline books remain scope-specific."
   }
 }

@@ -54,7 +54,7 @@ anime
 
 **Lorebook summary** (`char_book_summary`; maximum 600 characters)
 ```text
-Factual Jujutsu Kaisen setting reference with 117 entries covering Cursed Energy and Cursed Spirits, sorcerer grades and jujutsu society, Tokyo and Kyoto Jujutsu High, the Three Great Sorcerer Families, named characters and techniques, barriers, Cursed Tools and Objects, Jujutsu Kaisen 0, the 2006 Hidden Inventory era, the 2018 manga timeline, Shibuya, the Culling Game, and the separate 2086 Jujutsu Kaisen Modulo future branch. Campaign-date knowledge boundaries are explicit.
+Factual Jujutsu Kaisen setting reference with 184 entries covering Cursed Energy and Cursed Spirits, sorcerer grades and jujutsu society, Tokyo and Kyoto Jujutsu High, the Three Great Sorcerer Families, named characters and techniques, barriers, Cursed Tools and Objects, Jujutsu Kaisen 0, the 2006 Hidden Inventory era, the 2018 manga timeline, Shibuya, the Culling Game, and the separate 2086 Jujutsu Kaisen Modulo future branch. Campaign-date knowledge boundaries are explicit.
 ```
 
 This summary is a Studio field only. It is deliberately absent from the import JSON. Keep **Show Lorebook entries publicly** OFF; the summary and actual entry contents have separate visibility controls.
@@ -135,11 +135,11 @@ Game
 
 **Attach exactly two Lorebooks:**
 1. `JJK RPG System Lorebook` — 165 entries
-2. `JJK Universal Lorebook` — 117 entries
+2. `JJK Universal Lorebook` — 184 entries
 
 **Lorebook summary** (`char_book_summary`; maximum 600 characters)
 ```text
-Combined RPG deployment reference with 282 entries across two complementary books: the 165-entry JJK RPG System Lorebook governs character creation, progression, Stats, Cursed Energy, technique ownership, combat, Domains, Binding Vows, RCT, resources, injuries, recovery, equipment, missions, and campaign state; the 117-entry JJK Universal Lorebook supplies factual setting, people, institutions, techniques, locations, chronology, and character knowledge. Both books must be attached; the Universal book does not grant technique ownership.
+Combined RPG deployment reference with 349 entries across two complementary books: the 165-entry JJK RPG System Lorebook governs character creation, progression, Stats, Cursed Energy, technique ownership, combat, Domains, Binding Vows, RCT, resources, injuries, recovery, equipment, missions, and campaign state; the 184-entry JJK Universal Lorebook supplies factual setting, people, institutions, techniques, locations, chronology, and character knowledge. Both books must be attached; the Universal book does not grant technique ownership.
 ```
 
 This summary is a Studio field only and is deliberately absent from the import JSON. Keep **Show Lorebook entries publicly** OFF. The System and Universal books have different roles and both must be attached.

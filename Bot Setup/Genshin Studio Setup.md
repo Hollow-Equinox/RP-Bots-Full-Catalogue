@@ -51,11 +51,11 @@ anime
 ### Lorebook
 
 **Attach exactly one Lorebook:**
-- `Genshin Universal Lorebook` — 130 entries.
+- `Genshin Universal Lorebook` — 237 entries.
 
 **Lorebook summary** (`char_book_summary`, maximum 600 characters)
 ```text
-Factual Teyvat reference with 130 entries covering the Seven Nations, Nod-Krai, Snezhnaya, seven elements, Visions, Archons, Gnoses, ancient history, Khaenri'ah, the Cataclysm, factions, institutions, named characters, regions, creatures, and timeline boundaries. The current reference reaches Version 7.2; each campaign's date and quest progress remain user-selected.
+Factual Teyvat reference with 237 entries covering the Seven Nations, Nod-Krai, Snezhnaya, seven elements, Visions, Archons, Gnoses, ancient history, Khaenri'ah, the Cataclysm, factions, institutions, named characters, regions, creatures, and timeline boundaries. The current reference reaches Version 7.2; each campaign's date and quest progress remain user-selected.
 ```
 
 This is a Studio-only field. Keep public Lorebook-entry visibility OFF. The Universal Lorebook contains factual setting material, not RPG mechanics.
@@ -138,11 +138,11 @@ Game
 
 **Attach exactly two Lorebooks:**
 1. `Genshin Impact RPG System Lorebook` — 164 entries.
-2. `Genshin Universal Lorebook` — 130 entries.
+2. `Genshin Universal Lorebook` — 237 entries.
 
 **Lorebook summary** (`char_book_summary`, maximum 600 characters)
 ```text
-Combined RPG deployment reference with 294 entries across two books: the 164-entry Genshin Impact RPG System Lorebook governs character creation, Stats, progression, abilities, elemental mechanics, combat, equipment, recovery, quests, NPCs, and campaign state; the 130-entry Genshin Universal Lorebook supplies factual Teyvat setting, characters, factions, locations, and chronology. Both books must be attached; the Universal book does not grant ability ownership.
+Combined RPG deployment reference with 401 entries across two books: the 164-entry Genshin Impact RPG System Lorebook governs character creation, Stats, progression, abilities, elemental mechanics, combat, equipment, recovery, quests, NPCs, and campaign state; the 237-entry Genshin Universal Lorebook supplies factual Teyvat setting, characters, factions, locations, and chronology. Both books must be attached; the Universal book does not grant ability ownership.
 ```
 
 Both books must be attached. The RPG System governs mechanics; the Universal book provides factual setting reference and does not grant Visions, abilities, weapons, or relationships.

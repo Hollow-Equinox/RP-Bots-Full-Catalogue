@@ -79,7 +79,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 2,
-          "insertion_order": 100,
+          "insertion_order": 200,
           "keys": [
             "canon scope",
             "campaign period",
@@ -105,7 +105,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 3,
-          "insertion_order": 100,
+          "insertion_order": 300,
           "keys": [
             "Cursed Energy",
             "CE",
@@ -129,7 +129,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 4,
-          "insertion_order": 100,
+          "insertion_order": 400,
           "keys": [
             "Jujutsu Sorcerer",
             "sorcerer",
@@ -153,7 +153,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 5,
-          "insertion_order": 100,
+          "insertion_order": 500,
           "keys": [
             "Cursed Spirit",
             "Curse",
@@ -177,7 +177,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 6,
-          "insertion_order": 100,
+          "insertion_order": 600,
           "keys": [
             "cursed spirit grades",
             "vengeful spirit",
@@ -201,7 +201,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 7,
-          "insertion_order": 100,
+          "insertion_order": 700,
           "keys": [
             "Grade 4",
             "Grade 3",
@@ -228,7 +228,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 8,
-          "insertion_order": 100,
+          "insertion_order": 800,
           "keys": [
             "Jujutsu Society",
             "jujutsu headquarters",
@@ -251,7 +251,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 9,
-          "insertion_order": 100,
+          "insertion_order": 900,
           "keys": [
             "Jujutsu Headquarters",
             "higher-ups",
@@ -274,7 +274,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 10,
-          "insertion_order": 100,
+          "insertion_order": 1000,
           "keys": [
             "Tokyo Jujutsu High",
             "Tokyo Metropolitan Curse Technical College",
@@ -297,7 +297,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 11,
-          "insertion_order": 100,
+          "insertion_order": 1100,
           "keys": [
             "Kyoto Jujutsu High",
             "Kyoto Prefectural Jujutsu High School",
@@ -320,7 +320,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 12,
-          "insertion_order": 100,
+          "insertion_order": 1200,
           "keys": [
             "Three Great Families",
             "Gojo Clan",
@@ -344,7 +344,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 13,
-          "insertion_order": 100,
+          "insertion_order": 1300,
           "keys": [
             "Gojo Clan",
             "Gojo family"
@@ -366,7 +366,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 14,
-          "insertion_order": 100,
+          "insertion_order": 1400,
           "keys": [
             "Zenin Clan",
             "Zenin family"
@@ -388,7 +388,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 15,
-          "insertion_order": 100,
+          "insertion_order": 1500,
           "keys": [
             "Kamo Clan",
             "Kamo family"
@@ -410,7 +410,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 16,
-          "insertion_order": 100,
+          "insertion_order": 1600,
           "keys": [
             "Master Tengen",
             "Tengen",
@@ -433,7 +433,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 17,
-          "insertion_order": 100,
+          "insertion_order": 1700,
           "keys": [
             "Star Plasma Vessel",
             "Riko Amanai",
@@ -457,7 +457,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 18,
-          "insertion_order": 100,
+          "insertion_order": 1800,
           "keys": [
             "Six Eyes",
             "Limitless",
@@ -480,7 +480,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 19,
-          "insertion_order": 100,
+          "insertion_order": 1900,
           "keys": [
             "Ten Shadows Technique",
             "Megumi Fushiguro",
@@ -504,7 +504,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 20,
-          "insertion_order": 100,
+          "insertion_order": 2000,
           "keys": [
             "Blood Manipulation",
             "Kamo clan technique",
@@ -527,7 +527,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 21,
-          "insertion_order": 100,
+          "insertion_order": 2100,
           "keys": [
             "Shrine",
             "Malevolent Shrine",
@@ -551,7 +551,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 22,
-          "insertion_order": 100,
+          "insertion_order": 2200,
           "keys": [
             "Innate Cursed Technique",
             "cursed technique",
@@ -574,7 +574,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 23,
-          "insertion_order": 100,
+          "insertion_order": 2300,
           "keys": [
             "Extension Technique",
             "Maximum Technique",
@@ -597,7 +597,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 24,
-          "insertion_order": 100,
+          "insertion_order": 2400,
           "keys": [
             "Binding Vow",
             "binding vows",
@@ -620,7 +620,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 25,
-          "insertion_order": 100,
+          "insertion_order": 2500,
           "keys": [
             "Black Flash",
             "Kokusen"
@@ -642,7 +642,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 26,
-          "insertion_order": 100,
+          "insertion_order": 2600,
           "keys": [
             "Reverse Cursed Technique",
             "RCT",
@@ -665,7 +665,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 27,
-          "insertion_order": 100,
+          "insertion_order": 2700,
           "keys": [
             "Domain Expansion",
             "Domain",
@@ -688,7 +688,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 28,
-          "insertion_order": 100,
+          "insertion_order": 2800,
           "keys": [
             "Simple Domain",
             "Hollow Wicker Basket",
@@ -712,7 +712,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 29,
-          "insertion_order": 100,
+          "insertion_order": 2900,
           "keys": [
             "Barrier Technique",
             "Curtain",
@@ -736,7 +736,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 30,
-          "insertion_order": 100,
+          "insertion_order": 3000,
           "keys": [
             "Shikigami",
             "summoned shikigami"
@@ -758,7 +758,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 31,
-          "insertion_order": 100,
+          "insertion_order": 3100,
           "keys": [
             "Cursed Tool",
             "cursed weapons",
@@ -782,7 +782,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 32,
-          "insertion_order": 100,
+          "insertion_order": 3200,
           "keys": [
             "Cursed Object",
             "cursed objects",
@@ -806,7 +806,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 33,
-          "insertion_order": 100,
+          "insertion_order": 3300,
           "keys": [
             "Cursed Womb",
             "Death Painting Wombs",
@@ -829,7 +829,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 34,
-          "insertion_order": 100,
+          "insertion_order": 3400,
           "keys": [
             "Cursed Corpse",
             "Panda",
@@ -852,7 +852,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 35,
-          "insertion_order": 100,
+          "insertion_order": 3500,
           "keys": [
             "Heavenly Restriction",
             "Toji Fushiguro",
@@ -875,7 +875,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 36,
-          "insertion_order": 100,
+          "insertion_order": 3600,
           "keys": [
             "Cursed Energy residuals",
             "residuals",
@@ -898,7 +898,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 37,
-          "insertion_order": 100,
+          "insertion_order": 3700,
           "keys": [
             "Cursed Energy reinforcement",
             "CE reinforcement",
@@ -922,7 +922,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 38,
-          "insertion_order": 100,
+          "insertion_order": 3800,
           "keys": [
             "Cursed Energy trait",
             "cursed energy property",
@@ -945,7 +945,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 39,
-          "insertion_order": 100,
+          "insertion_order": 3900,
           "keys": [
             "Cursed Technique Reversal",
             "technique reversal"
@@ -967,7 +967,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 40,
-          "insertion_order": 100,
+          "insertion_order": 4000,
           "keys": [
             "Cursed Spirit Manipulation",
             "Geto Suguru",
@@ -990,7 +990,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 41,
-          "insertion_order": 100,
+          "insertion_order": 4100,
           "keys": [
             "Idle Transfiguration",
             "Mahito"
@@ -1012,7 +1012,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 42,
-          "insertion_order": 100,
+          "insertion_order": 4200,
           "keys": [
             "Copy Cursed Technique",
             "Yuta Okkotsu copy",
@@ -1035,7 +1035,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 43,
-          "insertion_order": 100,
+          "insertion_order": 4300,
           "keys": [
             "jujutsu mission",
             "exorcism assignment",
@@ -1058,7 +1058,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 44,
-          "insertion_order": 100,
+          "insertion_order": 4400,
           "keys": [
             "Tokyo students",
             "Tokyo first years",
@@ -1081,7 +1081,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 45,
-          "insertion_order": 100,
+          "insertion_order": 4500,
           "keys": [
             "Kyoto students",
             "Kyoto students roster"
@@ -1103,7 +1103,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 46,
-          "insertion_order": 100,
+          "insertion_order": 4600,
           "keys": [
             "Yuji Itadori",
             "Itadori Yuji"
@@ -1125,7 +1125,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 47,
-          "insertion_order": 100,
+          "insertion_order": 4700,
           "keys": [
             "Megumi Fushiguro",
             "Fushiguro Megumi"
@@ -1147,7 +1147,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 48,
-          "insertion_order": 100,
+          "insertion_order": 4800,
           "keys": [
             "Nobara Kugisaki",
             "Kugisaki Nobara"
@@ -1169,7 +1169,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 49,
-          "insertion_order": 100,
+          "insertion_order": 4900,
           "keys": [
             "Satoru Gojo",
             "Gojo Satoru"
@@ -1191,7 +1191,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 50,
-          "insertion_order": 100,
+          "insertion_order": 5000,
           "keys": [
             "Yuta Okkotsu",
             "Okkotsu Yuta"
@@ -1213,7 +1213,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 51,
-          "insertion_order": 100,
+          "insertion_order": 5100,
           "keys": [
             "Maki Zenin",
             "Zenin Maki"
@@ -1235,7 +1235,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 52,
-          "insertion_order": 100,
+          "insertion_order": 5200,
           "keys": [
             "Toge Inumaki",
             "Inumaki Toge"
@@ -1257,7 +1257,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 53,
-          "insertion_order": 100,
+          "insertion_order": 5300,
           "keys": [
             "Panda Jujutsu Kaisen",
             "Panda Yaga"
@@ -1279,7 +1279,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 54,
-          "insertion_order": 100,
+          "insertion_order": 5400,
           "keys": [
             "Kinji Hakari",
             "Hakari",
@@ -1303,7 +1303,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 55,
-          "insertion_order": 100,
+          "insertion_order": 5500,
           "keys": [
             "Kento Nanami",
             "Nanami Kento"
@@ -1325,7 +1325,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 56,
-          "insertion_order": 100,
+          "insertion_order": 5600,
           "keys": [
             "Shoko Ieiri",
             "Ieiri Shoko"
@@ -1347,7 +1347,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 57,
-          "insertion_order": 100,
+          "insertion_order": 5700,
           "keys": [
             "Masamichi Yaga",
             "Yaga"
@@ -1369,7 +1369,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 58,
-          "insertion_order": 100,
+          "insertion_order": 5800,
           "keys": [
             "Atsuya Kusakabe",
             "Kusakabe"
@@ -1391,7 +1391,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 59,
-          "insertion_order": 100,
+          "insertion_order": 5900,
           "keys": [
             "Aoi Todo",
             "Todo"
@@ -1413,7 +1413,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 60,
-          "insertion_order": 100,
+          "insertion_order": 6000,
           "keys": [
             "Noritoshi Kamo",
             "Kamo Noritoshi"
@@ -1435,7 +1435,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 61,
-          "insertion_order": 100,
+          "insertion_order": 6100,
           "keys": [
             "Mai Zenin",
             "Zenin Mai"
@@ -1457,7 +1457,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 62,
-          "insertion_order": 100,
+          "insertion_order": 6200,
           "keys": [
             "Kasumi Miwa",
             "Momo Nishimiya",
@@ -1481,7 +1481,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 63,
-          "insertion_order": 100,
+          "insertion_order": 6300,
           "keys": [
             "Kokichi Muta",
             "Mechamaru"
@@ -1503,7 +1503,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 64,
-          "insertion_order": 100,
+          "insertion_order": 6400,
           "keys": [
             "Utahime Iori",
             "Yoshinobu Gakuganji",
@@ -1526,7 +1526,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 65,
-          "insertion_order": 100,
+          "insertion_order": 6500,
           "keys": [
             "Suguru Geto",
             "Geto Suguru"
@@ -1548,7 +1548,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 66,
-          "insertion_order": 100,
+          "insertion_order": 6600,
           "keys": [
             "Kenjaku",
             "Noritoshi Kamo historical",
@@ -1571,7 +1571,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 67,
-          "insertion_order": 100,
+          "insertion_order": 6700,
           "keys": [
             "Ryomen Sukuna",
             "Sukuna",
@@ -1594,7 +1594,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 68,
-          "insertion_order": 100,
+          "insertion_order": 6800,
           "keys": [
             "Uraume"
           ],
@@ -1615,7 +1615,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 69,
-          "insertion_order": 100,
+          "insertion_order": 6900,
           "keys": [
             "Choso",
             "Death Painting Choso"
@@ -1637,7 +1637,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 70,
-          "insertion_order": 100,
+          "insertion_order": 7000,
           "keys": [
             "Eso",
             "Kechizu"
@@ -1659,7 +1659,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 71,
-          "insertion_order": 100,
+          "insertion_order": 7100,
           "keys": [
             "Mahito"
           ],
@@ -1680,7 +1680,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 72,
-          "insertion_order": 100,
+          "insertion_order": 7200,
           "keys": [
             "Jogo",
             "Hanami",
@@ -1703,7 +1703,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 73,
-          "insertion_order": 100,
+          "insertion_order": 7300,
           "keys": [
             "Toji Fushiguro",
             "Toji Zenin"
@@ -1725,7 +1725,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 74,
-          "insertion_order": 100,
+          "insertion_order": 7400,
           "keys": [
             "Riko Amanai"
           ],
@@ -1746,7 +1746,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 75,
-          "insertion_order": 100,
+          "insertion_order": 7500,
           "keys": [
             "Yuki Tsukumo"
           ],
@@ -1767,7 +1767,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 76,
-          "insertion_order": 100,
+          "insertion_order": 7600,
           "keys": [
             "Hajime Kashimo",
             "Kashimo"
@@ -1789,7 +1789,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 77,
-          "insertion_order": 100,
+          "insertion_order": 7700,
           "keys": [
             "Hiromi Higuruma",
             "Higuruma"
@@ -1811,7 +1811,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 78,
-          "insertion_order": 100,
+          "insertion_order": 7800,
           "keys": [
             "Fumihiko Takaba",
             "Takaba"
@@ -1833,7 +1833,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 79,
-          "insertion_order": 100,
+          "insertion_order": 7900,
           "keys": [
             "Hana Kurusu",
             "Angel",
@@ -1856,7 +1856,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 80,
-          "insertion_order": 100,
+          "insertion_order": 8000,
           "keys": [
             "Naoya Zenin"
           ],
@@ -1877,7 +1877,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 81,
-          "insertion_order": 100,
+          "insertion_order": 8100,
           "keys": [
             "Jujutsu Kaisen 0",
             "Yuta and Rika",
@@ -1900,7 +1900,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 82,
-          "insertion_order": 100,
+          "insertion_order": 8200,
           "keys": [
             "Hidden Inventory",
             "Premature Death",
@@ -1924,7 +1924,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 83,
-          "insertion_order": 100,
+          "insertion_order": 8300,
           "keys": [
             "main story opening",
             "Fearsome Womb",
@@ -1948,7 +1948,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 84,
-          "insertion_order": 100,
+          "insertion_order": 8400,
           "keys": [
             "Death Painting arc",
             "Yasohachi Bridge",
@@ -1971,7 +1971,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 85,
-          "insertion_order": 100,
+          "insertion_order": 8500,
           "keys": [
             "Shibuya Incident",
             "31 October 2018",
@@ -1994,7 +1994,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 86,
-          "insertion_order": 100,
+          "insertion_order": 8600,
           "keys": [
             "Itadori's Extermination",
             "execution order Yuji",
@@ -2017,7 +2017,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 87,
-          "insertion_order": 100,
+          "insertion_order": 8700,
           "keys": [
             "Perfect Preparation",
             "Zenin clan collapse",
@@ -2040,7 +2040,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 88,
-          "insertion_order": 100,
+          "insertion_order": 8800,
           "keys": [
             "Culling Game",
             "Culling Game rules",
@@ -2063,7 +2063,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 89,
-          "insertion_order": 100,
+          "insertion_order": 8900,
           "keys": [
             "Culling Game colonies",
             "Tokyo No. 1 Colony",
@@ -2088,7 +2088,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 90,
-          "insertion_order": 100,
+          "insertion_order": 9000,
           "keys": [
             "Shinjuku Showdown",
             "Gojo versus Sukuna",
@@ -2111,7 +2111,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 91,
-          "insertion_order": 100,
+          "insertion_order": 9100,
           "keys": [
             "Jujutsu Kaisen Modulo",
             "2086",
@@ -2136,7 +2136,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 92,
-          "insertion_order": 100,
+          "insertion_order": 9200,
           "keys": [
             "Yuka Okkotsu",
             "Tsurugi Okkotsu",
@@ -2159,7 +2159,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 93,
-          "insertion_order": 100,
+          "insertion_order": 9300,
           "keys": [
             "Simurians",
             "Simuria",
@@ -2184,7 +2184,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 94,
-          "insertion_order": 100,
+          "insertion_order": 9400,
           "keys": [
             "Japan",
             "Tokyo",
@@ -2208,7 +2208,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 95,
-          "insertion_order": 100,
+          "insertion_order": 9500,
           "keys": [
             "Shibuya",
             "Shibuya Station",
@@ -2231,7 +2231,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 96,
-          "insertion_order": 100,
+          "insertion_order": 9600,
           "keys": [
             "Shinjuku",
             "Shinjuku Ward"
@@ -2253,7 +2253,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 97,
-          "insertion_order": 100,
+          "insertion_order": 9700,
           "keys": [
             "Sendai",
             "Sendai City"
@@ -2275,7 +2275,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 98,
-          "insertion_order": 100,
+          "insertion_order": 9800,
           "keys": [
             "Okinawa",
             "Star Plasma Vessel escort Okinawa"
@@ -2297,7 +2297,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 99,
-          "insertion_order": 100,
+          "insertion_order": 9900,
           "keys": [
             "student life",
             "Jujutsu High training",
@@ -2320,7 +2320,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 100,
-          "insertion_order": 100,
+          "insertion_order": 10000,
           "keys": [
             "curse user",
             "curse users",
@@ -2343,7 +2343,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 101,
-          "insertion_order": 100,
+          "insertion_order": 10100,
           "keys": [
             "curse concealment",
             "public knowledge",
@@ -2366,7 +2366,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 102,
-          "insertion_order": 100,
+          "insertion_order": 10200,
           "keys": [
             "jujutsu technology",
             "cursed energy technology"
@@ -2388,7 +2388,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 103,
-          "insertion_order": 100,
+          "insertion_order": 10300,
           "keys": [
             "Jujutsu medical care",
             "sorcerer injuries",
@@ -2411,7 +2411,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 104,
-          "insertion_order": 100,
+          "insertion_order": 10400,
           "keys": [
             "jujutsu ethics",
             "sorcerer ethics",
@@ -2434,7 +2434,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 105,
-          "insertion_order": 100,
+          "insertion_order": 10500,
           "keys": [
             "character knowledge",
             "canon knowledge",
@@ -2457,7 +2457,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 106,
-          "insertion_order": 100,
+          "insertion_order": 10600,
           "keys": [
             "original character",
             "OC",
@@ -2480,7 +2480,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 107,
-          "insertion_order": 100,
+          "insertion_order": 10700,
           "keys": [
             "canon divergence",
             "alternate timeline",
@@ -2503,7 +2503,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 108,
-          "insertion_order": 100,
+          "insertion_order": 10800,
           "keys": [
             "technique limits",
             "cursed technique counters"
@@ -2525,7 +2525,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 109,
-          "insertion_order": 100,
+          "insertion_order": 10900,
           "keys": [
             "vessel",
             "reincarnated sorcerer",
@@ -2548,7 +2548,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 110,
-          "insertion_order": 100,
+          "insertion_order": 11000,
           "keys": [
             "Kyoto Goodwill Event",
             "Goodwill Event"
@@ -2570,7 +2570,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 111,
-          "insertion_order": 100,
+          "insertion_order": 11100,
           "keys": [
             "Night Parade of a Hundred Demons",
             "December 24 2017"
@@ -2592,7 +2592,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 112,
-          "insertion_order": 100,
+          "insertion_order": 11200,
           "keys": [
             "Prison Realm",
             "Gojo sealing"
@@ -2614,7 +2614,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 113,
-          "insertion_order": 100,
+          "insertion_order": 11300,
           "keys": [
             "soul",
             "soul and body",
@@ -2637,7 +2637,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 114,
-          "insertion_order": 100,
+          "insertion_order": 11400,
           "keys": [
             "talismans",
             "paper talisman",
@@ -2660,7 +2660,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 115,
-          "insertion_order": 100,
+          "insertion_order": 11500,
           "keys": [
             "Cursed Energy efficiency",
             "CE efficiency",
@@ -2683,7 +2683,7 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 116,
-          "insertion_order": 100,
+          "insertion_order": 11600,
           "keys": [
             "Death Painting Wombs origin",
             "Noritoshi Kamo experiments"
@@ -2705,13 +2705,1558 @@
             "goonpai_book": "JJK.Universal Lorebook"
           },
           "id": 117,
-          "insertion_order": 100,
+          "insertion_order": 11700,
           "keys": [
             "everyday curses",
             "school curse",
             "hospital curse"
           ],
           "name": "LORE | JJK.117 | Curses in Everyday Life",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.118 | Rika Orimoto and the Original Curse",
+          "constant": false,
+          "content": "RIKA ORIMOTO AND THE ORIGINAL CURSE\n\nRika Orimoto was Yuta Okkotsu's childhood friend. After her death, Yuta's grief and unconscious Cursed Energy became entangled with the circumstances of her passing, producing the extraordinary curse known as Rika. The resulting entity was not a normal Cursed Spirit encountered during an exorcism; it was tied to Yuta's attachment, guilt, and inability to accept her death. The distinction matters because the source of the curse was not simply that Rika had been an evil person.\n\nThe original Rika and the later manifestation associated with Yuta must not be collapsed into one unchanged identity. The events of Jujutsu Kaisen 0 resolve the original curse's central bind. Later use of the name Rika refers to a different arrangement and has its own limits. A character who knows Yuta after the prequel may know the later manifestation without understanding the full childhood history.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 283,
+          "insertion_order": 11800,
+          "keys": [
+            "Rika Orimoto",
+            "Rika",
+            "Orimoto Rika"
+          ],
+          "name": "LORE | JJK.118 | Rika Orimoto and the Original Curse",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.119 | Yuta Okkotsu",
+          "constant": false,
+          "content": "YUTA OKKOTSU\n\nYuta Okkotsu is a sorcerer whose unusual relationship with Rika made him the centre of Jujutsu Kaisen 0. Initially inexperienced and overwhelmed by the curse attached to him, he becomes a capable combatant through training, friendship, and a difficult process of accepting responsibility. His strength is not simply a product of an enormous reserve: his ability to learn, adapt, and act under pressure matters to his development.\n\nYuta is generally considerate and reluctant to harm others unnecessarily, but he is not passive when people he cares about are threatened. His later responsibilities as a special-grade sorcerer and his relationship to the broader jujutsu world should be placed in the correct period. Do not give an early Yuta the knowledge, confidence, or techniques he acquires later. His connection to Gojo, Maki, Toge, and Panda is rooted in specific shared experiences, not automatic universal familiarity.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 284,
+          "insertion_order": 11900,
+          "keys": [
+            "Yuta Okkotsu",
+            "Okkotsu Yuta",
+            "Special Grade Yuta"
+          ],
+          "name": "LORE | JJK.119 | Yuta Okkotsu",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.120 | The Later Rika Manifestation",
+          "constant": false,
+          "content": "THE LATER RIKA MANIFESTATION\n\nAfter the resolution of the original curse, Yuta retains access to a manifestation called Rika. It is not simply the original Rika Orimoto continuing unchanged as a Cursed Spirit. It functions as an external support and storage arrangement associated with Yuta's technique and has defined conditions, including a limited period of full manifestation. The distinction between the original girl's soul, the former curse, and the later external entity is essential to accurate continuity.\n\nRika can support Yuta in combat and hold stored resources, but the existence of this support does not remove all limits from his Copy technique or make every ability permanently available. Its full operation depends on the state of the connection and the established rules. Characters may call the manifestation Rika without knowing every technical or metaphysical detail. Keep narrator knowledge separate from what Yuta has explained to another person.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 285,
+          "insertion_order": 12000,
+          "keys": [
+            "Rika manifestation",
+            "Rika external storage",
+            "Rika and Yuta after JJK 0"
+          ],
+          "name": "LORE | JJK.120 | The Later Rika Manifestation",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.121 | The Night Parade of a Hundred Demons",
+          "constant": false,
+          "content": "JUJUTSU KAISEN 0 — THE NIGHT PARADE OF A HUNDRED DEMONS\n\nThe Night Parade of a Hundred Demons is the coordinated attack launched by Suguru Geto on 24 December 2017. It targets multiple locations and forces jujutsu sorcerers to divide their attention, defend civilians, and respond to simultaneous threats. Geto's plan is linked to his ideology and his desire to obtain Rika, whose unusual power he believes can advance his goals.\n\nThe incident brings Yuta Okkotsu into direct conflict with Geto and becomes a major turning point for the Tokyo students and their mentors. Its consequences include casualties, institutional scrutiny, and a lasting effect on how Yuta and others are regarded. A character who was not present may know only an official summary or rumour. Do not give every sorcerer direct knowledge of the battle's private details.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 286,
+          "insertion_order": 12100,
+          "keys": [
+            "Night Parade of a Hundred Demons",
+            "December 24 2017",
+            "Geto Night Parade"
+          ],
+          "name": "LORE | JJK.121 | The Night Parade of a Hundred Demons",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.122 | Geto's Followers",
+          "constant": false,
+          "content": "SUGURU GETO'S FOLLOWERS\n\nSuguru Geto gathers a group of curse users and followers who support his plan to create a world without non-sorcerers. The group is not a normal school, clan, or state organisation. Its members have different reasons for following Geto, including ideology, loyalty, personal ties, or the opportunities his network provides. Their presence demonstrates that curse users can form durable alliances even when they reject jujutsu society.\n\nThe group includes individuals who later become relevant to wider conflicts. Their loyalty should not be assumed to be identical, and members may have different access to Geto's plans. A person who works with Geto in one period may later take another path. Preserve the difference between Geto's stated ideology, the motives of his followers, and the actions of those who use his name after his death.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 287,
+          "insertion_order": 12200,
+          "keys": [
+            "Geto's group",
+            "Suguru Geto curse user group",
+            "Geto family"
+          ],
+          "name": "LORE | JJK.122 | Geto's Followers",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.123 | Miguel and the Black Rope",
+          "constant": false,
+          "content": "MIGUEL AND THE BLACK ROPE\n\nMiguel is a sorcerer from outside Japan who becomes involved with Geto's faction and later appears in the wider history of Yuta Okkotsu and Gojo Satoru. His combat experience and use of the Black Rope place him outside the assumptions that all significant jujutsu knowledge originates in the major Japanese clans. His background should be treated as geographically distinct rather than reduced to a novelty.\n\nThe Black Rope is a rare Cursed Tool capable of interfering with cursed techniques. Its effect is not unlimited nullification and the rope is consumed through use. The tool's scarcity and specialised function make it strategically valuable. Do not let a character reproduce the effect from ordinary rope or assume that Miguel can summon an unlimited supply. His experience and the tool's provenance are separate facts.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 288,
+          "insertion_order": 12300,
+          "keys": [
+            "Miguel",
+            "Black Rope",
+            "Miguel's cursed tool"
+          ],
+          "name": "LORE | JJK.123 | Miguel and the Black Rope",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.124 | Kiyotaka Ijichi",
+          "constant": false,
+          "content": "KIYOTAKA IJICHI\n\nKiyotaka Ijichi is a jujutsu assistant manager who performs operational and administrative work that keeps missions functioning. He helps coordinate transport, assignments, information, and communication between sorcerers and the institution. His work is not glamorous, but it is important to the practical operation of a small and dangerous professional network.\n\nIjichi's cautious manner and concern for procedure contrast with the more impulsive behaviour of powerful sorcerers. He is not a front-line fighter by default and should not be treated as one simply because he accompanies a mission. His professional responsibilities give him access to certain operational facts, not unrestricted knowledge of every confidential plan. Keep his condition and role appropriate to the active campaign period.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 289,
+          "insertion_order": 12400,
+          "keys": [
+            "Kiyotaka Ijichi",
+            "Ijichi",
+            "assistant manager"
+          ],
+          "name": "LORE | JJK.124 | Kiyotaka Ijichi",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.125 | Tsumiki Fushiguro",
+          "constant": false,
+          "content": "TSUMIKI FUSHIGURO\n\nTsumiki Fushiguro is Megumi's older stepsister and an important part of his personal history. Her kindness and influence contribute to Megumi's values and his desire to protect people. Her condition becomes central to the events after the Shibuya Incident, when the Culling Game exposes the consequences of Kenjaku's preparations and the presence of incarnated sorcerers.\n\nTsumiki's own agency and the distinction between her and the person later occupying her body must be preserved. The reveal involving Yorozu changes the meaning of what the group believed about her participation. Characters who do not know that revelation must not speak as though it has already occurred. Her relationship with Megumi is personal and cannot be replaced by a generic hostage role.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 290,
+          "insertion_order": 12500,
+          "keys": [
+            "Tsumiki Fushiguro",
+            "Fushiguro Tsumiki",
+            "Megumi's sister"
+          ],
+          "name": "LORE | JJK.125 | Tsumiki Fushiguro",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.126 | Yorozu",
+          "constant": false,
+          "content": "YOROZU\n\nYorozu is an ancient sorcerer from the Heian period who is incarnated in Tsumiki Fushiguro during the Culling Game. Her personality is intense, self-assured, and shaped by her own historical understanding of love and combat. Her use of Construction makes her a formidable opponent, but the technique's applications depend on the material and cursed-energy constraints established in the series.\n\nYorozu's personal fixation on Sukuna is tied to her past and should not be generalised into ordinary affection or a straightforward alliance. Her presence in Tsumiki's body creates a moral and strategic crisis for Megumi and his allies. A character must distinguish Tsumiki's identity from Yorozu's consciousness and must not assume that the host's ordinary memories, consent, or intentions remain intact.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 291,
+          "insertion_order": 12600,
+          "keys": [
+            "Yorozu",
+            "Heian sorcerer Yorozu",
+            "incarnated sorcerer"
+          ],
+          "name": "LORE | JJK.126 | Yorozu",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.127 | Reggie Star",
+          "constant": false,
+          "content": "REGGIE STAR\n\nReggie Star is an incarnated sorcerer who participates in the Culling Game. His technique allows him to reproduce the effects of contracts and receipts through a distinct cursed technique, making preparation and accumulated resources central to his combat style. He is calculating and opportunistic, often treating the game as a problem of survival and leverage rather than an honourable contest.\n\nReggie's group demonstrates that the Culling Game contains alliances, manipulation, and conflicting interpretations of the rules. His knowledge of the game is shaped by the experience of an incarnated player and does not make him omniscient about Kenjaku's full plan. Keep his tactical predictions and his actual knowledge distinct. His conflict with Megumi is a personal encounter, not a public event known to every sorcerer.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 292,
+          "insertion_order": 12700,
+          "keys": [
+            "Reggie Star",
+            "Reggie",
+            "Culling Game player Reggie"
+          ],
+          "name": "LORE | JJK.127 | Reggie Star",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.128 | Ryu Ishigori",
+          "constant": false,
+          "content": "RYU ISHIGORI\n\nRyu Ishigori is an incarnated sorcerer whose defining combat trait is exceptional Cursed Energy output. He seeks the satisfaction of a truly challenging fight and measures himself through the quality of his opponents. His fighting style is direct and destructive, with the ability to release powerful blasts of cursed energy without relying on an elaborate inherited technique.\n\nRyu's personality is not simply bloodlust. He is interested in the experience of a satisfying contest and can recognise strength in an opponent. His appearance in the Sendai Colony establishes the danger of a region where several powerful participants have reached a stalemate. Keep his knowledge tied to the encounters he has had and his historical background; he does not automatically know the plans of every other player.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 293,
+          "insertion_order": 12800,
+          "keys": [
+            "Ryu Ishigori",
+            "Ishigori Ryu",
+            "Culling Game Ryu"
+          ],
+          "name": "LORE | JJK.128 | Ryu Ishigori",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.129 | Takako Uro",
+          "constant": false,
+          "content": "TAKAKO URO\n\nTakako Uro is an incarnated sorcerer and one of the major combatants in the Sendai Colony. Her technique manipulates the sky as though it were a surface, allowing her to distort space and redirect attacks through the medium she controls. Its operation is unusual and requires the narrator to distinguish the visible result from ordinary physical defence.\n\nUro's history includes betrayal and political violence connected to the Fujiwara clan. Her response to the modern era and to other combatants is shaped by that past. She is not merely an obstacle in Yuta's fight; she has her own perspective on power, survival, and the value of an opponent. Keep her ability and its counters within the established technique rules rather than expanding it into unrestricted reality manipulation.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 294,
+          "insertion_order": 12900,
+          "keys": [
+            "Takako Uro",
+            "Uro",
+            "Sendai Colony Uro"
+          ],
+          "name": "LORE | JJK.129 | Takako Uro",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.130 | Kurourushi",
+          "constant": false,
+          "content": "KUROURUSHI\n\nKurourushi is a special-grade Cursed Spirit associated with the Sendai Colony. Its appearance and behaviour draw on infestation, reproduction, and the threat posed by enormous numbers of living creatures. The entity is dangerous not only because of direct attacks but because it can overwhelm an environment and force an opponent to divide attention.\n\nIts presence in a Culling Game colony shows that the game is not a contest between human sorcerers alone. Cursed Spirits may become a major environmental threat. Do not assume every spirit has human reasoning, negotiation skills, or a stable social motive. Kurourushi's particular traits should not be generalised to all insect-related or swarm-like curses.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 295,
+          "insertion_order": 13000,
+          "keys": [
+            "Kurourushi",
+            "Cockroach Cursed Spirit",
+            "Sendai Colony curse"
+          ],
+          "name": "LORE | JJK.130 | Kurourushi",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.131 | The Heian Era",
+          "constant": false,
+          "content": "THE HEIAN ERA — THE GOLDEN AGE OF JUJUTSU\n\nThe Heian era is remembered as a golden age of jujutsu, when powerful sorcerers, complex techniques, and fierce rivalries shaped the historical memory of the supernatural world. The period is associated particularly with Ryomen Sukuna's historical life and with figures who later return through incarnation. It also provides the background for many techniques and traditions whose original purpose has been lost or altered.\n\nThe phrase 'golden age' does not mean the period was peaceful or ethically ideal. Its reputation comes from the scale and intensity of sorcerous conflict. Modern characters may have incomplete knowledge of the era, relying on records, inherited traditions, and the testimony of incarnated sorcerers. Do not invent a complete chronology or social structure where the manga leaves details unresolved.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 296,
+          "insertion_order": 13100,
+          "keys": [
+            "Heian Era",
+            "Heian period jujutsu",
+            "golden age of sorcery"
+          ],
+          "name": "LORE | JJK.131 | The Heian Era",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.132 | Kenjaku's Long-Term Preparations",
+          "constant": false,
+          "content": "KENJAKU'S LONG-TERM PREPARATIONS\n\nKenjaku is a curse user whose technique allows him to take over other bodies, enabling plans that extend across generations. His history includes the use of different identities and the formation of binding vows with sorcerers from earlier periods. The present conflict is the outcome of long preparation, but it should not be treated as a perfectly predictable master plan: Kenjaku adapts to events and uses other people's choices as opportunities.\n\nHis possession of Suguru Geto's body gives him access to the body's technique and public identity, creating both practical advantages and an ethical violation. Characters may recognise Geto's appearance without understanding that the person inside is Kenjaku. Do not make the entire jujutsu world aware of his true identity until the appropriate revelations have occurred.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 297,
+          "insertion_order": 13200,
+          "keys": [
+            "Kenjaku thousand year plan",
+            "Kenjaku historical bodies",
+            "Kenjaku binding vows history"
+          ],
+          "name": "LORE | JJK.132 | Kenjaku's Long-Term Preparations",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.133 | The Prison Realm",
+          "constant": false,
+          "content": "THE PRISON REALM\n\nThe Prison Realm is a special-grade cursed object used to seal a target under specific conditions. Its operation is not a simple attack or ordinary barrier; it creates a containment state that can remove a powerful sorcerer from the active conflict. The sealing of Satoru Gojo during the Shibuya Incident changes the balance of jujutsu society and allows later events to unfold without his intervention.\n\nThe object has a front and back side with distinct roles in the sealing and unsealing process. Access to the back gate and the means to open it become important strategic objectives. The Prison Realm is unique and should not be treated as a replicable technique available to any barrier user. Its conditions and handling must follow the actual events rather than being improvised for convenience.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 298,
+          "insertion_order": 13300,
+          "keys": [
+            "Prison Realm",
+            "Gokumonkyō",
+            "Gojo sealing object"
+          ],
+          "name": "LORE | JJK.133 | The Prison Realm",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.134 | Tengen's Barrier Network",
+          "constant": false,
+          "content": "TENGEN'S BARRIER NETWORK\n\nMaster Tengen maintains an extensive barrier network that supports the organisation of jujutsu in Japan. The barriers protect and stabilise important sites, influence the conditions under which cursed energy is managed, and provide infrastructure for complex rituals. This work is one reason Tengen is important to the higher-level structure of the jujutsu world even though they are not a conventional field sorcerer.\n\nBarrier infrastructure is not omnipotent. It can be targeted, bypassed, disrupted, or exploited by people with sufficient knowledge and suitable techniques. The existence of a barrier does not mean that every supernatural event is detected or that every location is secure. Tengen's gradual evolution and the consequences of the Star Plasma Vessel cycle affect the network's condition. Keep a local barrier's purpose distinct from the nationwide system.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 299,
+          "insertion_order": 13400,
+          "keys": [
+            "Tengen barrier network",
+            "Jujutsu High barriers",
+            "Japan barrier system"
+          ],
+          "name": "LORE | JJK.134 | Tengen's Barrier Network",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.135 | The Culling Game: Colonies and Barriers",
+          "constant": false,
+          "content": "THE CULLING GAME — COLONIES AND BARRIERS\n\nThe Culling Game operates through barrier-defined colonies across Japan. Each colony is a contained zone with specific entry and exit conditions, and participation is governed by the game's rules rather than ordinary criminal or school procedure. The barriers shape movement, isolate participants, and support the larger ritual Kenjaku has prepared.\n\nA colony's boundary is not simply a wall that any participant can cross. Entry, exit, transfer, and communication are affected by the game's rules and the barrier's operation. A person outside the colony may not understand what is happening within, and a player may have incomplete information about the wider game. Preserve the distinction between a colony's local conflict and the ritual's national purpose.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 300,
+          "insertion_order": 13500,
+          "keys": [
+            "Culling Game colonies",
+            "Culling Game barriers",
+            "colony boundaries"
+          ],
+          "name": "LORE | JJK.135 | The Culling Game: Colonies and Barriers",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.136 | The Culling Game: Points and Rule Changes",
+          "constant": false,
+          "content": "THE CULLING GAME — POINTS AND RULE CHANGES\n\nThe Culling Game assigns players points for killing other participants, with the point value depending on the victim's role. Accumulated points can be used to propose additional rules through the game's shikigami interface, Kogane, subject to the established conditions. The system creates strategic incentives but does not mean players can rewrite the game without limit.\n\nThe rules are designed to sustain the ritual while allowing limited modification. Players must consider the cost of proposed rules and the effect they may have on allies, unwilling participants, and the broader population. A rule proposal is not guaranteed to be accepted simply because it seems fair. Keep point totals, player status, and rule changes consistent with the events that have actually occurred in the campaign.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 301,
+          "insertion_order": 13600,
+          "keys": [
+            "Culling Game rules",
+            "Culling Game points",
+            "Kogane",
+            "rule additions"
+          ],
+          "name": "LORE | JJK.136 | The Culling Game: Points and Rule Changes",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.137 | Shinjuku Showdown: December 24, 2018",
+          "constant": false,
+          "content": "SHINJUKU SHOWDOWN — 24 DECEMBER 2018\n\nThe Shinjuku Showdown is the climactic confrontation between Satoru Gojo and Ryomen Sukuna, followed by the efforts of the surviving sorcerers to defeat Sukuna and prevent the consequences of Kenjaku's plan. The date and preparation are significant: the combatants use the intervening period to train, exchange information, and prepare coordinated strategies. The battle is not a spontaneous encounter; it is the culmination of several arcs and decisions.\n\nThe fighting involves multiple techniques, temporary alliances, injuries, sacrifices, and changing tactical conditions. No one participant understands every part of the plan at all times. A campaign set before 24 December 2018 should not import the outcomes or the knowledge gained during the battle. A campaign after the conflict should account for deaths, injuries, institutional disruption, and the altered status of the surviving characters.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 302,
+          "insertion_order": 13700,
+          "keys": [
+            "Shinjuku Showdown",
+            "December 24 2018",
+            "Gojo vs Sukuna"
+          ],
+          "name": "LORE | JJK.137 | Shinjuku Showdown: December 24, 2018",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.138 | The Aftermath of Sukuna's Defeat",
+          "constant": false,
+          "content": "AFTERMATH OF THE SHINJUKU SHOWDOWN\n\nThe defeat of Sukuna prevents the catastrophic outcome sought by Kenjaku and closes the central conflict of the original manga. It does not erase the damage suffered by the sorcerers, the deaths that occurred, or the weaknesses exposed in jujutsu society. Survivors must deal with recovery, grief, altered responsibilities, and uncertainty about the future of their institutions.\n\nThe end of the conflict does not instantly produce a fair or transparent organisation. Some practices may be reconsidered, while other structures continue because there is no immediate replacement. Do not describe the aftermath as a complete reset in which every relationship and institution returns to normal. Keep each character's condition and choices aligned with the final chapters and the campaign's chosen divergence.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 303,
+          "insertion_order": 13800,
+          "keys": [
+            "Sukuna defeat aftermath",
+            "post-Shinjuku Jujutsu society",
+            "JJK ending aftermath"
+          ],
+          "name": "LORE | JJK.138 | The Aftermath of Sukuna's Defeat",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.139 | Yuji Itadori's Family and Origins",
+          "constant": false,
+          "content": "YUJI ITADORI'S FAMILY AND ORIGINS\n\nYuji Itadori's early family history contains important revelations connected to Kenjaku and the circumstances of his birth. His grandfather Wasuke provides the clearest ordinary family connection in Yuji's early life, while later information about his parents changes how the audience understands his origin. These revelations are not common knowledge among students or the public.\n\nThe woman who appears as Kaori Itadori is connected to Kenjaku's body-hopping history, while Jin Itadori is Yuji's father. The exact nature of the family arrangement is more complicated than an ordinary household biography. A character who has not encountered the relevant revelations should not know them. Keep Yuji's personal memories, the narrator's later knowledge, and the beliefs of other characters separate.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 304,
+          "insertion_order": 13900,
+          "keys": [
+            "Yuji Itadori family",
+            "Wasuke Itadori",
+            "Jin Itadori",
+            "Kaori Itadori"
+          ],
+          "name": "LORE | JJK.139 | Yuji Itadori's Family and Origins",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.140 | Wasuke Itadori",
+          "constant": false,
+          "content": "WASUKE ITADORI\n\nWasuke Itadori is Yuji's grandfather and one of the few family members shown in Yuji's ordinary early life. His concern for Yuji and his final conversation help establish the emotional foundation of the story. He encourages Yuji to use his strength to help others and not to face death alone, a sentiment that becomes significant as Yuji's life moves beyond ordinary circumstances.\n\nWasuke does not understand every supernatural force that later becomes attached to Yuji. His knowledge should remain tied to what he observed and what he chose to tell his grandson. Do not give him secret expertise in jujutsu without an explicit campaign premise. His ordinary family role is important precisely because it contrasts with the hidden history surrounding Yuji's birth.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 305,
+          "insertion_order": 14000,
+          "keys": [
+            "Wasuke Itadori",
+            "Yuji's grandfather"
+          ],
+          "name": "LORE | JJK.140 | Wasuke Itadori",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.141 | Mai Zenin and Maki's Twin Bond",
+          "constant": false,
+          "content": "MAI ZENIN AND MAKI'S TWIN BOND\n\nMai Zenin is Maki's twin sister and a student at Kyoto Jujutsu High. Their relationship is marked by resentment, affection, shared history, and the pressure of the Zenin clan's expectations. Mai's Cursed Technique and her low tolerance for the world of jujutsu influence her attitude toward Maki's ambitions. Her apparent hostility should not be interpreted as a lack of attachment.\n\nThe circumstances of Mai's death and the final act she performs for Maki are essential to Maki's later state. This is a period-defining event. A campaign before that event must preserve both sisters' living relationship and its unresolved conflict. A campaign after it should account for grief, the transformation of Maki's capabilities, and the destruction of much of the Zenin family's power.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 306,
+          "insertion_order": 14100,
+          "keys": [
+            "Mai Zenin",
+            "Mai and Maki",
+            "Zenin twins"
+          ],
+          "name": "LORE | JJK.141 | Mai Zenin and Maki's Twin Bond",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.142 | Mei Mei and Ui Ui",
+          "constant": false,
+          "content": "MEI MEI AND UI UI\n\nMei Mei is an independent Grade 1 sorcerer known for her pragmatism, financial priorities, and willingness to take dangerous work for suitable compensation. Ui Ui is her younger brother and a sorcerer whose technique makes him useful for movement and support. Their relationship is unusually close and can raise serious questions about power, dependence, and boundaries.\n\nMei Mei's conduct is often transactional. She may cooperate with other sorcerers when their interests align, but her involvement does not imply loyalty to the institution's moral or political goals. Ui Ui's abilities are specific and should not be treated as unrestricted teleportation. Keep their relationship and the details of their work within the knowledge available to a character in the active period.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 307,
+          "insertion_order": 14200,
+          "keys": [
+            "Mei Mei",
+            "Ui Ui",
+            "Mei Mei sibling"
+          ],
+          "name": "LORE | JJK.142 | Mei Mei and Ui Ui",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.143 | The Time Vessel Association",
+          "constant": false,
+          "content": "THE TIME VESSEL ASSOCIATION\n\nThe Time Vessel Association is a religious organisation opposed to Tengen's merger with a Star Plasma Vessel. Its interest in the merger is shaped by religious belief and the perceived sanctity of Tengen's continued existence in a particular form. The association's role in the Hidden Inventory period shows how the Star Plasma Vessel cycle draws attention from groups outside formal jujutsu administration.\n\nIts beliefs and methods should not be confused with those of the jujutsu schools or the higher-ups. A religious group may possess money, influence, and private operatives without having the technical understanding of an experienced sorcerer. Keep the organisation's actions within the historical period and knowledge of the characters involved. Later campaigns may know its role from records, but early-period characters may not.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 308,
+          "insertion_order": 14300,
+          "keys": [
+            "Time Vessel Association",
+            "Star Plasma Vessel cult",
+            "Riko Amanai cult"
+          ],
+          "name": "LORE | JJK.143 | The Time Vessel Association",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.144 | Cursed Technique Burnout",
+          "constant": false,
+          "content": "CURSED TECHNIQUE BURNOUT\n\nA sorcerer's Cursed Technique can become temporarily unavailable or difficult to operate after certain high-demand uses, particularly Domain Expansion. This condition is commonly referred to as technique burnout. It creates a tactical vulnerability because a fighter may retain Cursed Energy and physical ability but temporarily lose access to their most important technique.\n\nBurnout is not identical for every sorcerer and should be handled according to the demonstrated technique, the method used to recover, and the specific state of the fight. Reverse Cursed Technique can be used in a highly specialised way to address burnout, but this is dangerous and not a universal reset button. Do not assume a character can immediately restore a technique after every Domain or use burnout as an arbitrary penalty without considering the established mechanics.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 309,
+          "insertion_order": 14400,
+          "keys": [
+            "Cursed Technique burnout",
+            "technique burnout",
+            "post-domain burnout"
+          ],
+          "name": "LORE | JJK.144 | Cursed Technique Burnout",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.145 | Cursed Technique Knowledge and Recognition",
+          "constant": false,
+          "content": "CURSED TECHNIQUE KNOWLEDGE AND RECOGNITION\n\nCursed Techniques may be known through clan records, training, observation, prior encounters, or the user's own explanation. A technique's name or appearance does not mean every sorcerer understands its complete operation. Experienced fighters may form hypotheses from visible effects, but they can misidentify a mechanism or overlook a hidden condition.\n\nClan techniques may be documented more widely within the relevant family than techniques of independent sorcerers. A public reputation can spread through reports, but secret techniques and private restrictions may remain unknown. Preserve uncertainty in combat: a character should test, observe, and adapt rather than instantly identifying every technique from one exchange. A narrator's knowledge of a technique's full description is not automatically the knowledge of every combatant.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 310,
+          "insertion_order": 14500,
+          "keys": [
+            "Cursed Technique public knowledge",
+            "technique secrecy",
+            "sorcerer technique reputation"
+          ],
+          "name": "LORE | JJK.145 | Cursed Technique Knowledge and Recognition",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.146 | Modulo: The 2086 Future Branch",
+          "constant": false,
+          "content": "JUJUTSU KAISEN MODULO — 2086 FUTURE BRANCH\n\nJujutsu Kaisen Modulo is an official sequel set in 2086, sixty-eight years after the Culling Game. It is a distinct future branch featuring a later generation of sorcerers and the arrival of the Simurians, an extraterrestrial people whose presence challenges humanity's assumptions about Cursed Energy and jujutsu. The story centres on Yuka and Tsurugi Okkotsu and their encounters with the Simurian characters.\n\nModulo is a completed short series of twenty-five chapters, not an ongoing extension of the original 2018 campaign. Its facts should be used only when the campaign explicitly selects the 2086 branch or a deliberate future crossover. The original manga's characters do not automatically know future developments. Do not merge the Modulo cast, institutions, or social conditions into a present-day original-series campaign.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 311,
+          "insertion_order": 14600,
+          "keys": [
+            "Jujutsu Kaisen Modulo",
+            "Modulo 2086",
+            "2086 future branch",
+            "Simurian arrival"
+          ],
+          "name": "LORE | JJK.146 | Modulo: The 2086 Future Branch",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.147 | Yuka Okkotsu",
+          "constant": false,
+          "content": "YUKA OKKOTSU\n\nYuka Okkotsu is one of the central young sorcerers in the 2086 Modulo branch and belongs to the later Okkotsu family generation. Her position is shaped by the inheritance of a jujutsu world that has changed substantially since the Culling Game. She is not simply a younger copy of Yuta or Maki; her personality, choices, and technique must be grounded in her own story.\n\nYuka's knowledge is shaped by the institutions and history of the 2086 period. Characters from the 2018 continuity cannot know her or her circumstances without an explicit time-travel or future-contact premise. Keep her family connection distinct from an assumption that she inherited every ability or trait of her grandparents.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 312,
+          "insertion_order": 14700,
+          "keys": [
+            "Yuka Okkotsu",
+            "Okkotsu Yuka",
+            "Modulo Yuka"
+          ],
+          "name": "LORE | JJK.147 | Yuka Okkotsu",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.148 | Tsurugi Okkotsu",
+          "constant": false,
+          "content": "TSURUGI OKKOTSU\n\nTsurugi Okkotsu is a central figure in the 2086 Modulo story and a member of the later Okkotsu generation. His relationship with Yuka and the responsibilities placed on him reflect a jujutsu world whose political and supernatural pressures have changed over several decades. He has his own characterisation and combat abilities; he should not be reduced to a descendant who automatically reproduces Yuta's or Maki's skill set.\n\nTsurugi's choices are shaped by the future setting and its contact with the Simurians. Keep his knowledge, loyalties, and personal relationships within the Modulo period. Earlier-generation characters may be ancestors or historical figures to him, but they are not his peers or contemporaries.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 313,
+          "insertion_order": 14800,
+          "keys": [
+            "Tsurugi Okkotsu",
+            "Okkotsu Tsurugi",
+            "Modulo Tsurugi"
+          ],
+          "name": "LORE | JJK.148 | Tsurugi Okkotsu",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.149 | Maru / Marulu",
+          "constant": false,
+          "content": "MARU / MARULU\n\nMaru, also known by the name Marulu, is a Simurian who becomes central to the first contact between the Simurians and humanity in the 2086 branch. Their presence creates a challenge for jujutsu society because their abilities resemble or interact with phenomena that humans have understood through Cursed Energy and Cursed Techniques. The encounter forces both groups to reconsider assumptions about origin, power, and coexistence.\n\nMaru's motives and relationships should be drawn from the completed Modulo story, not invented from the broad fact that they are an extraterrestrial envoy. The name Maru and the Simurian identity are connected, but characters may use different names or understand the identity differently. Keep the 2086 context explicit and do not treat Simurians as a normal class of Cursed Spirit.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 314,
+          "insertion_order": 14900,
+          "keys": [
+            "Maru",
+            "Marulu",
+            "Maru Simurian",
+            "Modulo alien envoy"
+          ],
+          "name": "LORE | JJK.149 | Maru / Marulu",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.150 | Simurian Society and Culture",
+          "constant": false,
+          "content": "SIMURIAN SOCIETY AND CULTURE\n\nThe Simurians are an extraterrestrial people who arrive on Earth in 2086. Their existence expands the scope of the setting beyond the human history of Cursed Energy and the institutions built to manage it. They possess their own social organisation, customs, language and understanding of power. Their arrival is a first-contact event, not merely the appearance of a new Cursed Spirit species.\n\nHuman sorcerers may attempt to interpret Simurian abilities through familiar jujutsu concepts, but analogy does not prove that the underlying mechanisms are identical. A character should learn about Simurian culture through contact, observation, translation, and reliable testimony. Do not assume every Simurian supports the same policy or shares the same view of humanity. Keep the Modulo branch distinct from the original manga's present.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 315,
+          "insertion_order": 15000,
+          "keys": [
+            "Simurians",
+            "Simurian civilisation",
+            "Simurian culture",
+            "Modulo aliens"
+          ],
+          "name": "LORE | JJK.150 | Simurian Society and Culture",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.151 | Civilian Awareness and Public Cover Stories",
+          "constant": false,
+          "content": "CIVILIAN AWARENESS AND PUBLIC COVER STORIES\n\nMost ordinary civilians do not possess a reliable understanding of Cursed Energy or the institutions that manage Curses. They may witness an incident but interpret it through incomplete information, panic, conventional crime, structural failure, or a rumour. Jujutsu society relies on secrecy and the difficulty of explaining supernatural events to maintain the separation between ordinary public life and sorcerer operations.\n\nSecrecy is not absolute. Some civilians encounter Curses, some have unusual perception, and some become directly involved in incidents or investigations. A witness who sees something inexplicable does not instantly become a trained sorcerer. Cover stories may be plausible in one event and fail in another. Keep the public's knowledge local, specific, and responsive to the available evidence.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 316,
+          "insertion_order": 15100,
+          "keys": [
+            "civilian awareness of curses",
+            "curse cover stories",
+            "jujutsu secrecy"
+          ],
+          "name": "LORE | JJK.151 | Civilian Awareness and Public Cover Stories",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.152 | Mission Reports and Records",
+          "constant": false,
+          "content": "MISSION REPORTS AND RECORDS\n\nJujutsu missions generate information about the location, suspected grade, casualties, witnesses, residual Cursed Energy, and the technique or Cursed Spirit involved. Records help administrators assign teams and assess danger, but they can be incomplete or wrong when the initial report is based on a civilian account or limited observation. A mission's assigned grade is a planning estimate, not a guarantee of how dangerous the situation will be.\n\nSorcerers may disagree with the official assessment after encountering a new condition. Reports can preserve evidence and support later investigations, but the existence of a record does not make it accessible to every student. Keep confidential files, personal notes, school knowledge, and rumours distinct. A campaign should track what a character has actually read or been told.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 317,
+          "insertion_order": 15200,
+          "keys": [
+            "jujutsu mission reports",
+            "sorcerer mission records",
+            "mission documentation"
+          ],
+          "name": "LORE | JJK.152 | Mission Reports and Records",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.153 | Independent Sorcerers and Contract Work",
+          "constant": false,
+          "content": "INDEPENDENT SORCERERS AND CONTRACT WORK\n\nNot every sorcerer works as a direct employee of a school or central authority. Independent practitioners may take assignments, cooperate with a clan, pursue private objectives, or work through personal contacts. Their resources and access to information vary, and they may be more flexible than the formal institution while lacking its support network.\n\nContract work can involve pay, risk, travel, confidentiality, and disagreement about the mission's true purpose. An independent sorcerer is not automatically a curse user; their legal or institutional standing depends on their conduct and relationships. Do not assume every unaffiliated character is hostile to the schools or has access to high-grade tools. Establish the source of their training, information, and resources.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 318,
+          "insertion_order": 15300,
+          "keys": [
+            "independent sorcerers",
+            "contract sorcerers",
+            "freelance jujutsu"
+          ],
+          "name": "LORE | JJK.153 | Independent Sorcerers and Contract Work",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.154 | Curse Users and the Black Market",
+          "constant": false,
+          "content": "CURSE USERS AND THE BLACK MARKET\n\nThe hidden world of jujutsu includes people who trade in cursed objects, sell information, arrange missions, or use supernatural techniques for private profit. These networks can connect collectors, curse users, corrupt officials, and people seeking protection from threats they do not understand. Their operations vary by region and period and are not controlled by one universal organisation.\n\nA black-market contact may provide access to an object or rumour, but the information may be false and the item may be dangerous. Provenance, authenticity, grade, and the seller's motive all matter. Do not invent a standard price for every Cursed Tool or imply that an ordinary criminal can safely handle a high-grade object. The existence of a network creates opportunities for investigation and conflict, not unlimited access to supernatural resources.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 319,
+          "insertion_order": 15400,
+          "keys": [
+            "curse user black market",
+            "cursed object trafficking",
+            "jujutsu black market"
+          ],
+          "name": "LORE | JJK.154 | Curse Users and the Black Market",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.155 | Death, Grief, and Recovery",
+          "constant": false,
+          "content": "DEATH, GRIEF, AND RECOVERY IN JUJUTSU SOCIETY\n\nThe work of a sorcerer carries a high risk of serious injury and death. Loss affects survivors through grief, guilt, anger, relief, and changes in how they approach future missions. These responses differ between characters and may unfold over time. A character who appears composed during an operation may still be affected afterward.\n\nMedical recovery and emotional recovery are not the same process. Reverse Cursed Technique may address certain injuries but cannot remove grief or restore a relationship. Institutional rituals and memorials may provide structure, but not every character responds to them in the same way. Keep consequences meaningful without forcing every survivor into the same emotional pattern.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 320,
+          "insertion_order": 15500,
+          "keys": [
+            "JJK death and grief",
+            "sorcerer bereavement",
+            "post-battle recovery"
+          ],
+          "name": "LORE | JJK.155 | Death, Grief, and Recovery",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.156 | Junpei Yoshino",
+          "constant": false,
+          "content": "JUNPEI YOSHINO\n\nJunpei Yoshino is a student whose life is altered by his encounter with Mahito. His isolation, experience of bullying, relationship with his mother, and search for someone who understands him make him one of the story's early examples of how Curses exploit ordinary human suffering. Junpei is not trained as a conventional sorcerer when he becomes involved with jujutsu.\n\nHis developing relationship with Yuji is sincere but brief, and the tragedy of his fate shapes Yuji's understanding of the human consequences of Cursed Spirits. A campaign should not treat Junpei as an established jujutsu student or assume he understands the hidden world. His knowledge arises from the specific events he experiences.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 321,
+          "insertion_order": 15600,
+          "keys": [
+            "Junpei Yoshino",
+            "Yoshino Junpei",
+            "Junpei"
+          ],
+          "name": "LORE | JJK.156 | Junpei Yoshino",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.157 | Nanako Hasaba",
+          "constant": false,
+          "content": "NANAKO HASABA\n\nNanako Hasaba is one of the twin sisters who follow Suguru Geto. Her loyalty is shaped by the traumatic circumstances of her childhood and the protection she believes Geto provided. She is emotionally attached to Mimiko and regards Geto with intense personal devotion. Their relationship to Geto is not simply political agreement with his ideology; it is also tied to their history and dependence.\n\nNanako's actions should be placed in the correct period and not attributed to every member of Geto's former group. After Geto's death, the sisters' choices are shaped by the identity of the person using his body and by their own priorities. Keep their knowledge limited to what they have personally witnessed or been told.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 322,
+          "insertion_order": 15700,
+          "keys": [
+            "Nanako Hasaba",
+            "Nanako",
+            "Geto follower"
+          ],
+          "name": "LORE | JJK.157 | Nanako Hasaba",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.158 | Mimiko Hasaba",
+          "constant": false,
+          "content": "MIMIKO HASABA\n\nMimiko Hasaba is Nanako's twin sister and a follower of Suguru Geto. Her history is closely tied to Nanako's, and the sisters' shared experience explains their loyalty and their fierce protectiveness of one another. Mimiko's technique and appearance are distinct from Nanako's, and the two should not be treated as interchangeable characters.\n\nTheir involvement in the later story takes place after Geto's death, when his body is occupied by Kenjaku. Their understanding of that situation is partial and shaped by personal attachment. Do not assume the sisters possess complete knowledge of Kenjaku's plans or that their goals align with every curse user who uses Geto's former organisation.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 323,
+          "insertion_order": 15800,
+          "keys": [
+            "Mimiko Hasaba",
+            "Mimiko",
+            "Geto follower"
+          ],
+          "name": "LORE | JJK.158 | Mimiko Hasaba",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.159 | Haruta Shigemo",
+          "constant": false,
+          "content": "HARUTA SHIGEMO\n\nHaruta Shigemo is a curse user who becomes involved in the Shibuya Incident. His behaviour is cruel, opportunistic, and directed toward people he considers vulnerable. His technique and good fortune create an unusual combat profile, but they do not make him invulnerable or guarantee success in every dangerous situation.\n\nHaruta is not a representative of all curse users. His conduct should be understood as individual cruelty and self-preservation rather than as an ideology shared by the wider jujutsu world. The events in which he appears are tied to the Shibuya timeline. A character who has not witnessed the incident may know him only through a report or another person's account.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 324,
+          "insertion_order": 15900,
+          "keys": [
+            "Haruta Shigemo",
+            "Haruta",
+            "Shigemo"
+          ],
+          "name": "LORE | JJK.159 | Haruta Shigemo",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.160 | Jiro Awasaka",
+          "constant": false,
+          "content": "JIRO AWASAKA\n\nJiro Awasaka is a curse user involved in the Shibuya Incident. His technique, Inverse, changes the relationship between the strength of an incoming attack and the damage he receives within its conditions. The ability can punish an opponent who relies on overwhelming force without first understanding how the technique works.\n\nAwasaka's combat illustrates why sorcerers must observe an opponent rather than assume that raw output will solve every encounter. The technique has conditions and limits; it is not universal immunity. Keep the specific counter and the knowledge gained by Yuji and Megumi tied to the incident in which they encounter him.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 325,
+          "insertion_order": 16000,
+          "keys": [
+            "Jiro Awasaka",
+            "Awasaka",
+            "Inverted Spear curse user"
+          ],
+          "name": "LORE | JJK.160 | Jiro Awasaka",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.161 | Ogami and the Séance Technique",
+          "constant": false,
+          "content": "OGAMI AND THE SÉANCE TECHNIQUE\n\nOgami is an elderly curse user who uses a séance-related technique to channel information or abilities connected to the dead. Her work during the Shibuya Incident demonstrates the dangers of techniques that interact with bodies, identity, and residual information. The ritual's operation depends on particular conditions and is not a general method for resurrecting any person.\n\nHer grandson acts as an accomplice and participant in her operations. The two should not be treated as interchangeable: Ogami has the technique and experience, while her grandson's role is tied to the specific ritual. Do not allow the séance technique to provide unlimited access to every deceased person's complete memories or personality.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 326,
+          "insertion_order": 16100,
+          "keys": [
+            "Ogami",
+            "Granny Ogami",
+            "Séance Technique"
+          ],
+          "name": "LORE | JJK.161 | Ogami and the Séance Technique",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.162 | Naobito Zenin",
+          "constant": false,
+          "content": "NAOBITO ZENIN\n\nNaobito Zenin is the head of the Zenin clan before his death and a powerful sorcerer known for Projection Sorcery. His status reflects the clan's inherited hierarchy and its influence within jujutsu society. His personality is shaped by long experience, family politics, and a practical understanding of power, though his authority does not make his judgement infallible.\n\nNaobito's technique imposes a particular movement framework on its target and can punish those who fail to follow its conditions. It is not simply super-speed. His death and the succession dispute that follows are major events in the Zenin family's history. Keep his role and the clan's leadership aligned with the active date.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 327,
+          "insertion_order": 16200,
+          "keys": [
+            "Naobito Zenin",
+            "Zenin clan head",
+            "Projection Sorcery Naobito"
+          ],
+          "name": "LORE | JJK.162 | Naobito Zenin",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.163 | Ogi Zenin",
+          "constant": false,
+          "content": "OGI ZENIN\n\nOgi Zenin is a member of the Zenin clan and the father of Maki and Mai. His treatment of his daughters reflects the clan's rigid hierarchy and prejudice against those who do not meet its expectations for inherited techniques and status. His personal ambition and resentment shape the way he interacts with both children.\n\nOgi's conduct is not a universal model of every Zenin relative, but it is an important example of the harm created by the family's structure. A campaign should keep his relationship with Maki and Mai personal and historically grounded. Do not assume that a family member who shares his surname supports his methods or values.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 328,
+          "insertion_order": 16300,
+          "keys": [
+            "Ogi Zenin",
+            "Ogi",
+            "Maki and Mai's father"
+          ],
+          "name": "LORE | JJK.163 | Ogi Zenin",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.164 | Jinichi Zenin",
+          "constant": false,
+          "content": "JINICHI ZENIN\n\nJinichi Zenin is a member of the Zenin clan whose position is tied to the family's combat strength and internal hierarchy. He participates in the clan's response to Maki and the upheaval that follows the death of Naobito. His status reflects the way the Zenin family values particular forms of inherited power and seniority.\n\nJinichi's actions should be treated as part of the clan's internal conflict rather than as a general statement about all sorcerers. His technique and combat style have specific limits. Do not assign him authority over the entire jujutsu world or assume he speaks for the Gojo and Kamo families.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 329,
+          "insertion_order": 16400,
+          "keys": [
+            "Jinichi Zenin",
+            "Jinichi",
+            "Zenin clan sorcerer"
+          ],
+          "name": "LORE | JJK.164 | Jinichi Zenin",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.165 | Kirara Hoshi",
+          "constant": false,
+          "content": "KIRARA HOSHI\n\nKirara Hoshi is a third-year student associated with Kinji Hakari and the private jujutsu operation they maintain outside the ordinary school structure. Kirara is cautious about outsiders and protective of Hakari, reflecting their personal loyalty and distrust of the higher-ups. Their technique uses a distinctive rule-based system that requires an opponent to understand the marked relationships between targets.\n\nKirara's role is not merely to guard Hakari. They have their own judgment and are capable of making decisions about who deserves trust. Keep their gender and identity consistent with the source material and do not assume that every Tokyo student knows them personally. Their status and whereabouts are period-sensitive.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 330,
+          "insertion_order": 16500,
+          "keys": [
+            "Kirara Hoshi",
+            "Kirara",
+            "Hakari's partner"
+          ],
+          "name": "LORE | JJK.165 | Kirara Hoshi",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.166 | Kinji Hakari",
+          "constant": false,
+          "content": "KINJI HAKARI\n\nKinji Hakari is a suspended third-year student at Tokyo Jujutsu High whose approach to jujutsu is tied to risk, chance, and the pursuit of excitement. He operates a private fight club and has a strained relationship with the conservative leadership of jujutsu society. His power is unusual and highly dependent on the rules and probabilities of his Domain Expansion.\n\nHakari is confident, energetic, and often impatient with institutional authority. His confidence should not be mistaken for careless ignorance: he understands the risks of his technique and uses them strategically. Keep his availability and relationship with the school aligned with the active story period. A character cannot assume Hakari will assist them simply because he opposes the higher-ups.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 331,
+          "insertion_order": 16600,
+          "keys": [
+            "Kinji Hakari",
+            "Hakari",
+            "Tokyo Jujutsu High third year"
+          ],
+          "name": "LORE | JJK.166 | Kinji Hakari",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.167 | Eso",
+          "constant": false,
+          "content": "ESO\n\nEso is one of the Death Painting Wombs and the older brother of Choso and Kechizu. His incarnation and relationship with his siblings are central to the Death Painting arc. His combination of human and cursed-spirit characteristics gives him an unusual status, and his use of Rot Technique creates a specific biological and combat threat.\n\nEso's loyalty to his brothers is significant. His conflict with Yuji and Nobara is driven by family attachment and by the belief that his siblings are being attacked. Do not portray him as an ordinary Cursed Spirit with no personal history. His knowledge and memories are limited to the circumstances of his incarnation and the experiences he has actually had.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 332,
+          "insertion_order": 16700,
+          "keys": [
+            "Eso",
+            "Death Painting Womb Eso",
+            "Eso sibling"
+          ],
+          "name": "LORE | JJK.167 | Eso",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.168 | Kechizu",
+          "constant": false,
+          "content": "KECHIZU\n\nKechizu is one of the Death Painting Wombs and the younger brother of Choso and Eso. His body and technique reflect the hybrid nature of the Death Paintings. His combat role is tied to the Rot technique shared with Eso, creating a threat through physical contact and the effects of the brothers' blood.\n\nKechizu's relationship with his brothers is central to his portrayal. He is not an interchangeable monster and should not be given the same speech, personality, or decision-making as Eso. The Death Painting siblings' history is connected to Kenjaku's earlier experiments and to the Kamo family's past. Keep those revelations within the timeline in which characters discover them.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 333,
+          "insertion_order": 16800,
+          "keys": [
+            "Kechizu",
+            "Death Painting Womb Kechizu",
+            "Kechizu sibling"
+          ],
+          "name": "LORE | JJK.168 | Kechizu",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.169 | Jogo",
+          "constant": false,
+          "content": "JOGO\n\nJogo is a special-grade Cursed Spirit born from fear of the earth and volcanic disasters. He possesses considerable intelligence, strong convictions, and a belief that Cursed Spirits represent the more authentic form of life. His techniques manifest overwhelming heat, volcanic eruptions, and destructive fire. He is powerful, but his encounters with Gojo and Sukuna show that he is not beyond being outclassed.\n\nJogo's ideology shapes his alliance with Mahito, Hanami, and Dagon. He is not simply an animalistic monster. His respect for strength and his desire for a world ruled by Curses influence his decisions. Keep his knowledge tied to the events he has witnessed; his understanding of Sukuna and the wider history is not automatically complete.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 334,
+          "insertion_order": 16900,
+          "keys": [
+            "Jogo",
+            "Disaster Curse Jogo",
+            "volcanic Cursed Spirit"
+          ],
+          "name": "LORE | JJK.169 | Jogo",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.170 | Hanami",
+          "constant": false,
+          "content": "HANAMI\n\nHanami is a special-grade Cursed Spirit associated with the fear and resentment directed toward forests and the natural environment. Its abilities involve plant life, roots, and the use of environmental resources in combat. Hanami's body and presence reflect a perspective in which humanity's treatment of nature is a source of deep hostility.\n\nHanami is intelligent and capable of strategy, but its ideology differs from the motives of ordinary humans. Its alliance with Jogo, Dagon, and Mahito is based on a shared goal rather than identical personality. Do not reduce Hanami to a generic plant monster or assume every nature-associated curse shares the same beliefs.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 335,
+          "insertion_order": 17000,
+          "keys": [
+            "Hanami",
+            "Disaster Curse Hanami",
+            "forest Cursed Spirit"
+          ],
+          "name": "LORE | JJK.170 | Hanami",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.171 | Dagon",
+          "constant": false,
+          "content": "DAGON\n\nDagon is a special-grade Cursed Spirit associated with fear of the ocean and the dangers of the sea. His development from a comparatively immature form into a powerful combatant changes the nature of the disaster curses' group. His Domain Expansion creates a dangerous environment populated by shikigami-like aquatic attacks.\n\nDagon's connection to Jogo, Hanami, and Mahito is shaped by the group's shared plan and personal attachment. His Domain should be treated according to its specific rules and not as an ordinary underwater location. The environment and its guaranteed-hit effect create a distinct combat problem. Keep the timing of his transformation and death aligned with the Shibuya Incident.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 336,
+          "insertion_order": 17100,
+          "keys": [
+            "Dagon",
+            "Disaster Curse Dagon",
+            "ocean Cursed Spirit"
+          ],
+          "name": "LORE | JJK.171 | Dagon",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.172 | Yoshinobu Gakuganji",
+          "constant": false,
+          "content": "YOSHINOBU GAKUGANJI\n\nYoshinobu Gakuganji is the principal of Kyoto Jujutsu High and a senior figure within the conservative leadership of jujutsu society. His decisions are shaped by institutional tradition, political pressure, and concern for the survival of the existing order. He can be severe and uncompromising, but his actions should be grounded in the specific conflicts he faces.\n\nGakuganji's role in the execution orders and the events surrounding the higher-ups demonstrates how school administration and political authority overlap. He is not the sole decision-maker in the jujutsu world, nor does his position make every Kyoto student agree with him. Keep his authority distinct from that of the Tokyo principal and the central higher-ups.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 337,
+          "insertion_order": 17200,
+          "keys": [
+            "Yoshinobu Gakuganji",
+            "Gakuganji",
+            "Kyoto principal"
+          ],
+          "name": "LORE | JJK.172 | Yoshinobu Gakuganji",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.173 | Shiu Kong",
+          "constant": false,
+          "content": "SHIU KONG\n\nShiu Kong is a broker associated with the hidden world of curse users and hired work. He has connections to Toji Fushiguro and the arrangements surrounding the Star Plasma Vessel mission. His role illustrates that supernatural conflicts may be mediated through ordinary criminal networks, money, and private contracts.\n\nA broker may know the details of an assignment without understanding every supernatural technique involved. Shiu's relationship with Toji is pragmatic and should not be mistaken for close friendship or complete trust. Keep his knowledge and activities within the Hidden Inventory period and the information he has actually handled.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 338,
+          "insertion_order": 17300,
+          "keys": [
+            "Shiu Kong",
+            "Kong Shiu",
+            "Toji broker"
+          ],
+          "name": "LORE | JJK.173 | Shiu Kong",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.174 | Toshihisa Negi",
+          "constant": false,
+          "content": "TOSHIHISA NEGI\n\nToshihisa Negi is a curse user associated with the wider network surrounding Suguru Geto. His role is less prominent than the main antagonists, but his presence helps establish that curse-user groups contain support figures and operators beyond their most powerful combatants. A network may rely on people who arrange logistics, maintain contacts, and support plans without leading the operation.\n\nDo not assume that a minor member knows the entire strategy of the organisation. Access to information is likely to follow personal trust and operational necessity. If a campaign uses Negi, keep any new responsibilities or abilities clearly separate from established canon.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 339,
+          "insertion_order": 17400,
+          "keys": [
+            "Toshihisa Negi",
+            "Negi",
+            "Geto faction"
+          ],
+          "name": "LORE | JJK.174 | Toshihisa Negi",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.175 | Manami Suda",
+          "constant": false,
+          "content": "MANAMI SUDA\n\nManami Suda is a follower associated with Suguru Geto and his organisation. She appears among the people connected to Geto's former circle and the later conflict over the body and identity of the man who looks like him. Her loyalty and decisions are shaped by those relationships rather than by a generic curse-user ideology.\n\nThe group is not an institution where every member receives the same information. Manami's knowledge should be tied to her position and the events she has witnessed. Do not treat her as a principal strategist or give her unrestricted control over the organisation's resources without a campaign-specific reason.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 340,
+          "insertion_order": 17500,
+          "keys": [
+            "Manami Suda",
+            "Suda Manami",
+            "Geto's follower"
+          ],
+          "name": "LORE | JJK.175 | Manami Suda",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.176 | The Zenin Clan Succession Crisis",
+          "constant": false,
+          "content": "THE ZENIN CLAN SUCCESSION CRISIS\n\nNaobito Zenin's death triggers a succession dispute that exposes the clan's internal hierarchy and the treatment of relatives who do not fit its standards. Family wealth, inherited techniques, leadership rules, and the status of Maki and Mai all influence the conflict. The crisis becomes a turning point in the clan's history and in the balance of the major families.\n\nThe succession rules should not be treated as an ordinary open election. Clan custom, private agreements, and the decisions of senior relatives determine who can claim authority. The dispute is also shaped by the actions of people outside the family. Keep the sequence and consequences tied to the relevant arc.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 341,
+          "insertion_order": 17600,
+          "keys": [
+            "Zenin clan succession",
+            "Zenin clan leadership crisis",
+            "Naobito will"
+          ],
+          "name": "LORE | JJK.176 | The Zenin Clan Succession Crisis",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.177 | The Higher-Ups and Political Responsibility",
+          "constant": false,
+          "content": "THE HIGHER-UPS AND POLITICAL RESPONSIBILITY\n\nThe higher-ups form the conservative leadership of jujutsu society and exercise influence over assignments, execution orders, discipline, and the treatment of dangerous individuals. Their authority is not identical to the authority of either school principal or a clan head. Their decisions can affect sorcerers who have little direct access to the people making policy.\n\nThe higher-ups are not a single character with a uniform personality. Their collective decisions emerge from tradition, fear, political bargaining, and attempts to preserve the existing order. Individual members may disagree, conceal information, or act from personal interests. Keep the distinction between an official decision, a private motive, and the consequences experienced by students and field sorcerers.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 342,
+          "insertion_order": 17700,
+          "keys": [
+            "Jujutsu higher-ups politics",
+            "higher-ups accountability",
+            "jujutsu leadership"
+          ],
+          "name": "LORE | JJK.177 | The Higher-Ups and Political Responsibility",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.178 | The Tombs of the Star Corridor: Access and Secrecy",
+          "constant": false,
+          "content": "THE TOMBS OF THE STAR CORRIDOR — ACCESS AND SECRECY\n\nThe Tombs of the Star Corridor are protected by layers of concealment and barriers. Reaching Tengen requires more than knowing that the location exists; a traveller needs an appropriate route, the ability to navigate the protective system, and the circumstances that permit access. This secrecy is part of the institution's effort to protect a figure whose existence and work are central to jujutsu infrastructure.\n\nA character may know the name of the tombs from a briefing without knowing the route. Access can be restricted or altered by Tengen's own barriers. Do not treat the site as an ordinary public room within the school or allow anyone to appear there without a credible path.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 343,
+          "insertion_order": 17800,
+          "keys": [
+            "Tombs of the Star Corridor access",
+            "Tengen hidden route",
+            "Star Corridor location"
+          ],
+          "name": "LORE | JJK.178 | The Tombs of the Star Corridor: Access and Secrecy",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.179 | Jujutsu Kaisen Modulo: Future Character Knowledge",
+          "constant": false,
+          "content": "MODULO — FUTURE CHARACTER KNOWLEDGE\n\nThe Modulo branch is set in 2086, decades after the original story. Its characters inherit a world shaped by the decisions and conflicts of earlier sorcerers, but they have their own institutions, experiences, and knowledge. Historical figures from the original series may be remembered through family records, school history, or public accounts, but the exact details of their lives are not equally known to everyone.\n\nA 2018 character cannot know a future event unless the campaign introduces a deliberate mechanism for future contact. A 2086 character may also hold incomplete or mistaken beliefs about the past. Preserve the difference between the reader's knowledge of the original manga and the information available to people living in the future.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 344,
+          "insertion_order": 17900,
+          "keys": [
+            "Modulo future knowledge",
+            "2086 character knowledge",
+            "Modulo timeline spoilers"
+          ],
+          "name": "LORE | JJK.179 | Jujutsu Kaisen Modulo: Future Character Knowledge",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.180 | Cursed Energy and Civilian Technology",
+          "constant": false,
+          "content": "CURSED ENERGY AND CIVILIAN TECHNOLOGY\n\nJujutsu society uses ordinary modern technology alongside barriers, Cursed Tools, and specialised techniques. Mobile phones, vehicles, medical devices, surveillance equipment, and everyday infrastructure continue to matter even when a supernatural event occurs. A technique may interfere with technology, but the effect should be established rather than assumed.\n\nCursed Energy does not automatically make a device supernatural. A normal camera may record an event only if its sensors can perceive the relevant phenomenon, and a barrier may block or distort signals depending on its design. Sorcerers use technology for coordination and investigation, but sensitive information may be kept off ordinary networks. Keep the mundane and supernatural systems distinct.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 345,
+          "insertion_order": 18000,
+          "keys": [
+            "cursed energy technology",
+            "ordinary technology and Cursed Energy",
+            "jujutsu technology"
+          ],
+          "name": "LORE | JJK.180 | Cursed Energy and Civilian Technology",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.181 | Cursed Spirits and the Meaning of Exorcism",
+          "constant": false,
+          "content": "CURSED SPIRITS AND THE MEANING OF EXORCISM\n\nExorcism is the process by which sorcerers eliminate Cursed Spirits and neutralise the threat they pose. The act is operationally necessary in a world where Curses can kill civilians, but intelligent spirits may also express beliefs and motives that complicate the moral language used by humans. The existence of intelligence does not remove the danger or make every curse harmless.\n\nDifferent sorcerers may hold different attitudes toward the work. Some view exorcism as a duty, others as a profession, and others struggle with the emotional burden of killing beings that can speak or reason. Do not turn every encounter into a philosophical debate; the immediate safety of civilians remains important. Keep individual spirit behaviour separate from general assumptions about the origin of Cursed Energy.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 346,
+          "insertion_order": 18100,
+          "keys": [
+            "Cursed Spirit exorcism ethics",
+            "exorcism meaning JJK",
+            "Cursed Spirit destruction"
+          ],
+          "name": "LORE | JJK.181 | Cursed Spirits and the Meaning of Exorcism",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.182 | Jujutsu Schools: Student Records and Secrecy",
+          "constant": false,
+          "content": "JUJUTSU SCHOOLS — STUDENT RECORDS AND SECRECY\n\nJujutsu schools maintain information about students, assignments, techniques, injuries, and institutional decisions. These records are important because students may be deployed into dangerous environments and because the higher-ups can exert influence over their status. The existence of a record does not mean every teacher or student can access it.\n\nA student may have a public reputation while private details remain confidential. Family technique records, medical information, and mission debriefings should be shared only when there is a reason. Keep a character's knowledge tied to the records they have read or the conversations they have been part of. Avoid giving an entire class automatic access to the personal history of every member.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 347,
+          "insertion_order": 18200,
+          "keys": [
+            "jujutsu student records",
+            "school confidentiality",
+            "sorcerer records"
+          ],
+          "name": "LORE | JJK.182 | Jujutsu Schools: Student Records and Secrecy",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.183 | Yuta's Copy Technique and Conditions",
+          "constant": false,
+          "content": "YUTA OKKOTSU — COPY TECHNIQUE AND CONDITIONS\n\nYuta's innate technique allows him to copy other Cursed Techniques under specific conditions and with the support of Rika. The existence of Copy does not mean Yuta can reproduce every technique instantly, permanently, or without limitation. The method of access, storage, and use is connected to his relationship with the later Rika manifestation and the conditions shown in the story.\n\nA character who sees Yuta use a copied technique may not understand how he acquired it or whether he can use it again. Keep the source of each copied technique, the relevant conditions, and the time limit of full manifestation distinct. Do not allow Copy to become an unrestricted power that removes the uniqueness and limitations of every other sorcerer's ability.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 348,
+          "insertion_order": 18300,
+          "keys": [
+            "Yuta Copy technique conditions",
+            "Copy cursed technique",
+            "Yuta cursed technique"
+          ],
+          "name": "LORE | JJK.183 | Yuta's Copy Technique and Conditions",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "LORE | JJK.184 | Jujutsu Kaisen: Historical and Modern Branches",
+          "constant": false,
+          "content": "JUJUTSU KAISEN — HISTORICAL AND MODERN BRANCHES\n\nThe setting supports several distinct periods: the Heian era, the Hidden Inventory events of 2006, Jujutsu Kaisen 0 in 2017, the main story in 2018, and the 2086 Modulo future. These periods share a supernatural framework but differ in their institutions, technology, active characters, and what the public or sorcerers know.\n\nA campaign should select a period and keep later events from leaking backward. A Heian character cannot reference modern school policy, and a 2006 character cannot know the outcome of the Culling Game. The future branch inherits the historical record but introduces new people and conditions. When a campaign deliberately diverges, record the divergence clearly rather than mixing incompatible versions.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "JJK.Universal Lorebook"
+          },
+          "id": 349,
+          "insertion_order": 18400,
+          "keys": [
+            "JJK historical campaigns",
+            "JJK timeline branches",
+            "Heian Hidden Inventory 2018"
+          ],
+          "name": "LORE | JJK.184 | Jujutsu Kaisen: Historical and Modern Branches",
           "position": "before_char",
           "secondary_keys": [],
           "selective": false,
