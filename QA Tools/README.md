@@ -7,10 +7,10 @@ The 24,000-character cap applies to deployed card prompt fields, not authoring-m
 From the extracted catalogue root, run:
 
 ```powershell
-python QA_Tools/run_release_qa.py
+python "QA Tools/run release qa.py"
 ```
 
-Keep `Project_Manifest.json`, `Project_Manifest.sha256` and the lorebook split manifest in sync whenever files are changed. Regenerate the manifest checksum after modifying the project manifest.
+Keep `Project Manifest.json`, `Project Manifest.sha256` and the lorebook split manifest in sync whenever files are changed. Regenerate the manifest checksum after modifying the project manifest.
 
 MHA-specific checks also validate the integrated setting/system lorebook counts and hashes, Story/RPG attachment boundaries, and the behaviour-prompt DOCX/plain-text companion parity. These remain static package checks and do not substitute for a live GoonPAI test.
 

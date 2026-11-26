@@ -3,18 +3,18 @@
 
 This is package validation only. It does not run a live platform session, invoke runtime models or perform live chats.
 Run from the extracted archive root:
-    python QA_Tools/run_release_qa.py
+    python "QA Tools/run release qa.py"
 """
 from pathlib import Path
 import hashlib, json, sys, re, zipfile, xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 errors=[]; checks=[]
-manifest_path=ROOT/'Project_Manifest.json'
+manifest_path=ROOT/'Project Manifest.json'
 try:
     manifest_data=json.loads(manifest_path.read_text(encoding='utf-8'))
 except Exception as ex:
     manifest_data={}
-    print('Could not read Project_Manifest.json:', ex)
+    print('Could not read Project Manifest.json:', ex)
 qa_policy=manifest_data.get('qa_policy', {})
 max_entry_chars=int(qa_policy.get('max_lorebook_entry_characters', 12000))
 max_entry_name_chars=int(qa_policy.get('max_lorebook_entry_name_characters', 200))
@@ -252,7 +252,7 @@ if mha_setting_rel and (ROOT/mha_setting_rel).exists():
 
 
 # Studio-side settings are intentionally documented separately where Character Card V2 has no standard field.
-studio_setup_rel=manifest_data.get('mha_bot_exports',{}).get('studio_setup_file','Bot_Setup/MHA Studio Setup.md')
+studio_setup_rel=manifest_data.get('mha_bot_exports',{}).get('studio_setup_file','Bot Setup/MHA Studio Setup.md')
 studio_setup_path=ROOT/studio_setup_rel
 check(studio_setup_path.exists(), 'MHA Studio settings companion exists')
 if studio_setup_path.exists():
@@ -267,8 +267,8 @@ if studio_setup_path.exists():
     check('Factual My Hero Academia setting reference with 258 entries' in studio_setup_text and 'Combined RPG deployment reference with 423 entries' in studio_setup_text, 'MHA Lorebook summaries are supplied in the Studio copy pack')
     check(all(t in studio_setup_text for t in ['action','adventure','scenario','slice-of-life','superhero','anime','RPG','Game']), 'MHA bot-level tag selections are supplied in the Studio copy pack')
     check('#F2E9DF' in studio_setup_text and '#C28B63' in studio_setup_text and '#1E3554' in studio_setup_text and '#FFF4E8' in studio_setup_text and '#C27B5D' in studio_setup_text and '#4F9DCE' in studio_setup_text, 'MHA Studio Look palettes are specified')
-    check('Reader-supplied custom API-key access is ON' in (ROOT/'Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx.txt').read_text(encoding='utf-8'), 'Master Instructions preserve reader-supplied API-key access ON')
-    master_pack=(ROOT/'Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx.txt').read_text(encoding='utf-8')
+    check('Reader-supplied custom API-key access is ON' in (ROOT/'Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt').read_text(encoding='utf-8'), 'Master Instructions preserve reader-supplied API-key access ON')
+    master_pack=(ROOT/'Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt').read_text(encoding='utf-8')
     check('omit `data.tags` entirely' in master_pack and 'omit `data.character_book.description` entirely' in master_pack and 'omit the whole `data.extensions.goonpai` block' in master_pack, 'Master Instructions mandate manual-only tagline, tags and Lorebook summaries')
     check('Safe / general-audience' in studio_setup_text and 'Private' in studio_setup_text, 'MHA Studio safety and privacy settings are specified')
     check('SoundCloud' in studio_setup_text and 'Quintuble' in studio_setup_text and 'HERO A' in studio_setup_text, 'MHA SoundCloud soundtrack recommendations are specified')
@@ -343,7 +343,7 @@ for card_path in sorted((ROOT/'Bots/Harry Potter/Full bot .json exports').glob('
     check('184 entries total' not in prompt and 'prompt-only reference index' not in prompt, f'HP RPG prompt has no stale index count or prompt-only reference: {card_path.name}')
 
 # Project manifest and checksum.
-manifest=manifest_path; checksum=ROOT/'Project_Manifest.sha256'
+manifest=manifest_path; checksum=ROOT/'Project Manifest.sha256'
 if manifest.exists() and checksum.exists():
     expected=checksum.read_text(encoding='utf-8').strip().split()[0]
     check(sha(manifest)==expected, 'Project manifest SHA-256')
@@ -364,12 +364,12 @@ def docx_plain_text(path):
     except Exception as ex:
         return f"[DOCX TEXT READ ERROR: {ex}]"
 neutral_docs=[
-    ROOT/"Bot_Setup/RPG_File_Creation_Master_Instructions.docx",
-    ROOT/"Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx",
-    ROOT/"Bot_Setup/RPG_Private_Source_and_Dependency_Mapping.docx",
-    ROOT/"Bot_Setup/RPG_Project_Release_Notes.docx",
-    ROOT/"QA_Tools/README.md",
-    ROOT/"QA_Tools/run_release_qa.py",
+    ROOT/"Bot Setup/RPG File Creation Master Instructions.docx",
+    ROOT/"Bot Setup/GoonPAI Bot Creation Master Instructions.docx",
+    ROOT/"Bot Setup/RPG Private Source and Dependency Mapping.docx",
+    ROOT/"Bot Setup/RPG Project Release Notes.docx",
+    ROOT/"QA Tools/README.md",
+    ROOT/"QA Tools/run release qa.py",
 ]
 for neutral_path in neutral_docs:
     if neutral_path.suffix.lower()==".docx":

@@ -1,7 +1,7 @@
 {
   "project": "RP Bots Full Catalogue",
   "release_baseline": "First Revision — new starting point",
-  "release_notes": "Bot_Setup/RPG_Project_Release_Notes.docx",
+  "release_notes": "Bot Setup/RPG Project Release Notes.docx",
   "manifest_purpose": "Current release inventory, prompt/lorebook versions, counts, bot loadouts and file hashes. This is the release-specific source of truth.",
   "prompt_versions": {
     "generic": {
@@ -260,13 +260,13 @@
     "jjk_rpg_receives_system_lorebook": true
   },
   "bot_setup_documents": [
-    "Bot_Setup/RPG_File_Creation_Master_Instructions.docx",
-    "Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx",
-    "Bot_Setup/RPG_Project_Release_Notes.docx",
-    "Bot_Setup/RPG_Private_Source_and_Dependency_Mapping.docx",
-    "Bot_Setup/MHA Studio Setup.md",
-    "Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx.txt",
-    "Bot_Setup/JJK Studio Setup.md"
+    "Bot Setup/RPG File Creation Master Instructions.docx",
+    "Bot Setup/GoonPAI Bot Creation Master Instructions.docx",
+    "Bot Setup/RPG Project Release Notes.docx",
+    "Bot Setup/RPG Private Source and Dependency Mapping.docx",
+    "Bot Setup/MHA Studio Setup.md",
+    "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
+    "Bot Setup/JJK Studio Setup.md"
   ],
   "removed_from_new_baseline": [
     "Proposal audit/register",
@@ -277,47 +277,47 @@
   ],
   "files": [
     {
-      "path": "Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx",
+      "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx",
       "size_bytes": 47872,
       "sha256": "aaef8770f2bcd7e25192cc947c24a8e3de6b4360be877215c94c07f1a80091ee"
     },
     {
-      "path": "Bot_Setup/GoonPAI_Bot_Creation_Master_Instructions.docx.txt",
+      "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
       "size_bytes": 30904,
       "sha256": "33e753d9473176236ba29fee563260efd1ff460e72e9b71948bba0643bcc4061"
     },
     {
-      "path": "Bot_Setup/MHA Studio Setup.md",
+      "path": "Bot Setup/MHA Studio Setup.md",
       "size_bytes": 9615,
       "sha256": "77a6fe707969ca0affa6884b74029817fe43b6f4a56b5018fdb3d8572ab2b559"
     },
     {
-      "path": "Bot_Setup/RPG_File_Creation_Master_Instructions.docx",
+      "path": "Bot Setup/RPG File Creation Master Instructions.docx",
       "size_bytes": 42958,
       "sha256": "38c050eb25c4ee1c4e37a1f1a7e5b0fa5c2c5537cdf76dcafd8f707cf7d403cc"
     },
     {
-      "path": "Bot_Setup/RPG_File_Creation_Master_Instructions.docx.txt",
+      "path": "Bot Setup/RPG File Creation Master Instructions.docx.txt",
       "size_bytes": 11767,
       "sha256": "a92bbb35814ae7142181c8955822bb7f5a8dde612d106be66130df627eefd206"
     },
     {
-      "path": "Bot_Setup/RPG_Private_Source_and_Dependency_Mapping.docx",
+      "path": "Bot Setup/RPG Private Source and Dependency Mapping.docx",
       "size_bytes": 42253,
       "sha256": "e703d9155415cf24376439fcb7d03fd8f7985456f179549e07b18e90d8a84c49"
     },
     {
-      "path": "Bot_Setup/RPG_Private_Source_and_Dependency_Mapping.docx.txt",
+      "path": "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt",
       "size_bytes": 6130,
       "sha256": "d9294c93147f05a2f808eb3c07805d6a9595b065af56f426e4e937b5824abf22"
     },
     {
-      "path": "Bot_Setup/RPG_Project_Release_Notes.docx",
+      "path": "Bot Setup/RPG Project Release Notes.docx",
       "size_bytes": 44296,
       "sha256": "4e75470d4782f51fc3dc789f65c7fc3da21d27f92dcc13beaf873b2c01a0ccf9"
     },
     {
-      "path": "Bot_Setup/RPG_Project_Release_Notes.docx.txt",
+      "path": "Bot Setup/RPG Project Release Notes.docx.txt",
       "size_bytes": 14302,
       "sha256": "5f58b9f06b5cc866723bd673b56c0aa33c91b9a34c0cbe4c1cb977258bd1a22a"
     },
@@ -382,7 +382,7 @@
       "sha256": "2a51b81198fcf14cd873b4236243b0748f8d15e89c8ec54063a167de2fbd1a5b"
     },
     {
-      "path": "Bots/Harry Potter/Deployment Lorebooks/Lorebook_Split_Manifest.json",
+      "path": "Bots/Harry Potter/Deployment Lorebooks/Lorebook Split Manifest.json",
       "size_bytes": 4573,
       "sha256": "7fe7c0b79f0b6562904a8679e3eadac5ebe059cbf1c613912fdf4383f7fad37c"
     },
@@ -477,12 +477,12 @@
       "sha256": "ee96607c308a35ea6c8e94b6181d8341ae000b5ce4095c7961bcb6448e39b692"
     },
     {
-      "path": "QA_Tools/README.md",
+      "path": "QA Tools/README.md",
       "size_bytes": 1834,
       "sha256": "dd5a4afa7c30c1c98a6ea8e55874e20117502a6e7ebd5a625904bb05e7588384"
     },
     {
-      "path": "QA_Tools/run_release_qa.py",
+      "path": "QA Tools/run release qa.py",
       "size_bytes": 33568,
       "sha256": "6fe16bc2a4bede4616404255bea802c67b54dd2f01d7a78b753fb4352e4f6292"
     },
@@ -512,7 +512,7 @@
       "sha256": "5abeb05ff4fa12cf82c3e0446380757ae1dc11e48c51d85eea92ae14c5b60fdf"
     },
     {
-      "path": "Bot_Setup/JJK Studio Setup.md",
+      "path": "Bot Setup/JJK Studio Setup.md",
       "size_bytes": 9084,
       "sha256": "c887b0d289ac1cebac71f5c202d38a4f08068c55c5c8db5a70dcfc89300af530"
     }
@@ -669,7 +669,7 @@
         "scenario_characters": 815,
         "personality_characters": 624,
         "avatar_embedded": false,
-        "studio_settings_companion": "Bot_Setup/MHA Studio Setup.md",
+        "studio_settings_companion": "Bot Setup/MHA Studio Setup.md",
         "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
         "recommended_models": {
           "primary": "K3 (Moonshot)",
@@ -740,7 +740,7 @@
         "scenario_characters": 777,
         "personality_characters": 672,
         "avatar_embedded": false,
-        "studio_settings_companion": "Bot_Setup/MHA Studio Setup.md",
+        "studio_settings_companion": "Bot Setup/MHA Studio Setup.md",
         "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
         "recommended_models": {
           "primary": "GLM 5.3 (Zhipu)",
@@ -778,7 +778,7 @@
         "studio_settings_status": "Manual Studio values; intentionally excluded from the import JSON."
       }
     },
-    "studio_setup_file": "Bot_Setup/MHA Studio Setup.md",
+    "studio_setup_file": "Bot Setup/MHA Studio Setup.md",
     "studio_settings_policy": {
       "reader_custom_api_key_access": true,
       "note": "This is a Studio-side permission. It is recorded in MHA Studio Setup.md and must be applied or verified in the platform; it is not a standard Character Card V2 field.",
@@ -821,7 +821,7 @@
         "SoundCloud theme song",
         "reader-supplied API-key permission"
       ],
-      "manual_values_source": "Bot_Setup/MHA Studio Setup.md",
+      "manual_values_source": "Bot Setup/MHA Studio Setup.md",
       "preserve_in_card_json": [
         "character_book.entries and each entry’s keys/tags/content",
         "creator_notes styled HTML",
@@ -1027,7 +1027,7 @@
         "scenario_characters": 610,
         "personality_characters": 479,
         "avatar_embedded": false,
-        "studio_settings_companion": "Bot_Setup/JJK Studio Setup.md",
+        "studio_settings_companion": "Bot Setup/JJK Studio Setup.md",
         "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
         "recommended_models": {
           "primary": "K3 (Moonshot)",
@@ -1089,7 +1089,7 @@
         "scenario_characters": 686,
         "personality_characters": 355,
         "avatar_embedded": false,
-        "studio_settings_companion": "Bot_Setup/JJK Studio Setup.md",
+        "studio_settings_companion": "Bot Setup/JJK Studio Setup.md",
         "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
         "recommended_models": {
           "primary": "GLM 5.3 (Zhipu)",
