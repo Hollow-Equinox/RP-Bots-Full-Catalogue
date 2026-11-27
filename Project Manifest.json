@@ -1525,9 +1525,14 @@
         "rpg": 423
       }
     },
-    "rpg_system_lorebooks_unchanged": true,
     "hp_lorebooks_unchanged": "Harry Potter setting-reference books remain unchanged in this synchronization.",
-    "notes": "The shared-system source files for Generic, Harry Potter, MHA, JJK and Genshin remain at the counts recorded in system_lorebooks. The newer v7 archive contains later versions of those sources; those source-file updates and the HP 1991-safe system variant still require a separate transfer into the GitHub repository. The WWM and Dandy's World system references are already present here."
+    "notes": "The shared-system source files for Generic, Harry Potter, MHA, JJK and Genshin remain at the counts recorded in system_lorebooks. The newer v7 archive contains later versions of those sources; those source-file updates and the HP 1991-safe system variant still require a separate transfer into the GitHub repository. The WWM and Dandy's World system references are already present here.",
+    "existing_rpg_system_lorebooks_preserved": true,
+    "new_setting_rpg_system_lorebooks": {
+      "Where_Winds_Meet": 33,
+      "Dandys_World": 34
+    },
+    "rpg_system_source_alignment": "The expanded v7 RPG System source set is still pending transfer for Generic, Genshin Impact, Jujutsu Kaisen, My Hero Academia, full Harry Potter and HP 1991-safe. The current repository versions and hashes are explicitly listed in system_lorebooks."
   },
   "repository_sync_status": {
     "status": "partial",
