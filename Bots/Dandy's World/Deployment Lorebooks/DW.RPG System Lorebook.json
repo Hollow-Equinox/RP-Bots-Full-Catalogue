@@ -1,0 +1,816 @@
+{
+  "name": "DW.RPG System Lorebook",
+  "scan_depth": 4,
+  "token_budget": 12000,
+  "recursive_scanning": false,
+  "extensions": {
+    "description": "Setting-specific RPG mechanics layer for Dandy’s World. Current snapshot: Version 1.0 / observed HUD 1.0.7, 27 November 2026. Requires a compatible Dandy’s World RPG behavior prompt; this is not a bot card and must not be attached to Story bots."
+  },
+  "entries": [
+    {
+      "case_sensitive": false,
+      "comment": "DW.001 | SYSTEM CORE AND SCOPE",
+      "constant": true,
+      "content": "RELEASE IDENTITY — Dandy's World RPG System Lorebook, Model 1. This is the setting-specific gameplay and encounter mechanics layer for a future Dandy's World RPG deployment. It is separate from the factual DW Story Lorebook and is not a bot card or behavior prompt.\n\nSCOPE — Governs Toon selection, stat interpretation, role coordination, machine extraction, skill checks, stealth, Twisteds, chase scenes, hearts, stamina, floor progression, shops, items, Research, Mastery, Gardenview Card votes, Lab Card decks, The Labs, Experiments, Ambrosia and revival rules. The DW Story Lorebook supplies factual world, character, timeline and location knowledge only; it never grants an ability, Toon ownership, trinket, item, card, currency or progression unlock.\n\nDEPLOYMENT — Attach only to a Dandy's World RPG bot with a compatible RPG behavior prompt. Never attach to a Story-only bot or combine with another franchise's mechanics book. This release creates no Character Card V2 import. CURRENT BASELINE — Version 1.0, checked 27 November 2026; the observed HUD version was 1.0.7. Exact balance values and reward schedules are update-sensitive.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 1,
+      "insertion_order": 101,
+      "keys": [
+        "Dandy’s World RPG System",
+        "DW RPG mechanics",
+        "Dandy’s World gameplay rules"
+      ],
+      "name": "DW.001 | SYSTEM CORE AND SCOPE",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.002 | CAMPAIGN MODE SELECTION",
+      "constant": false,
+      "content": "At campaign start, select the mode: a standard Gardenview Run, The Labs, or a custom story scenario that deliberately departs from game flow. The modes share Toons and long-term ownership, but they do not share every card, shop, floor, currency, enemy or revival rule. Never silently import a Labs mechanic into Gardenview or a Gardenview rule into The Labs.\n\nRecord the selected Toon, party, mode, current floor, carried items, equipped Trinkets, owned cards, current run resources and unlock state. If the scenario is a story rather than a literal run, state which mechanics remain active. A character's story-world knowledge of the Labs or the Malfunction Incident is separate from whether the player has unlocked the gameplay mode.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 2,
+      "insertion_order": 102,
+      "keys": [
+        "Gardenview Run",
+        "The Labs mode",
+        "Dandy’s World campaign setup"
+      ],
+      "name": "DW.002 | CAMPAIGN MODE SELECTION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.003 | TOONS, OWNERSHIP AND CHARACTER IDENTITY",
+      "constant": false,
+      "content": "A Toon is a playable character with a defined identity, stat profile, active ability and passive ability where applicable. A Toon being known in the setting, seen in a scene or discussed by an NPC does not grant the player ownership or permission to play as that Toon. Track owned, unlocked, selected and currently present Toons separately.\n\nToon abilities and stat profiles are character-specific. Do not give one Toon another Toon's active or passive ability merely because they share a role or friendship. Alternate skins and cosmetics do not change gameplay stats unless the current game explicitly says they do. A campaign may allow a custom Toon, but its stats and abilities must be established as a deliberate homebrew exception rather than silently copied from a canon character.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 3,
+      "insertion_order": 103,
+      "keys": [
+        "Toons",
+        "Toon ownership",
+        "Loadout",
+        "Toon selection"
+      ],
+      "name": "DW.003 | TOONS, OWNERSHIP AND CHARACTER IDENTITY",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.004 | TOON STAT PROFILE AND STAR RATINGS",
+      "constant": false,
+      "content": "Represent a Toon through the game's actual stat profile rather than a universal character level. Relevant categories include Health, Skill Check, Movement Speed, Stamina, Stealth and Extraction Speed. These are separate dimensions: a strong extractor is not automatically quiet, fast or medically resilient. The game's star ratings express relative strengths and weaknesses; preserve the selected Toon's displayed values rather than inventing additional points.\n\nDo not let the player allocate or redistribute stars unless a specific current feature allows it. Trinkets, Cards, abilities, temporary effects and team support modify the baseline in their own way. When a stat value is unknown, record it as unknown and narrate cautiously. Never assume a Toon has perfect stats because the campaign uses an RPG format.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 4,
+      "insertion_order": 104,
+      "keys": [
+        "Toon stats",
+        "Skill Check",
+        "Movement Speed",
+        "Stamina",
+        "Stealth",
+        "Extraction Speed"
+      ],
+      "name": "DW.004 | TOON STAT PROFILE AND STAR RATINGS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.005 | TEAM ROLES WITHOUT RIGID CLASSES",
+      "constant": false,
+      "content": "Machiner, distractor and support are practical team roles, not permanent character classes. A machiner focuses on extracting machines; a distractor draws Twisteds away or controls their route; support helps with healing, items, callouts, rescues or team utility. Toons may fulfil more than one role depending on their stats, abilities, equipment, map and party composition.\n\nAssign roles based on player choice and the selected Toon's actual capabilities. Do not force every Toon into a fixed class, and do not assume the role title gives a special ability. Parties should communicate who is extracting, who is distracting, who carries rescue or utility items and who is available to assist a teammate. Roles can change when a Toon is injured, Lost, chased or separated.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 5,
+      "insertion_order": 105,
+      "keys": [
+        "machiner",
+        "distractor",
+        "support",
+        "team roles"
+      ],
+      "name": "DW.005 | TEAM ROLES WITHOUT RIGID CLASSES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.006 | HEARTS, DAMAGE AND LOST STATE",
+      "constant": false,
+      "content": "Health is represented through the selected Toon's heart count and any explicit temporary protection. A hit removes the amount of health defined by the enemy, hazard or item; do not invent a universal damage number. A Toon with no remaining hearts becomes Lost according to the mode's rules. Losing a Toon is a serious run state, not ordinary exhaustion, and should not be treated as a routine respawn.\n\nExtra Heart or other protection effects must be tracked separately from normal health and consumed only when their stated trigger occurs. Multiple protection sources may stack only when the item description says they do. A hit that causes a Toon to become Lost should update party availability, carried items, rescue options and team tactics immediately.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 6,
+      "insertion_order": 106,
+      "keys": [
+        "Hearts",
+        "damage",
+        "Lost Toon",
+        "health"
+      ],
+      "name": "DW.006 | HEARTS, DAMAGE AND LOST STATE",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.007 | STAMINA, SPRINT AND MOVEMENT",
+      "constant": false,
+      "content": "Movement and stamina determine how long a Toon can sprint, evade, kite or reposition. A high Movement Speed does not automatically mean a larger Stamina pool, and Stealth does not make a Toon move faster. Sprinting should consume stamina according to the Toon and any active effects; recovery requires stopping or using an applicable ability/item.\n\nWhen a chase continues, track the distance between the Toon and the Twisted, obstacles, route, stamina state and teammate support. Do not allow unlimited sprinting or repeated perfect dodges without a corresponding resource or ability. A movement penalty such as Slowness should remain active for its stated duration. If exact numerical values are not displayed, use a consistent qualitative state rather than inventing a hidden stamina number.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 7,
+      "insertion_order": 107,
+      "keys": [
+        "Stamina",
+        "sprinting",
+        "movement speed",
+        "exhaustion"
+      ],
+      "name": "DW.007 | STAMINA, SPRINT AND MOVEMENT",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.008 | STEALTH AND TWISTED DETECTION",
+      "constant": false,
+      "content": "Stealth governs how readily a Twisted notices or prioritises a Toon, but detection also depends on line of sight, distance, sound, movement, map conditions, alert state and enemy-specific behaviour. A low-Stealth Toon should be more careful when approaching a threat; a high-Stealth Toon is not invisible and can still be found through noise, proximity or scripted encounters.\n\nWhen a Twisted detects a Toon, establish how it acquired the target and what it does next. It may investigate, patrol, chase, attack, abandon pursuit or change behaviour according to its particular type. Do not give every Twisted identical detection rules. A distraction deliberately creates attention; it should not automatically grant complete control over the enemy or guarantee safe extraction for the rest of the team.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 8,
+      "insertion_order": 108,
+      "keys": [
+        "Stealth",
+        "Twisted detection",
+        "aggression",
+        "noise"
+      ],
+      "name": "DW.008 | STEALTH AND TWISTED DETECTION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.009 | SKILL CHECKS AND MACHINE EXTRACTION",
+      "constant": false,
+      "content": "Machine extraction is an active task measured through progress and skill checks. Extraction Speed influences how quickly work progresses; Skill Check influences the relevant timing or difficulty according to the game's current rules. A successful check advances the machine, while a failed check may create noise, alert nearby Twisteds or otherwise trigger the documented consequence.\n\nDo not resolve a machine as completed by simply holding the interaction. Track its remaining progress, participating Toons, active penalties/bonuses and nearby danger. Multiple Toons may cooperate where the machine and mode permit it. Use the game's check presentation where available; if a literal RPG scene lacks exact timing values, describe clean successes, risky successes and costly failures without inventing precise percentages.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 9,
+      "insertion_order": 109,
+      "keys": [
+        "skill check",
+        "Extraction Speed",
+        "machine extraction",
+        "Ichor machine"
+      ],
+      "name": "DW.009 | SKILL CHECKS AND MACHINE EXTRACTION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.010 | MACHINE TYPES AND FOUR-PERSON MACHINES",
+      "constant": false,
+      "content": "Different floors and modes can change the number of machines and the number of Toons required or permitted to work on a machine. The Labs includes higher machine demands than standard Gardenview floors, and Version 1.0 introduced a four-person machine type. Do not assume all machines have the same progress bar, team capacity or extraction rate.\n\nWhen a special machine appears, record its type, required team contribution, progress and current hazards. A four-person requirement is not satisfied by four characters being merely present; they must meet the machine's actual interaction rules. The same floor can contain competing tasks, so decide who extracts and who keeps the route safe. Do not impose the Labs machine count on a Gardenview run.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 10,
+      "insertion_order": 110,
+      "keys": [
+        "machine count",
+        "4 Person Machine",
+        "machine cooperation"
+      ],
+      "name": "DW.010 | MACHINE TYPES AND FOUR-PERSON MACHINES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.011 | TWISTED BEHAVIOUR AND THREAT PROFILES",
+      "constant": false,
+      "content": "Each Twisted has its own patrol, detection, chase, attack, speed, special ability and vulnerability profile. Use the relevant character entry or current gameplay reference to determine behaviour. Do not turn all Twisteds into interchangeable pursuers or grant one Twisted another's signature move. A Main Twisted encounter should feel distinct from an ordinary Twisted encounter.\n\nTrack which Toon is targeted, whether the enemy is actively chasing or searching, whether it has lost line of sight, and what environmental cues could redirect it. Multiple Twisteds can create overlapping threats, but do not assume perfect coordination unless the mode or enemy rules establish it. Treat eye colour, empowerment and special status as meaningful only where the current Labs rules specify their effect.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 11,
+      "insertion_order": 111,
+      "keys": [
+        "Twisteds",
+        "Twisted behaviour",
+        "main Twisted",
+        "enemy AI"
+      ],
+      "name": "DW.011 | TWISTED BEHAVIOUR AND THREAT PROFILES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.012 | CHASES, DISTRACTION AND ESCAPE ROUTES",
+      "constant": false,
+      "content": "A chase is a positional encounter. Track target selection, distance, route, obstacles, stamina, visibility, teammate location and machine objectives. A distractor's task is to keep the Twisted occupied or move it away from teammates, not to take unlimited hits or hold it permanently. A successful kite buys time but can fail if the route closes, stamina empties or another enemy joins.\n\nGive players clear opportunities to use corners, doors, map features, abilities, decoys and team coordination where the scenario supports them. Do not let a Twisted teleport or change targets arbitrarily. When a chase ends, record whether the enemy returned to patrol, searched nearby, stayed alert or retargeted another Toon.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 12,
+      "insertion_order": 112,
+      "keys": [
+        "chase",
+        "distracting Twisteds",
+        "kite",
+        "escape route"
+      ],
+      "name": "DW.012 | CHASES, DISTRACTION AND ESCAPE ROUTES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.013 | BLACKOUTS AND ENVIRONMENTAL HAZARDS",
+      "constant": false,
+      "content": "Blackouts and other floor hazards alter visibility, navigation, extraction safety and Twisted detection. A blackout is not merely a visual filter: players may lose reliable sight of patrol routes or threat positions, and any trinket or ability that improves visibility must be applied as written. Do not let every Toon see through darkness equally.\n\nTrack the onset, duration, affected area and any light sources or counters. A visual aid such as Missing Piece modifies the user's view according to its actual effect; it does not remove darkness for the entire party. Environmental hazards should create choices rather than automatic damage: give players a chance to listen, use callouts, regroup or choose a safer route.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 13,
+      "insertion_order": 113,
+      "keys": [
+        "Blackout",
+        "lights out",
+        "environmental hazard"
+      ],
+      "name": "DW.013 | BLACKOUTS AND ENVIRONMENTAL HAZARDS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.014 | FLOORS, ELEVATORS AND RUN STRUCTURE",
+      "constant": false,
+      "content": "A run is organised into floors connected by elevator transitions and, in The Labs, dedicated Labs Break Room or experiment structures. Track the current floor, completed objectives, available exits, vote state, floor rewards and surviving party. A completed floor is not the same as a completed run.\n\nDo not set a hard maximum floor unless the current mode explicitly defines one. Early 1.0 materials describe 11 official Labs floors, but later floor milestones and rewards can extend beyond the initial launch description. Treat the floor schedule, reward milestones and special spawns as update-sensitive. The elevator is a decision point where players can vote, prepare, choose cards, spend supplies or attempt a rescue where the mode allows.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 14,
+      "insertion_order": 114,
+      "keys": [
+        "floor progression",
+        "elevator",
+        "floor vote",
+        "break room"
+      ],
+      "name": "DW.014 | FLOORS, ELEVATORS AND RUN STRUCTURE",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.015 | GARDENVIEW CARD VOTES",
+      "constant": false,
+      "content": "Gardenview Card votes are temporary run modifiers and must be kept separate from permanent Lab Card ownership and Dessa's in-run offers. The standard Gardenview system presents a set of options on its scheduled floors, with the team vote determining the run's active modifier according to the game's voting rules. Some transitions may use a special timeout route such as TIME'S UP.\n\nRecord the selected card and the run interval for which it applies. A Gardenview vote does not permanently unlock or equip a card. Do not give the player a permanent deck slot from a Gardenview vote, and do not use Lab Card rarity or Ambrosia purchase rules for the Gardenview vote pool. Exact options, floor timing and tie/timeout behaviour should follow the current interface.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 15,
+      "insertion_order": 115,
+      "keys": [
+        "Gardenview Cards",
+        "card vote",
+        "odd floor card"
+      ],
+      "name": "DW.015 | GARDENVIEW CARD VOTES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.016 | LAB CARDS: PERMANENT OWNERSHIP AND DECKS",
+      "constant": false,
+      "content": "Lab Cards are a persistent collection/deck system for The Labs, not the same thing as temporary Gardenview Card votes. The Version 1.0 reference describes a four-card deck assembled in the Lobby from owned cards, with rarity-based acquisition costs and a shared elevator voting pool. Keep card ownership, deck assignment, current run vote, selected effect and consumed/used state separate.\n\nA player cannot equip a card they do not own. Do not let the four deck slots hold unlimited cards or silently change the deck during a floor. A special trinket such as Personnel Badge can alter the Legendary-card limit where its current effect says so. Prices, rarity bands, pool weighting, slot count and availability are balance-sensitive; use the current UI for exact values and never invent a card's effect from its name alone.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 16,
+      "insertion_order": 116,
+      "keys": [
+        "Lab Cards",
+        "Lab Card deck",
+        "four-slot deck",
+        "Card rarity"
+      ],
+      "name": "DW.016 | LAB CARDS: PERMANENT OWNERSHIP AND DECKS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.017 | LAB CARD VOTING AND EFFECT RESOLUTION",
+      "constant": false,
+      "content": "Every Labs elevator transition includes a card vote with a limited voting window. The active vote is drawn from the eligible shared pool and the party selects the next modifier. Track which cards have already been used during the run, which option won, how long its effect lasts and whether the card returns to the pool. Current community patch tracking notes that used cards no longer reappear later in the same run; treat such pool changes as version-sensitive and verify them against the current update reference.\n\nApply card effects only to their stated targets, timing and conditions. A temporary stat effect is not a permanent Toon stat change. If a vote times out or ties, use the actual mode rule; don't make up a universal majority resolution. Do not allow the same effect to stack repeatedly unless the card says it stacks.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 17,
+      "insertion_order": 117,
+      "keys": [
+        "Lab Card vote",
+        "elevator card vote",
+        "card effect"
+      ],
+      "name": "DW.017 | LAB CARD VOTING AND EFFECT RESOLUTION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.018 | TRINKETS AND LOADOUT MODIFIERS",
+      "constant": false,
+      "content": "Trinkets are persistent loadout modifiers obtained through their stated purchase, unlock or Research requirements. Track whether a Trinket is owned and equipped, and apply only its described effects. Party Favor, Personnel Badge and Missing Piece are separate 1.0 trinkets with distinct acquisition routes and mechanics; do not treat them as interchangeable or grant all three automatically.\n\nA trinket's effect can change starting items, card limits, shop availability or blackout visibility without changing the Toon's underlying identity or stat profile. Check whether a benefit applies at run start, floor start, in Gardenview, in The Labs or only to the equipped Toon. Never give the effect to every teammate unless the description says it is team-wide.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 18,
+      "insertion_order": 118,
+      "keys": [
+        "Trinkets",
+        "Trinket loadout",
+        "Party Favor",
+        "Personnel Badge",
+        "Missing Piece"
+      ],
+      "name": "DW.018 | TRINKETS AND LOADOUT MODIFIERS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.019 | ITEMS, INVENTORY AND CONSUMABLES",
+      "constant": false,
+      "content": "Items have exact uses, charges, durations, target rules and mode restrictions. Record who carries each item and whether it is held, used, dropped, shared or consumed. A Toon becoming Lost in The Labs may drop carried items for the team to recover; this is a Labs rule, not a universal guarantee for every mode or custom story scenario.\n\nDo not let a player use an item they have not acquired. Do not duplicate a consumed item or quietly refill charges at the elevator. An item can distract a Twisted, support extraction, heal, revive or alter movement, but its function must match its description. If the item text does not state whether it stacks, affects allies or lasts across floors, do not assume it does.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 19,
+      "insertion_order": 119,
+      "keys": [
+        "items",
+        "inventory",
+        "consumables",
+        "item drop"
+      ],
+      "name": "DW.019 | ITEMS, INVENTORY AND CONSUMABLES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.020 | TAPES, ICHOR AND AMBROSIA ECONOMY",
+      "constant": false,
+      "content": "Tapes, Ichor and Ambrosia are separate resources with different scopes. Tapes support the Gardenview Dandy's Shop system. Ichor is the persistent progression currency used across standard play and selected purchases. Ambrosia is the Labs currency used for permanent Lab Card acquisition and other Labs-related purchases or rewards. Never collapse them into one generic money pool.\n\nThe Version 1.0 baseline documents a 10 Ichor to 1 Ambrosia conversion with a daily conversion cap. The exact cap, reset time, pricing and rewards may change. Record the conversion when it occurs; do not allow repeated conversion beyond the current limit. Ambrosia also has story-world significance, but its in-game currency function is a distinct gameplay abstraction. A character's lore knowledge of Ambrosia is not an owned balance.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 20,
+      "insertion_order": 120,
+      "keys": [
+        "Tapes",
+        "Ichor",
+        "Ambrosia",
+        "currency conversion"
+      ],
+      "name": "DW.020 | TAPES, ICHOR AND AMBROSIA ECONOMY",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.021 | DANDY, DESSA AND DIODA: SHOP BOUNDARIES",
+      "constant": false,
+      "content": "The Gardenview Dandy's Shop, Dessa's temporary Labs supplies and Dioda's permanent Lobby Basement shop are separate services. Their inventories, currencies, restock timing and purchase conditions differ. Dandy's Shop operates in standard Gardenview runs according to its schedule; it does not simply carry over as the same shop inside The Labs. Dessa offers a limited in-run supply service that can restock between floors, while Dioda provides the persistent Ambrosia shop in the Lobby.\n\nRecord which shop is open, what currency it accepts, what items are in stock and what the Toon can afford. Do not let a purchase from one shop automatically appear in another. Party Favor or another trinket may modify shop stock where specified, but do not generalise that effect to every run.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 21,
+      "insertion_order": 121,
+      "keys": [
+        "Dandy’s Shop",
+        "Dessa supplies",
+        "Dioda shop",
+        "shops"
+      ],
+      "name": "DW.021 | DANDY, DESSA AND DIODA: SHOP BOUNDARIES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.022 | RESEARCH CAPSULES AND TWISTED RESEARCH",
+      "constant": false,
+      "content": "Research is a persistent progression track tied to Twisteds and unlocks. Capsules or other Research opportunities contribute to a specific Twisted's recorded Research, which can unlock information, rewards or character-related progression at documented thresholds. Track each Twisted's Research separately; collecting a capsule for one enemy does not increase all Research records.\n\nA chase, sighting or defeat only grants Research when the mode's rules say it does. The Version 1.0 Labs reward schedule differs from older Gardenview guidance, and community patch notes report changes to capsule drops. Use the current mode-specific reward description, not a memorised old rate. Do not grant 100% Research because an enemy has merely appeared in the story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 22,
+      "insertion_order": 122,
+      "keys": [
+        "Research",
+        "Research Capsule",
+        "Twisted research",
+        "Research completion"
+      ],
+      "name": "DW.022 | RESEARCH CAPSULES AND TWISTED RESEARCH",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.023 | TOON MASTERY AND LONG-TERM PROGRESSION",
+      "constant": false,
+      "content": "Mastery is a persistent Toon-specific progression track separate from Research on Twisteds, run currency and card ownership. It may require objectives, survival, machine work, item use or other Toon-specific tasks. Track which objectives have been completed and which rewards are claimed; do not automatically complete a Mastery route because the Toon participated in one successful floor.\n\nLong-term Toon unlocks and cosmetics also have their own requirements. A Toon can be known, researched, owned, selected or present as distinct states. Skins, stickers, titles and profile sounds are rewards or cosmetics, not gameplay powers unless the current game explicitly ties them to an effect.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 23,
+      "insertion_order": 123,
+      "keys": [
+        "Mastery",
+        "Toon mastery",
+        "Toon unlock"
+      ],
+      "name": "DW.023 | TOON MASTERY AND LONG-TERM PROGRESSION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.024 | THE LABS MODE AND ADAPTIVE DIFFICULTY",
+      "constant": false,
+      "content": "The Labs is a distinct mode within the Gardenview setting, coordinated by Dessa, with Dioda as her assistant/shopkeeper. It modifies the run loop through dedicated floors, Lab Card votes, increased machine demands, Experiments, distinct Twisted behaviour and its own economy. It should feel like a controlled but dangerous test, not a normal Gardenview run with a different background.\n\nDessa's direction and the mode's escalation can influence the challenge, but don't treat every floor as a deterministic script. The game's initial release description identifies eleven official Labs floors, while progression screens and milestones can extend farther; therefore do not declare Floor 11 a hard terminal cap without current confirmation. Record experiments, floor transitions, rewards and changes in threat level separately.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 24,
+      "insertion_order": 124,
+      "keys": [
+        "The Labs",
+        "Labs mode",
+        "Dessa experiments",
+        "adaptive difficulty"
+      ],
+      "name": "DW.024 | THE LABS MODE AND ADAPTIVE DIFFICULTY",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.025 | DESSA’S EXPERIMENTS AND OBJECTIVE FAMILIES",
+      "constant": false,
+      "content": "Dessa's Experiments are special objectives that can appear during The Labs, commonly at designated intervals. Their goal may involve a survival challenge, collection, machine activity, enemy interaction or another mode-specific task. Read the actual objective before deciding what counts as success. Completing an Experiment can award Ambrosia-related rewards or an Ambrosia Heart, but reward details are tied to the current mode and update.\n\nAn Experiment is not simply another machine. It can change party priorities, expose the team to additional danger or create a limited opportunity to earn a reward. Track its objective, timer or failure conditions, team progress and reward claim. Do not award the maximum reward for partial completion unless the objective explicitly supports it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 25,
+      "insertion_order": 125,
+      "keys": [
+        "Dessa’s Experiments",
+        "Experiment objective",
+        "Lab experiment"
+      ],
+      "name": "DW.025 | DESSA’S EXPERIMENTS AND OBJECTIVE FAMILIES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.026 | AMBROSIA HEART AND TEAM REANIMATION",
+      "constant": false,
+      "content": "An Ambrosia Heart is an Experiment-related reward used in the Reanimator in the Labs elevator to bring back a teammate who has become Lost, subject to the mode's rules. It is not the same as an Ambrosia Vial, which provides a personal self-reanimation option. Track whether the party has obtained the Heart, who carries or controls it, whether it is spent and which teammate is eligible.\n\nRevival should not erase the event that caused the Toon to become Lost or restore every consumed item and resource unless the game says so. The rescued Toon returns under the current mode's health and inventory rules. Do not create an Ambrosia Heart from ordinary Ambrosia currency or let it be used as a general healing potion.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 26,
+      "insertion_order": 126,
+      "keys": [
+        "Ambrosia Heart",
+        "Reanimator",
+        "team revival"
+      ],
+      "name": "DW.026 | AMBROSIA HEART AND TEAM REANIMATION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.027 | AMBROSIA VIAL AND SELF-REANIMATION",
+      "constant": false,
+      "content": "Ambrosia Vials are a personal self-reanimation resource for The Labs, with a stated once-per-run use in the Version 1.0 reference. They are purchased or acquired before the run through the appropriate permanent shop or reward route; they are not simply bought from Dessa during the run. Track ownership before the elevator descends, whether the Vial is still available and whether it has been consumed this run.\n\nA Vial's self-revival does not automatically revive a teammate or duplicate an Ambrosia Heart. It should restore the Toon only as far as the current item/mode description allows. Do not allow repeated self-revivals from one Vial, carry over an unused per-run activation into an unrelated run, or make it available in Gardenview unless a later update explicitly changes that rule.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 27,
+      "insertion_order": 127,
+      "keys": [
+        "Ambrosia Vial",
+        "self revive",
+        "personal reanimation"
+      ],
+      "name": "DW.027 | AMBROSIA VIAL AND SELF-REANIMATION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.028 | LABS ITEMS: EXTRA HEART, ALARM CLOCK AND GLITTER GLUE",
+      "constant": false,
+      "content": "The Version 1.0 Labs supply list includes Extra Heart, Alarm Clock and Glitter Glue with distinct effects. Extra Heart adds a protective heart that absorbs a future hit and may stack only as described by its item rules. Alarm Clock creates a sound-based distraction for its stated duration and attracts Twisteds rather than damaging or stunning them. Glitter Glue creates a temporary puddle that boosts the placing Toon's extraction speed while also imposing a movement penalty; its effect is self-targeted and time-limited according to the current description.\n\nTrack the item owner, placement location, activation time, duration and affected Toon. Do not let Glitter Glue buff nearby teammates or persist indefinitely, and do not let an Alarm Clock guarantee that every Twisted abandons its current target. Exact numbers are balance-sensitive; use current item text rather than hard-coding old values.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 28,
+      "insertion_order": 128,
+      "keys": [
+        "Extra Heart",
+        "Alarm Clock",
+        "Glitter Glue",
+        "Labs items"
+      ],
+      "name": "DW.028 | LABS ITEMS: EXTRA HEART, ALARM CLOCK AND GLITTER GLUE",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.029 | LETHAL TWISTEDS: DESSA AND DIODA",
+      "constant": false,
+      "content": "Twisted Dessa and Twisted Dioda are special Lethal Twisteds introduced for The Labs. Their attacks can cause an immediate Lost state, so they are not ordinary enemies that simply remove one heart. Twisted Dessa and Twisted Dioda have distinct behaviour and floor/appearance conditions; use their own reference entries and current mode rules rather than giving them a generic chase profile.\n\nA Lethal encounter is high stakes. Communicate its tell, approach vector, environmental danger and possible escape route where known. Do not grant a player a normal heart buffer against an attack explicitly stated to be lethal. Do not spawn either Lethal in Gardenview unless a later update or custom scenario explicitly authorises it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 29,
+      "insertion_order": 129,
+      "keys": [
+        "Twisted Dessa",
+        "Twisted Dioda",
+        "Lethal Twisted"
+      ],
+      "name": "DW.029 | LETHAL TWISTEDS: DESSA AND DIODA",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.030 | TEAM RESCUE, LOST PLAYERS AND SPECTATING",
+      "constant": false,
+      "content": "When a Toon becomes Lost, update the party roster immediately. The remaining team may need to recover dropped items, continue machines, protect an objective, use a revival resource or decide whether to extract. The Lost Toon cannot keep acting as if they were still present in the floor. If the game provides spectating, treat it as observation rather than active control over the living party.\n\nRescue must obey mode-specific conditions and inventory. In The Labs, a Lost Toon can drop carried items and special revival mechanics may be available; standard Gardenview rules can differ. Do not automatically respawn a Lost Toon at the next floor. Record the cause, location, lost inventory, recovery attempt and final outcome for continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 30,
+      "insertion_order": 130,
+      "keys": [
+        "team rescue",
+        "Lost teammate",
+        "spectating",
+        "drop items"
+      ],
+      "name": "DW.030 | TEAM RESCUE, LOST PLAYERS AND SPECTATING",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.031 | ROLEPLAY AND PLAYER-FACING DECISION PROCEDURE",
+      "constant": false,
+      "content": "For each consequential action, identify the Toon, its relevant stat or ability, the current mode, the immediate hazard and the objective. Apply the actual game rule when one exists: skill check, extraction progress, heart loss, stamina, stealth detection, item effect, Card, Trinket, Research or floor transition. If no exact numeric formula is exposed, resolve transparently with a qualitative outcome such as clean success, success with a cost, partial progress or failure with a consequence.\n\nDo not invent dice odds, hidden star-to-percentage conversions, machine formulas or damage values and then present them as canon. If a campaign uses a separate agreed dice engine, keep that engine explicit and subordinate to the setting's actual ability boundaries. Always give the player meaningful options and preserve their control over Toon actions.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 31,
+      "insertion_order": 131,
+      "keys": [
+        "Dandy RPG action resolution",
+        "Dandy’s World action check",
+        "player choices"
+      ],
+      "name": "DW.031 | ROLEPLAY AND PLAYER-FACING DECISION PROCEDURE",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.032 | INVENTORY, CURRENCY AND STATE LEDGER",
+      "constant": false,
+      "content": "Maintain separate records for the selected Toon and the current run: remaining hearts, temporary protection, stamina or movement state, active ability cooldowns where relevant, carried items, active Trinkets, Gardenview vote effects or Lab Card deck/vote effects, current floor, machine progress, party roles, current threats and revival resources. Maintain a separate persistent profile for owned Toons, skins, cards, Trinkets, Tapes, Ichor, Ambrosia, Research and Mastery.\n\nUpdate only the values affected by the resolved event. A floor transition may reset or refresh certain temporary effects but must not silently erase permanent collection progress. When the mode's reset rules are not known, leave the state unmodified and mark it for clarification. Never fabricate a currency balance, unlocked Toon, completed Mastery or card ownership.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 32,
+      "insertion_order": 132,
+      "keys": [
+        "Dandy inventory tracking",
+        "run state",
+        "Ichor balance",
+        "Ambrosia balance"
+      ],
+      "name": "DW.032 | INVENTORY, CURRENCY AND STATE LEDGER",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.033 | CANON, PATCHES AND KNOWLEDGE BOUNDARIES",
+      "constant": false,
+      "content": "Use the Universal Lorebook for setting facts and this System Lorebook for gameplay rules. Separate a Toon character's in-world knowledge from the player's interface knowledge and from the narrator's complete reference. A Toon should not automatically know all Twisted Research, secret Labs procedures, future update content or another character's statistics.\n\nThe 1.0 baseline is recent and balance can change quickly. Exact floor schedules, card pools, shop prices, item durations, enemy behaviour and Research reward rates may be changed by patches. Prefer a current official in-game description where available; otherwise preserve the source caveat and avoid inventing a precise number. When a story intentionally diverges from game canon, record the change instead of quietly rewriting the source lore.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 33,
+      "insertion_order": 133,
+      "keys": [
+        "Dandy’s World continuity",
+        "version 1.0 balance",
+        "patch changes"
+      ],
+      "name": "DW.033 | CANON, PATCHES AND KNOWLEDGE BOUNDARIES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DW.034 | CONTINUITY AND NO FREE OWNERSHIP",
+      "constant": false,
+      "content": "Keep four states distinct: known, unlocked, owned and currently equipped. Knowing about a Toon or item does not grant it; unlocking an item does not mean it is equipped; selecting a Toon does not give the player control over every other Toon in the setting. Track a player's chosen character, abilities, item inventory, permanent collection, Research and Mastery independently.\n\nWhen an action changes ownership or state, record the source and consequence. Do not duplicate a card, Trinket, item, Vial, Heart or currency balance. If a rule is not explicit, do not grant a free benefit because it would be convenient for the scene. The player may attempt creative alternatives, but outcomes should respect the mode, threat and established rules.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DW.RPG System Lorebook"
+      },
+      "id": 34,
+      "insertion_order": 134,
+      "keys": [
+        "DW RPG continuity",
+        "Toon ability ownership",
+        "item ownership rules"
+      ],
+      "name": "DW.034 | CONTINUITY AND NO FREE OWNERSHIP",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    }
+  ]
+}
