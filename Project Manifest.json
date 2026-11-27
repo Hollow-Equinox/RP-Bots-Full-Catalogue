@@ -1,6 +1,6 @@
 {
   "project": "RP Bots Full Catalogue",
-  "release_baseline": "First Revision — new starting point",
+  "release_baseline": "Audited catalogue update — 2026-11-27 (Universal synchronization, MHA 44-entry restoration, WWM and Dandy RPG references; RPG-system source sync partial)",
   "release_notes": "Bot Setup/RPG Project Release Notes.docx",
   "manifest_purpose": "Current release inventory, prompt/lorebook versions, counts, bot loadouts and file hashes. This is the release-specific source of truth.",
   "prompt_versions": {
@@ -97,6 +97,20 @@
         "Genshin Vision and elemental access modules",
         "Genshin equipment, campaign and progression boundaries"
       ]
+    },
+    "where_winds_meet": {
+      "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
+      "model": "1",
+      "entries": 33,
+      "sha256": "ad4c29aeef487e7c539cc6f440aa19e6b38fa732dbaa1a123c71234a3045903c",
+      "size_bytes": 48533
+    },
+    "dandys_world": {
+      "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
+      "model": "1",
+      "entries": 34,
+      "sha256": "3f91195a8140155150108535820c1d2db3598ca036bdec17af12b5fb40090479",
+      "size_bytes": 48491
     }
   },
   "hp_setting_lorebooks": {
@@ -302,6 +316,11 @@
   ],
   "files": [
     {
+      "path": "Bot Setup/Genshin Studio Setup.md",
+      "size_bytes": 8093,
+      "sha256": "e556dc3f3f733f6ca77165ab9dda20de9e9856ac1cc5af0757ac01d2b09bed1b"
+    },
+    {
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx",
       "size_bytes": 47872,
       "sha256": "aaef8770f2bcd7e25192cc947c24a8e3de6b4360be877215c94c07f1a80091ee"
@@ -310,6 +329,11 @@
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
       "size_bytes": 30904,
       "sha256": "33e753d9473176236ba29fee563260efd1ff460e72e9b71948bba0643bcc4061"
+    },
+    {
+      "path": "Bot Setup/JJK Studio Setup.md",
+      "size_bytes": 9084,
+      "sha256": "af532973cedfa3206003daa891c60af7d7df468fe8ca8e719404118eac4176a8"
     },
     {
       "path": "Bot Setup/MHA Studio Setup.md",
@@ -348,8 +372,13 @@
     },
     {
       "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
-      "size_bytes": 274683,
-      "sha256": "3481030eba04371af06e354751feecd0ac3e82c3e5719314e689d7fe82ed0b7a"
+      "size_bytes": 306664,
+      "sha256": "5db1bb938cf3686d3f232a3dde7fad497eff2a6392e3ba947b51eaee5d64dca2"
+    },
+    {
+      "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
+      "size_bytes": 48491,
+      "sha256": "3f91195a8140155150108535820c1d2db3598ca036bdec17af12b5fb40090479"
     },
     {
       "path": "Bots/File Prefix Key.txt",
@@ -370,6 +399,36 @@
       "path": "Bots/Generic/Deployment Lorebooks/Ge.RPG System Lorebook.json",
       "size_bytes": 637023,
       "sha256": "9483064e8088105151860f6b78a15f6ba0dd3012a636ee677f95735a17176c54"
+    },
+    {
+      "path": "Bots/Genshin Impact/Behavior Prompts/GI.RPG Behavior Prompt Model 1.docx.txt",
+      "size_bytes": 438179,
+      "sha256": "9224b8c85326c6361ca831bcf38e9411f5729733cce36fc66142d2d467236089"
+    },
+    {
+      "path": "Bots/Genshin Impact/Chat Theme/GI.Chat Theme.css",
+      "size_bytes": 6579,
+      "sha256": "4d7f1bf9a10da9a85379ec248b8e5698e74f1a0b65ae8f11ba5a37da80c50a8a"
+    },
+    {
+      "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
+      "size_bytes": 679607,
+      "sha256": "f1e031c05ae8d2088638b749fd1e0ba73752de60a99dc52b01eb86f5aec1678b"
+    },
+    {
+      "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
+      "size_bytes": 384995,
+      "sha256": "e5ad5dae2b69b61292c2e618f7397b4433eb5ef5b0bdae7e4a60d81421d5f691"
+    },
+    {
+      "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
+      "size_bytes": 1051271,
+      "sha256": "3f45c316c8704a3300b053b07a3ac0a431ee95e4c5ca1adebee5f3b7d108453b"
+    },
+    {
+      "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
+      "size_bytes": 433473,
+      "sha256": "72d7efa7f3e7afa5b990cfd8d8144c4429083f7484d09c4c203933c74a5456ea"
     },
     {
       "path": "Bots/Harry Potter/Behavior Prompts/HP.RPG Behavior Prompt Model 1.docx",
@@ -457,6 +516,31 @@
       "sha256": "7052e789d84ec50f26ce5f5cdbda98c6c4c9ac8ce4e72e9f3b38a65bc8072092"
     },
     {
+      "path": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.RPG Behavior Prompt Model 1.docx.txt",
+      "size_bytes": 387109,
+      "sha256": "5abeb05ff4fa12cf82c3e0446380757ae1dc11e48c51d85eea92ae14c5b60fdf"
+    },
+    {
+      "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.RPG System Lorebook.json",
+      "size_bytes": 571130,
+      "sha256": "257816435a391ee8489182278576d6c9aa7135f07a1e70532ef1352c97ac6aa3"
+    },
+    {
+      "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.Universal Lorebook.json",
+      "size_bytes": 273881,
+      "sha256": "c8f3a78ef96d64997acee8e8782fbf9340fec7b29387fd16830d536017561fab"
+    },
+    {
+      "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
+      "size_bytes": 830579,
+      "sha256": "70593e554b9cc7dbee9bfae54f88784e457d95d0bb5624cea759b14c0f4ad996"
+    },
+    {
+      "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
+      "size_bytes": 320485,
+      "sha256": "edec3fdc31e06d69ac3a84f661213518e2f6f241bb4a0e5834fb7fa11cf4a33d"
+    },
+    {
       "path": "Bots/Lorebook Entry Prefix Key.txt",
       "size_bytes": 225,
       "sha256": "f953a29fc51cf1d8913b816d334a3b4ac9de71c49bbb2eb2ba9b52c7d099e225"
@@ -483,18 +567,28 @@
     },
     {
       "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.Universal Lorebook.json",
-      "size_bytes": 548097,
-      "sha256": "e988bcdcf5abad455484d946c10f42723927cf911150962513b964dd2e7d7d41"
+      "size_bytes": 617927,
+      "sha256": "4902b4773f5952137829eea53cb4dac441505ffcbc150a0eb66ed34bbaf8fb0c"
     },
     {
       "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
-      "size_bytes": 1057688,
-      "sha256": "5813ab860155f8f999d76186761f788154e995216fcf34c56b9f8cbccbaa3c57"
+      "size_bytes": 1349101,
+      "sha256": "8280f8229d28b986b1ab5222803a38f567b540f5cabf8035e1f574a79a37dba8"
     },
     {
       "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
-      "size_bytes": 467408,
-      "sha256": "1687f6cb0bcf7abcb09a50d1d1b8f99156719e0ef3699a30537e52cb13642704"
+      "size_bytes": 758821,
+      "sha256": "01b307ecb223f8d3e8dc450e9e84a974f4be50a955e1462bd6322ead24a29040"
+    },
+    {
+      "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
+      "size_bytes": 48533,
+      "sha256": "ad4c29aeef487e7c539cc6f440aa19e6b38fa732dbaa1a123c71234a3045903c"
+    },
+    {
+      "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json",
+      "size_bytes": 341167,
+      "sha256": "5a0edbb9b4a06d28e4e2ad415268a9e10480fecd37d4d529d6f9fa83e2016577"
     },
     {
       "path": "QA Tools/README.md",
@@ -505,71 +599,6 @@
       "path": "QA Tools/run release qa.py",
       "size_bytes": 33568,
       "sha256": "6fe16bc2a4bede4616404255bea802c67b54dd2f01d7a78b753fb4352e4f6292"
-    },
-    {
-      "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
-      "size_bytes": 285117,
-      "sha256": "08f70e9ec041c8b79bf0ac0cde32a74e81d95415e2506af9d789742b4e41e29"
-    },
-    {
-      "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
-      "size_bytes": 795211,
-      "sha256": "5efa3b668abf373d9e58782bbb32b46bb600b640981e0e9b56d6e2eeea680b3e"
-    },
-    {
-      "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.Universal Lorebook.json",
-      "size_bytes": 333012,
-      "sha256": "0c97ae05f17e5335a6fec76ae69eea62857c44d79e30520f3c54c371ddeed59b"
-    },
-    {
-      "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.RPG System Lorebook.json",
-      "size_bytes": 571130,
-      "sha256": "257816435a391ee8489182278576d6c9aa7135f07a1e70532ef1352c97ac6aa3"
-    },
-    {
-      "path": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.RPG Behavior Prompt Model 1.docx.txt",
-      "size_bytes": 387109,
-      "sha256": "5abeb05ff4fa12cf82c3e0446380757ae1dc11e48c51d85eea92ae14c5b60fdf"
-    },
-    {
-      "path": "Bot Setup/JJK Studio Setup.md",
-      "size_bytes": 9084,
-      "sha256": "af532973cedfa3206003daa891c60af7d7df468fe8ca8e719404118eac4176a8"
-    },
-    {
-      "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
-      "size_bytes": 421516,
-      "sha256": "f9fe0fab00baa3c6c3c485acd4e94a269457bce4d704b05b3a91af88648ec8f8"
-    },
-    {
-      "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
-      "size_bytes": 679607,
-      "sha256": "f1e031c05ae8d2088638b749fd1e0ba73752de60a99dc52b01eb86f5aec1678b"
-    },
-    {
-      "path": "Bots/Genshin Impact/Behavior Prompts/GI.RPG Behavior Prompt Model 1.docx.txt",
-      "size_bytes": 438179,
-      "sha256": "9224b8c85326c6361ca831bcf38e9411f5729733cce36fc66142d2d467236089"
-    },
-    {
-      "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
-      "size_bytes": 339432,
-      "sha256": "b0f2916d9226d525024cde0aab0b59a89fbc777d8332d107cb4a495b3f1f10ba"
-    },
-    {
-      "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
-      "size_bytes": 957230,
-      "sha256": "0aa8a1940dbb73efec636e1a939424dcca22013136e7b28d9d4a4dfe0a5012f0"
-    },
-    {
-      "path": "Bot Setup/Genshin Studio Setup.md",
-      "size_bytes": 8093,
-      "sha256": "e556dc3f3f733f6ca77165ab9dda20de9e9856ac1cc5af0757ac01d2b09bed1b"
-    },
-    {
-      "path": "Bots/Genshin Impact/Chat Theme/GI.Chat Theme.css",
-      "size_bytes": 6579,
-      "sha256": "4d7f1bf9a10da9a85379ec248b8e5698e74f1a0b65ae8f11ba5a37da80c50a8a"
     }
   ],
   "qa_policy": {
@@ -598,8 +627,8 @@
         "MHA Story",
         "MHA RPG"
       ],
-      "size_bytes": 548097,
-      "sha256": "e988bcdcf5abad455484d946c10f42723927cf911150962513b964dd2e7d7d41"
+      "size_bytes": 617927,
+      "sha256": "4902b4773f5952137829eea53cb4dac441505ffcbc150a0eb66ed34bbaf8fb0c"
     },
     "shared_mechanics_lorebook": {
       "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.RPG System Lorebook.json",
@@ -638,7 +667,7 @@
     },
     "file_sha256": {
       "MHA.RPG System Lorebook.json": "b649ad8ed8db8b94cb041e3564ac4f1aaf1c3d43cf093cf15a8457c3a3e0e2e2",
-      "MHA.Universal Lorebook.json": "e988bcdcf5abad455484d946c10f42723927cf911150962513b964dd2e7d7d41"
+      "MHA.Universal Lorebook.json": "4902b4773f5952137829eea53cb4dac441505ffcbc150a0eb66ed34bbaf8fb0c"
     },
     "coverage": {
       "total_entries": 319,
@@ -743,8 +772,8 @@
         "sheet_tracker_enabled": false,
         "sheet_field_guidance": "Character Sheet tracker OFF, matching existing Story bots. Bonds, Scene/World, People/Cast and Choices ON. Extra Sheet Entries, Custom Blocks and Starting Values empty.",
         "studio_metadata_status": "Studio-only values are intentionally omitted from V2 JSON; apply and verify manually using the Studio copy pack.",
-        "size_bytes": 467408,
-        "sha256": "1687f6cb0bcf7abcb09a50d1d1b8f99156719e0ef3699a30537e52cb13642704",
+        "size_bytes": 758821,
+        "sha256": "01b307ecb223f8d3e8dc450e9e84a974f4be50a955e1462bd6322ead24a29040",
         "studio_tags": [
           "action",
           "adventure",
@@ -814,8 +843,8 @@
         "sheet_tracker_enabled": true,
         "sheet_field_guidance": "Character Sheet ON with Bonds, Scene/World, People/Cast and Choices ON, matching existing RPG bots. Extra Sheet Entries, Custom Blocks and Starting Values empty; the MHA RPG prompt/System Lorebook maintain canonical state.",
         "studio_metadata_status": "Studio-only values are intentionally omitted from V2 JSON; apply and verify manually using the Studio copy pack.",
-        "size_bytes": 1057688,
-        "sha256": "5813ab860155f8f999d76186761f788154e995216fcf34c56b9f8cbccbaa3c57",
+        "size_bytes": 1349101,
+        "sha256": "8280f8229d28b986b1ab5222803a38f567b540f5cabf8035e1f574a79a37dba8",
         "studio_tags": [
           "action",
           "adventure",
@@ -1071,13 +1100,13 @@
     },
     "setting_reference": {
       "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.Universal Lorebook.json",
-      "entries": 184,
+      "entries": 187,
       "intended_for": [
         "Jujutsu Kaisen — Story",
         "Jujutsu Kaisen — RPG"
       ],
-      "sha256": "0c97ae05f17e5335a6fec76ae69eea62857c44d79e30520f3c54c371ddeed59b",
-      "size_bytes": 333012
+      "sha256": "c8f3a78ef96d64997acee8e8782fbf9340fec7b29387fd16830d536017561fab",
+      "size_bytes": 273881
     },
     "shared_mechanics_lorebook": {
       "path": "Bots/Jujutsu Kaisen/Deployment Lorebooks/JJK.RPG System Lorebook.json",
@@ -1106,15 +1135,15 @@
       "canon_events_are_mandatory": false
     },
     "entry_counts": {
-      "JJK.Universal Lorebook.json": 184,
+      "JJK.Universal Lorebook.json": 187,
       "JJK.RPG System Lorebook.json": 165
     },
     "file_sha256": {
-      "JJK.Universal Lorebook.json": "0c97ae05f17e5335a6fec76ae69eea62857c44d79e30520f3c54c371ddeed59b",
+      "JJK.Universal Lorebook.json": "c8f3a78ef96d64997acee8e8782fbf9340fec7b29387fd16830d536017561fab",
       "JJK.RPG System Lorebook.json": "257816435a391ee8489182278576d6c9aa7135f07a1e70532ef1352c97ac6aa3"
     },
     "coverage": {
-      "total_entries": 184,
+      "total_entries": 187,
       "coverage_areas": [
         "Cursed Energy, curses, techniques, barriers and jujutsu institutions",
         "named sorcerers, curse users, clans, schools and supporting personnel",
@@ -1136,8 +1165,8 @@
           "JJK Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 184,
-        "universal_lorebook_entries": 184,
+        "character_book_entries": 187,
+        "universal_lorebook_entries": 187,
         "system_prompt_characters": 6531,
         "alternate_greeting_characters": [
           1208,
@@ -1186,8 +1215,8 @@
         "studio_tagline": "Open-ended, character-driven Jujutsu Kaisen Story Mode. Explore jujutsu society and let the world respond to your choices.",
         "studio_lorebook_summary_characters": 480,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 285117,
-        "sha256": "08f70e9ec041c8b79bf0ac0cde32a74e81d95415e2506af9d789742b4e41e29"
+        "size_bytes": 320485,
+        "sha256": "edec3fdc31e06d69ac3a84f661213518e2f6f241bb4a0e5834fb7fa11cf4a33d"
       },
       "JJK_RPG": {
         "name": "Jujutsu Kaisen — RPG",
@@ -1197,8 +1226,8 @@
           "JJK Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 349,
-        "universal_lorebook_entries": 184,
+        "character_book_entries": 352,
+        "universal_lorebook_entries": 187,
         "rpg_system_lorebook_entries": 165,
         "system_prompt_characters": 10660,
         "alternate_greeting_characters": [
@@ -1250,8 +1279,8 @@
         "studio_tagline": "An always-on Jujutsu Kaisen RPG. Develop your jujutsu, master Cursed Energy, and shape the world through play.",
         "studio_lorebook_summary_characters": 541,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 795211,
-        "sha256": "5efa3b668abf373d9e58782bbb32b46bb600b640981e0e9b56d6e2eeea680b3e"
+        "size_bytes": 830579,
+        "sha256": "70593e554b9cc7dbee9bfae54f88784e457d95d0bb5624cea759b14c0f4ad996"
       }
     },
     "story_attachment_rule": "Story receives the JJK Universal Lorebook only. RPG receives both the JJK RPG System Lorebook and the JJK Universal Lorebook."
@@ -1271,13 +1300,13 @@
     },
     "setting_reference": {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
-      "entries": 237,
+      "entries": 259,
       "intended_for": [
         "Genshin Impact — Story",
         "Genshin Impact — RPG"
       ],
-      "sha256": "f9fe0fab00baa3c6c3c485acd4e94a269457bce4d704b05b3a91af88648ec8f8",
-      "size_bytes": 421516
+      "sha256": "e5ad5dae2b69b61292c2e618f7397b4433eb5ef5b0bdae7e4a60d81421d5f691",
+      "size_bytes": 384995
     },
     "shared_mechanics_lorebook": {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
@@ -1308,15 +1337,15 @@
       "version_7_2_is_reference_boundary_not_mandatory_start": true
     },
     "entry_counts": {
-      "GI.Universal Lorebook.json": 237,
+      "GI.Universal Lorebook.json": 259,
       "GI.RPG System Lorebook.json": 164
     },
     "file_sha256": {
-      "GI.Universal Lorebook.json": "f9fe0fab00baa3c6c3c485acd4e94a269457bce4d704b05b3a91af88648ec8f8",
+      "GI.Universal Lorebook.json": "e5ad5dae2b69b61292c2e618f7397b4433eb5ef5b0bdae7e4a60d81421d5f691",
       "GI.RPG System Lorebook.json": "f1e031c05ae8d2088638b749fd1e0ba73752de60a99dc52b01eb86f5aec1678b"
     },
     "coverage": {
-      "total_entries": 237,
+      "total_entries": 259,
       "coverage_areas": [
         "Seven Nations, Nod-Krai, elemental foundations and regional institutions",
         "Khaenri'ah dynasties, Five Sinners, Khemia, survivors, curse and Abyss connections",
@@ -1337,8 +1366,8 @@
           "Genshin Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 237,
-        "universal_lorebook_entries": 237,
+        "character_book_entries": 259,
+        "universal_lorebook_entries": 259,
         "system_prompt_characters": 3747,
         "alternate_greeting_characters": [
           541,
@@ -1388,8 +1417,8 @@
         "studio_tagline": "Open-ended, character-driven Genshin Impact Story Mode. Explore Teyvat, choose your path, and let the world respond.",
         "studio_lorebook_summary_characters": 368,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 339432,
-        "sha256": "b0f2916d9226d525024cde0aab0b59a89fbc777d8332d107cb4a495b3f1f10ba",
+        "size_bytes": 433473,
+        "sha256": "72d7efa7f3e7afa5b990cfd8d8144c4429083f7484d09c4c203933c74a5456ea",
         "image_candidate": {
           "title": "Genshin Impact — character ensemble promotional key visual",
           "source": "https://genshin.hoyoverse.com/ru/news/detail/158020",
@@ -1405,8 +1434,8 @@
           "Genshin Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 401,
-        "universal_lorebook_entries": 237,
+        "character_book_entries": 423,
+        "universal_lorebook_entries": 259,
         "rpg_system_lorebook_entries": 164,
         "system_prompt_characters": 5516,
         "alternate_greeting_characters": [
@@ -1459,8 +1488,8 @@
         "studio_tagline": "An always-on Genshin Impact RPG. Build your character, master your abilities, and shape Teyvat through play.",
         "studio_lorebook_summary_characters": 465,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 957230,
-        "sha256": "0aa8a1940dbb73efec636e1a939424dcca22013136e7b28d9d4a4dfe0a5012f0",
+        "size_bytes": 1051271,
+        "sha256": "3f45c316c8704a3300b053b07a3ac0a431ee95e4c5ca1adebee5f3b7d108453b",
         "image_candidate": {
           "title": "Genshin Impact Version 7.1 — Snezhnaya ensemble key visual",
           "source": "https://prtimes.jp/main/html/rd/p/000000445.000096124.html",
@@ -1473,12 +1502,14 @@
     "story_attachment_rule": "Story receives the Genshin Universal Lorebook only. RPG receives the Genshin Impact RPG System Lorebook and the Genshin Universal Lorebook."
   },
   "latest_universal_lorebook_expansion": {
-    "date": "2026-11-26",
-    "scope": "Substantive factual-reference expansion of the MHA, JJK and Genshin Universal Lorebooks. The corresponding Story and RPG Character Card V2 exports and Studio setup copy packs have been regenerated.",
+    "date": "2026-11-27",
+    "scope": "Synchronized the current MHA, JJK and Genshin Universal source books into their Story/RPG exports, restored 44 non-duplicate MHA records lost from the later 275-entry build, and added the Version 2.4 WWM Universal reference plus separate WWM and Dandy's World RPG System references.",
     "universal_entry_counts": {
       "MHA": 319,
-      "JJK": 184,
-      "Genshin": 237
+      "JJK": 187,
+      "Genshin": 259,
+      "Where_Winds_Meet": 205,
+      "Dandys_World": 156
     },
     "character_card_entry_counts": {
       "MHA": {
@@ -1486,15 +1517,23 @@
         "rpg": 484
       },
       "JJK": {
-        "story": 184,
-        "rpg": 349
+        "story": 187,
+        "rpg": 352
       },
       "Genshin": {
-        "story": 237,
-        "rpg": 401
+        "story": 259,
+        "rpg": 423
       }
     },
     "rpg_system_lorebooks_unchanged": true,
-    "hp_lorebooks_unchanged": "HP Universal and its timeline/standalone references were already at or above the HP reference scale; no file-size-only additions were made. Their narrower timeline books remain scope-specific."
+    "hp_lorebooks_unchanged": "Harry Potter setting-reference books remain unchanged in this synchronization.",
+    "notes": "The shared-system source files for Generic, Harry Potter, MHA, JJK and Genshin remain at the counts recorded in system_lorebooks. The newer v7 archive contains later versions of those sources; those source-file updates and the HP 1991-safe system variant still require a separate transfer into the GitHub repository. The WWM and Dandy's World system references are already present here."
+  },
+  "repository_sync_status": {
+    "status": "partial",
+    "universal_sources_and_cards": "synchronized",
+    "wwm_and_dandys_world_system_references": "synchronized",
+    "remaining": "The latest v7 Generic, Genshin, JJK, MHA, full HP and HP 1991-safe RPG System source files are not yet synchronized to GitHub; the current source file counts are the values recorded under system_lorebooks.",
+    "qa_scope": "Static file/content/package checks only. Live imports, Studio configuration checks, account permission checks and runtime playtests are excluded."
   }
 }
