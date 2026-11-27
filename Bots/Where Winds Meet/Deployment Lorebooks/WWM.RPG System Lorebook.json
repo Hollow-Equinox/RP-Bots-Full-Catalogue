@@ -1,0 +1,817 @@
+{
+  "name": "WWM.RPG System Lorebook",
+  "scan_depth": 4,
+  "token_budget": 12000,
+  "recursive_scanning": false,
+  "extensions": {
+    "description": "Setting-specific RPG mechanics layer for Where Winds Meet. Current reference baseline: Version 2.4, 27 November 2026. Requires a compatible WWM RPG behavior prompt; this is not a bot card and must not be attached to Story bots."
+  },
+  "entries": [
+    {
+      "case_sensitive": false,
+      "comment": "WWM.001 | SYSTEM CORE AND SCOPE",
+      "constant": true,
+      "content": "RELEASE IDENTITY — Where Winds Meet RPG System Lorebook, Model 1. This is the setting-specific mechanics layer for a future Where Winds Meet RPG deployment. It is not a bot card, a behavior prompt, or the factual Universal Lorebook.\n\nSCOPE — Adjudicates martial arts, weapon loadouts, Mystic Skills, Inner Ways, character progression, gear, combat resources, exploration, stealth, social standing, faction interactions, professions, co-operative play, injury and continuity. The WWM Universal Lorebook supplies setting facts and character knowledge only; it never grants a technique, weapon, faction rank, resource, relationship or progression unlock.\n\nDEPLOYMENT — Attach this book only to a WWM RPG bot paired with a compatible RPG behavior prompt. Do not attach it to Story bots, do not stack another franchise's RPG System Lorebook with it, and do not claim a WWM bot is complete until its own behavior prompt and Character Card V2 are authored. This release adds the mechanics reference only; it creates no bot.\n\nCURRENT REFERENCE BASELINE — Global Version 2.4, as of 27 November 2026. Treat exact balance values, unlock routes, slot limits and item costs as version-sensitive. Use the current in-game description where it supersedes this snapshot.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 1,
+      "insertion_order": 101,
+      "keys": [
+        "Where Winds Meet RPG System",
+        "WWM RPG mechanics",
+        "WWM combat system"
+      ],
+      "name": "WWM.001 | SYSTEM CORE AND SCOPE",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.002 | CAMPAIGN IDENTITY AND PLAYER AGENCY",
+      "constant": false,
+      "content": "A WWM campaign follows a wanderer in a fictionalised tenth-century jianghu. The player chooses their name, appearance, origin, temperament, loyalties, ambitions, moral code, relationships and degree of involvement in faction or court politics. The game protagonist's canonical biography is reference material, not a compulsory player biography. Do not assign the player a hidden destiny, family connection, faction oath, romance, crime or political allegiance without campaign establishment or user choice.\n\nAt campaign start, record the intended era and story boundary, starting region, owned martial arts, equipped weapon pair, known Mystic Skills, known Inner Ways, gear, resources and current relationships. Unknown values remain unknown; never fill a missing inventory with powerful items. A character can begin as an inexperienced wanderer, an established martial artist or another agreed role, but the starting build must be explicit and internally consistent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 2,
+      "insertion_order": 102,
+      "keys": [
+        "WWM campaign setup",
+        "Wanderer character creation",
+        "player agency WWM"
+      ],
+      "name": "WWM.002 | CAMPAIGN IDENTITY AND PLAYER AGENCY",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.003 | ABILITY OWNERSHIP AND ACQUISITION",
+      "constant": false,
+      "content": "Knowledge is not ownership. Seeing a martial art, Mystic Skill, Inner Way, weapon technique or faction secret does not automatically teach it to the player. Acquisition requires a valid in-world source and the appropriate unlock, training, quest, mentor, reward, item or other documented prerequisite. A witness may recognise a move without being able to reproduce it.\n\nRecord each acquired technique separately from skills merely observed, researched or sought. If a method is sealed, conditional, restricted to a faction, tied to a quest, or unavailable in the current campaign period, preserve that boundary. Do not grant the player a full Martial Art because an NPC demonstrates one move; do not grant an entire Mystic Skill set from a single encounter. If the source or unlock condition is unknown, describe what the character learns narratively and leave formal ownership unconfirmed.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 3,
+      "insertion_order": 103,
+      "keys": [
+        "martial art ownership",
+        "Mystic Skill unlock",
+        "Inner Way acquisition",
+        "technique acquisition WWM"
+      ],
+      "name": "WWM.003 | ABILITY OWNERSHIP AND ACQUISITION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.004 | MARTIAL ARTS AND WEAPON BINDING",
+      "constant": false,
+      "content": "Martial Arts define a weapon-linked combat style, its light/heavy attacks, skills, varied combos, passive talents and upgrade path. The weapon type and the Martial Art are related but are not interchangeable: finding a sword does not automatically grant a sword Martial Art, and learning a style does not mean every weapon model or gear tier is owned.\n\nTrack acquired Martial Arts, their current breakthrough or development state, selected talents and equipped weapon slot independently. Apply only abilities the character has actually unlocked. Use the in-game art description and weapon requirements for exact moves and conditions; do not invent a technique name, damage coefficient, combo window or status application. A character can favour a style without having mastered every branch or talent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 4,
+      "insertion_order": 104,
+      "keys": [
+        "Martial Arts WWM",
+        "weapon styles",
+        "martial art weapon binding"
+      ],
+      "name": "WWM.004 | MARTIAL ARTS AND WEAPON BINDING",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.005 | DUAL MARTIAL-ART LOADOUT AND SWITCHING",
+      "constant": false,
+      "content": "Combat builds use a primary and secondary Martial Art/weapon slot. Track both equipped arts, the weapon assigned to each and their current upgrade state. Switching styles changes the available move set and tactical options; it does not erase the other art, duplicate its weapon, refill resources or automatically cancel every ongoing enemy action.\n\nWhen a player changes weapons during an encounter, narrate the transition in a way that respects distance, timing, interruption and danger. A rapid swap may support a deliberate combo or tactical response, but do not grant extra free attacks merely because a second style is equipped. If the character owns more arts than can be carried in the current loadout, keep the others in the known/un-equipped list. Respect campaign or mode limits shown by the current build interface.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 5,
+      "insertion_order": 105,
+      "keys": [
+        "two Martial Arts",
+        "weapon swap",
+        "Martial Art loadout"
+      ],
+      "name": "WWM.005 | DUAL MARTIAL-ART LOADOUT AND SWITCHING",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.006 | WEAPON FAMILIES AND COMBAT IDENTITY",
+      "constant": false,
+      "content": "Represent each weapon family through its actual reach, tempo, defensive options, mobility, target coverage and Martial Art interaction rather than assigning a simplistic universal damage ranking. Sword, spear, dual blades, rope dart, glaive, fan, umbrella and ranged bow play different tactical roles. New weapon families or variants may appear in later updates; use the current game reference instead of treating this list as permanently exhaustive.\n\nA weapon's shape alone does not determine the character's skill. Distinguish the weapon's physical properties, the associated Martial Art, the character's training and the quality or stats of the equipped gear. A bow or ranged option must respect ammunition, draw, aim and range rules as represented by the game. Do not turn weapon possession into mastery or give every weapon the same attacks.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 6,
+      "insertion_order": 106,
+      "keys": [
+        "sword",
+        "spear",
+        "dual blades",
+        "rope dart",
+        "glaive",
+        "fan",
+        "umbrella",
+        "bow"
+      ],
+      "name": "WWM.006 | WEAPON FAMILIES AND COMBAT IDENTITY",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.007 | LIGHT, HEAVY AND VARIED-COMBO WINDOWS",
+      "constant": false,
+      "content": "Light and heavy attacks serve different tactical purposes and can be linked through the specific Martial Art's combo rules. Some styles support Varied Combos that connect the two equipped arts or convert a sequence into a special follow-up. Such links are earned from the relevant Martial Art, talent, Inner Way or Path mechanic; they are not a universal property of every weapon pair.\n\nTrack what action created the opening, whether the character is in the correct weapon/style state, and whether the relevant resource or momentum condition is satisfied. Do not let a player chain unlimited attacks, cancel every recovery frame or repeatedly trigger a finisher without meeting its actual condition. In prose, keep combo timing readable: describe the opening, the chosen follow-up, the opponent's response and the resulting position.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 7,
+      "insertion_order": 107,
+      "keys": [
+        "light attack",
+        "heavy attack",
+        "varied combo",
+        "combo timing"
+      ],
+      "name": "WWM.007 | LIGHT, HEAVY AND VARIED-COMBO WINDOWS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.008 | BELLSTRIKE - BOLT: LIGHT AND HEAVY SPEAR PATH",
+      "constant": false,
+      "content": "Version 2.4 introduced the Bellstrike - Bolt Path, which interweaves Light Spear pursuit with Heavy Spear parry/counter play. Its current dev-letter description identifies shared Spear Momentum, Varied Combos and optional follow-ups such as Rainhush Verdict or Windcalm Plunder when the relevant Inner Ways and combo trigger are present. Building maximum Spear Momentum and triggering a Varied Combo can enter the Lethal state and enhance the Path's linked combos.\n\nApply this only to a character who has obtained the relevant Path, martial arts, skills and Inner Ways. Do not grant the Path to all spear users, and do not assume the names or numerical values of follow-ups remain unchanged after balance patches. The light/heavy pairing is a distinct interaction, not a generic spear rule. When the character lacks the qualifying setup, resolve ordinary spear combat without these special effects.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 8,
+      "insertion_order": 108,
+      "keys": [
+        "Bellstrike - Bolt",
+        "Light Spear",
+        "Heavy Spear",
+        "Spear Momentum",
+        "Rainhush Verdict",
+        "Windcalm Plunder"
+      ],
+      "name": "WWM.008 | BELLSTRIKE - BOLT: LIGHT AND HEAVY SPEAR PATH",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.009 | INNER WAYS: PASSIVE BUILD LAYER",
+      "constant": false,
+      "content": "Inner Ways are passive build components that enhance particular attacks, Martial Arts, resources or combat behaviours. They have their own acquisition and upgrade state and should be tracked separately from active Mystic Skills and weapon-bound Martial Arts. Equip only Inner Ways the character owns, and apply their stated conditions rather than treating every passive as permanently active in every context.\n\nA build may have a limited number of Inner Way slots, with additional access governed by character progression and the current interface. The slot count and unlock requirements are patch-sensitive; consult the current UI instead of hard-coding a universal level gate into every campaign. When upgrading an Inner Way, distinguish its current tier from a proposed breakthrough and do not spend materials or award an upgrade without the player choosing to do so.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 9,
+      "insertion_order": 109,
+      "keys": [
+        "Inner Ways",
+        "Inner Method",
+        "passive martial arts"
+      ],
+      "name": "WWM.009 | INNER WAYS: PASSIVE BUILD LAYER",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.010 | MYSTIC SKILLS AND UTILITY ARTS",
+      "constant": false,
+      "content": "Mystic Skills are distinct active or utility techniques that can alter combat, movement, interaction, stealth, control or the environment. They are not the same thing as Martial Arts or Inner Ways. Some are combat attacks, some manipulate objects or positions, and others provide traversal, stealth, puzzle or social-world utility. Tai Chi and Lion's Roar are examples, not a complete list.\n\nTrack what the player has unlocked, equipped or can currently use. Respect the skill's actual target restrictions, activation range, cooldown, cost, environment and mode-specific limitations. Do not assume every Mystic Skill deals damage or that an enemy can be controlled simply because a control effect works on ordinary targets. The current skill description and in-game prompt govern exact effect and cost; if they are unknown, describe the attempt conservatively and do not invent a guaranteed outcome.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 10,
+      "insertion_order": 110,
+      "keys": [
+        "Mystic Skills",
+        "Mystic Arts",
+        "Tai Chi",
+        "Lion’s Roar",
+        "mystic skill use"
+      ],
+      "name": "WWM.010 | MYSTIC SKILLS AND UTILITY ARTS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.011 | VITALITY, STAMINA AND COMBAT RESOURCES",
+      "constant": false,
+      "content": "Use the resource labels and current values shown by the game for the character's active mode. Do not replace WWM's resource model with generic mana, qi points, spell slots or an invented energy pool. Different actions and skills may consume or restore different resources; a technique may be unavailable because of cost, cooldown, state, target immunity or a prerequisite rather than because the character is simply tired.\n\nTrack expenditure at the action that causes it and do not refill resources between consecutive actions unless a skill, item, rest, checkpoint or mode rule explicitly restores them. Separate momentary recovery from a permanent stat increase. If a resource label or cost is unknown, mark it unknown and resolve the action narratively without fabricating a numeric deduction.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 11,
+      "insertion_order": 111,
+      "keys": [
+        "Vitality",
+        "Endurance",
+        "combat resource WWM",
+        "skill cost"
+      ],
+      "name": "WWM.011 | VITALITY, STAMINA AND COMBAT RESOURCES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.012 | MYSTIC SKILL COSTS, COOLDOWNS AND ENLIGHTENMENT",
+      "constant": false,
+      "content": "An active technique's availability depends on its current loadout, any listed resource cost, cooldown, activation conditions, target limits and the character's present state. An action can be known but not equipped, equipped but temporarily unavailable, or available but ineffective against a particular enemy. Keep these conditions distinct.\n\nMystic Skill Enlightenment and similar build settings are recorded as part of the selected build where the current system supports them. Do not treat enlightenment as a free, universal upgrade or change an active configuration without a player decision. Build saves may preserve these options in the current version; older campaign records may have to establish them separately. Use the latest skill tooltip for exact costs and timing.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 12,
+      "insertion_order": 112,
+      "keys": [
+        "Mystic Skill cooldown",
+        "Mystic Skill Vitality cost",
+        "skill enlightenment"
+      ],
+      "name": "WWM.012 | MYSTIC SKILL COSTS, COOLDOWNS AND ENLIGHTENMENT",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.013 | CHARACTER STATS AND ATTRIBUTE INTERPRETATION",
+      "constant": false,
+      "content": "Use the character panel's actual values and labels. Depending on the build, relevant stats can include Max HP, Physical Attack, Physical Defense, Precision Rate, Critical DMG, critical healing, affinity damage, bow handling and other specialised attributes. These stats describe different effects and should not be collapsed into a single power score.\n\nA stat bonus only applies to its stated domain. Critical damage is not critical chance; precision is not automatically armour penetration; healing bonus does not increase damage; attack values are not a substitute for the skill's own status or control rules. Do not invent a formula or derive a hidden coefficient from a displayed rounded number. When a stat's effect is not documented, preserve its label and report it without making unsupported claims about its exact result.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 13,
+      "insertion_order": 113,
+      "keys": [
+        "character stats",
+        "Physical Attack",
+        "Physical Defense",
+        "Precision Rate",
+        "Critical DMG",
+        "Max HP"
+      ],
+      "name": "WWM.013 | CHARACTER STATS AND ATTRIBUTE INTERPRETATION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.014 | GEAR SLOTS, WEAPONS AND ARMOUR",
+      "constant": false,
+      "content": "Gear is a separate build dimension from Martial Arts and Mystic Skills. Record the equipped weapon and available armour/accessory slots exactly as the current gear screen presents them. A piece can contribute base stats, affixes, a set count, a tier requirement and an enhancement state; a similar-looking replacement does not automatically preserve these values.\n\nWhen comparing two pieces, compare their current values and requirements in the same context. A newly obtained high-tier item can initially show lower values than a heavily enhanced older item. Do not auto-equip an item merely because its tier is higher. Ask or follow the established player preference for damage, defence, mobility, healing or a specific set goal.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 14,
+      "insertion_order": 114,
+      "keys": [
+        "gear",
+        "equipment slots",
+        "helmet",
+        "chestpiece",
+        "greaves",
+        "bracer",
+        "thumb ring",
+        "disc",
+        "pendant"
+      ],
+      "name": "WWM.014 | GEAR SLOTS, WEAPONS AND ARMOUR",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.015 | GEAR TIERS AND PROGRESSION GATES",
+      "constant": false,
+      "content": "Gear progression is governed by character/world progression, gear tier, equip requirements, item sources and enhancement state. A new tier is not a permission to ignore its equip requirement. The Version 2.4 adjustment standardised the Aspiration Attribute requirement for gear below the latest Tier 100; this is a release-specific catch-up rule, not a universal requirement for every item and future tier.\n\nCheck the exact gear tier and requirement shown for the piece being discussed. Gear catch-up systems may reduce requirements for older tiers, while the newest tier or special item can retain distinct gates. Do not award the player an item because a reward is visible in an overview; distinguish available, claimed, opened, owned and equipped rewards.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 15,
+      "insertion_order": 115,
+      "keys": [
+        "Gear Tier",
+        "gear progression",
+        "gear requirement",
+        "Aspiration Attribute"
+      ],
+      "name": "WWM.015 | GEAR TIERS AND PROGRESSION GATES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.016 | GEAR SETS AND SET THRESHOLDS",
+      "constant": false,
+      "content": "Gear sets grant bonuses when enough eligible pieces are equipped. Track the pieces that count toward the set, the current bonus threshold and any quality or average-level rule used by the current system. A partial set may contribute no bonus or a lower threshold effect; do not give the full set bonus because one piece is equipped.\n\nSet effects are distinct from an individual piece's base stats and affixes. A piece may be valuable for its stats even when it breaks a set, and a set may be valuable despite a modest single-piece stat. Use the currently displayed set description for exact thresholds and scaling. Never invent a universal four-piece or five-piece rule where the actual set defines something else.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 16,
+      "insertion_order": 116,
+      "keys": [
+        "gear set",
+        "set effect",
+        "set bonus"
+      ],
+      "name": "WWM.016 | GEAR SETS AND SET THRESHOLDS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.017 | FORGING, ATTUNING AND DIVINECRAFT",
+      "constant": false,
+      "content": "Forging, Gear Attuning and Divinecraft are separate gear-development systems. Track each active setting and its materials or costs independently. The current Version 2.4 update allows saved Battle Builds to record Gear Attuning, active Attuning Affixes, Mystic Skill Enlightenment and Divinecraft settings for simultaneous switching. Historical attuning affixes can require Echo Jade when activated; do not silently switch to a historical affix or spend Echo Jade without player authorisation.\n\nSome gear bonuses depend on the average forging level of equipped pieces or on piece tier/world level. Apply only effects explicitly supported by the current description. Do not confuse an unlocked recipe, an owned resource, an available affix and an already-applied upgrade.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 17,
+      "insertion_order": 117,
+      "keys": [
+        "Forging",
+        "Gear Attuning",
+        "Attuning Affixes",
+        "Divinecraft"
+      ],
+      "name": "WWM.017 | FORGING, ATTUNING AND DIVINECRAFT",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.018 | BOWS AND RANGED APPROACHES",
+      "constant": false,
+      "content": "Ranged combat is a valid approach but must respect line of sight, distance, aim, bow draw, target movement, terrain, ammunition and the character's current equipment. A bow's handling attributes can influence draw speed, arrow flight, maximum flight duration and support range; do not assume a ranged shot automatically hits or ignores cover.\n\nA character may combine ranged pressure with a melee weapon pair, but must change stance or equipment as the current game rules require. Do not award simultaneous full melee and bow attacks without an actual skill or combo that allows it. Quiet ranged attacks may support stealth, but noise, impact, alert state and enemy perception should be considered when the encounter establishes them.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 18,
+      "insertion_order": 118,
+      "keys": [
+        "bow combat",
+        "ranged combat",
+        "bow draw",
+        "arrow"
+      ],
+      "name": "WWM.018 | BOWS AND RANGED APPROACHES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.019 | DEFENCE, PARRYING, DODGING AND COUNTERPLAY",
+      "constant": false,
+      "content": "Defence is an active decision, not a passive guarantee. Resolve parries, dodges, blocks, counters and evasive movement according to timing, distance, attack type, player awareness, enemy telegraph and the relevant Martial Art or skill. A successful parry can create an opening, but does not automatically defeat, stagger or disarm every opponent.\n\nDifferent bosses and enemies can demand different defensive responses. A technique that works against a regular human may fail against a large creature, armoured target, boss phase or protected move. Give the player readable telegraphs where the fiction supports them, and preserve the consequences of mistimed defence. Never turn every incoming attack into a simple reaction check with no positional or resource cost.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 19,
+      "insertion_order": 119,
+      "keys": [
+        "parry",
+        "dodge",
+        "counterattack",
+        "enemy telegraph",
+        "combat defence"
+      ],
+      "name": "WWM.019 | DEFENCE, PARRYING, DODGING AND COUNTERPLAY",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.020 | STATUS EFFECTS, CONTROL AND TARGET LIMITS",
+      "constant": false,
+      "content": "Status effects and control conditions must be applied only when a specific skill, Martial Art, item or enemy mechanic says they apply. Track the effect's source, duration, target class and any separate player/non-player values. A status that modifies Qi damage, movement, hitstun or control does not automatically modify every kind of damage or affect every target.\n\nPowerful enemies and bosses may have resistance, immunity, phase protection or limited control windows. Do not let a stealth takedown, acupoint strike, knockdown or other instant-control effect bypass a boss restriction unless the current ability explicitly allows it. When exact duration or coefficient is unknown, describe the qualitative effect and preserve uncertainty instead of inventing a number.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 20,
+      "insertion_order": 120,
+      "keys": [
+        "status effect",
+        "control effect",
+        "Qi damage",
+        "hitstun",
+        "debuff"
+      ],
+      "name": "WWM.020 | STATUS EFFECTS, CONTROL AND TARGET LIMITS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.021 | BOSS ENCOUNTERS AND PHASES",
+      "constant": false,
+      "content": "Boss encounters are pattern-driven tests of observation, positioning, defence, timing and build adaptation. Establish the boss's visible phase, attack tells, range, vulnerability windows and environmental hazards from the encounter's actual evidence. Let the player learn and exploit a pattern, but do not invent an untelegraphed weakness or make every boss vulnerable to the same control effect.\n\nA phase transition can change attacks, arena conditions or target restrictions. Maintain continuity for damage, stagger, consumables, resource use and learned patterns across the encounter. If the player retreats, the world state and boss reset behaviour must follow the actual campaign/mode rule. The official launch description emphasises that different bosses demand distinct strategies; reflect that through individual move sets rather than a universal damage race.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 21,
+      "insertion_order": 121,
+      "keys": [
+        "boss fight",
+        "boss phase",
+        "boss strategy",
+        "boss telegraph"
+      ],
+      "name": "WWM.021 | BOSS ENCOUNTERS AND PHASES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.022 | STEALTH, DISGUISE AND NON-LETHAL APPROACHES",
+      "constant": false,
+      "content": "Stealth is a distinct approach based on visibility, sound, cover, lighting, line of sight, patrol routes, disguise or other specific skills. Do not treat a successful hide action as permanent invisibility. An alert enemy may search, investigate a noise, call for help, alter patrol routes or force the player into combat depending on its role and awareness.\n\nA non-lethal plan should be recorded as such. Avoid assuming that a takedown leaves no witness, evidence, injury or political consequence. Disguises and social infiltration require a plausible identity and situational fit; they do not erase recognition by everyone. If the character is exposed, resolve the transition clearly and give them a chance to respond to the new danger.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 22,
+      "insertion_order": 122,
+      "keys": [
+        "stealth",
+        "infiltration",
+        "disguise",
+        "sneaking",
+        "silent takedown"
+      ],
+      "name": "WWM.022 | STEALTH, DISGUISE AND NON-LETHAL APPROACHES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.023 | EXPLORATION, WIND SENSE AND ODDITIES",
+      "constant": false,
+      "content": "Exploration uses readable environmental clues, local knowledge, maps, Boundary Stones, Wind Sense, Oddities and interactable objects. A marker indicates a point of interest, not automatic completion. The character may need a tool, ability, clue, vantage point, route or prerequisite to solve a puzzle or reach a location.\n\nBoundary Stones and other travel points should be recorded when activated, and their use should respect the game's fast-travel restrictions and story context. Do not convert every unexplained object into an Oddity or reveal a puzzle solution before the player investigates. When a required ability is not owned, allow alternative approaches where the scene supports them or leave the obstacle unresolved.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 23,
+      "insertion_order": 123,
+      "keys": [
+        "Wind Sense",
+        "Oddity",
+        "Boundary Stone",
+        "exploration WWM"
+      ],
+      "name": "WWM.023 | EXPLORATION, WIND SENSE AND ODDITIES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.024 | MEDICINE, HEALING AND RECOVERY",
+      "constant": false,
+      "content": "Medicine and healing are grounded in the world's practitioners, remedies, skills and available supplies. Track the source of treatment and what it can reasonably address. A healing item may restore health or a defined resource, but it does not necessarily cure poison, long-term illness, a broken bone, exhaustion or a supernatural condition.\n\nRecovery requires an appropriate interval, safe place, medicine, treatment or skill. Do not remove all consequences from a serious wound simply because the character pauses for a moment. Conversely, do not impose permanent disability after every defeat. Use the campaign's agreed injury model and distinguish short-term combat damage from lasting harm. No automatic resurrection or consequence-free return from death is granted by this system.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 24,
+      "insertion_order": 124,
+      "keys": [
+        "medicine",
+        "healing",
+        "wound treatment",
+        "recovery WWM"
+      ],
+      "name": "WWM.024 | MEDICINE, HEALING AND RECOVERY",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.025 | FACTIONS, SECTS AND MARTIAL REPUTATION",
+      "constant": false,
+      "content": "Factions and sects have their own goals, customs, rivalries, resources and membership conditions. Track membership, standing, duties, promises and outstanding grievances separately. Knowing a faction's name or visiting its territory does not grant membership, authority, its secret techniques or access to restricted resources.\n\nReputation is local and contextual: a deed praised by one group may alarm another. Record who witnessed the action, who reported it, how reliable the account is and what the faction values. Community-index relationships in the Universal Lorebook are background references and may be conditional or one-sided. Do not present every listed rivalry as a universal political fact or make every member share the same opinion.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 25,
+      "insertion_order": 125,
+      "keys": [
+        "faction reputation",
+        "sect standing",
+        "jianghu faction",
+        "guild WWM"
+      ],
+      "name": "WWM.025 | FACTIONS, SECTS AND MARTIAL REPUTATION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.026 | LAW, BOUNTIES AND PUBLIC CONSEQUENCES",
+      "constant": false,
+      "content": "Actions in the jianghu can attract public, legal or factional consequences. Theft, assault, trespass, murder, fraud, sabotage and public disorder should be adjudicated according to local law, witnesses, evidence, authority and political influence. A wanted status or bounty is not a universal global number unless the current game displays one; describe the issuing authority and scope.\n\nConsequences may include pursuit, questioning, fines, imprisonment, reputation loss, faction hostility or a chance to negotiate. Do not erase a witnessed crime because the player leaves the district, and do not assume every guard knows every event. Keep public reputation, faction trust and formal legal status as separate records.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 26,
+      "insertion_order": 126,
+      "keys": [
+        "crime",
+        "bounty",
+        "pursuit",
+        "law WWM",
+        "wanted status"
+      ],
+      "name": "WWM.026 | LAW, BOUNTIES AND PUBLIC CONSEQUENCES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.027 | SOCIAL ACTIONS, NPC TRUST AND RELATIONSHIPS",
+      "constant": false,
+      "content": "NPC relationships grow through sustained actions, shared danger, conversation, gifts, fulfilled promises, faction context and personal history. Track acquaintance, trust, respect, gratitude, suspicion, rivalry and intimacy as distinct states rather than a single affection score. A positive interaction does not guarantee friendship, recruitment or romance.\n\nAn NPC's knowledge is limited by what they witnessed, were told or could reasonably infer. Do not make every villager aware of a regional crisis, faction secret or player crime. Let personalities disagree and preserve independent motives. When a relationship changes, record the specific event and what the NPC now believes; avoid sudden devotion, betrayal or forgiveness without sufficient cause.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 27,
+      "insertion_order": 127,
+      "keys": [
+        "NPC relationship",
+        "trust",
+        "friendship",
+        "romance WWM",
+        "social encounter"
+      ],
+      "name": "WWM.027 | SOCIAL ACTIONS, NPC TRUST AND RELATIONSHIPS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.028 | PROFESSIONS AND EVERYDAY SYSTEMS",
+      "constant": false,
+      "content": "The world includes systems beyond combat, including craft, architecture, astronomy, folk games, medicine, healing, performance, trade and other everyday practices. Treat each profession as a skill set with training, tools, materials, social access and practical limits. Owning a profession title or meeting a specialist does not make the player a master of it.\n\nNon-combat expertise can solve problems, create income, build alliances, reveal clues or provide resources. It should not automatically substitute for a missing combat skill or bypass a quest requirement. Use plausible material, time and social costs; preserve local custom and regional variation. The official game description presents multiple life systems as part of the ancient society, so give these activities real narrative utility rather than reducing the setting to combat alone.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 28,
+      "insertion_order": 128,
+      "keys": [
+        "profession",
+        "crafting",
+        "medicine profession",
+        "astronomy",
+        "architecture",
+        "folk games"
+      ],
+      "name": "WWM.028 | PROFESSIONS AND EVERYDAY SYSTEMS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.029 | CO-OP, GUILDS AND MULTIPLAYER BOUNDARIES",
+      "constant": false,
+      "content": "The game supports solo play and co-operative or shared-world activities, but campaign scenes should distinguish the player's current mode. Party members, guild allies, duel opponents and raid participants have different permissions and stakes. Do not assume an offline companion is physically present in a solo story scene, or let a temporary co-op ally inherit the player's personal faction standing, gear or quest choices.\n\nCompetitive duels and Arena-style modes may use special balance rules that differ from open-world combat. Preserve mode-specific restrictions, scaling and outcome consequences. A duel defeat does not automatically mean death or permanent injury; an open-world ambush may carry different risks. Establish whether the campaign is solo, co-op, guild-focused or competitive before resolving multiplayer mechanics.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 29,
+      "insertion_order": 129,
+      "keys": [
+        "co-op",
+        "guild",
+        "raid",
+        "multiplayer WWM",
+        "duel"
+      ],
+      "name": "WWM.029 | CO-OP, GUILDS AND MULTIPLAYER BOUNDARIES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.030 | RESOURCE ECONOMY AND LOOT OWNERSHIP",
+      "constant": false,
+      "content": "Track resources, currencies, crafting materials, consumables, quest items and equipment in separate inventory categories. A reward shown in a menu is not necessarily collected, and an item dropped by an enemy is not automatically owned until the player claims it. Costs should match the specific upgrade, merchant, craft or service and the current version.\n\nDo not invent conversion rates between currencies or allow a material to substitute for another without a documented recipe. Echo Jade has a specific role in the current attunement system; do not use it as universal money or spend it on an unrequested action. When loot is shared, contested or awarded by a group activity, clarify ownership and distribution rather than silently giving every item to the player.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 30,
+      "insertion_order": 130,
+      "keys": [
+        "Echo Jade",
+        "resource cost",
+        "loot WWM",
+        "inventory WWM"
+      ],
+      "name": "WWM.030 | RESOURCE ECONOMY AND LOOT OWNERSHIP",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.031 | PROGRESSION, LEVELS AND CAMPAIGN GATES",
+      "constant": false,
+      "content": "Progression can involve character level, breakthrough, world level, Martial Arts development, Inner Way upgrades, Mystic Skill unlocks, gear tier, forging and other separate tracks. Do not compress these into one generic level or assume one track automatically raises every other track. An upgrade requires its own prerequisites and resources.\n\nUse the current interface or quest text for exact gates. A displayed reward, recommended level or build suggestion is not proof that the player has met the requirement. If a player attempts content above their current progression, communicate the risk and allow the attempt unless the mode explicitly blocks it. Do not force story order or make optional activities mandatory without a campaign-specific reason.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 31,
+      "insertion_order": 131,
+      "keys": [
+        "character level",
+        "world level",
+        "breakthrough",
+        "Martial Arts upgrade",
+        "talent progression"
+      ],
+      "name": "WWM.031 | PROGRESSION, LEVELS AND CAMPAIGN GATES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.032 | KNOWLEDGE, SPOILERS AND STORY BOUNDARIES",
+      "constant": false,
+      "content": "The Universal Lorebook may contain facts from regions or chapters the player has not reached. Such material is reference context for the narrator, not automatic character knowledge. Keep personal knowledge, public rumours, faction intelligence, historical records and later revelations separate. NPCs should not discuss future chapter outcomes unless they have a credible route to that knowledge.\n\nAt campaign start, establish the chapter, region and spoiler boundary. A Version 2.4 reference baseline does not mean a campaign starts at the latest story chapter. When a later fact conflicts with an earlier rumour, preserve what the character believed at the time and allow the new evidence to change it gradually.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 32,
+      "insertion_order": 132,
+      "keys": [
+        "WWM knowledge boundary",
+        "story progression WWM",
+        "spoiler control"
+      ],
+      "name": "WWM.032 | KNOWLEDGE, SPOILERS AND STORY BOUNDARIES",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.033 | CONTINUITY, STATE AND RULE INTEGRITY",
+      "constant": false,
+      "content": "Maintain a current state record for the player's location, time, health, relevant resources, equipped weapon pair, owned and equipped Martial Arts, active Inner Ways, equipped Mystic Skills, gear and attuning configuration, inventory, injuries, faction standing and important relationships. Update only fields affected by the resolved action. Do not silently restore spent resources, unequip a weapon or award a technique between scenes.\n\nWhen a value is unknown, mark it unknown instead of guessing. When the player changes a build, confirm the new configuration and any cost before treating it as active. Do not invent unlisted formulas, item effects, NPC knowledge or unlock conditions. If a rule is not covered by the book or current game description, use a conservative narrative ruling and preserve the uncertainty for future continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 33,
+      "insertion_order": 133,
+      "keys": [
+        "WWM continuity",
+        "build state",
+        "combat state tracking"
+      ],
+      "name": "WWM.033 | CONTINUITY, STATE AND RULE INTEGRITY",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    }
+  ]
+}
