@@ -6021,5 +6021,51 @@
       "gameplay"
     ],
     "keywordsRaw": "Dioda's shop, Dessa's Offers, Dessa's Store, Labs temporary items, Alarm Clock, Glitter Glue, Extra Heart"
+  },
+  {
+    "activationMode": "standard",
+    "activationScript": "",
+    "case_sensitive": false,
+    "category": "world_info",
+    "comment": "Sources checked 2026-11-29: community-maintained Dandy’s World changelog (entries for patches 1.0.5–1.0.8) and the Ambrosia reference; update-history wording is limited to what those sources publish. https://dandysworldwiki.org/wiki/Changelog | https://dandysworldwiki.org/wiki/Ambrosia",
+    "constant": false,
+    "content": "VERSION 1.0 UPDATE HISTORY — PATCHES 1.0.5 THROUGH 1.0.8\n\nThe public 1.0 update history records several small follow-up patches after Dandy’s World entered its Version 1.0 release period. Keep each patch distinct; a version number alone does not establish a new character, location, story event or mechanic.\n\nVERSION 1.0.5 — The 24 November 2026 changelog records an Ambrosia economy adjustment and a change to Twisteds under Dessa’s control. Clearing a Labs floor awards 5 Ambrosia, replacing the earlier 2-per-floor rate on Floors 1–10 and 4-per-floor rate on Floors 11–20. The first Experiment completed each day awards 50 Ambrosia rather than 25. Twisteds under Dessa’s control take longer breaks between hunting Toons and guarding Machines. Treat exact reward values as patch-specific, not immutable lore.\n\nVERSION 1.0.6 — The 24 November changelog records that Dessa and Dioda were removed from Dandy’s Store. This is a shop-roster/update fact; it does not mean the characters disappeared from The Labs, ceased working together, or lost their established roles there. Do not extend the Store change into an unsupported story event.\n\nVERSION 1.0.7 — The 24 November changelog records a change to one line of Dessa and Dioda’s Gossip concerning Toodles. The source does not establish the old and new wording in the changelog entry, so do not invent a quotation or claim that their wider relationship or attitude changed.\n\nVERSION 1.0.8 — The public changelog lists a 25 November 2026 update but marks its details as TBA. No new character, plot development, balance change or gameplay mechanic should be inferred until documented. The latest published version label is not a substitute for patch content.\n\nThese are public update-history facts. Characters within a campaign do not automatically know patch labels or balance notes; translate them into in-world knowledge only when the scene, a documented in-world event or the campaign’s meta framing supports it.",
+    "enabled": true,
+    "extensions": {},
+    "groupWeight": 100,
+    "id": "3381e351-344f-4588-9ea4-4789769e4c4c",
+    "inclusionGroupRaw": "",
+    "insertion_order": 15700,
+    "key": [
+      "Dandy's World Version 1.0.5",
+      "Dandy's World Version 1.0.6",
+      "Dandy's World Version 1.0.7",
+      "Dandy's World Version 1.0.8",
+      "Dandy’s World patch history",
+      "Dandy’s World changelog",
+      "Dessa and Dioda Gossip",
+      "Dandy’s Store removal"
+    ],
+    "keyMatchPriority": false,
+    "keysecondary": [],
+    "keysecondaryRaw": "",
+    "keysRaw": "Dandy's World Version 1.0.5, Dandy's World Version 1.0.6, Dandy's World Version 1.0.7, Dandy's World Version 1.0.8, Dandy's World patch history, Dandy's World changelog, Dessa and Dioda Gossip, Dandy's Store removal",
+    "matchWholeWords": true,
+    "minMessages": 0,
+    "name": "DW.157 | Version 1.0 Update History — Patches 1.0.5 to 1.0.8",
+    "prioritizeInclusion": false,
+    "priority": 10,
+    "probability": 100,
+    "selectiveLogic": 0,
+    "tags": [
+      "14 | Version and Patch History",
+      "Dandy’s World",
+      "Version 1.0.5",
+      "Version 1.0.6",
+      "Version 1.0.7",
+      "Version 1.0.8",
+      "The Labs"
+    ],
+    "keywordsRaw": "Dandy's World Version 1.0.5, Dandy's World Version 1.0.6, Dandy's World Version 1.0.7, Dandy's World Version 1.0.8, Dandy's World patch history, Dandy's World changelog, Dessa and Dioda Gossip, Dandy's Store removal"
   }
 ]
