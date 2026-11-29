@@ -10459,7 +10459,15 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "Quirk research, Quirk factor research, Quirk experimentation, Quirk science ethics"
+    "keywordsRaw": "Quirk research, Quirk factor research, Quirk experimentation, Quirk science ethics",
+    "keys": [
+      "quirk research",
+      "quirk research ethics",
+      "ethical limits of quirk research",
+      "quirk experiments",
+      "quirk testing",
+      "quirk-factor research"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10498,7 +10506,15 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "Quirkless people, Quirkless discrimination, Quirkless identity, Quirkless population"
+    "keywordsRaw": "Quirkless people, Quirkless discrimination, Quirkless identity, Quirkless population",
+    "keys": [
+      "quirkless",
+      "quirkless identity",
+      "quirkless people",
+      "quirklessness",
+      "without a quirk",
+      "non-quirked people"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10537,7 +10553,15 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "heteromorph rights, mutant Quirks, heteromorph discrimination, heteromorph social movement"
+    "keywordsRaw": "heteromorph rights, mutant Quirks, heteromorph discrimination, heteromorph social movement",
+    "keys": [
+      "heteromorph discrimination",
+      "heteromorph rights",
+      "heteromorph activism",
+      "heteromorphic discrimination",
+      "mutant-type rights",
+      "heteromorph social discrimination"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10576,7 +10600,14 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "vigilantism, unlicensed hero work, vigilantes, illegal hero activity"
+    "keywordsRaw": "vigilantism, unlicensed hero work, vigilantes, illegal hero activity",
+    "keys": [
+      "vigilantism",
+      "vigilantes",
+      "unlicensed hero activity",
+      "unlicensed intervention",
+      "vigilante intervention"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10615,7 +10646,15 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "Tartarus, hero society prisons, villain detention, high security custody"
+    "keywordsRaw": "Tartarus, hero society prisons, villain detention, high security custody",
+    "keys": [
+      "Tartarus",
+      "Tartarus Prison",
+      "villain detention",
+      "high-security custody",
+      "special containment",
+      "prison transfer"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10654,7 +10693,15 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "international heroes, overseas Pro Heroes, global hero society, hero systems abroad"
+    "keywordsRaw": "international heroes, overseas Pro Heroes, global hero society, hero systems abroad",
+    "keys": [
+      "international hero systems",
+      "international hero licensing",
+      "foreign hero agencies",
+      "overseas pro heroes",
+      "global hero agencies",
+      "Captain Celebrity"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10693,7 +10740,14 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "All Might legacy, Symbol of Peace, All Might retirement, public trust after All Might"
+    "keywordsRaw": "All Might legacy, Symbol of Peace, All Might retirement, public trust after All Might",
+    "keys": [
+      "All Might's legacy",
+      "All Might legacy",
+      "Symbol of Peace",
+      "All Might retirement",
+      "All Might's public legacy"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10732,7 +10786,14 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "post-war reconstruction, hero society reform, post-war U.A., rebuilding after the Final War"
+    "keywordsRaw": "post-war reconstruction, hero society reform, post-war U.A., rebuilding after the Final War",
+    "keys": [
+      "post-war reconstruction",
+      "Final War reconstruction",
+      "rebuilding hero society",
+      "post-war institutional reform",
+      "hero society reconstruction"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10771,7 +10832,15 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "Class 1-A adult heroes, eight years later, Class 1-A pro hero careers, adult epilogue heroes"
+    "keywordsRaw": "Class 1-A adult heroes, eight years later, Class 1-A pro hero careers, adult epilogue heroes",
+    "keys": [
+      "Class 1-A eight years later",
+      "Class 1-A epilogue",
+      "U.A. alumni",
+      "eight-year epilogue",
+      "adult Class 1-A",
+      "Final War epilogue"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10810,7 +10879,15 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "adult Izuku Midoriya, Deku teacher, Midoriya adult hero suit, Deku epilogue"
+    "keywordsRaw": "adult Izuku Midoriya, Deku teacher, Midoriya adult hero suit, Deku epilogue",
+    "keys": [
+      "Izuku Midoriya post-war",
+      "Deku teaching",
+      "Midoriya teaching",
+      "Izuku's adult life",
+      "Deku support suit",
+      "Midoriya hero return"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10849,7 +10926,15 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "hero internship boundaries, work study supervision, student hero placement, agency internship"
+    "keywordsRaw": "hero internship boundaries, work study supervision, student hero placement, agency internship",
+    "keys": [
+      "Hero Work Studies",
+      "hero internships",
+      "agency internship",
+      "work-study placement",
+      "student internship boundaries",
+      "pro hero supervision"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10888,7 +10973,14 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "hero patrol areas, agency neighbourhood, local hero reputation, community hero relationships"
+    "keywordsRaw": "hero patrol areas, agency neighbourhood, local hero reputation, community hero relationships",
+    "keys": [
+      "hero agency neighbourhood",
+      "community hero agency",
+      "agency community trust",
+      "local hero office",
+      "neighbourhood patrol"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10927,7 +11019,15 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "Quirk medical privacy, Quirk diagnosis confidentiality, medical records Quirks, Quirk examination consent"
+    "keywordsRaw": "Quirk medical privacy, Quirk diagnosis confidentiality, medical records Quirks, Quirk examination consent",
+    "keys": [
+      "quirk medical consent",
+      "quirk medical privacy",
+      "quirk medical records",
+      "quirk-factor tests",
+      "patient privacy",
+      "quirk confidentiality"
+    ]
   },
   {
     "activationMode": "standard",
@@ -10966,7 +11066,15 @@
       "institutions and society",
       "timeline-sensitive"
     ],
-    "keywordsRaw": "Quirk accessibility, disability accommodation Quirks, adaptive equipment, accessible hero education"
+    "keywordsRaw": "Quirk accessibility, disability accommodation Quirks, adaptive equipment, accessible hero education",
+    "keys": [
+      "quirk accessibility",
+      "assistive support items",
+      "disability accessibility",
+      "quirk-enabled accessibility",
+      "support gear accessibility",
+      "accessibility design"
+    ]
   },
   {
     "activationMode": "standard",
