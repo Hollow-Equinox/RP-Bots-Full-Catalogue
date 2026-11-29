@@ -39,3 +39,9 @@ MHA RPG System Lorebook — shared executable mechanics and Quirk/hero-system mo
 MHA Universal Lorebook — the single factual reference for the MHA setting, characters, places, institutions, canon chronology, and knowledge boundaries. Story and RPG bots may both receive it. It contains no RPG formulas or progression mechanics.
 MHA loadouts — Story: MHA Universal Lorebook only. RPG: MHA RPG System Lorebook + MHA Universal Lorebook. Do not attach the MHA RPG System Lorebook to Story bots.
 MHA continuity — one integrated manga reference through the extended epilogue; choose the active campaign period separately. The single reference replaces the need for separate branched timeline and standalone-master copies in this initial source set. Preserve spoiler and character-knowledge boundaries.
+
+Player-only high-power starts and Creator's Notes boundary
+
+The Generic, Genshin Impact, Harry Potter, Jujutsu Kaisen, My Hero Academia and Where Winds Meet user-sided master behaviour prompts carry the human user's own Player Character initialization options. They are private player-side operating context, not bot System Prompts or public world defaults. The Level 20 Ability/Mastery grant is applied only when the active setting actually uses the indexed Total Level framework. WWM uses native WWM progression and gear attunement instead. Harry Potter Ancient Magic grants are gated to eligible 1890 and Hybrid campaigns; the non-hybrid 1991 bot configuration must remain wholly free of Ancient Magic and Ancient Mana references.
+
+Creator's Notes belong to the RPG Character Card and explain the bot's ordinary world and RPG system in full. They must never contain the private user-sided starting grant. Maintain this separation across source prompts, deployment prompts, cards, Lorebooks, manifests and derived exports.
