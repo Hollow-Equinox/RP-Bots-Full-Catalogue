@@ -4811,6 +4811,108 @@
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.222 | Blissful Retreat and the Qinghe Homestead",
+      "constant": false,
+      "content": "Blissful Retreat is a restored homestead in Qinghe associated with the Young Master premise. The Version 1.8 developer Q&A presents it as a place where the wanderer can establish a home and take part in practical community life. The broader homestead feature includes opportunities to restore and operate local businesses such as an inn, a porcelain kiln and a brewery.\n\nTreat ownership, restoration progress, staffing, business operation and the player’s personal connection to the property as campaign-specific facts. A character is not automatically the Young Master, the owner of Blissful Retreat or the person responsible for its restoration. The homestead may be a familiar local landmark, a working estate, an unfinished project or an unfamiliar property depending on the active premise and events.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 222,
+      "insertion_order": 22200,
+      "keys": [
+        "Blissful Retreat",
+        "Qinghe Homestead",
+        "Young Master homestead",
+        "Qinghe inn",
+        "porcelain kiln",
+        "brewery"
+      ],
+      "name": "WWM.222 | Blissful Retreat and the Qinghe Homestead",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.223 | Beyond Mundane — The Private Homestead Space",
+      "constant": false,
+      "content": "Beyond Mundane is presented in the Version 1.8 developer Q&A as a dedicated homestead space separate from the ordinary open-world map. It functions as a private sanctuary in which a player can shape and decorate a personal environment. Its separation from the open world is an important distinction: it should not automatically be treated as a public village, a commonly accessible geographic location or a place every NPC knows how to visit.\n\nIn narrative play, establish whether a campaign is using Beyond Mundane as a personal retreat, a game-facing customisation space or a deliberate fictional location. Visitors, access permissions, physical travel and the relationship between its private presentation and in-world geography require a campaign-supported explanation rather than automatic assumptions.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 223,
+      "insertion_order": 22300,
+      "keys": [
+        "Beyond Mundane",
+        "private homestead space",
+        "WWM personal sanctuary",
+        "homestead sanctuary"
+      ],
+      "name": "WWM.223 | Beyond Mundane — The Private Homestead Space",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.224 | Homestead Retainers — Villagers and Animal Helpers",
+      "constant": false,
+      "content": "The Version 1.8 developer Q&A describes villagers and animals as potential homestead Retainers. They are associated with the work and daily operation of a restored property; individual retainers may bring different talents and can contribute to the household or its businesses. This makes the homestead more than an empty building: it can become a lived-in community with workers, helpers and familiar animal presences.\n\nRetainers remain individuals, not anonymous inventory. Their identities, skills, welfare, willingness, relationships, duties and availability should be grounded in campaign events. Do not assume that every villager or animal is recruitable, that a retainer can perform any task, or that a game-facing assignment proves personal loyalty. Recruitment conditions and exact task efficiencies belong to the separate RPG mechanics reference when required.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 224,
+      "insertion_order": 22400,
+      "keys": [
+        "WWM Retainers",
+        "homestead villagers",
+        "homestead animals",
+        "Blissful Retreat workers",
+        "retainer talents"
+      ],
+      "name": "WWM.224 | Homestead Retainers — Villagers and Animal Helpers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.225 | Companions, Bond and Everyday Care",
+      "constant": false,
+      "content": "The Version 1.8 developer Q&A highlights homestead companions and familiar animal presences, including Maverick, Scar, Pudding and geese. The companion feature is built around interaction and care: spending time together, talking, sharing meals, taking photographs and responding to environmental situations can shape a companion’s mood and well-being. The Q&A also describes a Bond relationship that develops through interaction and opens further companion responses.\n\nCompanions should be portrayed as characters or animals with their own temperament, needs and responses, not as passive decorations. A companion may react differently to butterflies, fish, heat, heavy rain, sandstorms or snow. Care and familiarity should develop through repeated, context-sensitive interaction. Do not assume that the player owns or has unlocked a named companion, and do not treat a game-facing Bond threshold or reward as a universal in-world rule; use the companion’s established history and the current campaign context.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.Universal Lorebook"
+      },
+      "id": 225,
+      "insertion_order": 22500,
+      "keys": [
+        "Maverick companion",
+        "Scar companion",
+        "Pudding companion",
+        "WWM companion bond",
+        "homestead geese",
+        "companion care",
+        "Beyond Mundane companions"
+      ],
+      "name": "WWM.225 | Companions, Bond and Everyday Care",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
     }
   ]
 }
