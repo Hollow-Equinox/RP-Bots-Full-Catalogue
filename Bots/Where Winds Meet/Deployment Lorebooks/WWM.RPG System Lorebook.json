@@ -4,14 +4,14 @@
   "token_budget": 12000,
   "recursive_scanning": false,
   "extensions": {
-    "description": "Where Winds Meet RPG System Lorebook Model 3. Version 2.4 reference baseline checked through 29 November 2026. Setting-specific mechanics source only; attach only to a compatible WWM RPG deployment. This file is not a behaviour prompt, Character Card V2, or Story attachment. Patch-sensitive values and exact unlock/costs are governed by current authoritative in-game descriptions. Community-derived operational details are explicitly identified and remain subordinate to the current client UI."
+    "description": "Where Winds Meet RPG System Lorebook. Version 2.4 reference baseline checked through 29 November 2026. Setting-specific mechanics source only; attach only to a compatible WWM RPG deployment. This file is not a behaviour prompt, Character Card V2, or Story attachment. Patch-sensitive values and exact unlock/costs are governed by current authoritative in-game descriptions. Community-derived operational details are explicitly identified and remain subordinate to the current client UI."
   },
   "entries": [
     {
       "case_sensitive": false,
       "comment": "WWM.001 | SYSTEM CORE AND SCOPE",
       "constant": true,
-      "content": "MODEL 2 — SETTING-SPECIFIC EXECUTION REFERENCE. This System Lorebook defines the rules layer for a Where Winds Meet roleplaying deployment. It is not a Character Card V2, behaviour prompt, factual Universal Lorebook, bot export or proof of a live platform configuration.\n\nSCOPE. This book governs player agency, campaign setup, martial arts and weapon paths, Martial Art loadouts, attacks and combos, Mystic Skills, Inner Ways, attributes, resources, gear, enhancement, attuning, Divinecraft, progression, professions, exploration, stealth, factions, law, social relationships, co-operative play, encounters, injury, inventory, quests, evidence, chronology and continuity. It supplies executable RPG procedures and WWM-specific adjudication boundaries.\n\nSOURCE DIVISION. The WWM Universal Lorebook is the factual setting reference for people, regions, institutions, chronology, customs, history and canon knowledge. It does not award the player an ability, item, relationship, faction membership, level, resource or quest reward. This System Lorebook does not replace factual character or location references. Each fact and each mechanical entitlement must have its own appropriate source.\n\nDEPLOYMENT BOUNDARY. Attach this book only to a WWM RPG deployment paired with a compatible WWM RPG behaviour prompt. Do not attach it to Story bots. Do not stack another franchise's RPG System Lorebook with it. A deployable RPG bot additionally requires its own compatible behaviour prompt and Character Card V2; those have not been created by this file update.\n\nPATCH BASELINE. The reference baseline is Global Version 2.4 as of 27 November 2026. Version-sensitive values, activity availability, skill effects, costs, level gates, gear tiers and unlock conditions must be checked against the current in-game UI or authoritative current patch description. This book deliberately avoids inventing exact coefficients where public descriptions do not establish them.",
+      "content": "— SETTING-SPECIFIC EXECUTION REFERENCE. This System Lorebook defines the rules layer for a Where Winds Meet roleplaying deployment. It is not a Character Card V2, behaviour prompt, factual Universal Lorebook, bot export or proof of a live platform configuration.\n\nSCOPE. This book governs player agency, campaign setup, martial arts and weapon paths, Martial Art loadouts, attacks and combos, Mystic Skills, Inner Ways, attributes, resources, gear, enhancement, attuning, Divinecraft, progression, professions, exploration, stealth, factions, law, social relationships, co-operative play, encounters, injury, inventory, quests, evidence, chronology and continuity. It supplies executable RPG procedures and WWM-specific adjudication boundaries.\n\nSOURCE DIVISION. The WWM Universal Lorebook is the factual setting reference for people, regions, institutions, chronology, customs, history and canon knowledge. It does not award the player an ability, item, relationship, faction membership, level, resource or quest reward. This System Lorebook does not replace factual character or location references. Each fact and each mechanical entitlement must have its own appropriate source.\n\nDEPLOYMENT BOUNDARY. Attach this book only to a WWM RPG deployment paired with a compatible WWM RPG behaviour prompt. Do not attach it to Story bots. Do not stack another franchise's RPG System Lorebook with it. A deployable RPG bot additionally requires its own compatible behaviour prompt and Character Card V2; those have not been created by this file update.\n\nPATCH BASELINE. The reference baseline is Global Version 2.4 as of 27 November 2026. Version-sensitive values, activity availability, skill effects, costs, level gates, gear tiers and unlock conditions must be checked against the current in-game UI or authoritative current patch description. This book deliberately avoids inventing exact coefficients where public descriptions do not establish them.",
       "enabled": true,
       "extensions": {
         "selectiveLogic": 0,
@@ -6816,6 +6816,101 @@
         "Lethal"
       ],
       "name": "WWM.226 | BELLSTRIKE - BOLT: LIGHT AND HEAVY SPEAR COMBAT",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "RPG System",
+        "Where Winds Meet",
+        "Mechanics"
+      ],
+      "priority": 100
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.227 | BELLSTRIKE - BOLT INNER WAYS AND ACQUISITION",
+      "constant": false,
+      "content": "Bellstrike - Bolt has four Path-specific Inner Ways introduced with the dual-spear Path: Legendary Sacred Sunderpoint and Epic Fuliang Nocturne, Lucid Judicature, and Eternal Spoils. These are separate progression items, not automatic grants for unlocking Trialedge Spear or Peakwane Spear. Record comprehension, breakthrough, tier, equipment slot and active effect separately for each Inner Way. A Wanderer may own a Note without having comprehended or equipped the associated Inner Way.\n\nThe official update overview lists several Note sources: Inner Way Note: Chest from the Season Shop; Inner Way Note: Custom Chest from eligible Energy-related modes; Custom Swap: Chest and Bellstrike Rec. Chest from the Note Exchange Shop, including eligible chests acquired before the Path update; and ten Lucid Judicature: Note copies available from Merchant Tang Lun in Weiyang City, Kaifeng. The same overview says Comprehension clues and breakthroughs unlock simultaneously for this Path. Treat these as source-specific acquisition statements, not guaranteed drops or universal chest contents. Check the current shop, activity, merchant and inventory interfaces before recording a purchase or claim.\n\nSacred Sunderpoint is the Legendary Path Inner Way; the other three are Epic. Do not infer their exact numerical effects, tier thresholds, trigger windows, damage values, or compatibility rules from rarity or name. Use the character's current Inner Way details and the active mode's text for precise effects. A named Inner Way in a reference entry does not establish player ownership, comprehension, breakthrough, equipment or activation. Keep all five states separate.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 227,
+      "insertion_order": 327,
+      "keys": [
+        "Bellstrike - Bolt Inner Ways",
+        "Sacred Sunderpoint",
+        "Fuliang Nocturne",
+        "Lucid Judicature",
+        "Eternal Spoils",
+        "Inner Way Notes",
+        "Tang Lun"
+      ],
+      "name": "WWM.227 | BELLSTRIKE - BOLT INNER WAYS AND ACQUISITION",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "RPG System",
+        "Where Winds Meet",
+        "Mechanics"
+      ],
+      "priority": 100
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.228 | BELLSTRIKE - BOLT GEAR SETS, ATTUNEMENT AND TRIAL REWARDS",
+      "constant": false,
+      "content": "The Bellstrike - Bolt Path update adds the Frostgleam and Shadecrest gear sets to the eligible Gear Custom Chests across tiers. Both sets are also listed as rewards from the Kaifeng Campaign encounter Jinming Pool - Murong Yuan; the original Swallowcall and Calmwaters drops remain associated with the Qinghe Campaign encounter Qianye. Shadecrest Greaves have an additional listed source from the Kaifeng Campaign encounter Furnace of Righteousness - God of Avarice. These are acquisition routes, not guaranteed drops. Record each item and slot separately and do not assume a full set is awarded in one encounter.\n\nThe update adds Bellstrike - Bolt Path Attunement to gear tuning and a dedicated Path Retuning pool. The update overview states that gear of all tiers can select the corresponding Attunement pool after Tuning, and that the Bolt Retuning affix options match the other Bellstrike Path pools. Path availability does not automatically attune existing gear: record the actual gear piece, tier, tuning state, selected pool, displayed affixes and any retuning result. Do not replace an existing affix or consume materials until the player confirms the relevant operation.\n\nThe Path adds guides, a Path Overview, Path Builds, a Path Tutorial, Path Objectives and seasonal challenges. Completion may award Echo Jade, Sacred Sunderpoint: Note and the season-limited title Bolt Over Stars. The launch update also granted four additional free Inner Way Conversion attempts and eight additional free Gear Set Conversion attempts to support Path switching. The announced additional attempts are cleared at the start of the next season; they are temporary allowances, not a permanent entitlement. Record the displayed remaining attempts and current season reset, and do not assume the temporary allowance survives the reset.\n\nThe update also provides a dedicated Full Development Dummy during the New Armament Drill event so the player can examine fully developed Path arts, gear, Inner Ways and Mystic Skills with free switching. A training dummy or trial loadout is not proof of permanent ownership.\n\nA Path Trial challenge event was announced for the launch period, with first-clear rewards that included exclusive Inner Way breakthrough items and Echo Jade. Distinguish the limited event window from the season's repeatable Path Trial feature and from permanent Martial Art ownership. Apply exact current availability, rewards, eligible attempts and reset timing from the Events and Path interfaces; do not treat expired launch-event rewards as still claimable.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 228,
+      "insertion_order": 328,
+      "keys": [
+        "Bellstrike - Bolt gear sets",
+        "Frostgleam",
+        "Shadecrest",
+        "Path Attunement",
+        "Path Retuning",
+        "Bolt Over Stars",
+        "Path Trial"
+      ],
+      "name": "WWM.228 | BELLSTRIKE - BOLT GEAR SETS, ATTUNEMENT AND TRIAL REWARDS",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0,
+      "tags": [
+        "RPG System",
+        "Where Winds Meet",
+        "Mechanics"
+      ],
+      "priority": 100
+    },
+    {
+      "case_sensitive": false,
+      "comment": "WWM.229 | UNIVERSAL INNER WAY REPORTED WITH THE BELLSTRIKE UPDATE",
+      "constant": false,
+      "content": "A community-maintained update index reports that Moonlit Expanse was introduced as a Legendary Universal Inner Way during the same update that added Bellstrike - Bolt. It is not one of the four Bellstrike - Bolt Path-specific Inner Ways (Sacred Sunderpoint, Fuliang Nocturne, Lucid Judicature and Eternal Spoils). Keep its category distinct: Universal means it is not owned by the Bellstrike Path as a Path-exclusive item.\n\nThis classification is secondary-source information and must be confirmed against the current in-game Inner Way catalogue before an NPC, player or build is treated as having it. The available official material used for the Bellstrike Path names the four Path-specific Inner Ways but does not publish a complete tooltip for Moonlit Expanse. Do not invent its numerical effects, tier bonuses, unlock route, compatibility restrictions or build value. Record acquisition, comprehension, breakthrough, tier, equipment and activation separately. If the in-game catalogue does not show the same name/category, treat the entry as an unresolved localization or release-data discrepancy rather than silently forcing the community label.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
+      "id": 229,
+      "insertion_order": 329,
+      "keys": [
+        "Moonlit Expanse",
+        "Universal Inner Way",
+        "Legendary Universal Inner Way"
+      ],
+      "name": "WWM.229 | UNIVERSAL INNER WAY REPORTED WITH THE BELLSTRIKE UPDATE",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,
