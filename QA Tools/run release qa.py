@@ -251,7 +251,7 @@ if mha_setting_rel and (ROOT/mha_setting_rel).exists():
     check('Skill Challenge' not in setting_content and 'Character Level' not in setting_content and 'RPG System' not in setting_content, 'MHA Universal Lorebook remains factual, not an RPG mechanics file')
 
 
-# All twelve bots have independent, manually applied Studio setup packs.
+# All thirteen bots have independent, manually applied Studio setup packs.
 setup_packs=manifest_data.get('studio_setup_packs',{})
 expected_setup_bots=[
     ('Genshin_Story','Genshin Impact — Story',False),
@@ -266,8 +266,9 @@ expected_setup_bots=[
     ('JJK_RPG','Jujutsu Kaisen — RPG',True),
     ('MHA_Story','My Hero Academia — Story',False),
     ('MHA_RPG','My Hero Academia — RPG',True),
+    ('WWM_RPG','Where Winds Meet — RPG',True),
 ]
-check(len(setup_packs)==12, 'Manifest lists all twelve bot-specific Studio setup packs', str(len(setup_packs)))
+check(len(setup_packs)==13, 'Manifest lists all thirteen bot-specific Studio setup packs', str(len(setup_packs)))
 index_rel=manifest_data.get('studio_setup_pack_index','Bot Setup/GoonPAI Studio Setup Packs - Index.md')
 index_path=ROOT/index_rel
 check(index_path.exists(), 'Studio setup pack index exists')
@@ -303,6 +304,9 @@ for key, expected_name, is_rpg in expected_setup_bots:
     check(bool(refs), f'{expected_name} documents its exact Lorebook attachment files')
     for rel_ref in refs:
         check((ROOT/rel_ref).exists(), f'{expected_name} attachment exists: {rel_ref}')
+
+    if key=='WWM_RPG':
+        check('226 entries' in pack and '209 entries' in pack, f'{expected_name} names its 226-entry System and 209-entry Universal source books')
     sheet_match=re.search(r'\*\*Character Sheet.*?\*\*\s+\x60\x60\x60text\n(ON|OFF)\n\x60\x60\x60',pack,re.S)
     check(bool(sheet_match), f'{expected_name} Character Sheet state is specified')
     if sheet_match:
@@ -313,7 +317,11 @@ for key, expected_name, is_rpg in expected_setup_bots:
     check('Georgia, serif' in pack and '**Name font**' in pack and 'Serif' in pack, f'{expected_name} preserves Creator Notes and Serif Look guidance')
     check('Private' in pack and 'OFF' in pack and 'Show Lorebook entries publicly' in pack, f'{expected_name} records privacy controls')
     check('fta/kimi/k3' in pack and 'fta/zai/glm-5.3' in pack, f'{expected_name} includes both runtime model identifiers')
-    check(bool(re.search(r'https?://(?:m\.)?soundcloud\.com/',pack)), f'{expected_name} uses a SoundCloud theme song link')
+    if key=='WWM_RPG':
+        check(bool(re.search(r'\*\*Theme song\*\*.*?SoundCloud only',pack,re.S)) and 'unassigned until a real SoundCloud track is confirmed' in pack, f'{expected_name} keeps an unverified SoundCloud theme unassigned')
+        check('Do not substitute Spotify, Apple Music, YouTube' in pack, f'{expected_name} does not substitute non-SoundCloud music services')
+    else:
+        check(bool(re.search(r'https?://(?:m\.)?soundcloud\.com/',pack)), f'{expected_name} uses a SoundCloud theme song link')
     check('data.tags' in pack and 'data.character_book.description' in pack and 'data.extensions.goonpai' in pack, f'{expected_name} documents V2 / Studio field separation')
     check('never claim that a Studio-only setting has been applied' in pack.lower(), f'{expected_name} distinguishes intended settings from live platform state')
 # Master-instruction guardrails for manual Studio metadata and reader-supplied keys remain active.
