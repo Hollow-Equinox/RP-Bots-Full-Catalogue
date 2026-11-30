@@ -34,6 +34,14 @@ Audited the 259-entry `GI.Universal Lorebook.json` against official Genshin Impa
 
 Confirmed coverage of the current Version 7.2 snapshot, including Chapter VII Acts V and VI, the new Snezhnaya areas/encounters and the 22 November Zibai/Linnea material. No Lorebook entries were added or removed, and neither Genshin card required a derived-copy update. Static ID inspection found 259 entries with unique IDs spanning GI.001–GI.260; GI.259 is absent, and existing IDs were not renumbered. Current 7.2 official update boundary remains 4 November 2026. Official source pages: https://genshin.hoyoverse.com/en/news/detail/167187 ; https://genshin.hoyoverse.com/en/news/detail/167477 ; https://genshin.hoyoverse.com/en/news/detail/167454 ; https://genshin.hoyoverse.com/en/news/detail/167394 ; https://genshin.hoyoverse.com/en/news/detail/167398 .
 
+## Private player-side profile QA — 30 November 2026
+
+Statically reviewed the six user-sided master prompt profile blocks. Generic and Genshin retain their Total Level 20 Reference Ability/Mastery packages and Raw / Universal Nature, with Genshin's in-world Vision/divine sources kept separate. HP retains the fixed eleven Ancient Magic Abilities and five Masteries, gated to eligible 1890/Hybrid campaigns and excluded from pure non-hybrid 1991. JJK retains the Cursed Technique/Jujutsu Mastery package, no invented elemental Cursed Energy Nature, and the Limitless/Six Eyes combination only for compatible OC/AU premises. MHA retains its Quirk Technique/Physical Mastery package, private Player Character composite-Quirk premise and distinct One For All / All For One ownership boundaries.
+
+The WWM user-sided master previously lacked an explicit private starting-profile block despite the manifest describing a WWM-native high-power start. Added a Player Character-only start using separate Character Level and Solo Mode Level, a coherent primary/secondary Martial Art and weapon build, Mystic Skills, Inner Ways, high-end gear, and Gear Attuning with recorded active affixes. All exact caps, item properties and patch-sensitive values defer to the current WWM interface; no invented Total Level 20 track was added.
+
+All six profile blocks are marked private and one-time. Static scan of all twelve Character Card V2 exports found no private-profile block leakage. No deployed card, lorebook, or GoonPAI configuration received these private grants. No live runtime testing was performed.
+
 
 ---
 
