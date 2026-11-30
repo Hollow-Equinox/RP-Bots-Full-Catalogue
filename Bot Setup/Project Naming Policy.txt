@@ -1,0 +1,7 @@
+PROJECT NAMING RULE
+
+Use canonical, role-based names such as “WWM RPG System Lorebook”, “user-sided master prompt”, and “bot-facing behavior prompt”.
+
+Never add project revision numbers or other numbered build labels to active filenames, lorebook names, entry names, prompt titles, descriptions, metadata, embedded Character Cards, or deployment text. Do not distinguish a newer active file by appending a number; update the canonical file instead.
+
+Keep factual game-patch references only where needed to identify the in-world mechanics snapshot, and never confuse those with project revisions.
