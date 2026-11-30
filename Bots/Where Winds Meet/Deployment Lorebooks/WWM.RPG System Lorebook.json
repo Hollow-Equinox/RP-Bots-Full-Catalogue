@@ -4,14 +4,14 @@
   "token_budget": 12000,
   "recursive_scanning": false,
   "extensions": {
-    "description": "Where Winds Meet RPG System Lorebook. Version 2.4 reference baseline checked through 29 November 2026. Setting-specific mechanics source only; attach only to a compatible WWM RPG deployment. This file is not a behaviour prompt, Character Card V2, or Story attachment. Patch-sensitive values and exact unlock/costs are governed by current authoritative in-game descriptions. Community-derived operational details are explicitly identified and remain subordinate to the current client UI."
+    "description": "Where Winds Meet RPG System Lorebook. Mechanics and patch-sensitive reference content reflect the official Version 2.4 game update, checked through 29 November 2026. Setting-specific mechanics source only; attach only to a compatible WWM RPG deployment. This file is not a behaviour prompt, Character Card V2, or Story attachment. Current authoritative in-game descriptions govern patch-sensitive values and exact unlock/costs. Community-derived operational details are explicitly identified and remain subordinate to the current client UI."
   },
   "entries": [
     {
       "case_sensitive": false,
       "comment": "WWM.001 | SYSTEM CORE AND SCOPE",
       "constant": true,
-      "content": "— SETTING-SPECIFIC EXECUTION REFERENCE. This System Lorebook defines the rules layer for a Where Winds Meet roleplaying deployment. It is not a Character Card V2, behaviour prompt, factual Universal Lorebook, bot export or proof of a live platform configuration.\n\nSCOPE. This book governs player agency, campaign setup, martial arts and weapon paths, Martial Art loadouts, attacks and combos, Mystic Skills, Inner Ways, attributes, resources, gear, enhancement, attuning, Divinecraft, progression, professions, exploration, stealth, factions, law, social relationships, co-operative play, encounters, injury, inventory, quests, evidence, chronology and continuity. It supplies executable RPG procedures and WWM-specific adjudication boundaries.\n\nSOURCE DIVISION. The WWM Universal Lorebook is the factual setting reference for people, regions, institutions, chronology, customs, history and canon knowledge. It does not award the player an ability, item, relationship, faction membership, level, resource or quest reward. This System Lorebook does not replace factual character or location references. Each fact and each mechanical entitlement must have its own appropriate source.\n\nDEPLOYMENT BOUNDARY. Attach this book only to a WWM RPG deployment paired with a compatible WWM RPG behaviour prompt. Do not attach it to Story bots. Do not stack another franchise's RPG System Lorebook with it. A deployable RPG bot additionally requires its own compatible behaviour prompt and Character Card V2; those have not been created by this file update.\n\nPATCH BASELINE. The reference baseline is Global Version 2.4 as of 27 November 2026. Version-sensitive values, activity availability, skill effects, costs, level gates, gear tiers and unlock conditions must be checked against the current in-game UI or authoritative current patch description. This book deliberately avoids inventing exact coefficients where public descriptions do not establish them.",
+      "content": " — SETTING-SPECIFIC EXECUTION REFERENCE. This System Lorebook defines the rules layer for a Where Winds Meet roleplaying deployment. It is not a Character Card V2, behaviour prompt, factual Universal Lorebook, bot export or proof of a live platform configuration.\n\nSCOPE. This book governs player agency, campaign setup, martial arts and weapon paths, Martial Art loadouts, attacks and combos, Mystic Skills, Inner Ways, attributes, resources, gear, enhancement, attuning, Divinecraft, progression, professions, exploration, stealth, factions, law, social relationships, co-operative play, encounters, injury, inventory, quests, evidence, chronology and continuity. It supplies executable RPG procedures and WWM-specific adjudication boundaries.\n\nSOURCE DIVISION. The WWM Universal Lorebook is the factual setting reference for people, regions, institutions, chronology, customs, history and canon knowledge. It does not award the player an ability, item, relationship, faction membership, level, resource or quest reward. This System Lorebook does not replace factual character or location references. Each fact and each mechanical entitlement must have its own appropriate source.\n\nDEPLOYMENT BOUNDARY. Attach this book only to a WWM RPG deployment paired with a compatible WWM RPG behaviour prompt. Do not attach it to Story bots. Do not stack another franchise's RPG System Lorebook with it. A deployable RPG bot additionally requires its own compatible behaviour prompt and Character Card V2; those have not been created by this file update.\n\nPATCH BASELINE. The reference baseline is Global Version 2.4 as of 27 November 2026. Version-sensitive values, activity availability, skill effects, costs, level gates, gear tiers and unlock conditions must be checked against the current in-game UI or authoritative current patch description. This book deliberately avoids inventing exact coefficients where public descriptions do not establish them.",
       "enabled": true,
       "extensions": {
         "selectiveLogic": 0,
@@ -4612,7 +4612,7 @@
     },
     {
       "case_sensitive": false,
-      "comment": "WWM.154 | REFERENCE INDEX: GEAR SYSTEMS AND VERSION 2.4 TERMS",
+      "comment": "WWM.154 | REFERENCE INDEX: GEAR SYSTEMS AND CURRENT TERMS",
       "constant": false,
       "content": "Use this index to keep gear systems separate: equipment slots and set assignment; Enhancement; Tuning; Attuning; Gear Relaying/Modulating; Divinecraft; Battle Builds; and consumable/material economy. Each operation has its own eligible items, costs, state changes and recovery rules.\n\nVersion 2.4 expanded saved Battle Build coverage to include Gear Attuning, Mystic Skill Enlightenment and Divinecraft settings. The Version 2.4 Modulated Gear Recovery feature is a bounded recovery mechanism for eligible fully tuned Legendary gear used as Modulating material, within the stated time window. These are date-stamped update facts, not permanent promises about every future version.\n\nFor every gear entry, record its tier/season, slot, set, enhancement, tuned attributes, attunement, affixes, Divinecraft state, active preset and owner. Do not assume a system operation transfers properties it does not explicitly identify.",
       "enabled": true,
@@ -4627,7 +4627,7 @@
         "gear systems index",
         "Tuning Attuning Divinecraft Relaying"
       ],
-      "name": "WWM.154 | REFERENCE INDEX: GEAR SYSTEMS AND VERSION 2.4 TERMS",
+      "name": "WWM.154 | REFERENCE INDEX: GEAR SYSTEMS AND CURRENT TERMS",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,
@@ -4729,9 +4729,9 @@
     },
     {
       "case_sensitive": false,
-      "comment": "WWM.158 | VERSION 2.4 CHANGE REGISTER AND TEMPORAL SAFEGUARDS",
+      "comment": "WWM.158 | PATCH CHANGE REGISTER AND TEMPORAL SAFEGUARDS",
       "constant": false,
-      "content": "REFERENCE SNAPSHOT — Global Version 2.4, current as of 27 November 2026. Version 2.4 [Across Autumn Waters] includes the 26 November live update introducing the Jianghu Tactics board activity and Bellstrike - Bolt dual-spear Path. The official development description identifies Trialedge Spear as the Light Spear, Peakwane Spear as the Heavy Spear, shared Spear Momentum, and the Lethal state triggered at maximum momentum by a Varied Combo. It names Rainhush Verdict and Windcalm Plunder as the two follow-ups enabled by the relevant Inner Ways.\n\nThe official Version 2.4 overview gives acquisition routes for the two Bellstrike components. The activity and reward windows are date-specific and must not be copied as timeless rules. Version 2.4 also expanded Battle Build saved fields and introduced a bounded Modulated Gear Recovery feature for eligible fully tuned Legendary gear.\n\nAs of 27 November, the latest official patch note identified by this release is a fixes/optimisations update; it does not provide a new global damage formula. Do not infer general balance changes from bug-fix notes. Update this register only when a later official patch or in-game description establishes an actual mechanic change, and preserve earlier campaign snapshots.\n\nVERSION 2.4 PATCH CHECK — 29 NOVEMBER 2026: the official 13 November Path Balance Adjustment notice contains specific changes to gear recovery, set switching, tuning/cooldowns, Battle Build fields, catch-up progression and named Martial Art/Inner Way interactions. The 26 November Version 2.4 update overview introduces Jianghu Tactics and Bellstrike - Bolt, alongside current seasonal progression material. The official 27 November patch notice lists targeted fixes/optimisations; it does not announce a new universal damage or resource formula. It reports corrections for Ebon Scales wrist VFX looping and Victory Cutscene face blur; Basic Talents failing to activate after Solo Mode Level 19; the Jianghu Tactics tutorial freezing on mobile; the Embearor Throne toy being unusable in Guild Base; and open-world chess/board games being unplayable. Treat these as defects corrected by the notice, not intentional mechanics, unlock restrictions or new balance modifiers. The same notice says selected platform prices were adjusted because of Bolivian Boliviano exchange-rate fluctuations; that is a platform-store pricing notice, not an in-game currency conversion or character-resource rule. Keep all balance values attached to their named skill, target category and mode. Do not project Arena, Guild War, Perception Forest or non-Arena modifiers into one another.\n\nThe official update overview describes Jianghu Tactics as a permanent, seasonally updated activity. A seasonal reward window may expire while the activity remains playable. The November 26 overview's Encounter Token window has a stated cutoff of 14 January 2027 at 04:59:59 (UTC+8); verify the live interface for regional/localisation details and later season extensions.\n\nThe official 23 June 2026 developer Q&A confirms the scope of Homestead and Companions: Blissful Retreat restoration and business operation, a separate Beyond Mundane Homestead zone, Retainers drawn from villagers and animals, and a Companion bond/care system. Community guides provide operational details such as named introductory quests, recruitment invitation types and production loops; these are labelled as community-reported and remain subordinate to the in-game quest log and current menus.",
+      "content": "REFERENCE SNAPSHOT — Global Version 2.4, current as of 27 November 2026. Version 2.4 [Across Autumn Waters] includes the 26 November live update introducing the Jianghu Tactics board activity and Bellstrike - Bolt dual-spear Path. The official development description identifies Trialedge Spear as the Light Spear, Peakwane Spear as the Heavy Spear, shared Spear Momentum, and the Lethal state triggered at maximum momentum by a Varied Combo. It names Rainhush Verdict and Windcalm Plunder as the two follow-ups enabled by the relevant Inner Ways.\n\nThe official Version 2.4 overview gives acquisition routes for the two Bellstrike components. The activity and reward windows are date-specific and must not be copied as timeless rules. Version 2.4 also expanded Battle Build saved fields and introduced a bounded Modulated Gear Recovery feature for eligible fully tuned Legendary gear.\n\nAs of 27 November, the latest official patch note identified by this release is a fixes/optimisations update; it does not provide a new global damage formula. Do not infer general balance changes from bug-fix notes. Update this register only when a later official patch or in-game description establishes an actual mechanic change, and preserve earlier campaign snapshots.\n\nVERSION 2.4 PATCH CHECK — 29 NOVEMBER 2026: the official 13 November Path Balance Adjustment notice contains specific changes to gear recovery, set switching, tuning/cooldowns, Battle Build fields, catch-up progression and named Martial Art/Inner Way interactions. The 26 November Version 2.4 update overview introduces Jianghu Tactics and Bellstrike - Bolt, alongside current seasonal progression material. The 26 November announcement also unlocked Solo Mode Level through Level 19 while keeping Character Level and Gear Level caps at Level 100. Keep those three ceilings separate; the level-cap announcement does not provide additional numerical rewards or talent effects by itself. The official 27 November patch notice lists targeted fixes/optimisations; it does not announce a new universal damage or resource formula. It reports corrections for Ebon Scales wrist VFX looping and Victory Cutscene face blur; Basic Talents failing to activate after Solo Mode Level 19; the Jianghu Tactics tutorial freezing on mobile; the Embearor Throne toy being unusable in Guild Base; and open-world chess/board games being unplayable. Treat these as defects corrected by the notice, not intentional mechanics, unlock restrictions or new balance modifiers. The same notice says selected platform prices were adjusted because of Bolivian Boliviano exchange-rate fluctuations; that is a platform-store pricing notice, not an in-game currency conversion or character-resource rule. Keep all balance values attached to their named skill, target category and mode. Do not project Arena, Guild War, Perception Forest or non-Arena modifiers into one another.\n\nThe official update overview describes Jianghu Tactics as a permanent, seasonally updated activity. A seasonal reward window may expire while the activity remains playable. The November 26 overview's Encounter Token window has a stated cutoff of 14 January 2027 at 04:59:59 (UTC+8); verify the live interface for regional/localisation details and later season extensions.\n\nThe official 23 June 2026 developer Q&A confirms the scope of Homestead and Companions: Blissful Retreat restoration and business operation, a separate Beyond Mundane Homestead zone, Retainers drawn from villagers and animals, and a Companion bond/care system. Community guides provide operational details such as named introductory quests, recruitment invitation types and production loops; these are labelled as community-reported and remain subordinate to the in-game quest log and current menus.",
       "enabled": true,
       "extensions": {
         "selectiveLogic": 0,
@@ -4744,7 +4744,7 @@
         "27 November 2026 baseline",
         "patch notes tracking"
       ],
-      "name": "WWM.158 | VERSION 2.4 CHANGE REGISTER AND TEMPORAL SAFEGUARDS",
+      "name": "WWM.158 | PATCH CHANGE REGISTER AND TEMPORAL SAFEGUARDS",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,
@@ -6289,7 +6289,7 @@
       "case_sensitive": false,
       "comment": "WWM.210 | CHARACTER LEVEL, SOLO MODE LEVEL AND PROGRESSION TRACKS",
       "constant": false,
-      "content": "Character Level/EXP and Solo Mode Level are distinct progression labels from gear tier, Martial Art development, Mystic Skill Enlightenment, Inner Way progression, profession rank and region access. Record which track is changing and what activity or reward advances it. Do not collapse them into one universal level.\n\nUse the active character screen for current level, experience, catch-up status, breakthrough requirements and current cap. The Version 2.4 official balance notice describes a 400% Character EXP gain-rate boost for characters between Lv. 96 and Lv. 99 while Level Catch-up status is active. This is a specific catch-up rule under that update, not a permanent growth multiplier for every character or all progression systems.\n\nA level-up or breakthrough is recorded only when the actual requirement is met. Do not invent EXP amounts, levels or hidden gates. A new level does not automatically unlock every Basic Talent, Martial Art skill, gear tier or region.",
+      "content": "Character Level/EXP and Solo Mode Level are distinct progression labels from gear tier, Martial Art development, Mystic Skill Enlightenment, Inner Way progression, profession rank and region access. Record which track is changing and what activity or reward advances it. Do not collapse them into one universal level.\n\nUse the active character screen for current level, experience, catch-up status, breakthrough requirements and current cap. The official 26 November 2026 announcement unlocked Solo Mode Level through Level 19 while the Character Level and Gear Level caps remained at Level 100. These are separate progression ceilings: reaching Solo Mode Level 19 does not raise either of the other two caps. Do not infer an additional stat bonus, talent grant or unlock condition from the cap announcement alone; use the current character screen for the exact breakthrough and reward state. The Version 2.4 official balance notice describes a 400% Character EXP gain-rate boost for characters between Lv. 96 and Lv. 99 while Level Catch-up status is active. This is a specific catch-up rule under that update, not a permanent growth multiplier for every character or all progression systems.\n\nA level-up or breakthrough is recorded only when the actual requirement is met. Do not invent EXP amounts, levels or hidden gates. A new level does not automatically unlock every Basic Talent, Martial Art skill, gear tier or region.",
       "enabled": true,
       "extensions": {
         "selectiveLogic": 0,
@@ -6347,7 +6347,7 @@
     },
     {
       "case_sensitive": false,
-      "comment": "WWM.212 | VERSION 2.4 JIANGHU TACTICS ENTRY AND CLAIM WINDOWS",
+      "comment": "WWM.212 | JIANGHU TACTICS ENTRY AND CLAIM WINDOWS",
       "constant": false,
       "content": "Jianghu Tactics is a permanent board-strategy activity introduced in the 26 November Version 2.4 live update and described as seasonally updated. Its unlock condition, entry path, board rules and reward windows are separate from the player's ordinary world quests and Martial Art progression. Use the current activity UI for the exact entry requirement.\n\nThe activity's reward window may be time-limited even though the mode itself is permanent. The Version 2.4 update overview described a reward window using Encounter Tokens through a stated January 2027 cutoff. Do not treat the reward window as an ongoing entitlement after expiry, or assume every board match grants the same reward.\n\nTrack board completion, score/result, eligible token/reward, claim status and expiry separately. A tutorial or mobile client bug fix does not alter the core board rules. Keep board-state actions within the activity and do not import them into open-world combat.\n\nThe official November 26 overview states that the activity is permanent and seasonally updated. It describes more than 60 Pieces with distinct Martial Arts, upgradeable ranks and tactical formations; Synergy bonds; more than 200 Variables selected across several rounds; and an activity economy using Coins, Interest and Chess Skill EXP. Available activity formats include multiplayer, AI Battles and Ingenious Game stages. These are separate match-state elements, not the player character's combat inventory or progression tracks.\n\nThe Version 2.4 Encounter Token reward window is reported to end on 14 January 2027 at 04:59:59 (UTC+8). The mode itself does not end at that time. Keep match completion, token eligibility, token claim, Anniversary Shop use and expiry separate. A match after the event cutoff may remain playable without granting the expired seasonal token reward.\n\nCurrent community guides report that entry requires Character Level 10 and the Qinghe Main Chapter \"Another New Wing\", through the Events screen. Mark this as community-reported and always defer to the active quest journal and Events interface. The official overview does not publish the complete Piece catalogue, Variables or a full rules engine; never invent their values or resolve unlisted effects from generic auto-battler assumptions.",
       "enabled": true,
@@ -6363,7 +6363,7 @@
         "Jianghu Tactics reward",
         "activity availability"
       ],
-      "name": "WWM.212 | VERSION 2.4 JIANGHU TACTICS ENTRY AND CLAIM WINDOWS",
+      "name": "WWM.212 | JIANGHU TACTICS ENTRY AND CLAIM WINDOWS",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,
@@ -6437,7 +6437,7 @@
     },
     {
       "case_sensitive": false,
-      "comment": "WWM.215 | VERSION 2.4 PATCH NOTES: FIXES VERSUS MECHANIC CHANGES",
+      "comment": "WWM.215 | PATCH NOTES: FIXES VERSUS MECHANIC CHANGES",
       "constant": false,
       "content": "Distinguish a balance adjustment from a bug fix, optimisation, cosmetic correction, availability update or pricing notice. The official 27 November 2026 Version 2.4 patch notes list fixes involving the Ebon Scales wrist visual, Victory Cutscene face blur, Basic Talents after Solo Mode Level 19, the Jianghu Tactics mobile tutorial, a Guild Base toy and open-world chess/board-game availability, plus a platform pricing adjustment.\n\nA fix that restores intended functionality does not, by itself, create a new ability, change a combat formula or alter every user's progression. A bug fix can be important for campaign continuity if the previous behaviour was blocked, but record its scope precisely. Do not claim a global balance change when the published note only lists a targeted fix.\n\nWhen updating the lorebook after a patch, record date, game version, relevant system, exact affected feature and whether the change alters mechanics or only corrects implementation. Preserve historical snapshots for campaigns set before the fix.",
       "enabled": true,
@@ -6452,7 +6452,7 @@
         "Version 2.4 November 27 patch",
         "bug fix distinction"
       ],
-      "name": "WWM.215 | VERSION 2.4 PATCH NOTES: FIXES VERSUS MECHANIC CHANGES",
+      "name": "WWM.215 | PATCH NOTES: FIXES VERSUS MECHANIC CHANGES",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,
@@ -6690,7 +6690,7 @@
     },
     {
       "case_sensitive": false,
-      "comment": "WWM.223 | V2.4 PATH BALANCE: INKWELL FAN, EMPTY PEAK AND THUNDEROUS BLOOM",
+      "comment": "WWM.223 | PATH BALANCE: INKWELL FAN, EMPTY PEAK AND THUNDEROUS BLOOM",
       "constant": false,
       "content": "The official 13 November 2026 Version 2.4 Path Balance Adjustment notice gives the following specific Inkwell Fan and Inner Way changes. For Jadebreak applied by Jadewind Shield, the 10% bonus damage dealt by projectile or heavy-attack follow-up skills against Boss Units was moved to the same multiplier layer as other specific-unit bonus-damage effects, so general damage boosts no longer dilute it. Moonlit Startle hitting a non-player enemy directly upgrades to Moonlit Startle: EX; its former non-player bonus is folded into the EX base damage, not applied as another multiplier. The second stage of Withered Peak can interrupt Moonlit Startle and blink the user back to the Water Clone.\n\nThe Inkwell Fan talent previously named Low-Qi Follow-up Boost is renamed Heavy Attack Follow-up Boost. For Moonlit Startle hitting Low-Qi targets, the +30% Critical Rate effect becomes +15% Critical DMG, and the extra 5 Qi Damage per strike applies only to Low-Qi Player Targets. Against Non-Player Targets, Moonlit Startle instead inflicts Empty Peak, which increases Qi Damage taken from the applier by 5% and applies Qi Anomaly during its duration. Keep Player, Low-Qi Player, Non-Player and Boss target definitions distinct; the same attack can have different effects by target category.\n\nThe same notice changes Inner Way Thunderous Bloom. Spring Thunder's former +15% HP Damage bonus on heavy attacks, heavy follow-ups, light attacks and projectile skills is replaced by +10 Physical Penetration and +10 Silkbind Penetration. The former Tier 4 effect moves to Tier 1; the new Tier 4 effect adds 10 more points to the penetration values. Tier 6 restores one Spring Thunder stack when hitting a target affected by Qi Anomaly; the notice lists Qi Imbalance, Bone Corrosion and Empty Peak as Qi Anomaly states for this interaction.\n\nThese are named Version 2.4 adjustments, not universal formula changes. Apply only to the relevant Path, talent, skill, target category and Inner Way tier. Do not apply a player-target bonus to an NPC or assume every Qi-related state counts as Qi Anomaly. For later patches, check the current in-game description.",
       "enabled": true,
@@ -6709,7 +6709,7 @@
         "Thunderous Bloom",
         "Spring Thunder"
       ],
-      "name": "WWM.223 | V2.4 PATH BALANCE: INKWELL FAN, EMPTY PEAK AND THUNDEROUS BLOOM",
+      "name": "WWM.223 | PATH BALANCE: INKWELL FAN, EMPTY PEAK AND THUNDEROUS BLOOM",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,
@@ -6723,7 +6723,7 @@
     },
     {
       "case_sensitive": false,
-      "comment": "WWM.224 | V2.4 PATH BALANCE: SNOWPARTING BLADE, PHALANXBANE AND INNER WAYS",
+      "comment": "WWM.224 | PATH BALANCE: SNOWPARTING BLADE, PHALANXBANE AND INNER WAYS",
       "constant": false,
       "content": "The official 13 November 2026 Version 2.4 balance notice gives several mode- and target-specific changes. For Snowparting Blade, the Special Skill Boost talent's +12% HP damage taken during Dread becomes a proportional increase to Physical Damage and Stonesplit Damage taken. In non-Arena modes, Dread duration extended by General's Bane: Stab against multiplayer bosses changes from 6 seconds to 10 seconds. Do not reinterpret this as a universal +12% multiplier or apply the boss duration to Arena.\n\nFor Phalanxbane Blade, Soul Burning gains a second-stage Total Annihilation: Soul in non-Arena modes while Iron Guards is active: tapping the skill again during a charge unleashes the enhanced hit, with damage equivalent to Total Annihilation: Supreme, and refreshes Iron Guards. This does not imply the same follow-up is available in Arena or without the Iron Guards state.\n\nInner Way Frost-Clad Night's Tier 4 Anxi Army Assist triggered by Snowbreak Spring during Inner Passion now gains a 40% damage boost against Non-Player Units. Tier 6 Forgetfulness cooldown becomes 5.5 seconds. Inner Way Echoes of Oblivion gains a Tier 6 effect: in non-Arena environments, hitting with Greed Bane: Soul at Special Skill Stage 2 also triggers light-attack on-hit effects.\n\nThese changes retain their exact named prerequisites: Martial Art, skill, Inner Way tier, target category and mode. Do not generalise Non-Player Unit bonuses to player opponents, or non-Arena effects to Arena. A skill name appearing in a patch note does not prove that the player owns it, has unlocked the relevant tier, or has equipped the associated Inner Way.",
       "enabled": true,
@@ -6743,7 +6743,7 @@
         "Frost-Clad Night",
         "Echoes of Oblivion"
       ],
-      "name": "WWM.224 | V2.4 PATH BALANCE: SNOWPARTING BLADE, PHALANXBANE AND INNER WAYS",
+      "name": "WWM.224 | PATH BALANCE: SNOWPARTING BLADE, PHALANXBANE AND INNER WAYS",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,
@@ -6757,7 +6757,7 @@
     },
     {
       "case_sensitive": false,
-      "comment": "WWM.225 | V2.4 PERCEPTION FOREST SKILL AND INNER WAY CHANGES",
+      "comment": "WWM.225 | PERCEPTION FOREST SKILL AND INNER WAY CHANGES",
       "constant": false,
       "content": "The official 13 November 2026 Version 2.4 balance notice lists several Perception Forest-specific adjustments. Apply them only when the selected activity is Perception Forest and the named Martial Art, Mystic Skill or Inner Way condition is met.\n\nHeavenquaker Spear's Inner Way grants Tenacity and 60% damage reduction during Sober Sorrow. Unfettered Rope Dart's Inner Way restores one Token of Gratitude when Burn and Bury is cast. Phalanxbane Blade's Inner Way accelerates Soul Burning's entry into its enhanced state and increases Soul Burning damage by 50%. Raging Waves grants +10 base Physical Attack when equipped. Twilight Rage uses a 70% Max HP threshold: above 70%, Physical Attack increases by 10%; at or below 70%, damage taken decreases by 10%.\n\nSnowprint Step's Inner Way causes Cloud Steps to refund one Charge and grant a shield equal to 25% Max HP for 10 seconds, with a 10-second trigger limit. While the shield is active, each surviving enemy within 5 metres adds a further 2% damage-taken reduction. Heal - Rare's healing bonus is corrected from 18% to a 30% Healing Boost effect. These values belong to the Perception Forest version of the effects described by the notice; do not assume they replace every mode's effect text.\n\nMystic Skill Shattered Form is accelerated and now inflicts Silence for 6 seconds on hit, preventing Mystic Skill use. Fiery Kite expands its fire zone, extends the Cloud Steps restriction while inside the zone and applies a one-time 3-second Immobilize when traversing it. Guardian Palm's Guardian's Beacon damage increase is capped when cast from above a certain height and gains Tenacity Break, allowing a knockdown against Tenacity. Disorientation gains 20% base damage and applies 70% Healing Reduction for 7 seconds on hit.\n\nThe exact interaction still depends on target type, mode, state, hit confirmation and immunity/cleanse rules. A listed effect does not establish a hit, bypass all defenses or grant ownership. If the campaign is not simulating Perception Forest, do not apply these mode-specific changes to ordinary open-world scenes.",
       "enabled": true,
@@ -6778,7 +6778,7 @@
         "Guardian Palm",
         "Disorientation"
       ],
-      "name": "WWM.225 | V2.4 PERCEPTION FOREST SKILL AND INNER WAY CHANGES",
+      "name": "WWM.225 | PERCEPTION FOREST SKILL AND INNER WAY CHANGES",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,
