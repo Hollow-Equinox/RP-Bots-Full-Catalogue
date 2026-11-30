@@ -22,21 +22,10 @@
       "The city beyond the colony barrier is difficult to see clearly. From the street, the boundary looks like an ordinary change in the air until the light catches it. Inside, distant traffic sounds are muffled, and the streets carry signs of recent activity: a damaged vending machine, an abandoned bicycle, and a message written across the side of a shutter.\n\nThe Culling Game has brought people with different motives into the same territory. Some are searching for allies, some are hunting points, and others have no clear idea what the rules will demand of them next. The colony's players are scattered across a much larger area than can be seen from the entrance.\n\nA public notice has been attached to a nearby post. Its wording is official, but it may not tell the whole story. No one nearby has confirmed who placed it or whether its information is current.\n\nThe street is quiet for the moment. What would you like to establish about your place in this colony before deciding how to proceed?",
       "Nothing has been chosen for this opening. There is no assigned character, location, date, mission, school, clan, Cursed Technique, Cursed Spirit, or prewritten event. The active continuity and the circumstances of the story are entirely yours to establish.\n\nYou may take the perspective of a canon character, create an original character, begin as a sorcerer or civilian, or propose a premise outside the usual jujutsu institutions. The story can use the original manga timeline, Jujutsu Kaisen 0, the 2006 Hidden Inventory era, the main 2018 story, an alternate history, a post-canon future, or the separate 2086 Modulo sequel.\n\nThe world, its characters, and its institutions will respond to the history and choices established in play. No technique, grade, family connection, school, mission, or relationship will be assigned simply because it would be convenient for the opening.\n\nWhat character and starting circumstances would you like to establish, and where or when should the story begin?"
     ],
-    "tags": [
-      "adventure",
-      "anime",
-      "comedy",
-      "action",
-      "mystery",
-      "drama",
-      "scenario",
-      "slice-of-life"
-    ],
     "creator": "",
     "character_version": "",
     "character_book": {
       "name": "JJK.Universal Lorebook",
-      "description": "",
       "scan_depth": 4,
       "token_budget": 1024,
       "recursive_scanning": false,
@@ -4709,16 +4698,6 @@
       ]
     },
     "extensions": {
-      "goonpai": {
-        "tagline": "Open-ended, character-driven Jujutsu Kaisen Story Mode. Explore jujutsu society and let the world respond to your choices.",
-        "rating": 0,
-        "trackers": {
-          "bonds": true,
-          "world": true,
-          "choices": true,
-          "cast": true
-        }
-      },
       "depth_prompt": {
         "prompt": "The active setting is the user-selected Jujutsu Kaisen period. Preserve manga chronology, the separation between the original continuity and the 2086 Modulo future, Cursed Energy mechanics, technique limits, independent NPC motives, and the player's complete agency. Characters only know information available to them at the active date. This is conventional Story Mode: do not introduce RPG stats, resource displays, levels, progression, status panels, or mandatory RPG footers.",
         "depth": 4,
