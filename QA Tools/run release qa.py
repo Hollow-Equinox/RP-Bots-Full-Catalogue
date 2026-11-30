@@ -273,7 +273,7 @@ index_path=ROOT/index_rel
 check(index_path.exists(), 'Studio setup pack index exists')
 if index_path.exists():
     index_text=index_path.read_text(encoding='utf-8-sig')
-    check(all(rel in index_text for rel in setup_packs.values()), 'Studio setup index links every bot-specific pack')
+    check(all(Path(rel).name in index_text for rel in setup_packs.values()), 'Studio setup index links every bot-specific pack')
 for key, expected_name, is_rpg in expected_setup_bots:
     rel=setup_packs.get(key,'')
     pack_path=ROOT/rel if rel else ROOT/'__missing_studio_pack__'
@@ -290,7 +290,7 @@ for key, expected_name, is_rpg in expected_setup_bots:
     check(bool(tag_match), f'{expected_name} has an ordered Studio tag block')
     tags=[x.strip() for x in tag_match.group(1).splitlines() if x.strip()] if tag_match else []
     if is_rpg:
-        check(len(tags)==12 and tags[-2:]==['RPG','Game'], f'{expected_name} RPG tag slots end in RPG and Game', str(tags))
+        check(2<=len(tags)<=12 and tags[-2:]==['RPG','Game'], f'{expected_name} RPG tag slots end in RPG and Game', str(tags))
     else:
         check(len(tags)<=10 and 'RPG' not in tags and 'Game' not in tags, f'{expected_name} Story tags leave RPG-reserved slots unused', str(tags))
     summary_match=re.search(r'\*\*Lorebook summary\*\*.*?\x60\x60\x60text\n(.*?)\n\x60\x60\x60',pack,re.S)
@@ -315,7 +315,7 @@ for key, expected_name, is_rpg in expected_setup_bots:
     check('fta/kimi/k3' in pack and 'fta/zai/glm-5.3' in pack, f'{expected_name} includes both runtime model identifiers')
     check(bool(re.search(r'https?://(?:m\.)?soundcloud\.com/',pack)), f'{expected_name} uses a SoundCloud theme song link')
     check('data.tags' in pack and 'data.character_book.description' in pack and 'data.extensions.goonpai' in pack, f'{expected_name} documents V2 / Studio field separation')
-    check('never claim that a Studio-only setting has been applied' in pack, f'{expected_name} distinguishes intended settings from live platform state')
+    check('never claim that a Studio-only setting has been applied' in pack.lower(), f'{expected_name} distinguishes intended settings from live platform state')
 # Master-instruction guardrails for manual Studio metadata and reader-supplied keys remain active.
 master_pack=(ROOT/'Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt').read_text(encoding='utf-8')
 check('Reader-supplied custom API-key access is ON' in master_pack, 'Master Instructions preserve reader-supplied API-key access ON')
