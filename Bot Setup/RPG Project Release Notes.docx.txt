@@ -18,7 +18,7 @@ The four WWM source files in the main catalogue and dedicated WWM repository are
 
 ## Studio copy-pack archive
 
-The 29 November Studio Setup Copy Packs archive was not committed. Its counts conflict with the active catalogue sources, and the current authoring baseline excludes configuration copy packs. The broken, unpopulated index and three older family-level setup sheets have been removed from the main catalogue. Do not use the archived copy packs as current Studio instructions.
+The 29 November Studio Setup Copy Packs archive was not committed because its Lorebook counts conflict with active catalogue sources and its Harry Potter attachment guidance requires architecture reconciliation. The broken, unpopulated index and three older family-level setup sheets have been removed from the main catalogue. The current GoonPAI Bot Creation Master Instructions still require bot-specific field-by-field copy packs; rebuilding the twelve packs against current cards and the active manifest remains outstanding. Do not use the archived pack set as current Studio instructions.
 
 This addendum and the current `Bot Setup/Environment Handoff.md` supersede conflicting details in the historical release snapshot below.
 
