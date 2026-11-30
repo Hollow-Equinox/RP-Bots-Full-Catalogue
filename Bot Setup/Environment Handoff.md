@@ -1,25 +1,51 @@
-# RPG / GoonPAI Catalogue — Repository Handoff
+# RPG / GoonPAI Catalogue — Current Repository Handoff
 
 **Last synced:** 30 November 2026  
 **Main source repository:** `Hollow-Equinox/RP-Bots-Full-Catalogue`  
 **Dedicated WWM repository:** `Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook`  
+**Chat-theme repository:** `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes`  
 **Private reference repository:** `Hollow-Equinox/Extra-Files-Dump-Repo`
 
-This document describes what is represented in GitHub and what was deliberately not copied from the previous local working directory. Re-read the live repository trees before continuing; do not rely on local temporary paths from another environment.
+This handoff reflects the active GitHub source files after the 30 November sync. The main repository and `Project Manifest.json` are the catalogue source of truth. Re-read the live repository trees before continuing; do not rely on old local paths, archives, or stale import bundles.
 
-## Main catalogue contents
+## Repository layout and status
 
-The main catalogue contains the active Character Card V2 exports, deployment lorebooks, bot-facing behaviour prompt text, chat themes/assets, project manifest, QA tools, project instructions, and current supporting text sources.
+### Main catalogue
 
-The six RPG card exports each contain their expanded Creator's Notes in `data.creator_notes`. Standalone HTML source copies are in `Bot Setup/Creator Notes/`. The current QA record, based on a direct read-back of the six card JSONs, is `Bot Setup/Creator Notes/Creator_Notes_QA.json`.
+`Hollow-Equinox/RP-Bots-Full-Catalogue` contains the active RPG Character Card V2 exports, deployment lorebooks, bot-facing behaviour prompts, private user-sided master prompts, chat themes/assets, Creator's Notes HTML, project documentation, manifest and static QA tools.
 
-The six Creator's Notes contain approximately 3,279–3,773 plain-text words each, with 19–23 section headings and zero internal project revision labels. The six card JSONs were checked for valid JSON and label contamination. Their embedded Lorebook entry arrays were retained during the notes update.
+The six current RPG card export totals are recorded in `Project Manifest.json` under `main_repository_character_card_entry_counts`:
 
-Pure Harry Potter 1991 — RPG was directly checked and its complete card export contains zero occurrences of “Ancient Magic”. The 1890 and Hybrid HP configurations retain their applicable Ancient Magic material.
+| RPG card | Current embedded Lorebook entries |
+|---|---:|
+| Genshin Impact — RPG | 423 |
+| Harry Potter 1991 — RPG | 629 |
+| Hogwarts Legacy 1890 — RPG | 789 |
+| Harry Potter Hybrid 1991 — RPG | 885 |
+| Jujutsu Kaisen — RPG | 352 |
+| My Hero Academia — RPG | 484 |
 
-### Private user-sided master prompt text
+These current card totals are not interchangeable with totals from older audited-import ZIPs. Do not replace the six current GitHub card exports with a dated ZIP snapshot.
 
-These are the current player-side text sources. They are intended for the user's own context and must not be copied into deployed bot fields:
+The six RPG Creator's Notes are expanded, styled HTML dossiers. The six standalone HTML source copies are under `Bot Setup/Creator Notes/`, alongside `Creator_Notes_QA.json`. Their private player-only starting grants are not embedded in Creator's Notes or deployed NPC/canon-character fields.
+
+### Current lorebook architecture and entry counts
+
+| Setting | RPG System | Universal / factual reference | Additional timeline sources |
+|---|---:|---:|---|
+| Genshin Impact | 164 | 259 | None; the Universal book is shared by Story and RPG |
+| Jujutsu Kaisen | 165 | 187 | Modulo remains a separate 2086 continuity branch |
+| My Hero Academia | 165 | 319 | One integrated Universal reference; Story does not receive the RPG System |
+| Harry Potter | 185 shared mechanics entries | 399 | 1991 timeline: 73; 1890 timeline: 206; Hybrid bridge: 23 |
+| Where Winds Meet | 226 | 209 | Use WWM-native progression; do not add generic Total Level 20 mechanics |
+
+Harry Potter standalone factual masters contain 473 entries for 1991, 606 for 1890 and 680 for Hybrid. The non-hybrid 1991 RPG card contains its campaign-safe mechanics variant and has zero Ancient Magic or Ancient Mana references. The 1890 and Hybrid campaigns establish Ancient Magic; the presence of an index does not itself grant a character attunement or ownership. Personal opt-out and global-off rules remain separate.
+
+Story bots receive factual setting references only. RPG System Lorebooks and RPG behaviour prompts attach only to their respective RPG bots. Reference presence never grants ownership of a Quirk, technique, Vision, spell, weapon, relationship or other character-specific ability.
+
+### Private user-sided master prompts
+
+The current player-side text sources are kept separate from deployed bot prompts:
 
 - `Bots/Generic/Behavior Prompts/Ge.User-Sided RPG Master Behavior Prompt.txt`
 - `Bots/Genshin Impact/Behavior Prompts/GI.User-Sided RPG Master Behavior Prompt.txt`
@@ -28,55 +54,65 @@ These are the current player-side text sources. They are intended for the user's
 - `Bots/My Hero Academia/Behavior Prompts/MHA.User-Sided RPG Master Behavior Prompt.txt`
 - `Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt`
 
-The first five include a player-only high-power starting block. The WWM master carries a cross-setting user-side starting rule and WWM-native procedures. None of these private grants should be copied to NPCs, canon characters, Character Cards, Creator's Notes, deployed System Prompts, or deployment Lorebooks.
+These contain the player's own starting profiles and personal procedures. They must not be copied into deployed System Prompts, Character Cards, Creator's Notes, deployment Lorebooks, NPCs or canon characters. The WWM prompt uses WWM-native progression and its own player-only start.
 
-### Project documentation and source material
+The main catalogue also includes the compact WWM bot-sided deployment prompt at `Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt`.
 
-Current textual companions for the project instructions, private source/dependency mapping, and release notes are under `Bot Setup/`. Current WWM and HP prompt-only source texts, Creator's Notes, naming policy, and static QA are also represented there.
+### WWM repository synchronization
 
-Text companion files ending in `.docx.txt` are the current textual source when they disagree with the older binary `.docx` file beside them. The binary DOCX copies in the repository were not replaced during this sync because the GitHub file workflow available in the prior environment could not transfer their local binary bytes. Do not mistake those older DOCX binaries for the current text revision.
+The four current WWM source files are maintained in both repositories and have matching Git blob content:
 
-## Dedicated Where Winds Meet repository
+- `Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt`
+- `Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt`
+- `Deployment Lorebooks/WWM.RPG System Lorebook.json` — **226 entries**
+- `Deployment Lorebooks/WWM.Universal Lorebook.json` — **209 entries**
 
-The dedicated repository contains the matching WWM source set:
+In the main catalogue, these files are under `Bots/Where Winds Meet/`. The dedicated WWM README records the corrected 226/209 counts. Older 229-entry System Lorebook copies and older prompt text are superseded. Internal "Model 1" labels were removed from the active WWM prompt text and filenames remain version-neutral.
 
-- `Deployment Lorebooks/WWM.RPG System Lorebook.json` — 229 entries.
-- `Deployment Lorebooks/WWM.Universal Lorebook.json` — 209 entries.
-- `Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt` — bot-facing prompt.
-- `Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt` — private user-side master.
+Keep the RPG System Lorebook and factual Universal Lorebook separate. Keep the user-sided master separate from the bot-sided prompt.
 
-The same current WWM deployment Lorebooks and both behaviour prompt text sources are represented in the main catalogue under `Bots/Where Winds Meet/`. WWM Universal remains factual setting reference; do not move RPG mechanics into that Universal book.
+### Chat themes and private reference material
 
-## Private Lyozes reference material
+- `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes` remains the dedicated theme repository for the current Genshin, JJK and MHA CSS themes and their approved background assets. Matching theme files are also included in the main catalogue; the separate theme repository is an intentional source mirror, not a ZIP archive.
+- Keep `Hollow-Equinox/Extra-Files-Dump-Repo` private. Its Lyozes saved-page reference, page assets and reference image are unique source/reference material for the Creator's Notes design. Do not make this repository public.
 
-Keep `Hollow-Equinox/Extra-Files-Dump-Repo` private. It contains the Lyozes saved-page reference, assets and screenshot used to understand the Creator's Notes example. Do not make this repository public.
+## Project documentation and QA
 
-The original MHTML capture and local rendered page images are not required as active catalogue files; the private reference repository already contains the saved-page HTML/assets and reference image.
+The current text companions for the GoonPAI bot-creation instructions, RPG file-creation instructions, private source/dependency mapping and release notes are under `Bot Setup/` as `.docx.txt` files. Use those text companions as the current text source when they differ from the older binary `.docx` copies. The release-notes text begins with a 30 November correction that supersedes the historical 29 November snapshot.
 
-## What was deliberately not copied from local scratch storage
+Static QA tools are under `QA Tools/`:
 
-The previous local runtime also contained temporary renders, page PNGs/montages, extracted HTML fragments, superseded WWM Lorebook drafts, and dated ZIP archives. These are not authoritative source files and were not copied wholesale.
+- `README.md`
+- `Static_QA.json`
+- `run release qa.py`
 
-In particular:
-- The older catalogue ZIP is not a current repository snapshot and should not be used to replace the live main branch.
-- The older WWM source bundle is superseded by the current 229-entry / 209-entry sources now committed to both repositories.
-- The audited import ZIP is redundant with the individual current Character Card V2 JSON files in the main repository.
-- The old QA report from the earlier November baseline is historical and is not the current release QA.
-- The Studio copy-pack ZIP and complete project-documentation ZIP remain in the previous ChatGPT Library/local handoff artifacts; their useful text sources are represented individually where possible. Do not assume the ZIP archives themselves are in GitHub.
+The QA script checks static package integrity, JSON parsing, Lorebook structure, prompt limits, manifest entries and setting-specific consistency. It does not prove that a live GoonPAI import, Studio control, account permission or runtime model interaction works.
 
-## Remaining verification / work
+The current manifest records a 28,000-character effective reading window for bot-side deployment prompts. The external-API user custom prompt may store up to 120,000 characters, but the effective model reading window remains approximately 28,000; place essential player-side rules near the beginning.
 
-1. Re-read both GitHub trees and verify the four WWM files in the dedicated repository match the main catalogue.
-2. Continue static QA on the six player-only starting packages, especially the setting-specific interpretation of JJK and MHA powers and the WWM progression model.
-3. Re-check the HP campaign gating rules whenever prompts or card files change. Pure 1991 must remain free of Ancient Magic material.
-4. If exact visual DOCX parity is required, replace the older binary DOCX files using the original current DOCX files from the user's Library or another local checkout. Until then, use the current `.docx.txt` companions as the source of truth.
-5. Keep live GoonPAI imports, Studio checks, account checks, API permission checks and GLM/Kimi runtime playtests out of the routine checklist unless the user specifically requests a separate live task.
+## Removed or deliberately excluded material
+
+- The incomplete/dated ZIP archives are not committed to the active repositories. When an archive's constituent files already exist individually, use the individual GitHub sources rather than uploading a redundant ZIP.
+- The 29 November Studio Setup Copy Packs ZIP was not committed. Its bot/lorebook counts conflict with the active catalogue (including Genshin, JJK, MHA and HP figures), and the current authoring baseline excludes configuration copy packs. The broken index and three older family-level Studio setup sheets were removed from the main repository.
+- The audited bot-import ZIP and full-catalogue ZIP are redundant/historical relative to the individual source files. Do not use them to overwrite the active repository.
+- The older WWM source bundle is superseded by the current four synchronized source files. Do not commit the WWM source bundle ZIP.
+- Temporary renders, screenshot montages, extracted MHTML fragments, superseded drafts and older QA reports are not active source files.
+- The private Lyozes reference material remains in the separate private repository.
+
+No ZIP archives are needed in the active source repositories. Do not create a ZIP merely to duplicate a set of files already represented individually.
+
+## Remaining work and operating boundaries
+
+1. Continue static QA on the six private player-side starting profiles. In particular, review setting-specific interpretation of JJK and MHA power packages and WWM's native progression model.
+2. Re-check the Harry Potter campaign gating rules whenever HP prompts, cards or Lorebooks change. Pure non-hybrid 1991 must remain completely free of Ancient Magic references; 1890 and Hybrid retain their separate campaign establishment and personal-attunement rules.
+3. If exact editable Word-document parity is required, replace the older binary DOCX copies with current DOCX source files. Until then, the adjacent `.docx.txt` companions are the current text sources.
+4. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested.
 
 ## Core rules
 
-- No internal project revision/model numbers in active filenames, lorebook names, entry names, prompt titles, metadata, or deployed content.
-- Keep prompts self-contained.
-- Keep user-sided OP starts separate from deployed bot prompts and all NPC/canon characters.
-- Keep pure HP 1991 isolated from Ancient Magic.
+- Keep prompts self-contained; do not rely on another prompt, hidden index or external document to supply essential behaviour.
+- Do not add internal project Model or Revision numbers to active filenames, Lorebook names, entry names, prompt titles, metadata or deployed content.
+- Keep user-sided player grants separate from deployed bot behaviour and from NPC/canon characters.
+- Keep pure Harry Potter 1991 isolated from Ancient Magic; do not add Ancient Magic discussion or exclusion language to that bot's configuration.
+- Preserve setting-specific terminology, ownership rules and progression systems. Do not force a generic high-power framework into settings that use a different progression model.
 - Keep the private reference repository private.
-- Do not add standalone assistant-created credits/source Markdown files to chat-theme folders.
