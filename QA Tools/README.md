@@ -2,7 +2,7 @@
 
 These tools perform static package checks only. They validate JSON parsing, lorebook metadata, required reference-index placement, manifests and SHA-256 checksums. They also enforce the 28,000-character maximum on the `data.system_prompt` field of every deployed bot-card JSON export. They do not run a live GoonPAI session, invoke a runtime model or perform a live chat test.
 
-The 24,000-character cap applies to deployed card prompt fields, not authoring-master behaviour-prompt DOCX files or their text companions. Keep those source masters intact unless an authoring limit is separately specified.
+The 28,000-character effective-reading-window check applies to deployed card prompt fields, not authoring-master behaviour-prompt DOCX files or their text companions. GoonPAI field storage may allow a higher limit, but essential bot instructions must remain within the observed 28,000-character reading window. Keep those source masters intact unless an authoring limit is separately specified.
 
 From the extracted catalogue root, run:
 
