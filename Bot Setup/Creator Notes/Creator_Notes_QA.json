@@ -1,0 +1,62 @@
+{
+  "updated_at": "2026-11-30",
+  "modified_card_count": 6,
+  "unchanged_story_cards": 6,
+  "creator_notes": {
+    "Genshin Impact": {
+      "html_characters": 33196,
+      "plain_characters": 25899,
+      "approximate_words": 3627,
+      "section_headings": 21,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0
+    },
+    "Harry Potter 1991": {
+      "html_characters": 32450,
+      "plain_characters": 25411,
+      "approximate_words": 3523,
+      "section_headings": 21,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0
+    },
+    "Harry Potter Hybrid 1991": {
+      "html_characters": 29112,
+      "plain_characters": 23239,
+      "approximate_words": 3304,
+      "section_headings": 20,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0
+    },
+    "Hogwarts Legacy 1890": {
+      "html_characters": 30438,
+      "plain_characters": 23734,
+      "approximate_words": 3279,
+      "section_headings": 19,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0
+    },
+    "Jujutsu Kaisen": {
+      "html_characters": 31952,
+      "plain_characters": 25381,
+      "approximate_words": 3575,
+      "section_headings": 21,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0
+    },
+    "My Hero Academia": {
+      "html_characters": 34352,
+      "plain_characters": 26897,
+      "approximate_words": 3773,
+      "section_headings": 23,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0
+    }
+  },
+  "source": "Verified directly from the six RPG Character Card V2 exports on the main catalogue repository."
+}
