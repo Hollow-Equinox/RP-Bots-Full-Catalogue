@@ -343,6 +343,11 @@
       "git_blob_sha": "e9bcb6f85e7c97bb1d91750669c504c22e6c435f"
     },
     {
+      "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
+      "size_bytes": 2288,
+      "git_blob_sha": "c92861594831ed8eb202c5a817e06022850c3bca"
+    },
+    {
       "path": "Bot Setup/JJK Studio Setup.md",
       "size_bytes": 9084,
       "git_blob_sha": "f6fadf3a6eff5cff0f389c47c51dc745807f1b1b"
@@ -1754,7 +1759,7 @@
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 84,
+  "files_inventory_count": 85,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
@@ -1769,5 +1774,6 @@
     "universal_entries": 209,
     "sync_status": "The four WWM source files match between the main and dedicated repository at the release commit."
   },
-  "release_updated_at": "2026-11-30"
+  "release_updated_at": "2026-11-30",
+  "studio_setup_pack_index": "Bot Setup/GoonPAI Studio Setup Packs - Index.md"
 }
