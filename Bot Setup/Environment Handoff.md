@@ -116,12 +116,24 @@ The existing book already covers the recent substantive material relevant to the
 
 Official sources checked: [Version 7.2 Update Details](https://genshin.hoyoverse.com/en/news/detail/167187); [Miliastra Wonderland web event, 27 November](https://genshin.hoyoverse.com/en/news/detail/167477); [Official Threads account event, 27 November](https://genshin.hoyoverse.com/en/news/detail/167454); [Zibai character notes, 22 November](https://genshin.hoyoverse.com/en/news/detail/167394); [Linnea character notes, 22 November](https://genshin.hoyoverse.com/en/news/detail/167398); [official news page](https://genshin.hoyoverse.com/en/news/).
 
+## Private player-side starting-profile QA — 30 November 2026
+
+Completed static review of all six user-sided master prompts. Each profile is explicitly private to the human user's Player Character, applies once per campaign, and forbids copying its grants into bot prompts, Character Notes, Creator's Notes, Character Cards or deployment Lorebooks.
+
+- **Generic:** all player-usable Reference Ability and Mastery entries at Total Level 20; Raw / Universal Mana Nature.
+- **Genshin:** all player-usable Reference Ability and Mastery entries at Total Level 20; Raw / Universal Nature is kept separate from Visions, Gnoses, Delusions, Dragon Sovereign power and Traveler resonances.
+- **Harry Potter:** the eleven Ancient Magic Abilities and five Masteries at Total Level 20 only in Ancient-Magic-enabled 1890 or Hybrid campaigns; pure non-hybrid 1991 remains outside that package.
+- **Jujutsu Kaisen:** Cursed Technique and Jujutsu Mastery index package at Total Level 20; no invented elemental Cursed Energy Nature; Limitless/Six Eyes is limited to compatible original-character or alternate-universe premises.
+- **My Hero Academia:** Quirk Technique and Physical Mastery index package at Total Level 20; composite-Quirk compatibility is a private Player Character premise; One For All remains distinct from All For One and cannot be assigned over a fixed-canon owner.
+- **Where Winds Meet:** added the missing player-only high-power start to the WWM user-sided master. It uses native Character Level and Solo Mode Level separately, plus Martial Arts, Mystic Skills, Inner Ways, gear progression and Gear Attuning/active affixes; no cumulative Total Level 20 track is introduced.
+
+Checked all twelve current Character Card V2 exports for leakage of the private profile blocks; none was found. This was static source review only, not a live API or GoonPAI runtime test.
+
 ## Remaining work and operating boundaries
 
-1. Continue static QA on the six private player-side starting profiles. In particular, review setting-specific interpretation of JJK and MHA power packages and WWM's native progression/Gear Attuning model.
-2. If WWM Character Card V2 creation remains in scope, create a real WWM bot card from its current source files; no WWM card export currently exists. Dandy's World currently has lorebook sources but no Character Card V2 export.
-3. If exact editable Word-document parity is required, replace the older binary DOCX copies with current DOCX source files. Until then, the adjacent `.docx.txt` companions are the current text sources.
-4. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested. Chat themes remain the final project stage.
+1. Create a real WWM Character Card V2 export from the current WWM behaviour prompt, 226-entry RPG System Lorebook and 209-entry Universal Lorebook if the WWM bot remains in the active catalogue. No WWM card export currently exists. Dandy's World likewise has lorebook sources but no Character Card V2 export.
+2. If exact editable Word-document parity is required, replace the older binary DOCX copies with current DOCX source files. Until then, the adjacent `.docx.txt` companions are the current text sources.
+3. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested. Chat themes remain the final project stage.
 
 ## Core rules
 
