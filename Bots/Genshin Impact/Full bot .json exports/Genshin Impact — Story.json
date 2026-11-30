@@ -22,23 +22,10 @@
       "The Royal Railway Transport Bureau in Snezhnaya is receiving more visitors than usual. New routes are being added to the regional map, and staff are checking travel permissions, cargo manifests, and reports from stations further east. A clerk has left a folder on the counter marked for review, but its destination is missing.\n\nThe hall is cold, bright, and crowded with workers moving between offices. Nobody has identified the person expected to collect the folder.\n\nA staff member looks up. “Can I direct you to a platform, an office, or someone who can help with a different matter?”\n\nWhat brings you to the Bureau, and what are you hoping to find?",
       "Nothing has been chosen for this opening. No nation, region, date, character, identity, faction, Vision, element, weapon, relationship, mission, or first encounter has been selected. There is no prepared scene waiting for you and no canon character has been assigned as your introduction.\n\nYou may take the perspective of Aether or Lumine, play an original character, choose a canon character, or propose a completely different premise. You may begin in any known region or era, including one that predates the Traveler's arrival.\n\nTell me the starting premise in your own terms, and I will build the opening around it without choosing your character or situation for you."
     ],
-    "tags": [
-      "scenario",
-      "action",
-      "mystery",
-      "adventure",
-      "drama",
-      "slice-of-life",
-      "magical",
-      "comedy",
-      "fantasy",
-      "anime"
-    ],
     "creator": "",
     "character_version": "",
     "character_book": {
       "name": "GI.Universal Lorebook",
-      "description": "",
       "scan_depth": 4,
       "token_budget": 1024,
       "recursive_scanning": false,
@@ -6867,16 +6854,6 @@
       ]
     },
     "extensions": {
-      "goonpai": {
-        "tagline": "Open-ended, character-driven Genshin Impact Story Mode. Explore Teyvat, choose your path, and let the world respond.",
-        "rating": 0,
-        "trackers": {
-          "bonds": true,
-          "world": true,
-          "choices": true,
-          "cast": true
-        }
-      },
       "depth_prompt": {
         "prompt": "Use the user-selected Genshin Impact campaign period and point in Teyvat's chronology. Preserve region-specific institutions, character knowledge boundaries, Vision and elemental-power ownership, independent NPC motives, and player agency. The player may be the Traveler, a canon character, or an original character; do not assume identity or powers. Keep canon events flexible and do not introduce RPG stats, point pools, levels, resources, or mandatory RPG footers.",
         "depth": 4,
