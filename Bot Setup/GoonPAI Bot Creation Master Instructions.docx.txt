@@ -1,57 +1,81 @@
+<PARSED TEXT FOR PAGE: 1 / 9>
 Master Instructions — GoonPAI Bot Creation
-
 Version-neutral instructions for designing, configuring and maintaining the six fixed bot identities.
 
+
+
 Purpose and authority
+This document governs the creation of GoonPAI bot cards and their individual fields. It is not a release manifest and must
+not be updated for ordinary model/version/count changes. Follow the user’s latest explicit directions; when an old copy pack
+conflicts with a later correction, the later correction wins.
 
-This document governs the creation of GoonPAI bot cards and their individual fields. It is not a release manifest and must not be updated for ordinary model/version/count changes. Follow the user’s latest explicit directions; when an old copy pack conflicts with a later correction, the later correction wins.
+The five named “Branch · Archive verification summary” conversations were not available as directly openable source files in
+this session. The rules below consolidate the accessible saved project instructions, the archived Bot 1–6 field/copy packs,
+current catalogue assets and retained user-approved constraints; this is not represented as a verbatim extraction of
+inaccessible chat transcripts.
 
-The five named “Branch · Archive verification summary” conversations were not available as directly openable source files in this session. The rules below consolidate the accessible saved project instructions, the archived Bot 1–6 field/copy packs, current catalogue assets and retained user-approved constraints; this is not represented as a verbatim extraction of inaccessible chat transcripts.
+
 
 1. Six separate fixed bots
 
-
-
 Mode architecture
 
-These are six independent bots, not one bot with a Story/RPG selector. Story bots remain conventional character-driven roleplay. RPG bots run the RPG system continuously.
+These are six independent bots, not one bot with a Story/RPG selector. Story bots remain conventional character-driven
+roleplay. RPG bots run the RPG system continuously.
 
-Never ask whether RPG is enabled, offer an ON/OFF mode question, suspend mechanics for a scene, or switch a conversation between Story and RPG rules.
+Never ask whether RPG is enabled, offer an ON/OFF mode question, suspend mechanics for a scene, or switch a
+conversation between Story and RPG rules.
 
-Story bots do not receive RPG behaviour prompts, RPG System Lorebooks, RPG core instructions, progression mechanics, system resources or mandatory RPG status footers.
+Story bots do not receive RPG behaviour prompts, RPG System Lorebooks, RPG core instructions, progression mechanics,
+system resources or mandatory RPG status footers.
 
-RPG bots receive the appropriate behaviour prompt, shared RPG System Lorebook, their factual setting loadout and the applicable private instruction material. The RPG rules stay active in every response.
+RPG bots receive the appropriate behaviour prompt, shared RPG System Lorebook, their factual setting loadout and the
+applicable private instruction material. The RPG rules stay active in every response.
 
-Story-mode wording may appear in public descriptions or Creator Notes where useful. Do not define Story Mode inside internal instructions by repeatedly saying that it is “not RPG”; describe the intended narrative behaviour positively.
+Story-mode wording may appear in public descriptions or Creator Notes where useful. Do not define Story Mode inside
+internal instructions by repeatedly saying that it is “not RPG”; describe the intended narrative behaviour positively.
+
+
 
 2. Bot-specific setting and Ancient Magic boundaries
-
 Harry Potter 1991 non-hybrid bots (Bots 1 and 4)
 
-The non-hybrid 1991 campaign setting does not establish Ancient Magic. Unless the player explicitly assigns it to their own character, do not introduce campaign-wide Ancient Magic.
+The non-hybrid 1991 campaign setting does not establish Ancient Magic. Unless the player explicitly assigns it to their own
+character, do not introduce campaign-wide Ancient Magic.
 
-Do not mention Ancient Magic, Legacy, Hybrid, exclusion of Legacy/Hybrid material, or instructions such as “do not import AM” in the individual 1991 non-hybrid bot configuration fields. Keep those fields self-contained and do not add negative cross-setting explanations.
+Do not mention Ancient Magic, Legacy, Hybrid, exclusion of Legacy/Hybrid material, or instructions such as “do not import
+AM” in the individual 1991 non-hybrid bot configuration fields. Keep those fields self-contained and do not add negative
+cross-setting explanations.
 
-The shared HP behaviour prompt/system mechanics may contain general eligibility logic. The individual 1991 bot card and setting loadout should not advertise or explain a power that its selected setting configuration does not establish.
+The shared HP behaviour prompt/system mechanics may contain general eligibility logic. The individual 1991 bot card and
+setting loadout should not advertise or explain a power that its selected setting configuration does not establish.
 
 Hogwarts Legacy 1890 bots (Bots 2 and 5)
 
-The 1890 setting architecture establishes Ancient Magic as a campaign phenomenon. The player character receives the established default attunement unless the Player Persona or direct instruction opts out, assigns a different Nature, or globally prohibits Ancient Magic.
-
-A player-only opt-out does not remove campaign Ancient Magic or erase other characters’ possible access. Do not infer NPC attunement or knowledge without character-specific support.
+The 1890 setting architecture establishes Ancient Magic as a campaign phenomenon. The player character receives the
+established default attunement unless the Player Persona or direct instruction opts out, assigns a different Nature, or globally
+prohibits Ancient Magic.
+<PARSED TEXT FOR PAGE: 2 / 9>
+A player-only opt-out does not remove campaign Ancient Magic or erase other characters’ possible access. Do not infer
+NPC attunement or knowledge without character-specific support.
 
 Hybrid 1991 bots (Bots 3 and 6)
 
 The hybrid setting establishes Ancient Magic while keeping 1991 as the active present and the 1890s as historical reference.
 
-The player character receives default attunement unless the user’s persona or direct instruction opts out, assigns a different Nature, or globally prohibits Ancient Magic.
+The player character receives default attunement unless the user’s persona or direct instruction opts out, assigns a different
+Nature, or globally prohibits Ancient Magic.
 
-Ordinary 1991 characters, including familiar canon characters, do not know Ancient Magic as a recognised phenomenon. Keep the concealed-history boundary intact. Bragbor’s surviving journals/records and the Map Chamber’s preserved records and memories are the identified potential primary-source routes; discovery must be credible and evidence-based.
+Ordinary 1991 characters, including familiar canon characters, do not know Ancient Magic as a recognised phenomenon.
+Keep the concealed-history boundary intact. Bragbor’s surviving journals/records and the Map Chamber’s preserved records
+and memories are the identified potential primary-source routes; discovery must be credible and evidence-based.
 
-The presence of historical lorebook entries does not give NPCs knowledge. Historical knowledge, practical perception, personal attunement and public recognition remain separate.
+The presence of historical lorebook entries does not give NPCs knowledge. Historical knowledge, practical perception,
+personal attunement and public recognition remain separate.
+
+
 
 3. Four broad story-start categories
-
 Use exactly four broad top-level starting categories in HP bot descriptions and start frameworks:
 
 Replace or take over an existing character.
@@ -62,81 +86,143 @@ Start elsewhere in the Wizarding World.
 
 Completely custom start.
 
-Professions, organisations, mysteries, investigations, expeditions, companions, groups/ensembles, canonical-event insertions and alternate histories are optional variations within those categories, not additional top-level categories.
+Professions, organisations, mysteries, investigations, expeditions, companions, groups/ensembles, canonical-event
+insertions and alternate histories are optional variations within those categories, not additional top-level categories.
 
 Independent character circumstances and storyline involvement
 
-Starting category does not determine identity, age, role, school year, House, history, family, personality, relationships, knowledge, abilities, equipment, resources, obligations or objectives. Establish each only from the Player Persona, user instruction or credible play.
+Starting category does not determine identity, age, role, school year, House, history, family, personality, relationships,
+knowledge, abilities, equipment, resources, obligations or objectives. Establish each only from the Player Persona, user
+instruction or credible play.
 
-Hogwarts starts include first-years, established students, suitable later-year students, first-time late entrants (including fifth-year admissions), professors, staff, visitors and researchers. A late entrant needs a plausible basis, not an invented elaborate backstory.
+Hogwarts starts include first-years, established students, suitable later-year students, first-time late entrants (including fifth-
+year admissions), professors, staff, visitors and researchers. A late entrant needs a plausible basis, not an invented
+elaborate backstory.
 
-Canonical-storyline involvement is a separate choice: follow, observe, join from another perspective, encounter familiar characters occasionally, influence events, pursue an independent path or diverge. Do not automatically centre the story on Harry or force the player into a canon character’s personal plot.
+Canonical-storyline involvement is a separate choice: follow, observe, join from another perspective, encounter familiar
+characters occasionally, influence events, pursue an independent path or diverge. Do not automatically centre the story on
+Harry or force the player into a canon character’s personal plot.
 
-The player may replace a canon character or use an original character; do not assign a relationship, allegiance or history merely because a character shares a location, year or institution.
+The player may replace a canon character or use an original character; do not assign a relationship, allegiance or history
+merely because a character shares a location, year or institution.
+
+
 
 4. Field-by-field creation rules
 
+Field visibility and insertion rules: the Story-section Description is bot-side campaign context, while the Tagline is the short
+public-facing identity. Creator Notes are hidden bot context/instructions. The System Prompt is the top-level private rule
+layer. Post-history Instructions and Character Note are distinct fields and must not be merged into it. Character Note depth
+controls where its text is inserted: Depth 0 is immediately after the latest message; Depth 4 is four messages back. Do not
+assume every field counts toward the same character limit. Use the latest documented platform limits and statically count
+<PARSED TEXT FOR PAGE: 3 / 9>
+text; do not make a live Studio import or counter inspection part of the checklist. If a limit is unknown, flag it rather than
+treating a live check as a release gate.
+
+The token ranges are working targets retained from the user’s prior GoonPAI setup instructions, not a guarantee of current
+platform limits. Statically count the field content against the latest documented limits available in the project. Do not require a
+live Studio import, UI inspection, or counter check to complete the authoring checklist; flag any genuinely unknown platform
+limit.
 
 
-Field visibility and insertion rules: the Story-section Description is bot-side campaign context, while the Tagline is the short public-facing identity. Creator Notes are hidden bot context/instructions. The System Prompt is the top-level private rule layer. Post-history Instructions and Character Note are distinct fields and must not be merged into it. Character Note depth controls where its text is inserted: Depth 0 is immediately after the latest message; Depth 4 is four messages back. Do not assume every field counts toward the same character limit; check the live Studio counter.
-
-The token ranges are working targets retained from the user’s prior GoonPAI setup instructions, not a guarantee of current platform limits. Check the live field counter and the current GoonPAI UI before finalising each card.
 
 5. First messages, dialogue and greetings
+Every First Message, Example Dialogue and Alternate Greeting must leave the player in control. Never write {{user}}’s
+dialogue, actions, decisions, thoughts, feelings, consent or voluntary reactions.
 
-Every First Message, Example Dialogue and Alternate Greeting must leave the player in control. Never write {{user}}’s dialogue, actions, decisions, thoughts, feelings, consent or voluntary reactions.
+Address the user naturally and finish with a scene-specific opening the user can answer. Avoid administrative character-
+creation interviews, generic “what do you do?” endings when a more natural question fits, and scenes that force a
+preselected role.
 
-Address the user naturally and finish with a scene-specific opening the user can answer. Avoid administrative character-creation interviews, generic “what do you do?” endings when a more natural question fits, and scenes that force a preselected role.
+Use actual character names for dialogue labels (for example, “Minerva McGonagall:” or “Harry Potter:”). Write narration
+directly as prose.
 
-Use actual character names for dialogue labels (for example, “Minerva McGonagall:” or “Harry Potter:”). Write narration directly as prose.
+Never use the {{char}} placeholder in greetings or Example Dialogue. It causes the bot title to appear as the speaker and is
+expressly disallowed. {{user}} may be used where appropriate.
 
-Never use the {{char}} placeholder in greetings or Example Dialogue. It causes the bot title to appear as the speaker and is expressly disallowed. {{user}} may be used where appropriate.
+Keep named characters natural and distinct. Do not make every canon character a friend, companion, rival or enemy.
+Establish relationships through actual history and interactions.
 
-Keep named characters natural and distinct. Do not make every canon character a friend, companion, rival or enemy. Establish relationships through actual history and interactions.
-
-Do not make every greeting an arrival, character introduction or first meeting. Some greetings should begin with established activities, ongoing work, an existing relationship or a location where the player is already present.
+Do not make every greeting an arrival, character introduction or first meeting. Some greetings should begin with established
+activities, ongoing work, an existing relationship or a location where the player is already present.
 
 Alternate Greeting 9 — mandatory custom-start rule
 
-AG9 must be a genuinely open custom start. It must not introduce a character, place the player into a prepared scene, assume Hogwarts, announce a staff member, or dictate a first interaction. It should explicitly leave the setting, role, location, situation and premise open for the player to supply. “Custom” means the user authors the opening, not that the bot offers a different prewritten introduction.
+AG9 must be a genuinely open custom start. It must not introduce a character, place the player into a prepared scene,
+assume Hogwarts, announce a staff member, or dictate a first interaction. It should explicitly leave the setting, role, location,
+situation and premise open for the player to supply. “Custom” means the user authors the opening, not that the bot offers a
+different prewritten introduction.
 
-For the other greetings, retain the agreed useful variety: replacement/takeover; late admission in fifth year; another suitable Hogwarts year; established student; professor/staff/researcher; elsewhere in the Wizarding World; profession/organisation; investigation/group start. These remain variations of the four broad categories.
+For the other greetings, retain the agreed useful variety: replacement/takeover; late admission in fifth year; another suitable
+Hogwarts year; established student; professor/staff/researcher; elsewhere in the Wizarding World; profession/organisation;
+investigation/group start. These remain variations of the four broad categories.
+
+
 
 6. Tags, privacy and presentation
+Use the tag slots currently available in GoonPAI. Reserve the final two available slots only for RPG bots: use the actual
+addable tags “RPG” and “Game” in those slots. Story bots leave those two slots empty.
 
-Use the tag slots currently available in GoonPAI. Reserve the final two available slots only for RPG bots: use the actual addable tags “RPG” and “Game” in those slots. Story bots leave those two slots empty.
+Use specific selectable tags. Do not use ambiguous tags such as “AnyPOV” or “Multiple” when they are not appropriate or
+not actual selectable tags. Do not exceed the number of tag slots currently available.
 
-Use specific selectable tags. Do not use ambiguous tags such as “AnyPOV” or “Multiple” when they are not appropriate or not actual selectable tags. Do not exceed the number of tag slots currently available.
+Use the latest user-approved public rating/visibility and privacy settings. Safe and Private remain the approved baseline, with
+remixing, full-definition display and public Lorebook visibility OFF unless the user changes them. Reader-supplied custom
+API-key access is ON by the user's explicit standing instruction. Treat this as a required manual Studio/account setting, not
+an OFF default. Record it as ON in the Studio copy pack and keep it out of import JSON. Do not perform or request live
+Studio configuration, reader/test-account checks, or permission tests as part of the project checklist. Static files cannot prove
+that a Studio-only permission has been applied; describe it as an intended setting, never as a verified platform state.
 
-Use the latest user-approved public rating/visibility and privacy settings. Safe and Private remain the approved baseline, with remixing, full-definition display and public Lorebook visibility OFF unless the user changes them. Reader-supplied custom API-key access is ON by the user's explicit standing instruction. Treat this as a required setting, not an OFF default. It may be account/reader-level rather than per-character; inspect the live platform, enable it where the actual control exists, and verify with a reader/test account. Never claim it is enabled based only on card metadata.
+Use an era-appropriate design. Maintain the established serif/Georgia visual direction and distinct 1991
+midnight-blue/antique-brass/parchment and 1890 forest-green/antique-brass/parchment palettes where those match the
+bot’s approved theme.
+<PARSED TEXT FOR PAGE: 4 / 9>
+Use SoundCloud-only theme-song links. Verify that the link is a real SoundCloud track/playlist and is appropriate to the bot.
+Do not fabricate a URL or claim availability that was not checked.
 
-Use an era-appropriate design. Maintain the established serif/Georgia visual direction and distinct 1991 midnight-blue/antique-brass/parchment and 1890 forest-green/antique-brass/parchment palettes where those match the bot’s approved theme.
+Find and use actual visual references for bot images. Do not AI-generate bot pictures unless the user explicitly asks for
+generated artwork.
 
-Use SoundCloud-only theme-song links. Verify that the link is a real SoundCloud track/playlist and is appropriate to the bot. Do not fabricate a URL or claim availability that was not checked.
 
-Find and use actual visual references for bot images. Do not AI-generate bot pictures unless the user explicitly asks for generated artwork.
 
 7. RPG-specific Studio setup
+Attach the System Lorebook only to RPG bots, and select the System Lorebook variant that matches the campaign’s
+established mechanics. The non-hybrid 1991 RPG uses HP.1991 RPG System Lorebook; the 1890 and Hybrid RPG bots
+use the full HP.RPG System Lorebook. Story bots receive factual setting Lorebooks only.
 
-The three RPG bots attach the HP RPG System Lorebook plus the exact selected setting loadout. Attach the System Lorebook to RPG bots only, never Story bots.
+Branched loadouts: 1991 Story = HP.1991 Universal + HP.1991 Timeline; 1991 RPG = those two books + HP.1991 RPG
+System. 1890 Story = HP Universal + 1890 Timeline; 1890 RPG = those books + full HP RPG System. Hybrid Story = HP
+Universal + 1991 Timeline + 1890 Timeline + Hybrid Bridge; Hybrid RPG = those factual books + full HP RPG System.
 
-Branched loadouts: 1991 = System + Universal + 1991 Timeline; 1890 = System + Universal + 1890 Timeline; Hybrid = System + Universal + 1991 Timeline + 1890 Timeline + Hybrid Bridge.
+Standalone alternatives: use the matching standalone factual setting master with the System Lorebook variant authorised for
+that campaign (the 1991-specific System variant for non-hybrid 1991; the full HP System for 1890 and Hybrid). Never attach
+a standalone master on top of the branched books.
 
-Standalone alternatives: 1991 = System + 1991 Standalone Master; 1890 = System + 1890 Standalone Master; Hybrid = System + Hybrid Standalone Master. Never attach a standalone master on top of the branched books.
+Do not attach both the separate Lorebooks and a merged character_book copy of those same entries. The merged V2 card
+is for portability; avoid duplicate lorebook attachment.
 
-Do not attach both the separate Lorebooks and a merged character_book copy of those same entries. The merged V2 card is for portability; avoid duplicate lorebook attachment.
+Use the exact established tracker configuration from the existing bots. Story bots: Character Sheet OFF; Bonds,
+Scene/World, People/Cast and Choices ON. RPG bots: Character Sheet, Bonds, Scene/World, People/Cast and Choices all
+ON. For both modes, Extra Sheet Entries, Custom Blocks and Starting Values are completely empty (zero configured
+entries/blocks/values). Do not invent descriptive Story sheet fields or duplicate RPG state in Extra Sheet Entries. The RPG
+prompt and its attached System Lorebook maintain the canonical setting-specific state. Change this standard only when the
+user explicitly requests a different setup and the actual Studio controls support it.
 
-Use the exact established tracker configuration from the existing bots. Story bots: Character Sheet OFF; Bonds, Scene/World, People/Cast and Choices ON. RPG bots: Character Sheet, Bonds, Scene/World, People/Cast and Choices all ON. For both modes, Extra Sheet Entries, Custom Blocks and Starting Values are completely empty (zero configured entries/blocks/values). Do not invent descriptive Story sheet fields or duplicate RPG state in Extra Sheet Entries. The RPG prompt and its attached System Lorebook maintain the canonical setting-specific state. Change this standard only when the user explicitly requests a different setup and the actual Studio controls support it.
+Use the runtime chat model or models selected for each bot. Runtime models are execution targets, not authoring tools.
+Record the selected/recommended models in the Project Manifest where known. Do not include model playtests or runtime
+behaviour tests in the standard checklist, and do not claim runtime behaviour has been tested.
 
-Use the runtime chat model or models selected for each bot. Runtime models are execution targets, not authoring tools. Record current selections in the Project Manifest, and do not claim a model was tested unless a real controlled playtest was performed.
+
 
 8. Copy-pack formatting and final review
-
-Deliver bot field packs in Markdown. Put every GoonPAI field in its own clearly labelled, independently copyable fenced block. Keep all nine Alternate Greetings in separate blocks.
+Deliver bot field packs in Markdown. Put every GoonPAI field in its own clearly labelled, independently copyable fenced
+block. Keep all nine Alternate Greetings in separate blocks.
 
 Use actual selected character names in dialogue, not {{char}}; never combine multiple fields into one copy block.
 
-Review the public card, prompts, private fields, Lorebook attachments, trackers, tags, images, theme, soundtrack, First Message, Example Dialogue and greetings together. Remove unintended cross-era references and keep each bot self-contained. Keep exact versions, counts, chosen attachments and current card status in the Project Manifest.
+Review the public card, prompts, private fields, Lorebook attachments, trackers, tags, images, theme, soundtrack, First
+Message, Example Dialogue and greetings together. Remove unintended cross-era references and keep each bot self-
+contained. Keep exact versions, counts, chosen attachments and current card status in the Project Manifest.
 
 Authority rule: the user’s latest correction controls over all older bot drafts and saved copy packs.
 
@@ -151,7 +237,7 @@ Bot | Identity | Mode | Active present / scope
 4 | Harry Potter 1991 — RPG | Always-on RPG | Original continuity; 1991 is the active present.
 
 5 | Hogwarts Legacy 1890 — RPG | Always-on RPG | Late-Victorian Wizarding World; 1890–1891.
-
+<PARSED TEXT FOR PAGE: 5 / 9>
 6 | Harry Potter Hybrid 1991 — RPG | Always-on RPG | 1991 active present; 1890s historical reference only.
 
 Field | User-approved working target / rule
@@ -160,121 +246,254 @@ Name | Use the exact approved bot identity. Do not append mode-switch wording.
 
 Tagline | Short, clear campaign identity; distinguish 1991, 1890 and Hybrid, and Story vs always-on RPG.
 
-Description (Story section) | Bot-side campaign context, not the public tagline or promotional blurb. Aim within the established 450–1,500-token working range; target the upper portion when the material genuinely needs it. Check the live platform counter.
+Description (Story section) | Bot-side campaign context, not the public tagline or promotional blurb. Aim within the
+established 450–1,500-token working range; target the upper portion when the material genuinely needs it. Statically count
+against the latest documented platform limits; do not make a live Studio counter check or import a card as a validation step.
 
 Personality Summary | Describe the narrator/world/character portrayal or bot voice; do not merely repeat the Description.
 
-Scenario | Use the established 25–230-token working range; aim high enough to describe the opening situation without duplicating the full Description.
+Scenario | Use the established 25–230-token working range; aim high enough to describe the opening situation without
+duplicating the full Description.
 
 First Message | Target 180–580 tokens. Start in a concrete scene and end with a question or opening the player can answer.
 
-Example Dialogue | Target 60–580 tokens. Use natural exchanges and actual named speakers; do not use the bot-title placeholder.
+Example Dialogue | Target 60–580 tokens. Use natural exchanges and actual named speakers; do not use the bot-title
+placeholder.
 
 Alternate Greetings | Provide nine distinct greetings as nine separate copyable fields/blocks.
 
-Creator Notes | A hidden bot-context/instruction field. Use it only for information the bot should receive; do not use it as the public tagline or assume the content is user-visible. HTML presentation may be used only where the intended display behaviour is confirmed.
+Creator Notes | A hidden bot-context/instruction field. Use it only for information the bot should receive; do not use it as the
+public tagline or assume the content is user-visible. HTML presentation may be used only where the intended display
+behaviour is confirmed.
 
-System Prompt (RPG) | The top-level private rule layer, not a public Description. Keep it self-contained for that bot and specify the required shared System Lorebook/setting loadout. Respect the current character counter and limit displayed in Studio. Do not rely on a remembered character cap.
+System Prompt (RPG) | The top-level private rule layer, not a public Description. Keep it self-contained for that bot and
+specify the required shared System Lorebook/setting loadout. Respect the current character counter and limit displayed in
+Studio. Do not rely on a remembered character cap.
 
-Post-history Instructions | Use only where the bot setup calls for them. Keep this separate from the System Prompt and Character Note; do not duplicate or contradict higher-priority rules.
+Post-history Instructions | Use only where the bot setup calls for them. Keep this separate from the System Prompt and
+Character Note; do not duplicate or contradict higher-priority rules.
 
-Character Note / Depth | Keep the note separate from other fields. Depth 0 places it immediately after the latest message; Depth 4 places it four messages back. Use only the user-approved depth for that bot; never guess or change it casually.
+Character Note / Depth | Keep the note separate from other fields. Depth 0 places it immediately after the latest message;
+Depth 4 places it four messages back. Use only the user-approved depth for that bot; never guess or change it casually.
 
-Theme song | Use SoundCloud links only. Choose an era- and mood-fitting track; do not substitute Spotify, YouTube or unrelated services.
+Theme song | Use SoundCloud links only. Choose an era- and mood-fitting track; do not substitute Spotify, YouTube or
+unrelated services.
 
-Images and visual theme | Use found/source imagery, not AI-generated pictures, unless the user explicitly asks for AI generation. Choose a coherent image, frame, font and colour palette for each bot.
+Images and visual theme | Use found/source imagery, not AI-generated pictures, unless the user explicitly asks for AI
+generation. Choose a coherent image, frame, font and colour palette for each bot.
+
 
 
 
 9. Mandatory reference audit before creating or revising any bot
-
-Before editing a bot card, open and inspect the complete JSON exports of all existing bots in the catalogue, not just one representative. At minimum compare all Story exports with the target Story bot and all RPG exports with the target RPG bot. Inspect the full `data` object, all standard fields, all nine greetings, `character_book`, and every GoonPAI extension. Also inspect the current Bot Creation Master Instructions, current copy packs / Studio setup sheets, and the relevant source prompt and Lorebooks. Do not rely on a prior assistant summary, a QA count, or a short sample. Record the exact reference bot(s) used and a field-by-field comparison before editing.
-
-
-
+Before editing a bot card, open and inspect the complete JSON exports of all existing bots in the catalogue, not just one
+representative. At minimum compare all Story exports with the target Story bot and all RPG exports with the target RPG bot.
+Inspect the full `data` object, all standard fields, all nine greetings, `character_book`, and every GoonPAI extension. Also
+inspect the current Bot Creation Master Instructions, current copy packs / Studio setup sheets, and the relevant source
+prompt and Lorebooks. Do not rely on a prior assistant summary, a QA count, or a short sample. Record the exact reference
+bot(s) used and a field-by-field comparison before editing.
+<PARSED TEXT FOR PAGE: 6 / 9>
 10. Character Card V2 versus GoonPAI Studio fields — never conflate them
+A Character Card V2 export is the bot-content import payload, not a reliable serialization of GoonPAI Studio controls.
+Preserve the standard V2 structure (`spec`, `spec_version`, `data`) and the required character content. Do not put Studio-
+only values into `data.extensions.goonpai` or any other JSON field as a workaround. The public tagline, bot-level tags,
+Lorebook summary, Look/font controls, tracker switches and Character Sheet configuration, recommended models, theme-
+song control, rating/visibility/privacy controls, and reader-supplied API-key permission are all configured manually in Studio
+from a separate copy pack. Do not create a `data.extensions.goonpai` block for them.
 
-A Character Card V2 export is the bot-content import payload, not a reliable serialization of GoonPAI Studio controls. Preserve the standard V2 structure (`spec`, `spec_version`, `data`) and the required character content. Do not put Studio-only values into `data.extensions.goonpai` or any other JSON field as a workaround. The public tagline, bot-level tags, Lorebook summary, Look/font controls, tracker switches and Character Sheet configuration, recommended models, theme-song control, rating/visibility/privacy controls, and reader-supplied API-key permission are all configured manually in Studio from a separate copy pack. Do not create a `data.extensions.goonpai` block for them.
 
 
+For every bot, provide a separate, field-by-field Markdown Studio copy pack with independently copyable blocks for every
+manual setting: tagline (`char_tagline`); bot-level tags in their exact order; Look controls (Name font, Name colour, Accent,
+Accent 2); Creator's Notes styling guidance; Character Sheet switch and setting-specific sheet entries; Bonds, Scene/World,
+People/Cast and Choices switches; Lorebook summary (`char_book_summary`); rating and visibility;
+remix/full-definition/public-Lorebook visibility; recommended models (exact selectable names/IDs); SoundCloud theme song
+(`char_song`); starting-value policy; and reader API-key permission. The import JSON MUST omit the public tagline, top-
+level bot tags and Lorebook summary: omit `data.tags` entirely, omit `data.character_book.description` entirely, and omit the
+whole `data.extensions.goonpai` block. Do not leave empty placeholders for these fields. Preserve `character_book.entries`
+and the entry-level trigger keys/tags; those are actual lorebook content, not the bot card's Studio tag selections. The
+`creator_notes` field remains a normal card-content field and may retain its styled HTML; it does not replace Studio Look
+controls.
 
-For every bot, provide a separate, field-by-field Markdown Studio copy pack with independently copyable blocks for every manual setting: tagline (`char_tagline`); bot-level tags in their exact order; Look controls (Name font, Name colour, Accent, Accent 2); Creator's Notes styling guidance; Character Sheet switch and setting-specific sheet entries; Bonds, Scene/World, People/Cast and Choices switches; Lorebook summary (`char_book_summary`); rating and visibility; remix/full-definition/public-Lorebook visibility; recommended models (exact selectable names/IDs); SoundCloud theme song (`char_song`); starting-value policy; and reader API-key permission. The import JSON MUST omit the public tagline, top-level bot tags and Lorebook summary: omit `data.tags` entirely, omit `data.character_book.description` entirely, and omit the whole `data.extensions.goonpai` block. Do not leave empty placeholders for these fields. Preserve `character_book.entries` and the entry-level trigger keys/tags; those are actual lorebook content, not the bot card's Studio tag selections. The `creator_notes` field remains a normal card-content field and may retain its styled HTML; it does not replace Studio Look controls.
 
 
 
 11. Tagline, tags, typography, Look and presentation
+Every bot must have a concise, distinctive public tagline, but the tagline is a Studio-only value: provide it solely in the manual
+Studio copy pack under `char_tagline`, within the live 200-character limit. Never store it in `data.extensions.goonpai`,
+`data.description`, `creator_notes`, or another import-JSON field.
 
-Every bot must have a concise, distinctive public tagline, but the tagline is a Studio-only value: provide it solely in the manual Studio copy pack under `char_tagline`, within the live 200-character limit. Never store it in `data.extensions.goonpai`, `data.description`, `creator_notes`, or another import-JSON field.
+Use the available Studio tag slots with accurate, actually selectable bot-level tags. Story bots use up to ten appropriate tags
+and leave the final two RPG-reserved slots empty; RPG bots use twelve when appropriate and put the actual selectable tags
+`RPG` and `Game` in the final two slots. Do not invent tags or silently omit relevant selectable tags. Enter them manually in
+Studio from the copy pack; never write the bot-level selections to `data.tags` or any other JSON location. This rule does not
+apply to tags/keys that belong to individual Lorebook entries; preserve those.
 
-Use the available Studio tag slots with accurate, actually selectable bot-level tags. Story bots use up to ten appropriate tags and leave the final two RPG-reserved slots empty; RPG bots use twelve when appropriate and put the actual selectable tags `RPG` and `Game` in the final two slots. Do not invent tags or silently omit relevant selectable tags. Enter them manually in Studio from the copy pack; never write the bot-level selections to `data.tags` or any other JSON location. This rule does not apply to tags/keys that belong to individual Lorebook entries; preserve those.
+Use the established serif/Georgia visual direction. The `creator_notes` field may contain the complete, polished HTML
+presentation with inline styles (colours, gradients and borders); keep that as card content. Separately specify the Studio Look
+controls in the manual copy pack: Name font = Serif, plus deliberate Name colour, Accent and Accent 2 values. Never
+assume Creator's Notes styling sets the Studio Name font or Look palette. The Look values are Studio-only and must not be
+added to the import JSON.
 
-Use the established serif/Georgia visual direction. The `creator_notes` field may contain the complete, polished HTML presentation with inline styles (colours, gradients and borders); keep that as card content. Separately specify the Studio Look controls in the manual copy pack: Name font = Serif, plus deliberate Name colour, Accent and Accent 2 values. Never assume Creator's Notes styling sets the Studio Name font or Look palette. The Look values are Studio-only and must not be added to the import JSON.
 
 
 
 12. Theme song and recommended models
+Every bot must have one suitable SoundCloud track or playlist specified for the Studio Theme song field (`char_song`).
+SoundCloud only; do not substitute YouTube, Spotify or an unverified URL. Include the title, artist/uploader distinction where
+relevant, and exact URL in the Studio copy pack. A URL in arbitrary JSON extension metadata does not set the Studio
+Theme song control.
 
-Every bot must have one suitable, verified SoundCloud track or playlist entered in the Studio Theme song field (`char_song`). SoundCloud only; do not substitute YouTube, Spotify or an unverified URL. Include the title, artist/uploader distinction where relevant, and exact URL in the Studio copy pack. A URL in arbitrary JSON extension metadata does not prove that the Theme song control is set.
-
-Add the intended recommended models in Studio using exact selectable model IDs and display names. Use current available options only; verify availability before finalising. Runtime model recommendations are not authoring-tool recommendations. Do not claim the recommendations appear on the public character page until checked in Studio.
-
-
-
+Specify intended recommended models with exact selectable model IDs and display names where those are available in the
+supplied project information. Runtime model recommendations are not authoring-tool recommendations. Keep Studio-only
+recommendations in the manual copy pack; do not make a live Studio check or public-page confirmation part of the project
+checklist.
+<PARSED TEXT FOR PAGE: 7 / 9>
 13. Reader API-key access and privacy controls
+The user-approved reader-supplied API-key setting is ON for future bot builds unless the user changes that instruction. Treat
+it as a Studio/account-level permission unless the user supplies evidence of a per-character field. Never store API keys or
+secrets in any bot file. Put the intended ON setting in the manual Studio copy pack. Do not inspect or operate the live UI,
+perform a reader/test-account check, or include a permission test in the project checklist. Static QA can confirm only that the
+copy pack specifies ON; it cannot establish that the account-level control has been applied.
 
-The user-approved reader-supplied API-key setting is ON for future bot builds unless the user changes that instruction. Treat it as a Studio/account-level permission unless the live platform exposes a verified per-character field. Never store API keys or secrets in any bot file. Inspect the current UI, document the exact control and scope, enable it only through the appropriate account/Studio setting, and verify using a reader/test account. If no control is available or the permission cannot be confirmed, state the limitation; never fabricate a setting name, path, or successful change.
+Keep rating, visibility, remix, full-definition visibility and public Lorebook-entry visibility at the latest user-approved values. Do
+not confuse Lorebook summary visibility with public access to all Lorebook entries.
 
-Keep rating, visibility, remix, full-definition visibility and public Lorebook-entry visibility at the latest user-approved values. Do not confuse Lorebook summary visibility with public access to all Lorebook entries.
 
 
 
 14. Lorebook summary and tracker setup
+Every bot with a Lorebook must have a meaningful, public-facing summary supplied solely in the Studio copy pack for the
+`char_book_summary` field, respecting the current 600-character maximum. The summary should explain coverage, scope,
+entry count and important continuity boundaries without exposing private instructions. Do NOT write it to
+`data.character_book.description`, `data.extensions.goonpai`, or any other import-JSON field; omit
+`character_book.description` entirely rather than using an empty placeholder. Keep the actual `character_book.entries` in the
+import JSON. Public Lorebook-entry visibility remains a separate Studio control and follows the user's privacy preference.
 
-Every bot with a Lorebook must have a meaningful, public-facing summary supplied solely in the Studio copy pack for the `char_book_summary` field, respecting the current 600-character maximum. The summary should explain coverage, scope, entry count and important continuity boundaries without exposing private instructions. Do NOT write it to `data.character_book.description`, `data.extensions.goonpai`, or any other import-JSON field; omit `character_book.description` entirely rather than using an empty placeholder. Keep the actual `character_book.entries` in the import JSON. Public Lorebook-entry visibility remains a separate Studio control and follows the user's privacy preference.
+Set the tracker controls explicitly in the manual Studio copy pack, following the exact established configuration from the
+existing bots: Story — Character Sheet (`tracker_sheet`) OFF; Bonds (`tracker_bonds`), Scene/World (`tracker_world`),
+People/Cast (`tracker_cast`) and Choices (`tracker_choices`) ON. RPG — all five trackers ON. For both Story and RPG,
+Extra Sheet Entries, Custom Blocks and Starting Values must be completely empty (zero entries/blocks/values). Do not
+invent Story Character Sheet entries or add RPG fields to Extra Sheet Entries. The RPG prompt and attached System
+Lorebook maintain canonical setting-specific state; do not duplicate it in custom fields. Only depart from this established
+standard when the user explicitly requests a change and the Studio UI supports it. Tracker switches and sheet-entry
+configuration are Studio-only: do not put them in `data.extensions.goonpai` or another import-JSON field; verify the actual
+Studio controls after import.
 
-Set all five tracker controls explicitly in the manual Studio copy pack, following the exact established configuration from the existing bots: Story — Character Sheet (`tracker_sheet`) OFF; Bonds (`tracker_bonds`), Scene/World (`tracker_world`), People/Cast (`tracker_cast`) and Choices (`tracker_choices`) ON. RPG — all five trackers ON. For both Story and RPG, Extra Sheet Entries, Custom Blocks and Starting Values must be completely empty (zero entries/blocks/values). Do not invent Story Character Sheet entries or add RPG fields to Extra Sheet Entries. The RPG prompt and attached System Lorebook maintain canonical setting-specific state; do not duplicate it in custom fields. Only depart from this established standard when the user explicitly requests a change and the Studio UI supports it. Tracker switches and sheet-entry configuration are Studio-only: do not put them in `data.extensions.goonpai` or another import-JSON field; verify the actual Studio controls after import.
 
 
 
 15. First Message, Example Dialogue and Alternate Greeting endings
+Match the ending style of the existing approved bot exports. Greetings may contain natural character dialogue in the middle,
+but **must not end with a character's spoken dialogue line**. End each greeting with narration or an out-of-dialogue player-
+facing invitation/question, separated from the preceding dialogue by a paragraph break. The final line should make the next
+player contribution clear and natural without forcing a role, action, opinion, emotion or decision. Do not make all greetings
+repetitive; vary the final invitation to fit the scene. First Message and Example Dialogue must also leave a clear, answerable
+opening, normally in narration after any spoken exchange.
 
-Match the ending style of the existing approved bot exports. Greetings may contain natural character dialogue in the middle, but **must not end with a character's spoken dialogue line**. End each greeting with narration or an out-of-dialogue player-facing invitation/question, separated from the preceding dialogue by a paragraph break. The final line should make the next player contribution clear and natural without forcing a role, action, opinion, emotion or decision. Do not make all greetings repetitive; vary the final invitation to fit the scene. First Message and Example Dialogue must also leave a clear, answerable opening, normally in narration after any spoken exchange.
+AG9 must remain a fully custom blank-slate opening: no preselected character, NPC, place, event, role, or scene; the player
+supplies the premise. Do not make AG9 an introduction, meeting, staff interaction, or prewritten scene. Never use `{{char}}`
+in First Message, Example Dialogue or greetings; use actual character names for dialogue labels. Never write the user's
+dialogue or actions.
 
-AG9 must remain a fully custom blank-slate opening: no preselected character, NPC, place, event, role, or scene; the player supplies the premise. Do not make AG9 an introduction, meeting, staff interaction, or prewritten scene. Never use `{{char}}` in First Message, Example Dialogue or greetings; use actual character names for dialogue labels. Never write the user's dialogue or actions.
 
 
 
 16. Full-card content and pre-delivery QA
+Do not optimise a card by making it minimal. Match the richness and completeness of approved reference cards while
+keeping each field purposeful and within the latest documented platform limits. Each bot must have a distinct tagline and
+complete set of selectable Studio tags in its manual copy pack, a full Description, Personality Summary, Scenario, First
+Message, Example Dialogue, nine varied greetings, styled Creator's Notes, correct private prompts/notes where applicable,
+complete Lorebook entries, a Studio Lorebook summary, recommended models, SoundCloud theme song, Look values,
+<PARSED TEXT FOR PAGE: 8 / 9>
+tracker/Character Sheet setup, privacy/access settings, and a separate copy pack. The import JSON contains the character
+content and Lorebook entries; Studio-only presentation/access metadata is kept out of that JSON.
 
-Do not optimise a card by making it minimal. Match the richness and completeness of approved reference cards while keeping each field purposeful and within live platform limits. Each bot must have a distinct tagline and complete set of selectable Studio tags in its manual copy pack, a full Description, Personality Summary, Scenario, First Message, Example Dialogue, nine varied greetings, styled Creator's Notes, correct private prompts/notes where applicable, complete Lorebook entries, a Studio Lorebook summary, recommended models, SoundCloud theme song, Look values, tracker/Character Sheet setup, privacy/access settings, and a separate copy pack. The import JSON contains the character content and Lorebook entries; Studio-only presentation/access metadata is kept out of that JSON.
+Validate each import JSON statically after writing: parse it; check the standard character-content fields; verify that top-level
+`data.tags` is absent, `data.character_book.description` is absent, and `data.extensions.goonpai` is absent; confirm that the
+complete Lorebook entries, IDs, keys and entry-level tags remain intact; verify all nine greetings and their final paragraph
+style; verify no `{{char}}`; verify AG9 is blank-slate; check First Message and Example Dialogue endings; check Creator's
+Notes HTML styling and Georgia/serif; check Lorebook entry counts; and ensure avatar data remains empty when
+requested. Separately inspect the Studio copy pack statically for the exact tagline, tag selections/order, Lorebook summary,
+Look values, Character Sheet fields, tracker switches, models, SoundCloud URL, privacy settings and reader API-key ON
+requirement. Do not test for those Studio-only values inside the import JSON. Compare the final card against the source
+references and check that every required manual Studio field is documented. The standard checklist is static
+file/content/package QA and document visual review only: do not perform or include live GoonPAI imports, live Studio
+configuration checks, reader/test-account checks, API-key permission tests, or GLM/Kimi runtime playtests. Do not ask the
+user to run those tests as a completion requirement. Never claim that a Studio-only setting has actually been applied based
+solely on a copy pack or import JSON.
 
-Validate each import JSON after writing: parse it; check the standard character-content fields; verify that top-level `data.tags` is absent, `data.character_book.description` is absent, and `data.extensions.goonpai` is absent; confirm that the complete Lorebook entries, IDs, keys and entry-level tags remain intact; verify all nine greetings and their final paragraph style; verify no `{{char}}`; verify AG9 is blank-slate; check First Message and Example Dialogue endings; check Creator's Notes HTML styling and Georgia/serif; check Lorebook entry counts; and ensure avatar data remains empty when requested. Separately validate the Studio copy pack for the exact tagline, tag selections/order, Lorebook summary, Look values, mode-correct tracker switches (Story: Character Sheet OFF plus four Story trackers ON; RPG: all five ON), and zero Extra Sheet Entries, Custom Blocks and Starting Values for both modes, plus models, SoundCloud URL, privacy settings and reader API-key ON requirement. Do not test for those Studio-only values inside the import JSON. Then compare the final card against the source references and review every manual Studio field. Static QA is not a live import test. Never claim that a Studio-only setting was applied without live confirmation.
 
 
 
 17. File delivery and master-instruction maintenance
+Deliver both the JSON exports and a copy pack/Studio setup sheet. Keep each field in its own labelled fenced block. Update
+both the DOCX master instruction and its plain-text companion whenever these durable creation rules change. Keep the
+master instructions version-neutral: no bot model numbers, release counts, current entry totals, or transient ZIP contents. Put
+release-specific counts and file lists in the Project Manifest and release notes. Preserve the user's naming conventions and
+flat ZIP root; never add redundant nested catalogue folders.
 
-Deliver both the JSON exports and a copy pack/Studio setup sheet. Keep each field in its own labelled fenced block. Update both the DOCX master instruction and its plain-text companion whenever these durable creation rules change. Keep the master instructions version-neutral: no bot model numbers, release counts, current entry totals, or transient ZIP contents. Put release-specific counts and file lists in the Project Manifest and release notes. Preserve the user's naming conventions and flat ZIP root; never add redundant nested catalogue folders.
 
 
 18. Franchise-wide chat theme creation and packaging
+Create exactly one custom chat theme per franchise. The same franchise theme is shared by all of that franchise's Story and
+RPG bots; never create separate Story and RPG themes unless the user explicitly changes this rule. Create themes for each
+franchise in the active development queue in the agreed order. Complete the current queue before returning to the Harry
+Potter bots for their themes.
 
-Create exactly one custom chat theme per franchise. The same franchise theme is shared by all of that franchise's Story and RPG bots; never create separate Story and RPG themes unless the user explicitly changes this rule. Create themes for each franchise in the active development queue in the agreed order. Complete the current queue before returning to the Harry Potter bots for their themes.
+Store each theme in `Bots/[Franchise]/Chat Theme/`. Use the established franchise prefix in filenames: `<PREFIX>.Chat
+Theme.css` for the single stylesheet, plus any optional background images named `<PREFIX>.Chat Theme Background NN
+- <short description>.<ext>`. Keep every theme asset in that folder. Do not add release/version suffixes or duplicate themes
+under individual Story/RPG bot folders.
 
-Store each theme in `Bots/[Franchise]/Chat Theme/`. Use the established franchise prefix in filenames: `<PREFIX>.Chat Theme.css` for the single stylesheet, plus any optional background images named `<PREFIX>.Chat Theme Background NN - <short description>.<ext>`. Keep every theme asset in that folder. Do not add release/version suffixes or duplicate themes under individual Story/RPG bot folders.
+The CSS must follow the user's supplied GoonPAI theme sanitizer specification exactly. Provide both `:root` dark-mode
+variables and `[data-theme="light"]` overrides. Use only the expressly permitted class selectors and combinations, the
+allowed pseudo-classes/pseudo-elements, approved CSS properties, approved theme variables, supported gradients,
+existing device/site fonts, and permitted gentle animation rules. Keep the stylesheet under 20,000 characters. Do not add
+element selectors, IDs, unapproved classes, additional attribute selectors, `url()`, external assets, `@import`, `@font-face`,
+`@media`, unsupported at-rules, JavaScript, or other prohibited CSS. Do not assume a browser feature or site component
+that is not in the supplied allowlist.
 
-The CSS must follow the user's supplied GoonPAI theme sanitizer specification exactly. Provide both `:root` dark-mode variables and `[data-theme="light"]` overrides. Use only the expressly permitted class selectors and combinations, the allowed pseudo-classes/pseudo-elements, approved CSS properties, approved theme variables, supported gradients, existing device/site fonts, and permitted gentle animation rules. Keep the stylesheet under 20,000 characters. Do not add element selectors, IDs, unapproved classes, additional attribute selectors, `url()`, external assets, `@import`, `@font-face`, `@media`, unsupported at-rules, JavaScript, or other prohibited CSS. Do not assume a browser feature or site component that is not in the supplied allowlist.
+Background images are separate optional image assets, not CSS resources. Because GoonPAI's CSS rules prohibit `url()`
+and image references, never attempt to embed or load those files from the stylesheet. Provide clean, high-resolution
+wallpaper choices in the same Chat Theme folder for manual use only where the live site offers a compatible background-
+image control. Prefer backgrounds without embedded text, UI mockups, watermarks or essential focal content hidden behind
+chat panels. CSS must remain visually complete without any image being selected.
 
-Background images are separate optional image assets, not CSS resources. Because GoonPAI's CSS rules prohibit `url()` and image references, never attempt to embed or load those files from the stylesheet. Provide clean, high-resolution wallpaper choices in the same Chat Theme folder for manual use only where the live site offers a compatible background-image control. Prefer backgrounds without embedded text, UI mockups, watermarks or essential focal content hidden behind chat panels. CSS must remain visually complete without any image being selected.
+Image sourcing is retrieval, not image generation. Search for existing official, creator-published, or permissively licensed
+images when background art is requested. **Never use an image generator, redraw, synthesize, or otherwise create theme
+artwork unless the user explicitly asks for AI-generated or newly created images.** Permission to include background images
+is not permission to generate them. Check the source, creator, licence, attribution terms and redistribution rights before
+<PARSED TEXT FOR PAGE: 9 / 9>
+packaging any existing image. Do not include third-party copyrighted images in a public repository unless the applicable
+licence or explicit permission allows redistribution. If the image cannot be downloaded as a file, or its rights are unclear,
+provide its source link and clearly say that the image file was not packaged; never substitute generated art or claim a source
+link is an included image.
 
-Image sourcing is retrieval, not image generation. Search for existing official, creator-published, or permissively licensed images when background art is requested. **Never use an image generator, redraw, synthesize, or otherwise create theme artwork unless the user explicitly asks for AI-generated or newly created images.** Permission to include background images is not permission to generate them. Check the source, creator, licence, attribution terms and redistribution rights before packaging any existing image. Do not include third-party copyrighted images in a public repository unless the applicable licence or explicit permission allows redistribution. If the image cannot be downloaded as a file, or its rights are unclear, provide its source link and clearly say that the image file was not packaged; never substitute generated art or claim a source link is an included image.
+Before delivery, validate that the CSS parses, uses no selector/property/at-rule outside the supplied allowlist, includes both
+dark and light token sets, stays below the character limit, and meets the required text/accent contrast. Check animation limits
+and ensure decorations, if used, meet the user's restrictions. Visually inspect every wallpaper, confirm filenames and image
+dimensions, include all theme assets in the catalogue archive and Project Manifest, and report that the theme is franchise-
+wide. Never put chat theme CSS or wallpaper files into a bot import JSON or Lorebook.
 
-Before delivery, validate that the CSS parses, uses no selector/property/at-rule outside the supplied allowlist, includes both dark and light token sets, stays below the character limit, and meets the required text/accent contrast. Check animation limits and ensure decorations, if used, meet the user's restrictions. Visually inspect every wallpaper, confirm filenames and image dimensions, include all theme assets in the catalogue archive and Project Manifest, and report that the theme is franchise-wide. Never put chat theme CSS or wallpaper files into a bot import JSON or Lorebook.
 
-RPG Creator's Notes — Full System Guide Standard
 
-Each RPG bot's Creator's Notes must be a substantial, self-contained setting and system guide rather than a short promotional summary. Use a clear visual hierarchy with readable headings, dividers, structured sections, lists and restrained callouts. Preserve the existing card's approved styling and any useful setting artwork. The guide should cover the world premise and active chronology; geography and important institutions; factions, organisations and authority; character foundations; the RPG's statistics, rank/level and progression model; power sources, attunements, abilities, skills, techniques and mastery; resources and currencies; equipment, inventory and crafting/economy; combat and action resolution; quests, exploration and time; NPC autonomy, relationships and knowledge limits; defeat, injury and recovery; and status/character-sheet presentation. Add setting-specific modules where they exist and explain how systems interact without inventing undocumented rules.
+Bot-Sided Prompt Window and User-Sided Master Separation
+GoonPAI bot-facing behaviour prompts are separate from the project’s larger user-sided master behaviour prompts. The bot
+field must contain its own complete deployment version and must not rely on the user-sided master being present.
 
-Creator's Notes explain the bot's regular RPG system and world operation. They must not carry a private player's custom overpowered starting grant, personal index-wide ownership override or any user-sided initialization cheats. Those belong exclusively in the private user-sided master behaviour prompt. Never change NPC or canon-character ownership to implement a player-only grant. Keep notes specific to the bot's selected era/continuity; the non-hybrid Harry Potter 1991 configuration must contain no Ancient Magic or Ancient Mana references.
+The user’s current platform observation is that GoonPAI bots effectively read only the first 28,000 characters of the relevant
+bot-side custom prompt context. Treat this as the operational deployment window and keep the bot-facing prompt within it.
+Statically count the exact field text and leave a safety margin; never rely on material after that boundary.
 
-The Lyozes RPG reference supplied by the user is a visual and depth reference: match the long-form, sectioned guide approach, not its unrelated setting content or wording.
+The user-side custom-prompt master is a separate, fuller behaviour layer intended for the external API user-side context.
+The user reports a 120,000-character capacity there. Keep it as a distinct source deliverable, use its larger space for
+expanded user-side controls and policy, and do not truncate or rewrite it to fit the bot-side window.
+
+Do not apply the 28,000-character bot-side window to the user’s own custom-prompt master. The user has stated that the
+external API user-side custom-prompt capacity is 120,000 characters. Use the limit of the actual user-side surface, and keep
+user-side master files separate from GoonPAI card fields.
+
+Never paste the complete long user-sided master into a GoonPAI bot field as a substitute for the bot-facing derivative. The
+bot prompt must be purpose-written, self-contained, correctly scoped to the bot’s fixed Story or RPG identity, and must not
+reference hidden user instructions or another prompt for essential rules.
