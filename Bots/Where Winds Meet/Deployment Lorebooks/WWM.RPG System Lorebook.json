@@ -11,7 +11,7 @@
       "case_sensitive": false,
       "comment": "WWM.001 | SYSTEM CORE AND SCOPE",
       "constant": true,
-      "content": "MODEL 2 — SETTING-SPECIFIC EXECUTION REFERENCE. This System Lorebook defines the rules layer for a Where Winds Meet roleplaying deployment. It is not a Character Card V2, behaviour prompt, factual Universal Lorebook, bot export or proof of a live platform configuration.\n\nSCOPE. This book governs player agency, campaign setup, martial arts and weapon paths, Martial Art loadouts, attacks and combos, Mystic Skills, Inner Ways, attributes, resources, gear, enhancement, attuning, Divinecraft, progression, professions, exploration, stealth, factions, law, social relationships, co-operative play, encounters, injury, inventory, quests, evidence, chronology and continuity. It supplies executable RPG procedures and WWM-specific adjudication boundaries.\n\nSOURCE DIVISION. The WWM Universal Lorebook is the factual setting reference for people, regions, institutions, chronology, customs, history and canon knowledge. It does not award the player an ability, item, relationship, faction membership, level, resource or quest reward. This System Lorebook does not replace factual character or location references. Each fact and each mechanical entitlement must have its own appropriate source.\n\nDEPLOYMENT BOUNDARY. Attach this book only to a WWM RPG deployment paired with a compatible WWM RPG behaviour prompt. Do not attach it to Story bots. Do not stack another franchise's RPG System Lorebook with it. A deployable RPG bot additionally requires its own compatible behaviour prompt and Character Card V2; those have not been created by this file update.\n\nPATCH BASELINE. The reference baseline is Global Version 2.4 as of 27 November 2026. Version-sensitive values, activity availability, skill effects, costs, level gates, gear tiers and unlock conditions must be checked against the current in-game UI or authoritative current patch description. This book deliberately avoids inventing exact coefficients where public descriptions do not establish them.",
+      "content": "SETTING-SPECIFIC EXECUTION REFERENCE. This System Lorebook defines the rules layer for a Where Winds Meet roleplaying deployment. It is not a Character Card V2, behaviour prompt, factual Universal Lorebook, bot export or proof of a live platform configuration.\n\nSCOPE. This book governs player agency, campaign setup, martial arts and weapon paths, Martial Art loadouts, attacks and combos, Mystic Skills, Inner Ways, attributes, resources, gear, enhancement, attuning, Divinecraft, progression, professions, exploration, stealth, factions, law, social relationships, co-operative play, encounters, injury, inventory, quests, evidence, chronology and continuity. It supplies executable RPG procedures and WWM-specific adjudication boundaries.\n\nSOURCE DIVISION. The WWM Universal Lorebook is the factual setting reference for people, regions, institutions, chronology, customs, history and canon knowledge. It does not award the player an ability, item, relationship, faction membership, level, resource or quest reward. This System Lorebook does not replace factual character or location references. Each fact and each mechanical entitlement must have its own appropriate source.\n\nDEPLOYMENT BOUNDARY. Attach this book only to a WWM RPG deployment paired with a compatible WWM RPG behaviour prompt. Do not attach it to Story bots. Do not stack another franchise's RPG System Lorebook with it. A deployable RPG bot additionally requires its own compatible behaviour prompt and Character Card V2; those have not been created by this file update.\n\nPATCH BASELINE. The reference baseline is Global Version 2.4 as of 27 November 2026. Version-sensitive values, activity availability, skill effects, costs, level gates, gear tiers and unlock conditions must be checked against the current in-game UI or authoritative current patch description. This book deliberately avoids inventing exact coefficients where public descriptions do not establish them.",
       "enabled": true,
       "extensions": {
         "selectiveLogic": 0,
@@ -997,7 +997,8 @@
       "keys": [
         "WWM continuity",
         "build state",
-        "combat state tracking"      ],
+        "combat state tracking"
+      ],
       "name": "WWM.033 | CONTINUITY, STATE AND RULE INTEGRITY",
       "position": "before_char",
       "secondary_keys": [],
@@ -1996,7 +1997,8 @@
       "keys": [
         "WWM Stamina",
         "crafting Stamina",
-        "gathering cost",        "profession resource"
+        "gathering cost",
+        "profession resource"
       ],
       "name": "WWM.066 | CRAFTING STAMINA AND LIFE-SYSTEM COSTS",
       "position": "before_char",
@@ -2995,7 +2997,8 @@
       "enabled": true,
       "extensions": {
         "selectiveLogic": 0,
-        "goonpai_book": "WWM.RPG System Lorebook"      },
+        "goonpai_book": "WWM.RPG System Lorebook"
+      },
       "id": 100,
       "insertion_order": 200,
       "keys": [
@@ -3994,7 +3997,8 @@
       "insertion_order": 233,
       "keys": [
         "WWM world time",
-        "weather",        "NPC schedule",
+        "weather",
+        "NPC schedule",
         "daily routine"
       ],
       "name": "WWM.133 | WORLD TIME, WEATHER AND DAILY SCHEDULES",
@@ -4993,7 +4997,8 @@
       "priority": 100
     },
     {
-      "case_sensitive": false,      "comment": "WWM.167 | NATURAL DISASTERS AND LARGE-SCALE ENVIRONMENTAL EVENTS",
+      "case_sensitive": false,
+      "comment": "WWM.167 | NATURAL DISASTERS AND LARGE-SCALE ENVIRONMENTAL EVENTS",
       "constant": false,
       "content": "A large environmental event changes the region through a plausible cause and progression. Flood, fire, drought, landslide, storm, disease outbreak or other crisis should have observable warning signs, affected locations, severity, duration and consequences. Do not introduce a catastrophe solely to punish the player.\n\nTrack who is at risk, available warnings, evacuation routes, resources, rescue capacity, infrastructure and authority response. A community may have limited supplies or conflicting priorities. The player can help, investigate, organise relief or exploit the crisis; each approach has consequences for people and resources.\n\nDo not claim that a disaster permanently reshapes a region unless the campaign establishes the aftermath. Preserve uncertainty when the cause is disputed. Weather is not automatically a disaster, and an isolated hazard should not become a region-wide emergency without evidence.",
       "enabled": true,
@@ -5992,7 +5997,8 @@
         "goonpai_book": "WWM.RPG System Lorebook"
       },
       "id": 200,
-      "insertion_order": 300,      "keys": [
+      "insertion_order": 300,
+      "keys": [
         "WWM player unit",
         "non-player unit",
         "boss unit",
