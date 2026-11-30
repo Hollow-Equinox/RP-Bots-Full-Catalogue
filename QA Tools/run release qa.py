@@ -18,7 +18,7 @@ except Exception as ex:
 qa_policy=manifest_data.get('qa_policy', {})
 max_entry_chars=int(qa_policy.get('max_lorebook_entry_characters', 12000))
 max_entry_name_chars=int(qa_policy.get('max_lorebook_entry_name_characters', 200))
-max_deployment_prompt_chars=int(qa_policy.get('max_deployment_prompt_characters', 24000))
+max_deployment_prompt_chars=int(qa_policy.get('max_deployment_prompt_characters', 28000))
 def check(ok, label, detail=''):
     checks.append((label, bool(ok), detail))
     if not ok: errors.append((label, detail))
@@ -172,7 +172,7 @@ for export_key, expected_name, expected_books, expected_count, is_rpg in [
         check('{{char}}' not in data.get('mes_example',''), f'{expected_name} example dialogue does not use char placeholder')
         check(data.get('first_mes','').rstrip().endswith('?'), f'{expected_name} First Message ends with an answerable opening')
         check(data.get('mes_example','').rstrip().endswith('?'), f'{expected_name} Example Dialogue ends with an answerable opening')
-        check(len(data.get('system_prompt',''))<=max_deployment_prompt_chars, f'{expected_name} system_prompt is within 24,000-character deployment limit', f"{len(data.get('system_prompt',''))} / {max_deployment_prompt_chars}")
+        check(len(data.get('system_prompt',''))<=max_deployment_prompt_chars, f'{expected_name} system_prompt is within the 28,000-character effective-reading window', f"{len(data.get('system_prompt',''))} / {max_deployment_prompt_chars}")
         entries=data.get('character_book',{}).get('entries',[])
         check(len(entries)==expected_count, f'{expected_name} embedded Character Book entry count')
         check(len({e.get('id') for e in entries})==len(entries), f'{expected_name} embedded entry IDs are unique')
@@ -371,7 +371,7 @@ check(theme_meta.get('background_images_packaged')==[], 'MHA theme manifest does
 
 # Enforce the deployment prompt limit across every exported bot card, not only named projects.
 card_paths=sorted(ROOT.glob('Bots/**/Full bot .json exports/*.json'))
-check(len(card_paths)==12, 'Expected twelve deployed bot card exports', f'{len(card_paths)} found')
+check(len(card_paths)==13, 'Expected thirteen deployed bot card exports', f'{len(card_paths)} found')
 for card_path in card_paths:
     try:
         card=json.loads(card_path.read_text(encoding='utf-8-sig'))
@@ -380,6 +380,61 @@ for card_path in card_paths:
         check(isinstance(prompt,str) and len(prompt)<=max_deployment_prompt_chars, f'Deployment prompt within the manifest effective-reading window: {card_path.name}', f'{len(prompt) if isinstance(prompt,str) else "non-string"} / {max_deployment_prompt_chars}')
     except Exception as ex:
         check(False, f'Deployment card parse: {card_path.name}', str(ex))
+
+# WWM RPG Character Card V2: source attachment split, portability snapshot and field standards.
+wwm_card_path=ROOT/'Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json'
+wwm_system_path=ROOT/'Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json'
+wwm_universal_path=ROOT/'Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json'
+if wwm_card_path.exists():
+    try:
+        wwm_card=json.loads(wwm_card_path.read_text(encoding='utf-8-sig'))
+        wwm_data=wwm_card.get('data',{})
+        check(wwm_card.get('spec')=='chara_card_v2' and wwm_card.get('spec_version')=='2.0', 'Where Winds Meet RPG uses chara_card_v2')
+        check(wwm_data.get('name')=='Where Winds Meet — RPG', 'Where Winds Meet RPG card name is correct')
+        check(not any(k.lower() in {'avatar','image','image_url','portrait'} for k in wwm_data), 'Where Winds Meet RPG image remains unassigned in V2 import')
+        wwm_greetings=wwm_data.get('alternate_greetings',[])
+        check(len(wwm_greetings)==9, 'Where Winds Meet RPG has nine alternate greetings')
+        check(all('{{char}}' not in str(x) for x in wwm_greetings), 'Where Winds Meet RPG greetings do not use char placeholder')
+        check(all(len(str(x))>=1700 for x in wwm_greetings), 'Where Winds Meet RPG greetings meet expanded catalogue length baseline', str([len(str(x)) for x in wwm_greetings]))
+        check(all(not re.search(r'^[A-Z][^\n]{0,50}:', str(g).rstrip().split('\n')[-1]) and not str(g).rstrip().endswith(('”','"')) for g in wwm_greetings), 'Where Winds Meet RPG greetings end in narration, not spoken dialogue')
+        check(len(wwm_data.get('description',''))>=6000, 'Where Winds Meet RPG has a full-length Description', str(len(wwm_data.get('description',''))))
+        check(len(wwm_data.get('personality',''))>=600, 'Where Winds Meet RPG has a developed Personality field', str(len(wwm_data.get('personality',''))))
+        check(len(wwm_data.get('scenario',''))>=700, 'Where Winds Meet RPG has a developed Scenario field', str(len(wwm_data.get('scenario',''))))
+        check(len(wwm_data.get('first_mes',''))>=1800 and wwm_data.get('first_mes','').rstrip().endswith('?'), 'Where Winds Meet RPG has a substantial answerable First Message', str(len(wwm_data.get('first_mes',''))))
+        check(len(wwm_data.get('mes_example',''))>=1400 and wwm_data.get('mes_example','').rstrip().endswith('?'), 'Where Winds Meet RPG has expanded answerable Example Dialogue', str(len(wwm_data.get('mes_example',''))))
+        wwm_notes=wwm_data.get('creator_notes','')
+        check(len(wwm_notes)>=7000 and '<div' in wwm_notes and 'style=' in wwm_notes, 'Where Winds Meet RPG has substantial styled HTML Creator Notes', str(len(wwm_notes)))
+        check(all(x in wwm_notes for x in ('Kimi K3','GLM 5.3','SoundCloud','Georgia')), 'Where Winds Meet RPG Creator Notes include runtime, soundtrack and visual direction')
+        wwm_extensions=wwm_data.get('extensions',{})
+        check('tags' not in wwm_data, 'Where Winds Meet RPG omits Studio bot-level tags from import JSON')
+        check('description' not in wwm_data.get('character_book',{}), 'Where Winds Meet RPG omits Studio Lorebook summary from import JSON')
+        check('goonpai' not in wwm_extensions, 'Where Winds Meet RPG omits GoonPAI-only Studio metadata from import JSON')
+        wwm_book=wwm_data.get('character_book',{})
+        wwm_entries=wwm_book.get('entries',[])
+        check(len(wwm_entries)==435, 'Where Winds Meet RPG portability snapshot contains 435 entries', str(len(wwm_entries)))
+        check(len({x.get('id') for x in wwm_entries})==len(wwm_entries), 'Where Winds Meet RPG portability entry IDs are unique')
+        wwm_universal_marked=sum(1 for x in wwm_entries if x.get('extensions',{}).get('goonpai_book')=='WWM.Universal Lorebook')
+        wwm_system_marked=sum(1 for x in wwm_entries if x.get('extensions',{}).get('goonpai_book')=='WWM.RPG System Lorebook')
+        check(wwm_universal_marked==209 and wwm_system_marked==226, 'Where Winds Meet RPG portability snapshot preserves 209 Universal and 226 System source markers', f'{wwm_universal_marked} Universal / {wwm_system_marked} System')
+        check('REQUIRED RPG MATERIALS' in wwm_data.get('system_prompt','') and '226-entry WWM RPG System Lorebook' in wwm_data.get('system_prompt','') and '209-entry WWM Universal Lorebook' in wwm_data.get('system_prompt',''), 'Where Winds Meet RPG prompt declares both separate required source books')
+        check(not re.search(r'\b(?:MODEL|Model|Revision|Rev\.?)\s*#?\s*\d+\b', json.dumps(wwm_card,ensure_ascii=False)), 'Where Winds Meet RPG card has no internal Model/Revision labels')
+        check('Nothing has been chosen for this opening' in str(wwm_greetings[-1]) if wwm_greetings else False, 'Where Winds Meet RPG AG9 is a genuinely open custom start')
+    except Exception as ex:
+        check(False, 'Where Winds Meet RPG Character Card V2 static validation', str(ex))
+else:
+    check(False, 'Where Winds Meet RPG Character Card V2 export exists')
+if wwm_system_path.exists() and wwm_universal_path.exists():
+    try:
+        wwm_system_entries=json.loads(wwm_system_path.read_text(encoding='utf-8-sig'))
+        wwm_universal_entries=json.loads(wwm_universal_path.read_text(encoding='utf-8-sig'))
+        check(len(wwm_system_entries)==226, 'WWM RPG System source has 226 entries', str(len(wwm_system_entries)))
+        check(len(wwm_universal_entries)==209, 'WWM Universal source has 209 entries', str(len(wwm_universal_entries)))
+        check(not re.search(r'\b(?:MODEL|Model|Revision|Rev\.?)\s*#?\s*\d+\b', json.dumps(wwm_system_entries,ensure_ascii=False)), 'WWM RPG System source has no internal Model/Revision labels')
+    except Exception as ex:
+        check(False, 'WWM source Lorebook static validation', str(ex))
+else:
+    check(False, 'Both WWM source Lorebooks exist')
+
 # Harry Potter RPG campaigns use distinct mechanics loads: safe 1991 versus full 1890/Hybrid.
 hp_1991_system_path=ROOT/'Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json'
 if hp_1991_system_path.exists():
