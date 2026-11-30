@@ -28,6 +28,12 @@ Completed the deferred in-place text review of `Hogwarts Legacy 1890 — RPG` an
 
 The 1890 RPG card remains at 789 embedded Lorebook entries and the Hybrid RPG card at 885. Each retains exactly nine alternate greetings; Description, Scenario, First Message, Example Dialogue and greeting word counts remain within project field targets. The corrected deployed System Prompt lengths are 24,465 characters (1890) and 24,666 characters (Hybrid), below the 28,000-character effective reading window and the 60,000-character field storage limit. These are source-level inspections only; no live GoonPAI import or GLM/Kimi runtime playtest was performed.
 
+## Genshin Universal freshness audit — 30 November 2026
+
+Audited the 259-entry `GI.Universal Lorebook.json` against official Genshin Impact publications since its last content commit (`a62acc5053399b1481e0bc1f0a1d0f065f23dd93`, 27 November 2026 at 14:39:44 UTC). No new official in-game setting or story material requiring a Lorebook addition was found after that revision. The 27 November Miliastra Wonderland web event explicitly states that its content does not represent actual in-game story, setting or gameplay features; the same day's Threads post is a social-media giveaway. The 30 November homepage item is December calendar-wallpaper material. These items were excluded from the factual setting book.
+
+Confirmed coverage of the current Version 7.2 snapshot, including Chapter VII Acts V and VI, the new Snezhnaya areas/encounters and the 22 November Zibai/Linnea material. No Lorebook entries were added or removed, and neither Genshin card required a derived-copy update. Static ID inspection found 259 entries with unique IDs spanning GI.001–GI.260; GI.259 is absent, and existing IDs were not renumbered. Current 7.2 official update boundary remains 4 November 2026. Official source pages: https://genshin.hoyoverse.com/en/news/detail/167187 ; https://genshin.hoyoverse.com/en/news/detail/167477 ; https://genshin.hoyoverse.com/en/news/detail/167454 ; https://genshin.hoyoverse.com/en/news/detail/167394 ; https://genshin.hoyoverse.com/en/news/detail/167398 .
+
 
 ---
 
