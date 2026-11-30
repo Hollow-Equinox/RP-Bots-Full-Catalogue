@@ -16,6 +16,7 @@ Each deployed Character Card V2 bot has one independent, field-by-field manual S
 | Jujutsu Kaisen — RPG | [Jujutsu_Kaisen_-_RPG Studio Setup.md](<Jujutsu_Kaisen_-_RPG Studio Setup.md>) |
 | My Hero Academia — Story | [My_Hero_Academia_-_Story Studio Setup.md](<My_Hero_Academia_-_Story Studio Setup.md>) |
 | My Hero Academia — RPG | [My_Hero_Academia_-_RPG Studio Setup.md](<My_Hero_Academia_-_RPG Studio Setup.md>) |
+| Where Winds Meet — RPG | [Where_Winds_Meet_-_RPG Studio Setup.md](<Where_Winds_Meet_-_RPG Studio Setup.md>) |
 
 ## Shared configuration rules
 
