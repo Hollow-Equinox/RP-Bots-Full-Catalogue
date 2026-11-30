@@ -510,13 +510,13 @@
     },
     {
       "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
-      "size_bytes": 1087624,
-      "git_blob_sha": "4ae95433aa3e4dddfcb0a31c2f5ab66447919069"
+      "size_bytes": 1087043,
+      "git_blob_sha": "74958ec70fda4293a64b259948519638705d8694"
     },
     {
       "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
-      "size_bytes": 442536,
-      "git_blob_sha": "e925fbfabb6b20f7f2f3e56a6a2960c1c6918c2e"
+      "size_bytes": 441999,
+      "git_blob_sha": "527c12dbb4df5b1379aa07fdf5bd1205633dfe55"
     },
     {
       "path": "Bots/Harry Potter/Behavior Prompts/HP.1890 RPG Full Behavior Prompt.txt",
@@ -585,38 +585,38 @@
     },
     {
       "path": "Bots/Harry Potter/Deployment Lorebooks/Lorebook Split Manifest.json",
-      "size_bytes": 4573,
-      "git_blob_sha": "83bf0ff44c8ecb9620b7d0284ce2dfbfd3b6e448"
+      "size_bytes": 6146,
+      "git_blob_sha": "14c24e489f2053b02a0fd7f05786f9ff0b88d49e"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
-      "size_bytes": 1416087,
-      "git_blob_sha": "0b31d7316fc45e6df0672f0f0ef6d49afa419402"
+      "size_bytes": 1415468,
+      "git_blob_sha": "42bd2bb343c05ec36934bd30c39b9d3f1f9501a9"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
-      "size_bytes": 763431,
-      "git_blob_sha": "76f50d2d9595cac059c73257cf4c4cf609e0ed5c"
+      "size_bytes": 762925,
+      "git_blob_sha": "4ffe5e5a752bb05ac7a75839e92ae7342d691351"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
-      "size_bytes": 1886154,
-      "git_blob_sha": "b0c598ec3b829ce057a1970e5bb686abde14a213"
+      "size_bytes": 1885488,
+      "git_blob_sha": "25c1495f1cd96db40948d7d3f9423e415988734a"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
-      "size_bytes": 1096436,
-      "git_blob_sha": "adc863ce07cd7a33f6ab110577f59f113fc00467"
+      "size_bytes": 1095905,
+      "git_blob_sha": "edebb8f398eec61bfadc9d5242f166dc1bc23ad9"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
-      "size_bytes": 1749584,
-      "git_blob_sha": "99275e249d531fcc62404c97407b700d9d783bcd"
+      "size_bytes": 1748954,
+      "git_blob_sha": "5b9576ea3a17d805f9643857a64750371dae785c"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
-      "size_bytes": 959988,
-      "git_blob_sha": "ef955af86e3ea54893bc9187e82a7ee0bcc5ddf2"
+      "size_bytes": 959491,
+      "git_blob_sha": "bf412d8b827c66926ec79a4a896cae17eb6f7665"
     },
     {
       "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json",
@@ -665,13 +665,13 @@
     },
     {
       "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
-      "size_bytes": 862170,
-      "git_blob_sha": "1229df81e9eed674820107dc9787d0b0bb6a3ba2"
+      "size_bytes": 861621,
+      "git_blob_sha": "cda40768f90929cb30a633f5f324eb9ced729531"
     },
     {
       "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
-      "size_bytes": 329323,
-      "git_blob_sha": "f14407ece66042a33d713ba283f8137f209cb9d4"
+      "size_bytes": 328814,
+      "git_blob_sha": "706a5c3e7356a6d17f678e8230ba9557ce94d816"
     },
     {
       "path": "Bots/Lorebook Entry Prefix Key.txt",
@@ -730,13 +730,13 @@
     },
     {
       "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
-      "size_bytes": 1378916,
-      "git_blob_sha": "1f34911bcc5e62af9ec37d1d0ccaa24e7a3cb18d"
+      "size_bytes": 1378368,
+      "git_blob_sha": "10e5858bb70d71620f8b07891b58477586e7d184"
     },
     {
       "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
-      "size_bytes": 767934,
-      "git_blob_sha": "f2f508348d3a23b1ba8f91febe893c49971f0a50"
+      "size_bytes": 767429,
+      "git_blob_sha": "5df0db142946a55adde745945e631cbcca4aa053"
     },
     {
       "path": "Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt",
