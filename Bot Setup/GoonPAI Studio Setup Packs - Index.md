@@ -20,7 +20,7 @@ Each deployed Character Card V2 bot has one independent, field-by-field manual S
 
 ## Shared configuration rules
 
-- All twelve bots use Private visibility. Remixing, full-definition display and public Lorebook-entry visibility are OFF.
+- All thirteen bots use Private visibility. Remixing, full-definition display and public Lorebook-entry visibility are OFF.
 - Rating is Safe except Jujutsu Kaisen Story/RPG, which use Mature.
 - All bots use Serif name typography; Creator's Notes retain their existing Georgia/serif HTML.
 - Story bots: Character Sheet OFF; Bonds, Scene/World, People/Cast and Choices ON.
