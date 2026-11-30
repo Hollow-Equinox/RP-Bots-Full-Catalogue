@@ -1,9 +1,55 @@
+RP BOT PROJECT  •  WORKING DOCUMENTATION
 Private Source & Dependency Map
 Internal project-maintenance reference. Not a bot upload, not a runtime dependency, and not a public-facing lorebook.
 Purpose and privacy boundary
 This document identifies which source files own which rules and how the Generic/HP prompts, shared mechanics Lorebooks, factual setting Lorebooks and standalone masters relate. It is version-neutral: it does not own release numbers, entry counts, hashes or current file status. Those values belong in the manifests.
 This map is private QA/support documentation only. No deployed prompt or lorebook may instruct a model to consult this file, a hidden source map, a private parity table or an unavailable document to execute a rule.
 1. Source ownership map
+	Source role
+	Owns / defines
+	Must not be used for
+
+	Generic behaviour prompt
+	Setting-neutral behaviour, universal RPG execution, player agency, action processing, social/NPC systems, generic optional modules and generic system-facing procedures.
+	HP canon, wizarding facts, era-specific knowledge or HP-only magic.
+
+	HP behaviour prompt
+	HP-compatible behaviour, magical/school/social procedures, Ancient Magic conditions and ownership boundaries, timeline-neutral HP operation and HP-specific procedures.
+	A fixed active timeline or reliance on the Generic prompt.
+
+	Generic RPG System Lorebook
+	Shared setting-neutral mechanics, detailed modules, formulas, progression, reference Ability/Mastery/Item indexes and retrieval-oriented rule entries.
+	HP setting facts or a dependency on the Generic behaviour prompt for missing rules.
+
+	HP RPG System Lorebook (full)
+	Complete shared HP mechanics for 1890 and Hybrid RPG deployments, including special-system eligibility/ownership rules, Ability/Mastery indexes, magical resource rules and worked-example indexes.
+	Factual timeline encyclopedia content or dependencies on private supplements; it is not the 1991 RPG System variant.
+
+	HP Universal setting Lorebook
+	Setting facts common to the HP settings, shared institutions, places, culture, common people and general Wizarding World reference.
+	RPG mechanics, formulas, generic action resolution or system progression.
+
+	HP 1991 Timeline Lorebook
+	1991-active chronology, people, institutions, period-specific facts and 1991 knowledge boundaries.
+	1890 active-era facts or shared RPG mechanics.
+
+	HP 1890 Timeline Lorebook
+	1890–1891 active-era chronology, people, institutions, locations, social conditions and relevant 1890-specific knowledge.
+	1991-active chronology or shared RPG mechanics.
+
+	HP Hybrid Bridge Lorebook
+	Hybrid configuration, 1991 present/1890 historical relationship, period synthesis, provenance and concealed-knowledge boundary.
+	A second active timeline or generic game mechanics.
+
+	Standalone setting masters
+	Complete alternative factual setting references for the matching timeline configuration.
+	A second simultaneous setting architecture or RPG mechanics.
+
+	HP 1991 RPG System Lorebook
+	Self-contained HP-compatible RPG mechanics for the non-hybrid 1991 campaign, including applicable progression, combat, NPC, inventory, economy, quest, state and reference-item rules.
+	Special-system mechanics not established by the 1991 campaign, or dependencies on removed full-system modules.
+
+
 
 2. Cross-prompt ownership and parity
 The Generic prompt is the setting-neutral source. Every shared improvement is assessed for relevant HP and MHA adaptations and recorded in the applicable change specification. Use “Both prompts” only when a change is genuinely shared by the Generic and HP prompts. MHA-specific changes are documented separately for the MHA prompt; use “Both prompts” only when the same change genuinely applies to the Generic and HP prompt targets.
@@ -11,10 +57,43 @@ The HP prompt owns its setting-specific procedures. The MHA prompt independently
 The HP prompt is not a patch layer that assumes the Generic prompt is present. Each prompt remains independently complete for its declared role.
 The exact active era is a bot/setting-loadout decision, not a property of the general HP behaviour prompt.
 3. Shared mechanics and reference-index dependencies
-Detailed executable mechanics and all indexes needed by RPG bots belong in their shared System Lorebook. Prompts may retain a complete reference copy for independent readability, but the RPG bots must also receive the same indexes through the attached System Lorebook.
+Detailed executable mechanics and the indexes needed by each RPG bot belong in the System Lorebook variant attached to that bot. The full HP System carries the special-system modules and indexes for 1890 and Hybrid RPG deployments; the 1991 System variant contains only the mechanics and reference indexes applicable to the 1991 campaign. Prompts may retain a complete reference copy for independent readability, but each RPG card must receive the matching complete System variant.
+	Index / module
+	Authoritative shared destination
+	Ownership rule
+
+	Generic Reference Ability Index
+	Generic RPG System Lorebook, Section 24a
+	Index presence never grants an Ability.
+
+	Generic Reference Mastery Index
+	Generic RPG System Lorebook, Section 24b
+	Index presence never grants a Mastery.
+
+	Generic Reference Item Index
+	Generic RPG System Lorebook, Section 24c
+	Reference examples are not automatic loot or ownership.
+
+	HP Ancient Magic Ability Index
+	Full HP RPG System Lorebook, Section 24a (1890 and Hybrid only)
+	Attunement does not grant any indexed Ability; each one requires its own permitted grant/acquisition. Not part of 1991 deployment.
+
+	HP Ancient Magic Mastery Index
+	Full HP RPG System Lorebook, Section 24b (1890 and Hybrid only)
+	Attunement does not grant any indexed Mastery; each one requires its own permitted grant/acquisition. Not part of 1991 deployment.
+
+	HP Reference Item Index
+	Full HP System (24c) and 1991 System variant (retained worked-example item reference)
+	Item examples do not grant acquisition, ownership or eligibility.
+
+	HP Ability–Mastery Interaction Matrix
+	Full HP RPG System Lorebook, Section 24d (1890 and Hybrid only)
+	A reference index for valid interactions; it does not grant ownership and is not attached in the non-hybrid 1991 configuration.
+
+
 
 4. Ancient Magic decision dependency
-The HP prompt and HP System Lorebook share the same conditional architecture. The System Lorebook’s eligibility entry is the executable mechanics authority; the behaviour prompt carries the same decision sequence and knowledge safeguards.
+The full HP prompt and full HP System Lorebook preserve the conditional special-system eligibility framework for 1890 and Hybrid campaigns. The full System Lorebook is the executable mechanics authority for those deployments; the 1991 prompt and its dedicated System variant are self-contained without those optional modules. Do not assume that every setting uses every subsystem.
 Check a campaign-wide prohibition first. If present, Ancient Magic is not established anywhere.
 Determine whether campaign history establishes Ancient Magic through the Player Persona, Chat Persona or active selected setting Lorebook.
 Check whether the player character has an explicit personal assignment. It may grant personal attunement without establishing public knowledge or wider campaign history, unless globally prohibited.
@@ -22,15 +101,32 @@ If campaign Ancient Magic is established, apply default player attunement only i
 Apply personal opt-out/permanent prohibition separately from global prohibition. A self-only opt-out does not remove campaign Ancient Magic or other characters’ possible access.
 Keep perception, control, historical knowledge, public recognition and ownership separate. Indexed Ability/Mastery entries require individual acquisition/grant.
 5. HP setting architecture
+	Bot setting
+	Branched factual loadout
+	Standalone alternative and RPG System
 
-Attach the HP RPG System Lorebook to the three HP RPG bots only. Story bots receive factual setting references only.
+	1991
+	1991 Universal + 1991 Timeline (Story and RPG)
+	1991 Standalone Master; RPG adds 1991 System variant
+
+	1890
+	Universal + 1890 Timeline (Story and RPG)
+	1890 Standalone Master; RPG adds full HP System
+
+	Hybrid 1991
+	Universal + 1991 Timeline + 1890 Timeline + Hybrid Bridge
+	Hybrid 1991 + 1890 Standalone Master; RPG adds full HP System
+
+
+
+Attach a System Lorebook only to an RPG bot. The non-hybrid 1991 RPG uses its dedicated 1991 System Lorebook; 1890 and Hybrid RPG bots use the full HP RPG System Lorebook. Story bots receive factual setting references only.
 Choose either the branched books or the corresponding standalone master for each bot. Never attach both architectures together.
 For Hybrid, 1991 is the active present; 1890 material is historical reference. HBR.000 and its synthesis/knowledge boundaries must remain intact.
 Universal material is intended to be represented in the three standalone masters. 1991 material belongs in the 1991 and Hybrid masters; 1890 material belongs in the 1890 and Hybrid masters; Bridge configuration/provenance material belongs in Hybrid. Exact-name matches are locators only, not proof that content is identical.
 When syncing setting material, compare IDs, names, activation, constant flags, keys, tags, priority, insertion order and actual content. Preserve intentional same-title period variants and investigate unmatched or divergent entries rather than blindly overwriting.
 6. Private source-map maintenance rules
 This map is descriptive only. It does not define runtime rules and must never be referenced by deployed prompts or lorebooks as a required source.
-Keep model/version numbers, exact counts, filenames that contain model numbers, hashes and current release status in the manifests, not here.
+Do not use project revision numbers or numbered build labels. Keep exact counts, hashes and current file status in the manifests, not in this map.
 Update this map only when file ownership, dependency architecture, index placement, setting architecture or the relationship between source roles changes.
 Keep source provenance and private crosswalk details out of public bot fields and deployed Lorebook entries.
 7. My Hero Academia source ownership and attachment model
@@ -39,9 +135,54 @@ MHA RPG System Lorebook — shared executable mechanics and Quirk/hero-system mo
 MHA Universal Lorebook — the single factual reference for the MHA setting, characters, places, institutions, canon chronology, and knowledge boundaries. Story and RPG bots may both receive it. It contains no RPG formulas or progression mechanics.
 MHA loadouts — Story: MHA Universal Lorebook only. RPG: MHA RPG System Lorebook + MHA Universal Lorebook. Do not attach the MHA RPG System Lorebook to Story bots.
 MHA continuity — one integrated manga reference through the extended epilogue; choose the active campaign period separately. The single reference replaces the need for separate branched timeline and standalone-master copies in this initial source set. Preserve spoiler and character-knowledge boundaries.
-
-Player-only high-power starts and Creator's Notes boundary
-
-The Generic, Genshin Impact, Harry Potter, Jujutsu Kaisen, My Hero Academia and Where Winds Meet user-sided master behaviour prompts carry the human user's own Player Character initialization options. They are private player-side operating context, not bot System Prompts or public world defaults. The Level 20 Ability/Mastery grant is applied only when the active setting actually uses the indexed Total Level framework. WWM uses native WWM progression and gear attunement instead. Harry Potter Ancient Magic grants are gated to eligible 1890 and Hybrid campaigns; the non-hybrid 1991 bot configuration must remain wholly free of Ancient Magic and Ancient Mana references.
-
-Creator's Notes belong to the RPG Character Card and explain the bot's ordinary world and RPG system in full. They must never contain the private user-sided starting grant. Maintain this separation across source prompts, deployment prompts, cards, Lorebooks, manifests and derived exports.
+Genshin Impact source ownership and attachment model
+Genshin Impact RPG card prompt — owns the always-on Genshin RPG identity, campaign-period selection, player-agency safeguards, and the instruction hierarchy that delegates executable mechanics to the Genshin RPG System Lorebook. It is the deployment-facing orchestration layer; the factual Universal Lorebook does not grant mechanical ownership.
+Genshin Impact RPG System Lorebook — owns the setting-independent RPG execution rules as adapted for the Genshin deployment, together with the Genshin-specific resource, Vision/element ownership, reaction, weapon, artifact, party, exploration, status, and chronology interfaces. It is attached only to the RPG bot.
+Genshin Impact Universal Lorebook — owns factual Teyvat setting reference, characters, places, factions, chronology, and knowledge boundaries. It may be used by Story and RPG bots; it does not confer Visions, elements, weapons, Artifacts, relationships, or other player-owned capabilities.
+Genshin loadouts — Story: Universal Lorebook only. RPG: RPG System Lorebook plus Universal Lorebook. The Story bot must not receive the RPG System Lorebook.
+Jujutsu Kaisen source ownership and attachment model
+Jujutsu Kaisen RPG card prompt — owns the always-on JJK RPG identity, canon-period selection, player-agency safeguards, and the instruction hierarchy that delegates executable mechanics to the JJK RPG System Lorebook. It is the deployment-facing orchestration layer.
+Jujutsu Kaisen RPG System Lorebook — owns the shared RPG execution framework adapted to cursed-energy play, plus Cursed Energy generation/reserves/output, innate technique ownership/design, technique training, reinforcement and perception, strain/burnout, grades, barriers, Domains, anti-Domain methods, Binding Vows, Reverse Cursed Technique, Black Flash, Heavenly Restriction, cursed spirits, shikigami, cursed tools, clans, and Culling Game procedures. It is attached only to the RPG bot.
+Jujutsu Kaisen Universal Lorebook — owns factual setting reference, people, techniques as canon facts, locations, institutions, chronology, and character knowledge. A reference entry does not grant a technique, cursed tool, grade, or ownership.
+JJK loadouts — Story: Universal Lorebook only. RPG: RPG System Lorebook plus Universal Lorebook. The Story bot must not receive the RPG System Lorebook.
+How the RPG system is ported into a setting
+The port has three distinct layers. First, the card System Prompt establishes the specific bot identity, continuous RPG mode, campaign/canon period, authoritative book loadout, player-agency safeguards, and the rule that mechanics come from the attached System Lorebook. It is an execution and routing layer, not a replacement for the complete mechanics reference.
+Second, the setting-specific RPG System Lorebook contains the executable game rules. The common mechanics foundation is adapted from the setting-independent RPG framework, then expressed in complete, retrievable rule modules. Each franchise adds or replaces modules where its fiction requires a different resource, power-ownership model, combat interaction, equipment model, progression boundary, or campaign rule. Do not copy a setting-neutral subsystem unchanged when it conflicts with the setting-specific mechanics.
+Third, the Universal and any timeline/bridge Lorebooks contain factual world reference. They establish what exists in the setting and what characters can know; they do not grant the player character powers, equipment, faction membership, skills, relationships, or progression. The bot must resolve ownership and mechanical eligibility through the System Lorebook and player-specific sources.
+The deployment pattern is: Story = Character Card plus the selected factual setting books; RPG = Character Card plus the campaign-matching System Lorebook variant plus the selected factual setting books. Add timeline/bridge books only where the setting architecture requires them. Never attach a System Lorebook to a Story bot. Story and RPG are separate fixed bot identities, not selectable chat modes.
+Source-provenance limitation: the supplied catalogue contains independent behaviour-prompt and System Lorebook source files for Generic, Harry Potter, and My Hero Academia. The Genshin Impact and Jujutsu Kaisen standalone deployment lorebooks in the current package are detached from their embedded Character Card V2 imports because independent source-master lorebooks were not present in the supplied catalogue. Their detached contents are validated against the originating embedded card entries, but that does not reconstruct or prove the complete historical authoring process. Treat the embedded imports and their extracted deployment books as the available release source until an independent master is supplied.
+Harry Potter 1991 self-contained deployment variant
+The two non-hybrid 1991 cards use HP.1991 Universal Lorebook and HP.1991 Timeline Lorebook, rather than the shared factual masters. These copies retain the 1991-relevant entry coverage but remove the cross-period comparison and terminology that does not belong in the 1991 bot configuration. The source masters remain unchanged for the 1890 and Hybrid deployments.
+The 1991 RPG card attaches HP.1991 RPG System Lorebook (166 entries). It is a tailored version of the 188-entry shared HP mechanics source: 22 entries dedicated to the special-resource subsystem and its ability/mastery indexes are excluded; shared rules are cleaned so no remaining module depends on those removed entries. Its core and self-containment entries are rewritten to describe this specific 1991 deployment, and its remaining entries preserve the applicable progression, combat, NPC, inventory, economy, quest, state and presentation mechanics.
+The Hogwarts Legacy 1890 and Hybrid RPG cards retain the original 188-entry HP.RPG System Lorebook. The 24d Ability–Mastery Interaction Matrix remains present in those deployments. This is intentionally not a single universal card-level book attachment: the 1991 bot uses a clean variant so the strict self-contained setting boundary is respected.
+Current HP branched loadouts: 1991 Story = 1991 Universal + 1991 Timeline; 1991 RPG = 1991 Universal + 1991 Timeline + 1991 RPG System; 1890 Story = shared Universal + 1890 Timeline; 1890 RPG = shared Universal + 1890 Timeline + full 188-entry shared System; Hybrid Story = shared Universal + 1991 Timeline + 1890 Timeline + Hybrid Bridge; Hybrid RPG = the same factual loadout plus the full 188-entry shared System.
+2026-11-27 — RPG System and setting-lorebook expansion
+Current standalone RPG System counts: Generic 144; Genshin Impact 176; Jujutsu Kaisen 179; My Hero Academia 172; full Harry Potter 188; non-hybrid Harry Potter 1991 variant 166. The full HP book remains limited to the 1890 and Hybrid RPG loadouts; the 1991-safe variant remains attached only to Harry Potter 1991 — RPG.
+All six RPG System books now contain the shared mechanics modules Opposed Checks, Contests, and Counterplay; Initiative, Awareness, Surprise, and Reaction Windows; and Equipment Integrity, Durability, Repair, and Restocking. Each module has setting-specific application notes. The HP 1991 variant retains only the shared modules and references compatible with its isolated period configuration.
+Setting-specific additions include Genshin Impact Burst energy and particle accounting, Artifact and weapon ownership, multiple elemental sources and unique boss procedures; Jujutsu Kaisen Domain clashes, technique burnout, reinforcement, Black Flash, Binding Vows, shikigami control and Curtains/barriers; expanded MHA Quirk combinations, suppression, mutation and equipment boundaries; and broader wandlore, ordinary wand-based magic, academic progression, investigation and setting-aware law procedures for HP.
+The factual Universal/timeline sources were also expanded and synchronized to their card copies. Current deployed source counts are GI Universal 259, JJK Universal 187, MHA Universal 275, WWM Universal 205, HP 1890 Timeline 206 and HP 1991 Timeline 73. The HP 1890 and 1991 timeline expansions were mirrored into their applicable standalone archival masters. WWM now has individual entries for all 26 factions in the current community index; their provenance remains explicitly qualified rather than presented as official developer canon.
+This dependency map describes static files and intended card loadouts only. Release acceptance remains static-only; no live imports, Studio checks, reader-account/API-key checks or model runtime tests are standard checklist items.
+2026-11-27 — Final targeted Universal coverage pass
+Final factual-source expansion totals: HP Universal 399 entries / 324,160 content characters; HP 1991-safe Universal 399 / 323,274; HP 1890 Timeline 206 / 178,841; HP 1991 Timeline 73 / 40,489; GI Universal 259 / 214,425; JJK Universal 187 / 152,582; MHA Universal 275 / 220,549; WWM Universal 205 / 216,070.
+The HP Universal pass added deeper classroom, creature-care, school-space, magical-text, restorative ingredient, family/property, house-elf ethics, antidote, and law-enforcement context. Applicable content was mirrored into the 1991-safe Universal and the matching archival masters. MHA Universal gained 12 institutional/roleplay expansions spanning U.A. security and exams, hero-society trust, Quirk registration and suppression, medical/support institutions, agency work, and Public Safety Commission intelligence. GI Universal gained 11 entries with roleplay and knowledge-boundary context for major organisations, species, characters, party presence, and reputation.
+JJK Universal was intentionally left unpadded because all 187 entries now exceed 500 characters. The WWM Universal includes individually described records for all 26 factions represented in the current community index; its faction source remains identified as community reference material, not developer-published canon. These Universal books remain factual setting references, separate from the RPG System mechanics layer.
+The final card sync refreshes all twelve imports from their current standalone deployment sources. Static QA checks both primary and secondary keys in source/embedded parity, in addition to content/order, loadout grouping, unique IDs, prompt and field limits, tag rules, setting boundaries, manifest hashes, and archive integrity. No live imports, Studio checks, permissions checks, or runtime model tests are required.
+2026-11-27 — MHA supplementary-canon expansion
+Added two factual Universal entries for the Chapter 431 / No.170+1 “More” adult Class 1-A reunion and Eri’s later “I am a hero too” high-school music snapshot. Updated the existing adult-epilogue and Eri character entries to distinguish these supplementary stories from their earlier continuity. MHA Universal now contains 275 entries / 220,549 content characters; the Story card embeds 275 entries and the RPG card embeds 447 total (275 Universal + the unchanged 172-entry RPG System). Both card exports and imports, the Studio copy pack, manifest, hashes and static QA were synchronized. The RPG System was not padded with duplicate procedures: its existing campaign-period knowledge gate and medical-care / Quirk-counselling rules already cover the mechanics needed for these facts; the new material belongs in the factual Universal book.
+Where Winds Meet RPG source and dependency map
+WWM RPG System Lorebook — deployment mechanics source: Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json. 229 entries. It contains WWM mechanics, combat/progression, activity-specific rules, Homestead operations, Retainers, Companions, Gift of Gab modes, Jianghu Tactics, Bellstrike - Bolt dual-spear combat, its four Path Inner Ways, associated gear/Path progression, and a clearly marked secondary-source record for the Universal Inner Way Moonlit Expanse. It is not a factual Universal Lorebook and is attached only to a compatible WWM RPG bot. The current progression reference distinguishes the Solo Mode Level 19 unlock ceiling from the unchanged Character Level and Gear Level caps of 100.
+WWM Universal Lorebook — factual source: Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json. It remains a separate factual reference for history, characters, places, institutions, events and knowledge boundaries. Do not move formulas, costs, resource ledgers, action resolution or other executable mechanics into this book.
+User-sided master behavior prompt: Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.docx. This is the expanded player-side custom-context version. It is not a bot import field and is not constrained by the 28,000-character bot-side read window. The user reports up to 120,000 characters for this external API user-side surface; this is not a bot-field target.
+Bot-sided behavior prompt: Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.docx. This is the compact self-contained deployment prompt intended for a WWM RPG bot field. It does not depend on the user-sided master. Keep within the user-specified 28,000-character effective GoonPAI reading window. The current file is 13,253 characters.
+Official source: Version 1.8 Dev Q&A — A Place to Call Home (23 June 2026), https://www.wherewindsmeetgame.com/news/official/623faq.html. Used for Blissful Retreat, Beyond Mundane, villager/animal Retainers, Companion care/Bond and weather/environmental reactions.
+Official source: Version 2.4 Path Balance Adjustment Announcement (13 November 2026), https://www.wherewindsmeetgame.com/m/news/official/1113PathBalance.html. Used for exact Modulated Gear Recovery, Free Unlocked Set Switching, gear tuning/cooldown and Battle Build changes, catch-up progression, named Path and Inner Way changes, Arena deflection limits, and Perception Forest/other mode-specific adjustments.
+Official source: Dev Letter — Light to Pursue, Heavy to Counter: New Path Bellstrike - Bolt (25 November 2026), https://www.wherewindsmeetgame.com/m/news/official/1125devletter.html. Used for the Trialedge/Peakwane weapon roles, named skills, Varied Combo trigger routes, shared Spear Momentum and Lethal state.
+Official source: Version 2.4 Update Overview — November 26, https://www.wherewindsmeetgame.com/news/official/1126update.html. Used for Jianghu Tactics scope, Pieces, Synergies, Variables, activity economy and permanent/seasonally updated status, plus Bellstrike - Bolt and seasonal context.
+Official Discord announcement (26 November 2026; mirrored by Where Guilds Meet): Solo Mode Level is unlocked up to 19; Character Level and Gear Level caps remain 100. No additional reward or unlock condition is inferred. https://www.whereguildsmeet.org/news/2026-11-26-discord-to-help-wanderers-reach-new-heights-solo-mode-leve-504330.
+Official source: Version 2.4 Patch Notes: Optimizations and Bug Fixes (November 27), https://www.wherewindsmeetgame.com/news/official/1127patchnote.html. Used for targeted corrections to Basic Talent activation after Solo Mode Level 19, the Jianghu Tactics mobile tutorial, open-world board games and other listed fixes; the platform-specific BOB pricing note is not an in-game currency rule.
+Community references (operational detail only): Where Guilds Meet Scholar/Gift of Gab tutorial, https://www.whereguildsmeet.org/resources/life-skills/scholar; AllThingsHow Homestead guide, https://allthings.how/where-winds-meet-homestead-unlock-retainers-and-building-explained/; Winds Meet Guide, https://windsmeetguide.com/where-winds-meet/beginner-guides/homestead-guide/. These community sources are subordinate to official information and the current game UI; use only for tutorial transcription, unlock names, production descriptions and Retainer workflow.
+Player-only high-power starts and Creator’s Notes boundary
+The user-sided master prompt is a player-side custom-context asset used only by the human user. A user-authorised high-power starting package may be included there for the user-controlled Player Character. It does not alter the GoonPAI bot’s System Prompt defaults, Creator’s Notes, RPG System Lorebook, factual setting Lorebooks, NPCs or other player characters.
+For systems using generic Aptitude Ability/Mastery Total Levels, the user-side starting package may grant the player-usable reference-index entries at Total Level 20 and the setting’s strongest compatible attunement/Nature, subject to global prohibitions and setting compatibility. For systems with a different progression model, use only that system’s real progression tracks. Where Winds Meet has no generic Ability/Mastery Total Level or universal character attunement: its user-side package uses actual Character Level, Gear Level, Solo Mode Level, Martial Arts, Mystic Skills, Inner Ways, the best supported compatible Path/loadout and gear Path Attunement.
+RPG Creator’s Notes are hidden bot-side operating guidance. Each RPG card must contain a substantial, setting-specific guide covering stats, progression, resources, ownership, combat, equipment, economy, world and NPC simulation, chronology, injury/defeat/recovery, persistent state and status output. They must not carry the user-only starting grant. Story Creator’s Notes remain free of RPG mechanics.
+Private project documentation  •  Keep change records in manifests
