@@ -1,3 +1,29 @@
+# 30 November 2026 — Current repository sync correction
+
+This update supersedes any conflicting counts or packaging notes in the 29 November snapshot below. The active main-catalogue source files and manifest are authoritative.
+
+## Current lorebook entry counts
+
+- Genshin Impact: 164 RPG System + 259 Universal.
+- Jujutsu Kaisen: 165 RPG System + 187 Universal.
+- My Hero Academia: 165 RPG System + 319 Universal.
+- Harry Potter: 185 shared RPG System entries; 399 Universal; 73 original-timeline (1991); 206 Hogwarts Legacy timeline (1890); 23 Hybrid bridge; standalone factual masters are 473 (1991), 606 (1890), and 680 (Hybrid).
+- Where Winds Meet: 226 RPG System + 209 Universal.
+
+The main repository's current six RPG-card entry totals are recorded separately in `Project Manifest.json`; do not substitute totals from older audited-import archives.
+
+## WWM source synchronization
+
+The four WWM source files in the main catalogue and dedicated WWM repository are synchronized to the same current source content. The WWM System Lorebook count is 226, not the older 229-entry count.
+
+## Studio copy-pack archive
+
+The 29 November Studio Setup Copy Packs archive was not committed. Its counts conflict with the active catalogue sources, and the current authoring baseline excludes configuration copy packs. The broken, unpopulated index and three older family-level setup sheets have been removed from the main catalogue. Do not use the archived copy packs as current Studio instructions.
+
+This addendum and the current `Bot Setup/Environment Handoff.md` supersede conflicting details in the historical release snapshot below.
+
+---
+
 
 
 
