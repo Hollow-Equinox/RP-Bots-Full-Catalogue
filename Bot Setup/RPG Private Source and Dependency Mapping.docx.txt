@@ -414,7 +414,7 @@ community index; its faction source remains identified as community reference ma
 published canon. These Universal books remain factual setting references, separate from the RPG
 System mechanics layer.
 
-The final card sync refreshes all twelve imports from their current standalone deployment sources.
+The final card sync refreshes the twelve original imports from their current standalone deployment sources; the WWM RPG Character Card V2 was added as the thirteenth deployment on 30 November 2026.
 Static QA checks both primary and secondary keys in source/embedded parity, in addition to
 content/order, loadout grouping, unique IDs, prompt and field limits, tag rules, setting boundaries,
 manifest hashes, and archive integrity. No live imports, Studio checks, permissions checks, or runtime
@@ -504,3 +504,13 @@ the active Events screen and quest journal remain authoritative. Do not invent u
 Variable effects or economy formulas.
 
                              Private project documentation • Keep version data in manifests
+
+Where Winds Meet RPG Character Card V2 deployment
+
+- Character Card V2: `Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json`.
+- Creator's Notes HTML: `Bot Setup/Creator Notes/Where Winds Meet RPG.html`.
+- Studio setup pack: `Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md`.
+- Embedded portability snapshot: 435 entries, matched to all 226 WWM RPG System and 209 WWM Universal source entries by exact name and content. The card assigns unique local IDs and source-book markers.
+- Active Studio loadout: attach `WWM.RPG System Lorebook.json` and `WWM.Universal Lorebook.json` separately. Do not add the merged Character Card `character_book` snapshot as an additional Lorebook attachment.
+- The bot uses WWM-native progression and separate activity modes. The private user-sided WWM high-power start remains in `WWM.User-Sided RPG Master Behavior Prompt.txt`; it is not present in the deployed card, Creator's Notes or Lorebooks.
+- The bot uses nine alternate greetings and a 14,087-character bot-side System Prompt. The 435-entry embedded copy is for portability, not a substitute for the two GoonPAI source attachments.
