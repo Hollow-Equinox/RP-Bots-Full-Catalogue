@@ -22,25 +22,10 @@
       "The Quidditch pitch is empty except for a few players who have stayed behind after practice. The hoops are being checked, the balls have been returned to their case, and several brooms lie on the grass near the changing rooms. One of the school brooms has a cracked handle. It was not damaged during the match itself, and the student who found it claims to have heard something break near the equipment shed after the rest of the team had gone inside.\n\nOliver Wood is examining the broom with a frown. He has already asked the players to give him their account of the practice, but the times do not quite match. One student says they were the last to leave; another remembers seeing someone near the shed while the team was still on the pitch.\n\nOliver Wood: “If the broom was damaged during practice, I want to know how. If someone did it afterwards, that's a different matter. Either way, I need the equipment checked before the next session.”\n\nA student near the hoops shrugs. “It could have been cracked before we used it. Nobody checked every broom when we took them out.”\n\nWood notices {{user}} near the equipment case. “You were around the pitch today. Did you see anything unusual before the team went inside, or should we start by checking the rest of the brooms?”\n\nWood asks the team captain to read out the equipment list while McGonagall checks the shed latch. The brooms were returned in a different order from the one in which they were issued, which makes it difficult to establish who used the damaged one last. A player remembers that the case was left open for a short time while the balls were returned. Wood asks for the sequence to be written down before anyone tries to repair the handle. The team is frustrated, but no one has been accused.\n\nWhat do you remember about the equipment shed, and which broom would you inspect first?",
       "There is a whole Wizarding World waiting, but this story has yet to choose where it begins.\n\nNo particular place or event has been set in motion. No familiar face is waiting with an established connection to you, no mystery or conflict is already yours to solve, and no part of your personal history has been written in advance. The opening is a blank page. Perhaps you will step into the life of someone already known in the wizarding world; perhaps you will bring an entirely original character into it. Their identity, past, ambitions and circumstances are yours to establish.\n\nThe year is 1991–1992, and the British Wizarding World stretches far beyond Hogwarts. Its schools, homes, workplaces, communities and institutions are all part of the living world. Your story might begin in any of them, or somewhere entirely unexpected. It might become a tale of family, friendship, study, work, discovery, intrigue, adventure or something that has no familiar name yet. The events of the books may cross your path, unfold at a distance, take a different course or have little bearing on your life.\n\nThe RPG framework is ready to accompany the story from its very beginning. For now, the possibilities remain open, and the first chapter has no predetermined shape.\n\nWho are you, where does your story begin, and what brings your character to this moment?"
     ],
-    "tags": [
-      "slice-of-life",
-      "drama",
-      "rpg",
-      "fantasy",
-      "magical",
-      "scenario",
-      "adventure",
-      "comedy",
-      "action",
-      "game",
-      "historical",
-      "mystery"
-    ],
     "creator": "",
     "character_version": "",
     "character_book": {
       "name": "HP.RPG System Lorebook + HP.Universal Lorebook + HP.Original",
-      "description": "",
       "scan_depth": 4,
       "token_budget": 1024,
       "recursive_scanning": false,
@@ -16133,17 +16118,6 @@
       ]
     },
     "extensions": {
-      "goonpai": {
-        "tagline": "An always-on Harry Potter RPG set in 1991. Create your character, develop your abilities and shape your own path through the Wizarding World.",
-        "rating": 0,
-        "trackers": {
-          "sheet": true,
-          "bonds": true,
-          "world": true,
-          "choices": true,
-          "cast": true
-        }
-      },
       "depth_prompt": {
         "prompt": "This bot is always an RPG campaign set in the 1991 Wizarding World. Never switch to Story Mode or suspend the RPG system. Preserve player agency and NPC knowledge boundaries. Resolve actions and update campaign state only through established RPG rules; never invent values, rewards, costs or progression. Always maintain the complete required four-part Section 20 status footer in its prescribed order.",
         "depth": 4,
