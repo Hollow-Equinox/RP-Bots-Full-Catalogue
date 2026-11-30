@@ -108,13 +108,20 @@ No ZIP archives are needed in the active source repositories. Do not create a ZI
 
 The deferred RPG card revisions for **Hogwarts Legacy 1890 — RPG** and **Harry Potter Hybrid 1991 — RPG** have now been completed in place. Both embedded System Prompt copies explicitly identify the 185-entry `Harry Potter RPG System Lorebook`; their standalone bot-sided `.txt` prompt sources were synchronized to the corrected main prompt bodies. The card-specific execution addenda remain embedded in their respective cards. The 1890 third alternate greeting was corrected to remove a later-era professor; the Hybrid greetings were checked for 1890/1991 cast leakage, and the separately named healer Miriam Strout was retained. The 789- and 885-entry embedded card Lorebooks were preserved without edits. Both cards retain nine answerable alternate greetings and remain under the 28,000-character effective prompt-reading window.
 
+## Genshin Universal freshness audit — 30 November 2026
+
+Audited the 259-entry `GI.Universal Lorebook.json` against official Genshin Impact publications since its last content commit (`a62acc5053399b1481e0bc1f0a1d0f065f23dd93`, 27 November 2026 at 14:39:44 UTC). No new official in-game setting or story material requiring a Lorebook addition was found after that revision. The 27 November Miliastra Wonderland web event explicitly states that its content does not represent actual in-game story, setting or gameplay features; the same day's Threads post is a social-media giveaway. The 30 November homepage item is December calendar-wallpaper material. These are correctly excluded from the factual setting Lorebook.
+
+The existing book already covers the recent substantive material relevant to the current Version 7.2 snapshot: Chapter VII Acts V and VI, the Snezhnaya additions and encounter content, and the 22 November Zibai and Linnea character-story material (including GI.245–248). The latest official game-version update notice remains Version 7.2, posted 4 November 2026. No Lorebook entries were added or removed, and neither Genshin card needed a derived-copy update. Static structure review found 259 entries, unique entry IDs, and one non-contiguous identifier (`GI.259` absent between GI.258 and GI.260); existing IDs were preserved rather than renumbered.
+
+Official sources checked: [Version 7.2 Update Details](https://genshin.hoyoverse.com/en/news/detail/167187); [Miliastra Wonderland web event, 27 November](https://genshin.hoyoverse.com/en/news/detail/167477); [Official Threads account event, 27 November](https://genshin.hoyoverse.com/en/news/detail/167454); [Zibai character notes, 22 November](https://genshin.hoyoverse.com/en/news/detail/167394); [Linnea character notes, 22 November](https://genshin.hoyoverse.com/en/news/detail/167398); [official news page](https://genshin.hoyoverse.com/en/news/).
+
 ## Remaining work and operating boundaries
 
-1. Audit `GI.Universal Lorebook.json` for official Genshin Impact content published after its last confirmed content update on 27 November 2026. Its current 259-entry reference boundary is Version 7.2 (4 November 2026). Add only verified, relevant updates; then synchronize any changed entries into both Genshin card copies and refresh manifest/checksum/static QA data.
-2. Continue static QA on the six private player-side starting profiles. In particular, review setting-specific interpretation of JJK and MHA power packages and WWM's native progression/Gear Attuning model.
-3. If WWM Character Card V2 creation remains in scope, create a real WWM bot card from its current source files; no WWM card export currently exists. Dandy's World currently has lorebook sources but no Character Card V2 export.
-4. If exact editable Word-document parity is required, replace the older binary DOCX copies with current DOCX source files. Until then, the adjacent `.docx.txt` companions are the current text sources.
-5. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested. Chat themes remain the final project stage.
+1. Continue static QA on the six private player-side starting profiles. In particular, review setting-specific interpretation of JJK and MHA power packages and WWM's native progression/Gear Attuning model.
+2. If WWM Character Card V2 creation remains in scope, create a real WWM bot card from its current source files; no WWM card export currently exists. Dandy's World currently has lorebook sources but no Character Card V2 export.
+3. If exact editable Word-document parity is required, replace the older binary DOCX copies with current DOCX source files. Until then, the adjacent `.docx.txt` companions are the current text sources.
+4. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested. Chat themes remain the final project stage.
 
 ## Core rules
 
