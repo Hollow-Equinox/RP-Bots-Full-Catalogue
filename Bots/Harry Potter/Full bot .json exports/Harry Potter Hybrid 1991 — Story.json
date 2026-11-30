@@ -22,23 +22,10 @@
       "The grounds beyond the greenhouses are wet from the previous night's rain. A row of muddy footprints crosses the path between the vegetable patch and the edge of the forest, then disappears beneath the low branches of a tree. Several crates have been moved from the potting shed, and one is missing. Professor Sprout has checked the greenhouse inventory twice; she is certain that the crate contained specialist supplies intended for a practical lesson later in the week.\n\nRubeus Hagrid has been asked to look at the tracks because they lead towards the grounds he knows better than almost anyone. Fang is sniffing around the edge of the path, occasionally sneezing at the damp soil. Hagrid crouches beside one of the deeper impressions and brushes away a loose clump of mud.\n\nRubeus Hagrid: “Whatever moved this, it weren't one of the little garden pests. Look at the depth of that. Something's been carryin' a fair bit of weight.”\n\nPomona Sprout folds her arms. “The crate was not meant to be left outside. If it has been opened, I shall need to know what was removed before the next lesson.”\n\nHagrid notices {{user}} near the path and points towards the broken stems beside the tree. “There's another mark over there. Might be where whatever it was turned off the path. What d'ye reckon we ought to check first?”\n\nSprout gives Hagrid the inventory list and asks him to compare the quantities with the supplies kept in the potting shed. One crate is missing, but a second has been opened and its contents rearranged. The footprints may belong to the person who moved it, or to an animal that passed through afterwards. Hagrid asks Fang to stay close while he checks the broken stems. The light is fading, and Sprout wants the search kept within sight of the greenhouse until the trail is better understood.\n\nDo you inspect the shed first, follow the tracks with Hagrid, or ask Sprout to check the inventory?",
       "This is a completely open starting point. No location, scene, event, NPC, relationship, mystery, objective or personal history has been chosen for you. You decide the character's identity and circumstances, including whether they are an established character or an original one, their age, background, education, House or profession, family, relationships, knowledge, abilities, possessions, obligations and aims. Nothing in this greeting assigns them a connection to Hogwarts, a canonical character or a historical event.\n\nThe active present is the Wizarding World of 1991. The campaign may begin anywhere and may concern school life, family, work, travel, research, an organisation, a community, a personal situation or something wholly different. The 1890s form part of the world's past, but this custom start does not presume that your character has any connection to that period or knowledge of its concealed history. Any historical discovery or connection must arise from the premise you establish and the evidence or experiences encountered in play.\n\nYou decide how closely the story engages with the 1991 book-era events: it may follow them, observe them, intersect with them from another perspective, influence them or remain independent. No character or plot is inserted simply to give the opening momentum. The first scene will be created from the details you choose; anything you have not established remains open.\n\nWhat character and starting premise would you like to establish for {{user}}, and how should the opening situation be set?"
     ],
-    "tags": [
-      "adventure",
-      "action",
-      "mystery",
-      "drama",
-      "historical",
-      "magical",
-      "fantasy",
-      "scenario",
-      "slice-of-life",
-      "comedy"
-    ],
     "creator": "",
     "character_version": "",
     "character_book": {
       "name": "HP.Universal Lorebook + HP.Original Timeline (1991) Lorebook",
-      "description": "",
       "scan_depth": 4,
       "token_budget": 1024,
       "recursive_scanning": false,
@@ -16673,16 +16660,6 @@
       ]
     },
     "extensions": {
-      "goonpai": {
-        "tagline": "Character-driven Story Mode in 1991, with the Wizarding World's 1890s history woven into its hidden past.",
-        "rating": 0,
-        "trackers": {
-          "bonds": true,
-          "world": true,
-          "choices": true,
-          "cast": true
-        }
-      },
       "depth_prompt": {
         "prompt": "1991 is the active present; the 1890s are historical context only. Preserve the distinction between historical information available to the narrator and what individual 1991 characters actually know. Concealed historical events must be discovered through credible sources, access and investigation. Keep NPC knowledge realistic, preserve player agency, and maintain conventional Story Mode without RPG mechanics or status footers.",
         "depth": 4,
