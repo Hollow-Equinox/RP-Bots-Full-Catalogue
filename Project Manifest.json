@@ -340,8 +340,8 @@
     },
     {
       "path": "Bot Setup/Environment Handoff.md",
-      "size_bytes": 10478,
-      "git_blob_sha": "0426d59a50eff561a9311bd59d94a87c20e55de2"
+      "size_bytes": 11787,
+      "git_blob_sha": "5a740834fdb8147aabb0d6374f01ce0b0fa9d742"
     },
     {
       "path": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
@@ -450,8 +450,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 50497,
-      "git_blob_sha": "e12ad63ff1fcf6a2f325d9b1737fedb1045c57a9"
+      "size_bytes": 51956,
+      "git_blob_sha": "64f73a6a736fd6fa5767e49df752b1191a7a7c9d"
     },
     {
       "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
@@ -520,8 +520,8 @@
     },
     {
       "path": "Bots/Harry Potter/Behavior Prompts/HP.1890 RPG Full Behavior Prompt.txt",
-      "size_bytes": 23675,
-      "git_blob_sha": "ccb58dd5be10e7361807ae302c0b74b14bf7ece8"
+      "size_bytes": 24016,
+      "git_blob_sha": "80ee15640e073d6404dd5c4b30abb2d2952d8487"
     },
     {
       "path": "Bots/Harry Potter/Behavior Prompts/HP.1890 Story Full Behavior Prompt.txt",
@@ -540,8 +540,8 @@
     },
     {
       "path": "Bots/Harry Potter/Behavior Prompts/HP.Hybrid RPG Full Behavior Prompt.txt",
-      "size_bytes": 23761,
-      "git_blob_sha": "78c2e76f328c633a1bf32eb98504f30e0f563576"
+      "size_bytes": 24102,
+      "git_blob_sha": "02d2de519ade882bbd7c206af11bba1b2ce370f6"
     },
     {
       "path": "Bots/Harry Potter/Behavior Prompts/HP.Hybrid Story Full Behavior Prompt.txt",
@@ -600,8 +600,8 @@
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
-      "size_bytes": 1885488,
-      "git_blob_sha": "25c1495f1cd96db40948d7d3f9423e415988734a"
+      "size_bytes": 1885827,
+      "git_blob_sha": "6fecd0d7c17d57f4972dfb15b4aa8c885ae6bbd5"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
@@ -610,8 +610,8 @@
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
-      "size_bytes": 1748954,
-      "git_blob_sha": "5b9576ea3a17d805f9643857a64750371dae785c"
+      "size_bytes": 1749261,
+      "git_blob_sha": "825ddf4151defa411933484b6b38b8a24bee1793"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
@@ -1094,78 +1094,117 @@
   },
   "deployment_prompt_audit": {
     "limit_characters": 60000,
+    "effective_reading_window_characters": 28000,
     "field": "data.system_prompt",
-    "scope": "All deployed chara_card_v2 JSON exports; source authoring DOCX files are excluded.",
+    "scope": "All twelve deployed Character Card V2 exports in the main catalogue. Counts are read from the current canonical card files; this is static source validation, not live Studio/runtime verification.",
     "bots": [
       {
-        "name": "Harry Potter 1991 — RPG",
-        "path": "Bots/Harry Potter/Full bot.json exports/Harry Potter 1991 — RPG.json",
-        "system_prompt_characters": 57240,
+        "name": "Genshin Impact — Story",
+        "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
+        "chars": 12738,
+        "entries": 259,
         "max_characters": 60000,
-        "within_limit": true
+        "within_limit": true,
+        "within_effective_reading_window": true
+      },
+      {
+        "name": "Genshin Impact — RPG",
+        "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
+        "chars": 12055,
+        "entries": 423,
+        "max_characters": 60000,
+        "within_limit": true,
+        "within_effective_reading_window": true
       },
       {
         "name": "Harry Potter 1991 — Story",
-        "path": "Bots/Harry Potter/Full bot.json exports/Harry Potter 1991 — Story.json",
-        "system_prompt_characters": 7161,
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
+        "chars": 21282,
+        "entries": 472,
         "max_characters": 60000,
-        "within_limit": true
+        "within_limit": true,
+        "within_effective_reading_window": true
       },
       {
-        "name": "Harry Potter Hybrid 1991 — RPG",
-        "path": "Bots/Harry Potter/Full bot.json exports/Harry Potter Hybrid 1991 — RPG.json",
-        "system_prompt_characters": 58732,
+        "name": "Harry Potter 1991 — RPG",
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
+        "chars": 17335,
+        "entries": 629,
         "max_characters": 60000,
-        "within_limit": true
-      },
-      {
-        "name": "Harry Potter Hybrid 1991 — Story",
-        "path": "Bots/Harry Potter/Full bot.json exports/Harry Potter Hybrid 1991 — Story.json",
-        "system_prompt_characters": 7498,
-        "max_characters": 60000,
-        "within_limit": true
-      },
-      {
-        "name": "Hogwarts Legacy 1890 — RPG",
-        "path": "Bots/Harry Potter/Full bot.json exports/Hogwarts Legacy 1890 — RPG.json",
-        "system_prompt_characters": 58654,
-        "max_characters": 60000,
-        "within_limit": true
+        "within_limit": true,
+        "within_effective_reading_window": true
       },
       {
         "name": "Hogwarts Legacy 1890 — Story",
-        "path": "Bots/Harry Potter/Full bot.json exports/Hogwarts Legacy 1890 — Story.json",
-        "system_prompt_characters": 7704,
+        "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
+        "chars": 21388,
+        "entries": 605,
         "max_characters": 60000,
-        "within_limit": true
+        "within_limit": true,
+        "within_effective_reading_window": true
       },
       {
-        "name": "My Hero Academia — RPG",
-        "path": "Bots/My Hero Academia/Full bot.json exports/My Hero Academia — RPG.json",
-        "system_prompt_characters": 14210,
+        "name": "Hogwarts Legacy 1890 — RPG",
+        "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
+        "chars": 24465,
+        "entries": 789,
         "max_characters": 60000,
-        "within_limit": true
+        "within_limit": true,
+        "within_effective_reading_window": true
       },
       {
-        "name": "My Hero Academia — Story",
-        "path": "Bots/My Hero Academia/Full bot.json exports/My Hero Academia — Story.json",
-        "system_prompt_characters": 5999,
+        "name": "Harry Potter Hybrid 1991 — Story",
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
+        "chars": 21173,
+        "entries": 701,
         "max_characters": 60000,
-        "within_limit": true
+        "within_limit": true,
+        "within_effective_reading_window": true
+      },
+      {
+        "name": "Harry Potter Hybrid 1991 — RPG",
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
+        "chars": 24666,
+        "entries": 885,
+        "max_characters": 60000,
+        "within_limit": true,
+        "within_effective_reading_window": true
       },
       {
         "name": "Jujutsu Kaisen — Story",
-        "path": "Bots/Jujutsu Kaisen/Full bot.json exports/Jujutsu Kaisen — Story.json",
-        "system_prompt_characters": 6531,
+        "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
+        "chars": 15297,
+        "entries": 187,
         "max_characters": 60000,
-        "within_limit": true
+        "within_limit": true,
+        "within_effective_reading_window": true
       },
       {
         "name": "Jujutsu Kaisen — RPG",
-        "path": "Bots/Jujutsu Kaisen/Full bot.json exports/Jujutsu Kaisen — RPG.json",
-        "system_prompt_characters": 10660,
+        "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
+        "chars": 15924,
+        "entries": 352,
         "max_characters": 60000,
-        "within_limit": true
+        "within_limit": true,
+        "within_effective_reading_window": true
+      },
+      {
+        "name": "My Hero Academia — Story",
+        "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
+        "chars": 15038,
+        "entries": 319,
+        "max_characters": 60000,
+        "within_limit": true,
+        "within_effective_reading_window": true
+      },
+      {
+        "name": "My Hero Academia — RPG",
+        "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
+        "chars": 19412,
+        "entries": 484,
+        "max_characters": 60000,
+        "within_limit": true,
+        "within_effective_reading_window": true
       }
     ]
   },
@@ -1714,7 +1753,8 @@
       "The four current project documentation text companions and Environment Handoff are refreshed in the main repository.",
       "Removed the obsolete family-level Studio setup sheets and broken Studio setup index; did not commit the stale 29 November Studio Setup Copy Packs ZIP.",
       "Removed the superseded HP prompt-only index supplement; its reference definitions are consolidated in the shared HP System Lorebook and HP behaviour prompt.",
-      "All twelve independent bot-specific Studio setup packs are committed, registered in the manifest, linked from the setup index and covered by static QA."
+      "All twelve independent bot-specific Studio setup packs are committed, registered in the manifest, linked from the setup index and covered by static QA.",
+      "Completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card text review in place. Corrected source/deployed System Prompt references, synchronized bot-sided prompt sources, preserved embedded Lorebook sets, and removed a 1991-era professor from the 1890 greeting."
     ],
     "documented_differences": [
       "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1724,8 +1764,10 @@
     ],
     "qa_scope": "Static file/content/package checks only. Live imports, Studio configuration checks, account permission checks and runtime playtests are excluded.",
     "remaining": [
-      "Replace the older binary DOCX copies with current editable DOCX sources when a reliable binary Git upload route is available.",
-      "Continue static QA of the six private player-side starting profiles, including JJK/MHA power-package interpretation and WWM-native progression."
+      "Audit the 259-entry Genshin Universal Lorebook for official Genshin Impact content published after its last confirmed content update on 27 November 2026; synchronize any verified additions into both Genshin cards and refresh QA/manifest data.",
+      "Continue static QA of the six private player-side starting profiles, especially JJK and MHA power-package interpretation and WWM-native progression/Gear Attuning.",
+      "Create a WWM Character Card V2 export only if bot creation remains in scope; no WWM bot card currently exists. Dandy's World likewise has no Character Card V2 export.",
+      "Replace older binary DOCX copies with current editable DOCX sources if exact Word-file parity is required."
     ]
   },
   "behavior_prompts": {
@@ -1816,7 +1858,7 @@
     ],
     "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "The four current .docx.txt companions and Environment Handoff were synchronized on 30 November 2026. Binary DOCX files remain older repository copies; use the text companions as the current text sources until current editable DOCX bytes can be pushed."
+    "note": "The four current .docx.txt text companions, Environment Handoff and release notes are synchronized as of 30 November 2026. The handoff correctly records that all twelve individual Studio setup packs are complete and that the deferred HP 1890/Hybrid RPG card revisions are complete. Binary DOCX files remain older repository copies; use the text companions as the current sources until current editable DOCX bytes can be pushed."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
@@ -1837,5 +1879,30 @@
     "universal_entries": 209,
     "sync_status": "All four WWM source files are synchronized between the main and dedicated repositories; their Git blob SHAs were verified to match."
   },
-  "release_updated_at": "2026-11-30"
+  "release_updated_at": "2026-11-30",
+  "hp_rpg_card_review": {
+    "completed": "2026-11-30",
+    "cards": {
+      "Hogwarts Legacy 1890 — RPG": {
+        "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
+        "system_prompt_characters": 24465,
+        "embedded_lorebook_entries": 789,
+        "alternate_greetings": 9,
+        "correction": "Explicit Harry Potter RPG System Lorebook references; 1890 third alternate greeting no longer names the later-era Professor Flitwick."
+      },
+      "Harry Potter Hybrid 1991 — RPG": {
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
+        "system_prompt_characters": 24666,
+        "embedded_lorebook_entries": 885,
+        "alternate_greetings": 9,
+        "correction": "Explicit Harry Potter RPG System Lorebook references; hybrid greetings checked for cross-era character leakage."
+      }
+    },
+    "shared_corrections": [
+      "Corrected the RPG System Lorebook loadout declaration from the stale 165-entry figure to 185 entries.",
+      "Synchronized the canonical bot-sided prompt source text with each card's corrected main System Prompt body; retained card-specific execution addenda in the cards.",
+      "Preserved existing embedded Lorebook entries and all nine alternate greetings per card."
+    ],
+    "validation": "Static read-back and content checks only; no live GoonPAI import or GLM/Kimi runtime playtest."
+  }
 }
