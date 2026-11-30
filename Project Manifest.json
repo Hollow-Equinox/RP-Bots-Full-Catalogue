@@ -340,8 +340,8 @@
     },
     {
       "path": "Bot Setup/Environment Handoff.md",
-      "size_bytes": 11787,
-      "git_blob_sha": "5a740834fdb8147aabb0d6374f01ce0b0fa9d742"
+      "size_bytes": 13349,
+      "git_blob_sha": "35f6394bfc6e7b245b5b7cd750826d252a1dd31b"
     },
     {
       "path": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
@@ -450,8 +450,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 51956,
-      "git_blob_sha": "64f73a6a736fd6fa5767e49df752b1191a7a7c9d"
+      "size_bytes": 53434,
+      "git_blob_sha": "ecbdb4166fd80f3142a488addd386d36ef218794"
     },
     {
       "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
@@ -1518,7 +1518,8 @@
         "Genshin Impact — RPG"
       ],
       "sha256": "e5ad5dae2b69b61292c2e618f7397b4433eb5ef5b0bdae7e4a60d81421d5f691",
-      "size_bytes": 384995
+      "size_bytes": 384995,
+      "last_verified_on": "2026-11-30"
     },
     "shared_mechanics_lorebook": {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
@@ -1754,7 +1755,8 @@
       "Removed the obsolete family-level Studio setup sheets and broken Studio setup index; did not commit the stale 29 November Studio Setup Copy Packs ZIP.",
       "Removed the superseded HP prompt-only index supplement; its reference definitions are consolidated in the shared HP System Lorebook and HP behaviour prompt.",
       "All twelve independent bot-specific Studio setup packs are committed, registered in the manifest, linked from the setup index and covered by static QA.",
-      "Completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card text review in place. Corrected source/deployed System Prompt references, synchronized bot-sided prompt sources, preserved embedded Lorebook sets, and removed a 1991-era professor from the 1890 greeting."
+      "Completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card text review in place. Corrected source/deployed System Prompt references, synchronized bot-sided prompt sources, preserved embedded Lorebook sets, and removed a 1991-era professor from the 1890 greeting.",
+      "Completed the 30 November Genshin Universal freshness audit against official publications since the 27 November content commit. No qualifying new in-game setting/story facts were found; confirmed the 22 November Zibai/Linnea material was already covered. The 259-entry book and both Genshin card copies were correctly left unchanged."
     ],
     "documented_differences": [
       "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1764,7 +1766,6 @@
     ],
     "qa_scope": "Static file/content/package checks only. Live imports, Studio configuration checks, account permission checks and runtime playtests are excluded.",
     "remaining": [
-      "Audit the 259-entry Genshin Universal Lorebook for official Genshin Impact content published after its last confirmed content update on 27 November 2026; synchronize any verified additions into both Genshin cards and refresh QA/manifest data.",
       "Continue static QA of the six private player-side starting profiles, especially JJK and MHA power-package interpretation and WWM-native progression/Gear Attuning.",
       "Create a WWM Character Card V2 export only if bot creation remains in scope; no WWM bot card currently exists. Dandy's World likewise has no Character Card V2 export.",
       "Replace older binary DOCX copies with current editable DOCX sources if exact Word-file parity is required."
@@ -1858,7 +1859,7 @@
     ],
     "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "The four current .docx.txt text companions, Environment Handoff and release notes are synchronized as of 30 November 2026. The handoff correctly records that all twelve individual Studio setup packs are complete and that the deferred HP 1890/Hybrid RPG card revisions are complete. Binary DOCX files remain older repository copies; use the text companions as the current sources until current editable DOCX bytes can be pushed."
+    "note": "The four current .docx.txt text companions, Environment Handoff and release notes are synchronized as of 30 November 2026. The handoff records the completed twelve bot-specific Studio setup packs, completed HP 1890/Hybrid RPG card text revisions, and completed Genshin Universal freshness audit. Binary DOCX files remain older repository copies; use the text companions as the current sources until current editable DOCX bytes can be pushed."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
@@ -1904,5 +1905,69 @@
       "Preserved existing embedded Lorebook entries and all nine alternate greetings per card."
     ],
     "validation": "Static read-back and content checks only; no live GoonPAI import or GLM/Kimi runtime playtest."
+  },
+  "gi_freshness_audit": {
+    "audited_on": "2026-11-30",
+    "last_content_update": {
+      "commit": "a62acc5053399b1481e0bc1f0a1d0f065f23dd93",
+      "committed_at_utc": "2026-11-27T14:39:44Z"
+    },
+    "source": {
+      "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
+      "entries": 259,
+      "version_boundary": "Version 7.2 (4 November 2026)",
+      "source_sha256": "e5ad5dae2b69b61292c2e618f7397b4433eb5ef5b0bdae7e4a60d81421d5f691"
+    },
+    "result": "No additional official in-game setting or story content requiring a Lorebook entry was found after the 27 November content update.",
+    "reviewed_official_publications": [
+      {
+        "title": "The Miliastra Wonderland: Moments to Treasure web event",
+        "date": "2026-11-27",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/167477",
+        "decision": "Excluded: official notice explicitly says the web-event content does not represent actual in-game story, setting or gameplay features."
+      },
+      {
+        "title": "Genshin Impact Official Threads account event",
+        "date": "2026-11-27",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/167454",
+        "decision": "Excluded: social-media giveaway; no setting information."
+      },
+      {
+        "title": "Genshin Impact December Calendar Wallpapers",
+        "date": "2026-11-30",
+        "url": "https://genshin.hoyoverse.com/en/news/",
+        "decision": "Excluded: promotional calendar-wallpaper material; no new setting facts."
+      },
+      {
+        "title": "Version 7.2 Update Details — Hour of Ruin",
+        "date": "2026-11-04",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/167187",
+        "decision": "Current official in-game update boundary; already reflected in GI.002, GI.057–059, GI.078, GI.220–228 and related entries."
+      },
+      {
+        "title": "Then, as their god, I shall die among them — Notes on Zibai",
+        "date": "2026-11-22",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/167394",
+        "decision": "Substantive character-story material already represented in GI.245–246."
+      },
+      {
+        "title": "The end may have already been marked out for us — Notes on Linnea",
+        "date": "2026-11-22",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/167398",
+        "decision": "Substantive character-story material already represented in GI.247–248."
+      }
+    ],
+    "id_integrity": {
+      "entry_count": 259,
+      "unique_ids": true,
+      "minimum_id": "GI.001",
+      "maximum_id": "GI.260",
+      "missing_ids": [
+        "GI.259"
+      ],
+      "duplicate_ids": [],
+      "action": "Preserved all existing IDs; no speculative entry was created for the unused identifier."
+    },
+    "deployment_effect": "No Universal Lorebook content or Genshin Story/RPG card copies changed; no synchronization was needed."
   }
 }
