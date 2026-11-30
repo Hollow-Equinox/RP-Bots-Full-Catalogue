@@ -344,11 +344,6 @@
       "git_blob_sha": "fc482b6ab83e6a00308f59c610727ec8a5abdcde"
     },
     {
-      "path": "Bot Setup/Prompt-Only Source Materials/HP Ancient Magic Prompt-Only Index Supplement.txt",
-      "size_bytes": 62020,
-      "git_blob_sha": "d78e8ef39a8ef43ece2c4919288d4f3b8000c5fe"
-    },
-    {
       "path": "Bot Setup/RPG File Creation Master Instructions.docx",
       "size_bytes": 42958,
       "git_blob_sha": "24eac995a0b8d44b76dafc6f53d42bd076542575"
@@ -1632,7 +1627,8 @@
       "Six private user-sided starting profiles remain separate from deployed bot prompts, Creator's Notes, Character Cards, Lorebooks and NPC/canon characters.",
       "The four current WWM source files are synchronized between the main and dedicated WWM repositories: 226-entry RPG System Lorebook, 209-entry Universal Lorebook, bot-sided prompt and private user-sided master prompt.",
       "The four current project documentation text companions and Environment Handoff are refreshed in the main repository.",
-      "Removed the obsolete family-level Studio setup sheets and broken Studio setup index; did not commit the stale 29 November Studio Setup Copy Packs ZIP."
+      "Removed the obsolete family-level Studio setup sheets and broken Studio setup index; did not commit the stale 29 November Studio Setup Copy Packs ZIP.",
+      "Removed the superseded HP prompt-only index supplement; its reference definitions are consolidated in the shared HP System Lorebook and HP behaviour prompt."
     ],
     "documented_differences": [
       "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1741,7 +1737,7 @@
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 81,
+  "files_inventory_count": 80,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
