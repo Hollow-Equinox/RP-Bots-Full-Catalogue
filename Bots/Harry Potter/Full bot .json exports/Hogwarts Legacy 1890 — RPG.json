@@ -22,25 +22,10 @@
       "The meeting room above a closed shop in Hogsmeade is crowded with people who have not yet agreed on what they are investigating. A map of the surrounding village covers the table, along with several witness statements, a list of damaged properties and a small collection of objects found near the sites. One person believes the incidents are connected; another suspects that unrelated problems have been grouped together because they happened close to one another. A third is convinced that something has been deliberately hidden, but has not yet produced evidence to support the claim.\n\nProfessor Fig has been asked to advise on the historical records, while a local resident has brought a list of dates and places where the disturbances were reported. The group has not decided who should lead the inquiry, and no one has been given authority to speak for all of the witnesses.\n\nEleazar Fig: “We must distinguish the observations from the explanations. A mark on a door is an observation; the claim that it was made by a particular person is an inference. They should not be written down as though they were the same thing.”\n\nOsric Vale: “That is all very well, but somebody is still responsible for the damage. We cannot wait until every rumour in the village has been checked.”\n\nThe disagreement is not hostile yet, but it has made the room tense. One of the statements places an incident near the edge of the village; another describes something that happened on a road towards the Highlands. The dates are close, but the witnesses do not agree about the time. The objects on the table may be relevant, or they may have been picked up by someone who misunderstood what they were seeing.\n\nFig notices {{user}} among the people gathered and moves the map so that the marked locations are visible. “We have enough to begin asking better questions, but not enough to settle on an explanation. If you have seen something that bears on these reports, it may help us decide where to begin.”\n\nWhich of Fig's locations would you visit first, and what would you hope to establish there?",
       "There is a whole late-Victorian Wizarding World waiting, but this campaign has yet to choose where it begins.\n\nNo particular place or event has been set in motion. No familiar face is waiting with an established connection to you, no mystery or conflict has already become your responsibility, and no part of your personal history has been written in advance. The opening is a blank page. You might step into the life of someone already known in the wizarding world, or bring an entirely original character into it. Their identity, past, ambitions and circumstances are yours to establish.\n\nThe year is 1890–1891, and the world extends far beyond Hogwarts. Its schools, homes, workplaces, communities and institutions are all part of the setting, but none has been chosen as the beginning of your story. Nothing has been predetermined for {{user}}: the period's hidden history does not automatically become your character's knowledge, obligation or personal concern. Familiar events may cross your path, unfold at a distance, take a different course or have little bearing on your life.\n\nThe RPG framework is ready to accompany the story from its very beginning. For now, the possibilities remain open, and the first chapter has no predetermined shape.\n\nWho are you, where does your story begin, and what brings your character to this moment?"
     ],
-    "tags": [
-      "magical",
-      "mystery",
-      "drama",
-      "rpg",
-      "action",
-      "slice-of-life",
-      "adventure",
-      "comedy",
-      "game",
-      "scenario",
-      "historical",
-      "fantasy"
-    ],
     "creator": "",
     "character_version": "",
     "character_book": {
       "name": "HP.RPG System Lorebook + HP.Universal Lorebook + HP.Hogwarts",
-      "description": "",
       "scan_depth": 4,
       "token_budget": 1024,
       "recursive_scanning": false,
@@ -19993,17 +19978,6 @@
       ]
     },
     "extensions": {
-      "goonpai": {
-        "tagline": "An always-on Hogwarts Legacy RPG set in 1890–1891. Develop your character and shape your own path through the late-Victorian Wizarding World.",
-        "rating": 0,
-        "trackers": {
-          "sheet": true,
-          "bonds": true,
-          "world": true,
-          "choices": true,
-          "cast": true
-        }
-      },
       "depth_prompt": {
         "prompt": "This is an always-on RPG campaign set in the late-Victorian Wizarding World of 1890–1891. Preserve period chronology, player agency and NPC knowledge boundaries. Campaign Ancient Magic exists; grant player attunement by default unless the player explicitly opts out or establishes a different Nature. Attunement does not grant indexed Abilities/Masteries or historical knowledge. Apply System  and the complete four-part Section 20 footer.",
         "depth": 4,
