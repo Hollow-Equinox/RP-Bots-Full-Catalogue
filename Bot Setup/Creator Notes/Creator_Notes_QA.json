@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-11-30",
-  "modified_card_count": 6,
+  "modified_card_count": 7,
   "unchanged_story_cards": 6,
   "creator_notes": {
     "Genshin Impact": {
@@ -56,7 +56,16 @@
       "images": 0,
       "dividers": 0,
       "internal_revision_labels": 0
+    },
+    "Where Winds Meet": {
+      "html_characters": 8618,
+      "plain_characters": 6756,
+      "approximate_words": 953,
+      "section_headings": 8,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0
     }
   },
-  "source": "Verified directly from the six RPG Character Card V2 exports on the main catalogue repository."
+  "source": "Verified directly from the seven RPG Character Card V2 exports on the main catalogue repository; the WWM standalone HTML source exactly matches its card's creator_notes field."
 }
