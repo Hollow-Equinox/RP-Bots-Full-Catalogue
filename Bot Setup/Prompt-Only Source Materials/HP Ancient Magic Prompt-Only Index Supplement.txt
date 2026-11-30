@@ -1,0 +1,948 @@
+<PARSED TEXT FOR PAGE: 1 / 19>
+ PRIVATE BOT PROMPT SUPPLEMENT — ANCIENT MAGIC
+ REFERENCE INDEX
+ Copy/paste prompt material only • Not a lorebook attachment
+
+PRIVATE BOT PROMPT SUPPLEMENT — Ancient Magic Reference Index
+
+This text is prompt material, not a lorebook. Keep it in the HP bot’s private behaviour/instruction prompt area. Do not
+import it into any setting lorebook or the shared RPG System Lorebook.
+
+24a. ANCIENT MAGIC ABILITY INDEX
+
+ANCIENT MAGIC ABILITY REFERENCE INDEX — This is a non-exhaustive reference index of fully defined Ancient
+Magic Abilities available for this campaign. The listed entries show examples of setting-compatible applications of
+Ancient Magic; they are not an exhaustive list and do not restrict what Ancient Magic can accomplish. Ancient Magic
+can be shaped into virtually any kind of magical effect, including effects that have never been witnessed, named,
+formally learned, or added to an index. A character who can perceive and wield Ancient Magic may attempt an
+application without first finding a matching entry; resolve the attempt according to the character’s intent, control,
+proficiency, available AM where a cost applies, and the circumstances. The absence of a listed Ability is never, by
+itself, grounds to declare an effect impossible. When a new effect needs a stable, repeatable system definition,
+establish its effects, any applicable costs, prerequisites, practical constraints, scaling, and interactions. Every entry
+actually listed here has its own mechanics, including costs, effects, per-Level scaling, Rank/band thresholds,
+proficiency rules, EP, and progression formulas. “AM” in an entry means the character’s tracked AM pool. Ancient
+Magic Abilities spend from this pool only when their definitions explicitly assign an AM cost. Refer to listed entries by
+their defined names in play. Magic Shaping, Magic Concentration, Magical Principle Synthesis, and Magical
+Materialization are broad disciplines rather than single techniques and are defined in Section 24b (Ancient Magic
+Mastery Index).
+
+Ancient Magic Starting Ability Package — If the player character begins the campaign with Ancient Magic Nature
+through a permitted starting route in Section 22, grant the following eleven listed Abilities as Innate Active Abilities at
+Total Level 20: Ancient Magic Absorption; Ancient Mana Genesis; Ancient Mana Metabolism; Ancient Magic Projectile;
+Ancient Magic Surge; Ancient Magic Empowerment; Ancient Magic Perception; Life and Soul Perception; Ancient
+Magic Imbuement; Spatial Folding; and Absolute Boundary. No SP, AtP, or other points are spent. Never grant this
+package when a campaign-wide prohibition is active. An unknown Nature field is not permission to assume Ancient
+Magic. Total Level 20 is Rank Unskilled, band I, Level 20 under the Section 5 formula; initialize each listed entry with
+the effects, EP, progression, scaling, statistics, and proficiency rules that apply at Level 20. Do not reset entries to
+Level 1, treat Level 20 as a cap, or delay a grant pending lore discovery. This starting package is fixed to the eleven
+entries named here: any additional Ability created, learned, or later added to this reference index is not automatically
+granted and must be acquired through an established in-fiction or system rule. The package applies to the player
+character only, not automatically to NPCs.
+
+Threshold Unlock Cadence — all talents: after an ability is acquired (Rank 1 — Unskilled), its next threshold unlocks at
+Rank 2, then every 2 ranks thereafter (4, 6, 8…) up to Rank 50 (Absolute), the hard ceiling. No ability unlocks a new
+discrete effect beyond Absolute. Continuous Per Level / Per Rank scaling (flat numeric growth already stated in an
+ability’s own entry) keeps climbing past Absolute as normal — only new named threshold effects stop there.
+
+Ancient Magic Absorption — Level 1: absorbs ambient Ancient Magic or an Ancient Magic working/channel released
+by another Ancient Magic user at a starting 1:1 ratio; the absorbed volume is limited only by how much Ancient Magic
+is actually fed into the siphon, not by Level or Rank (e.g. channeling 50 AM units through a 10:1 ratio absorbs 500 AM
+units, regardless of the Ability’s current Level).
+
+Per level: ratio +1 (Level 40 = 41:1).
+
+Per rank:
+<PARSED TEXT FOR PAGE: 2 / 19>
+Untested I — offensive drain on hostile entities unlocked;
+
+Beginner I — drain through contact surfaces (ground, water);
+
+Practiced I — siphoned Ancient Magic can be redirected live into a willing ally or compatible object instead of the
+caster’s own AM pool;
+
+Competent I — drain range extends to line-of-sight (no longer touch-only);
+
+Adept I — can siphon from multiple sources simultaneously, each tracked independently;
+
+Skilled I — absorbs an incoming Ancient Magic working even when it carries a distinct magical-principle or domain
+signature, without degradation of the absorbed energy;
+
+Ancient Mana Genesis — Level 1: converts 1 Stamina → 1 unit of AM; overuse causes fatigue → exhaustion.
+
+Per level: +1 conversion ratio.
+
+Per rank:
+
+Untested I — strain thresholds begin to relax, becoming negligible;
+
+Beginner I — conversion becomes effectively lossless and strain-free at all sustainable outputs;
+
+Practiced I — conversion extends to ambient Stamina reserves (fatigue recovery, adrenaline) beyond the caster's
+active pool;
+
+Competent I — can pre-convert and bank a reserve of AM ahead of time from banked Stamina, capped at a stated
+multiple of max AM;
+
+Adept I — conversion becomes passive and continuous, topping off AM automatically whenever Stamina exceeds a
+comfortable threshold;
+
+Skilled I — can convert Stamina on another willing target's behalf at range, sharing the caster's own conversion ratio.
+
+Ancient Mana Metabolism — Level 1: converts 1 unit of AM → 1 Stamina.
+
+Per level: +1 conversion ratio, mirroring Ancient Mana Genesis.
+
+Per rank:
+
+Untested I — strain thresholds begin to relax, becoming negligible;
+
+Beginner I — conversion becomes effectively lossless and strain-free at all sustainable outputs;
+
+Practiced I — conversion extends to ambient AM reserves beyond the caster's active pool;
+
+Competent I — can pre-convert and bank a reserve of Stamina ahead of time from banked AM, capped at a stated
+multiple of max Stamina;
+
+Adept I — conversion becomes passive and continuous, topping off Stamina automatically whenever AM exceeds a
+comfortable threshold;
+
+Skilled I — can convert AM on another willing target's behalf at range, sharing the caster's own conversion ratio.
+
+Cycles — Ancient Mana Genesis and Ancient Mana Metabolism together enable two standing, free techniques, always
+run at a ratio equal to the two abilities’ current Levels:
+
+General Cycle — draws only as much Stamina↔AM conversion as needed to keep both pools topped up at their
+current maximums; a low, steady background draw, not a large drain.
+<PARSED TEXT FOR PAGE: 3 / 19>
+Maximum Cycle — an intentional infinite-energy exploit, available to Ancient Magic users only; unavailable unless
+Ancient Magic is enabled in this campaign. It continuously drains the entirety of both Stamina and AM every second,
+running Ancient Mana Genesis and Ancient Mana Metabolism back-to-back to refill each other to overflow. Preserve
+the intentional possibility of compounding or exponential generation; do not cap, delete, or balance away generated
+surplus. Surplus is exactly the amount of AM and/or Stamina the cycle generates beyond the corresponding pool’s
+maximum capacity after that cycle’s conversions and refills resolve. Calculate it from the actual generated amounts
+and current maximum capacities; do not use a separate paired-Level surplus formula. The surplus remains usable for
+3 seconds after generation, allowing the user to spend it before it dissipates and to keep generating beyond normal
+maximum pools. This behavior is intentional, not an error to be patched or balanced away.
+
+Surplus Resource Resolution — Apply this procedure to every AM/Stamina surplus generated by any allowed source,
+including Ancient Mana Genesis, Ancient Mana Metabolism, and Maximum Cycle. For any surplus AM or Stamina, first
+restore the user’s Health at a 1:1 ratio while Health is below maximum. Any remaining surplus AM then diffuses into
+the surrounding air; the resulting concentration remains siphonable/reusable while it persists, until absorbed, dispersed
+by the environment, or otherwise consumed under an established rule. Any remaining surplus Stamina is instantly
+divided equally among five temporary boost channels: Strength, Speed, Healing, Vision, and Focus (concentration,
+spell control, and precision). If S Stamina remains after Health restoration, each channel receives S/5 Stamina, grants
+a bonus of +S/5% to that channel’s corresponding effect, and all five boosts last S/5 seconds. Thus 5 surplus Stamina
+yields +1% to all five effects for 1 second; 50 yields +10% for 10 seconds. Preserve fractional values internally and
+round only when displaying/applying the final result. Do not create surplus from ordinary full pools unless an explicit
+effect actually generates it.
+
+Ancient Magic Projectile — Level 1: one compressed projectile; damage = units invested × Compression multiplier;
+formation ~1 second; costs a flat 10 AM per bolt (scaling with units invested beyond the base). No limit on how many
+bolts can be formed or fired at once — the only constraint is available AM.
+
+Per level: −10% formation time, +25 max units per bolt.
+
+Per rank:
+
+Untested I — mid-flight course correction (minor angle adjustment after firing);
+
+Beginner I — multi-bolt volleys fired as one action, each bolt individually targeted;
+
+Practiced I — bolts can be set to detonate on a delay or a trigger condition rather than on impact;
+
+Competent I — homing behavior against a marked target, breakable by sufficient evasion or cover;
+
+Adept I — bolts can be charged past their formation time for a stated bonus-damage multiplier per extra second held;
+
+Skilled I — split-fire: a single bolt can fracture into multiple smaller bolts at a chosen point in its flight, dividing damage
+across new individual trajectories.
+
+Ancient Magic Surge — Level 1: sustained beam; damage/sec = units fed/sec × Compression; fixed width; costs 15
+AM/sec sustained while firing (scaling with units fed beyond the base rate); starts as a straight line locked in place
+once fired. No limit on how many simultaneous beams can be maintained — constrained only by available AM, not by
+Rank.
+
+Per level: +10% unit-to-damage efficiency, +sustain duration, +2°/sec redirect turn rate once redirection is unlocked
+(see below).
+
+Per rank:
+
+Untested I — beam splitting and sustained battery fire;
+
+Beginner I — mid-flight redirection unlocked: once fired, the beam is no longer committed to a straight line — the
+caster can bend its trajectory in real time to arc around cover, sweep across a spread of targets, or snap onto a new
+target without releasing and refiring, up to the stated turn rate;
+<PARSED TEXT FOR PAGE: 4 / 19>
+Practiced I — additional independent beams sustained at once, each independently aimable and redirectable on its
+own;
+
+Competent I — beams can be split mid-flight into two lower-damage forks without losing the parent beam's sustain;
+
+Adept I — beams pierce through struck targets rather than stopping, damaging everything along their line at reduced
+falloff;
+
+Skilled I — beam width becomes adjustable in real time, trading area coverage for concentrated damage-per-second.
+
+Ancient Magic Empowerment — Level 1: wraps limbs in Ancient Magic energy; +25% strike force, +25% speed; AM
+upkeep per second.
+
+Per level: +15% strike force, +10% speed, −5% upkeep.
+
+Per rank:
+
+Practiced I — temporary flight-assist bursts;
+
+Competent I — infusion extends onto a wielded weapon or worn gear, sharing the strike-force/speed bonus with the
+wielder's equipped item;
+
+Adept I — sustained flight (not just burst-assisted) for a stated duration before upkeep forces a landing;
+
+Skilled I — infusion can be shared with a touched ally, splitting the bonus between both at a stated reduced rate each.
+
+Ancient Magic Perception — A generalized enhanced-sight Ability: perceives physical and magical phenomena
+simultaneously — ordinary sight plus magical flows, Ancient Magic traces, weave structure, and any other stated
+hidden layer the campaign defines — and layers a deep, active analytical readout over whatever it looks at:
+composition, structural weak points, trajectory/behaviour prediction, and (where a template or prior exposure exists) full
+internal structure. Costs 5 AM/sec active. Level 1: touch-range full analysis, ~1 m general perception.
+
+Per level: +range (touch → 1 m → 5 m…), +analysis depth and speed.
+
+Per rank:
+
+Untested I — passive background use;
+
+Beginner I — live tracking of moving targets/weaves;
+
+Practiced I — pierces concealment and wards;
+
+Competent I — analysis extends to predicting an incoming Ability's effect before it resolves, given at least one prior
+exposure to that Ability;
+
+Adept I — can share the active readout with another willing target within range, letting them see through the caster's
+own analysis;
+
+Skilled I — full structural mapping of a complex target (a construct, a ward-array, a body) resolves near-instantly rather
+than requiring sustained focus.
+
+Life and Soul Perception — Innate, Active; the mirrored counterpart to Ancient Magic Perception, perceiving souls,
+karmic weight, oaths kept and broken, and what hides beneath masks.
+
+Costs 5 AM/sec active — passive and free from Competent onward. Level 1: reads souls as light within living things —
+presence, rough vitality, and broad disposition (calm / hostile / afraid) of one target within touch range.
+
+Per level: +range (touch → 1 m → 5 m…, curving upward), +resolution — broad dispositions sharpen into specific
+emotions, then intentions, then active thoughts about you.
+<PARSED TEXT FOR PAGE: 5 / 19>
+Per rank:
+
+Untested I — karmic weight reads as color (clean, blooded, broken); active oaths appear as chains of light on the soul;
+reads through obstructions (walls, stone, soil) to a stated thickness; tracks multiple souls at once.
+
+Beginner I — lie-detection via soul-flicker; sees through shapeshifts, glamours, and masks, the true shape glowing
+beneath the false one.
+
+Practiced I — partial transcription of oath/contract text embedded in seals; reads oath status: kept, broken, pending,
+escrowed.
+
+Competent I — passive background use (no upkeep); soul-reading at line-of-sight range regardless of cover.
+
+Adept I — full karmic ledger of a touched subject: debts owed and owing, every oath sworn across a lifetime.
+
+Skilled I — reads soul-age, stasis-bindings, and escrow-architecture with legal precision; qualifies the reader as valid
+standing to witness formal oath disputes.
+
+Accomplished I — communion with the dead: converse with souls of the recently departed (days gone); hear death-
+echoes, the last minute imprinted on a departing soul.
+
+Polished I — soul-mending: stabilize fraying or damaged souls by touch, soothe karmic wounds; cannot create or
+destroy, only rebalance.
+
+Refined I — commune with the long dead at remains, graves, and bindings; release a willing soul from an oath that
+outlived its holder, counting as formal arbitration.
+
+Specialist I — soul-shielding: partition your own soul, and souls you ward, from reading; mask karmic weight and rank
+from any scrying short of Divine.
+
+Master I — karmic transfer between willing souls: move weight, debt, or blessing between consenting parties; escrow-
+architecture readable at continental range.
+
+Virtuoso I — soul adjuration: in any witnessed dispute or arbitration, compel truth — a lie spoken within a witnessed
+oath burns the liar’s own oath.
+
+Exceptional I — living ledger: perceive every active oath touching a named soul, anywhere, at once; broken-oath
+curses become visible, and, on the curse-holder’s default, severable.
+
+Transcendent I — judgment: with the consent of a concluded dispute or completed arbitration, convert an oath to
+escrow or nullify its curse permanently.
+
+Godlike I — the soul as text: full read and edit-offer of any consenting soul’s bonds; commune with souls inside seals
+and stasis without breaking the seal. Beyond Godlike, the upper ranks (Ascendant through Absolute) let soul-reading
+operate passively at continental, then planetary, then unbounded range, and dead-communion reaches souls millennia
+cold.
+
+Ancient Magic Imbuement — Level 1: transfers Ancient Magic energy into a material up to its natural capacity; rate ~5
+AM units/sec.
+
+Per level: +5 AM units/sec transfer rate, +capacity utilization of target.
+
+Per rank:
+
+Untested I — imbues shaped weaves, not just unshaped energy;
+
+Beginner I — imbued materials hold their charge indefinitely rather than bleeding off over time;
+
+Practiced I — can imbue a specific stated effect (a minor magical charge, a passive glow, a stated resistance) rather
+than inert stored Ancient Magic energy alone;
+<PARSED TEXT FOR PAGE: 6 / 19>
+Competent I — imbued items can be set to release their stored charge on a stated trigger condition;
+
+Adept I — imbuement capacity per material effectively doubles, letting smaller objects hold proportionally more;
+
+Skilled I — can imbue a second, distinct effect into the same material without the two interfering, provided each has its
+own separate charge.
+
+Untested I — imbues shaped weaves, not just unshaped energy.
+
+Spatial Folding — Level 1: folds distance to a visited or line-of-sight destination to nothing; transit instantaneous; range
+~20 km; every fold lands exactly on target. Costs 200 AM per fold, plus a stated surcharge per kg of carried mass
+beyond the caster’s own body. At base, with none of the below unlocked yet, every single fold produces three distinct,
+independent sensory signatures, none of it optional or suppressible until the relevant Rank is reached:
+
+(1) a bright flash and a loud crack at both the point of exit and the point of entry, intensity scaling directly with distance
+traveled and mass transferred — a short, empty-handed hop is a barely-noticeable flicker and pop, a long-range fold
+carrying heavy cargo is a thunderous, ground-shaking event;
+
+(2) a visible warping of the space around the caster during the transit itself, accompanied by a slight zip sound — a
+separate signature from the exit/entry flash-and-crack, present on every fold regardless of distance; and
+
+(3) an Ancient Magic reverberation at both the exit and entry points, detectable specifically by Ancient Magic sensing
+rather than ordinary senses.
+
+Per level: +2 km range, −5% cost, +mass allowance.
+
+Per rank:
+
+Untested I — passenger folds;
+
+Beginner I — Silent Fold unlocked: conceals signature (1) only — the exit/entry flash and crack — leaving signatures
+(2) and (3) untouched;
+
+Practiced I — Veiled Passage unlocked: conceals signature (2) — the mid-transit space-warp visual and its zip sound
+— leaving only signature (3) exposed;
+
+Competent I — chain-folds without landing;
+
+Adept I — Stilled Wake unlocked: conceals signature (3), the Ancient Magic reverberation, closing the last remaining
+signature — a fold now produces no detectable flash, crack, visual warp, sound, or Ancient Magic reverberation at all.
+
+Skilled I — Waygate: a fold held open as a stable, standing door others may pass through, sustained while held.
+
+Remote Fold: folds targets other than the caster — cargo, objects, enemies — without a passenger.
+
+Anchor Gate: waygates persist unattended, keyed by a folded rune, stable until dismissed or destroyed.
+
+Phase Fold: holds the caster or a touched object partway through space, intangible to matter for as long as sustained,
+including in areas where other magic is suppressed.
+
+Exchange Fold: instantly swaps the positions of two remote objects or willing persons, unwilling targets resisting by the
+level gap.
+
+Fold Net: area displacement relocating everything within a zone to a mirrored position of the caster’s choosing, usable
+offensively or as a rescue.
+
+Stasis Fold (deepest): folds a region’s local time-flow to near-zero, effectively freezing everything caught within it;
+recognized as a formal, witnessed binding when performed under observed law.
+<PARSED TEXT FOR PAGE: 7 / 19>
+Folds at this tier also ignore wards below Divine grade and reach roughly 802,000 km, worlds rather than valleys —
+gates stable enough to move armies through.
+
+Absolute Boundary — Level 1: a standing field around the caster in which the distance between the caster and
+anything approaching is stretched, so it closes at a fraction of its normal speed. Radius ~1 m; stretch ratio 2:1
+(approaching things close at half speed); costs 10 AM/sec upkeep while held. The caster's own strikes, and anything
+launched outward, cross the boundary freely. Only approach is stretched: Absolute Boundary does not affect what is
+already inside the field, anything that doesn't close on the caster (ambient heat, gas already present, the caster's own
+body), or any effect that isn't a physical approach. At base, with none of the below unlocked yet, the field is
+indiscriminate (allies reaching to touch you and items handed to you are stretched like everything else), lapses if the
+caster sleeps or is unconscious, and has two fixed tells:
+
+(1) a visible boundary, a faint refractive shimmer where thrown or falling objects visibly slow to a crawl; and
+
+(2) an Ancient Magic pressure at the boundary, detectable specifically by Ancient Magic sensing.
+
+Per level: +0.5 m radius, +1 stretch ratio (Level N = (N+1):1), −5% upkeep (compounding, floored at 10% of base).
+
+Per rank:
+
+Untested I — Selective Permeability: mark individuals, objects, or classes (allies, food, air) as passable; marked things
+cross as if the field were absent.
+
+Beginner I — Reflex Veil: the field becomes a standing guard with no idle upkeep. It triggers automatically against
+inbound threats the caster hasn't consciously registered, costing 5 AM per interception (same −5%/level reduction),
+and holds through sleep and unconsciousness while AM remains.
+
+Practiced I — Reach: anchors the field on a touched ally, an object, or a fixed point in line-of-sight instead of the
+caster. Each anchor is tracked independently, at half the caster's current stretch ratio.
+
+Competent I — Quiet Boundary: conceals tell (1), the shimmer and visible slowdown, leaving tell (2) untouched.
+
+Adept I — Hush: conceals tell (2). With both tells concealed, the field gives no detectable sign that it exists.
+
+Skilled I — True Boundary: the stretch ratio stops being finite and closing speed trends to zero at the boundary, so
+approaching things never arrive. Speed and force alone cannot breach it, and it holds against anything below Divine
+grade. Also unlocks Convergence (inverts the stretch into compression, collapsing the distance between the caster
+and a chosen target or point and dragging it inward at the stated ratio) and Divergence (a repulsion burst; Arcane
+damage = units invested × Compression multiplier, as Ancient Magic Projectile).
+
+Accomplished I — Collapse: Convergence and Divergence fired as one paired action. The opposing forces merge at a
+single point into a compressed line that erases whatever it passes through, dealing Arcane damage equal to the sum
+of both inputs × 4.
+
+Polished I — Reverse Stretch: apply the field to another creature instead of yourself; everything that creature tries to
+approach is stretched, a Root/Slow (Section 10) whose magnitude is the stretch ratio. Unwilling targets resist by the
+level gap.
+
+Refined I — Boundless Domain: expands the field into a closed domain with a sure-hit effect. Everything inside is
+forced to process the infinite and takes a Stun (Section 10), duration scaled by level gap and resisted by it. Costs 500
+AM plus 100 AM/sec while held.
+
+Specialist I — Spectrum Veil: the field can selectively stretch light, sound, and detectable magical flows, letting the
+caster blind, silence, or mask the magical signatures of anything outside it.
+
+Master I — Interior Expansion: permanently stretches a region's interior, creating a pocket space larger on the inside
+than outside, sized by the stretch ratio.
+<PARSED TEXT FOR PAGE: 8 / 19>
+Virtuoso I — Anchor Field: a field persists unattended at a location, keyed by a folded rune, until dismissed or
+destroyed.
+
+Exceptional I — Abstract Distance: stretch applies to non-spatial distance: causal (a curse takes unbounded time to
+reach you), informational (scrying fails to arrive), and planar (summons and teleports into the field stall).
+
+Transcendent I — Asymptotic Time: stretches the interval before an incoming effect resolves toward infinity, so it never
+lands.
+
+Godlike I — The Unreached: nominate one consenting target, person or place; nothing hostile can approach it for as
+long as the caster sustains it. Beyond Godlike, radius grows from continental to planetary to unbounded, Boundless
+Domain scales to a region, and Divine-grade effects are contested by level gap rather than simply passing.
+
+Opposition (Spatial Folding): Spatial Folding and Absolute Boundary are exact opposites and cancel in contest. A
+Spatial Folding fold that would cross or land inside an Absolute Boundary field resolves by the level gap between the
+two Abilities; a tie stalls the fold at the boundary with the AM spent. The caster's own field never stretches their own
+folds.
+
+Synergy links: Ancient Magic Perception (running it at the same time cuts upkeep by 25%), Spatial Folding (opposed
+pair), Magic Shaping and Magic Concentration (related Masteries).
+
+24b. ANCIENT MAGIC MASTERY INDEX
+
+ANCIENT MAGIC MASTERY REFERENCE INDEX — This is a non-exhaustive reference index of fully defined
+Ancient Magic Masteries available for this campaign. Each listed Mastery is a broad discipline for controlling and
+applying Ancient Magic and passively improves the individual Abilities/Skills within its defined domain; it is not itself a
+single performable technique unless its own entry says otherwise. The entries and governing sections define their
+mechanics, including costs where applicable, effects, per-Level scaling, Rank/band thresholds, proficiency rules, EP,
+and progression. Refer to listed entries by their defined names in play. Each Mastery’s Rank, band, Level, Total Level,
+EP, effects, and progression are tracked independently from each individual Ability’s Rank, band, and Level. Additional
+Masteries may be learned, acquired, or created during play and must be defined with their own rules.
+
+Ancient Magic Starting Mastery Package — If the player character begins the campaign with Ancient Magic Nature
+through a permitted starting route in Section 22, grant the following five listed Masteries at Total Level 20: Ancient
+Magic Mastery; Magic Shaping; Magic Concentration; Magical Principle Synthesis; and Magical Materialization. Use
+each entry’s specified Origin and Active/Passive treatment. No MP, SP, AtP, or other points are spent. Never grant this
+package when a campaign-wide prohibition is active. Total Level 20 is Rank Unskilled, band I, Level 20 under the
+Section 5 formula. Initialize each listed Mastery using its actual Level 20 effects, applicable Rank thresholds,
+proficiency bands, EP, progression values, statistics, scaling, and other mechanics defined in Section 14 and its
+individual entry. Do not reset entries to Level 1, treat Level 20 as a maximum, or delay a grant pending lore discovery.
+The starting package is fixed to the five Masteries named here; any additional Mastery created, learned, or later added
+to this reference index is not automatically granted. This automatic package applies to the player character, not
+automatically to NPCs.
+
+Ancient Magic Mastery — Category: Magical. In a character whose Nature is Ancient Magic, this is the foundational
+discipline for controlling Ancient Magic; “Ancient Magic Mastery” remains the index name for consistent tracking. Level
+1: passively grants +2% effectiveness (damage, healing, control, or whichever effect a given Ability governs) to every
+Innate Ability the character owns that draws on Ancient Magic. For an Ancient Magic Nature character, that includes
+every applicable entry in the Section 24a Ancient Magic Ability Index by default. At the automatically granted Level 20,
+calculate this and every other effect from the entry’s stated per-level and per-rank rules; do not use the Level 1 value
+as the final starting value.
+
+Per level: +2% effectiveness to those Abilities, uncapped.
+
+Per rank:
+
+Untested I — the bonus also begins applying to Bound Ancient Magic Abilities, not just Innate ones;
+<PARSED TEXT FOR PAGE: 9 / 19>
+Beginner I — reduces Ancient Magic Ability costs by a stated percentage, scaling per level thereafter;
+
+Practiced I — Ancient Magic Abilities gain a stated resistance to being Silenced (Section 10);
+
+Competent I — the effectiveness bonus additionally applies at half rate to any Synthesized Ability (Section 14) that
+includes Ancient Magic as one of its components;
+
+Adept I — ambient Ancient Magic, rather than magic drawn from the caster’s own AM pool, becomes usable at the
+entry’s stated conversion rate;
+
+Skilled I — the effectiveness bonus doubles in effect (functionally +4% per level instead of +2%) for any Ancient Magic
+Ability used against a target or in an environment actively hostile to Ancient Magic (such as an anti-magic zone or a
+warded target), representing Ancient Magic’s adaptability where the effect’s other source is suppressed.
+
+Because this Mastery buffs percentage effectiveness rather than a flat number, it applies consistently regardless of
+which specific Ability or Damage Type it boosts. Its effect is calculated from the Mastery’s actual current Level and
+applies to the relevant entries in the Ancient Magic Ability Index in Section 24a.
+
+Magic Shaping (Mastery) — Category: Magical. Level 1: moves and shapes Ancient Magic energy within arm’s reach;
+holds ~25 AM units in shaped form at once; one “thread” of control. As a Mastery, this passively improves the precision
+and formation time of every Ancient Magic Ability that actively shapes or directs Ancient Magic (Ancient Magic
+Projectile, Ancient Magic Surge, Ancient Magic Empowerment, and any newly introduced shaping-based Ability), in
+addition to its own standalone shaping capability.
+
+Per level: +25 AM units of control capacity, +precision, +1% reduced formation time on every child Ability.
+
+Per rank:
+
+Untested I — fine threading (wire-thin streams);
+
+Beginner I — dual-thread;
+
+Practiced I — shaped constructs hold their form without continuous conscious concentration;
+
+Competent I — remote shaping within sight;
+
+Adept I — sustained background shaping;
+
+Skilled I — multi-thread shaping (three or more simultaneous independent threads, up from two at Beginner I), each
+individually controllable.
+
+Magic Concentration (Mastery) — Category: Magical. Level 1: ×1.5 density per AM unit invested — more effect per AM
+spent. As a Mastery, this passively improves the damage/effect-per-AM efficiency of every child Ability that consumes
+shaped or compressed Ancient Magic (Ancient Magic Projectile and Ancient Magic Surge in particular), in addition to
+its own standalone compression capability.
+
+Per level: +0.5x density, +0.5% efficiency to every child Ability.
+
+Per rank:
+
+compression holds stability without strain, improving further each rank —
+
+Untested I: sustains compressed states in constructs;
+
+Beginner I: compresses another caster’s Ancient Magic mid-channel;
+
+Practiced I: compression no longer degrades over distance traveled (a compressed Ancient Magic Projectile/Beam
+holds full density at any range);
+<PARSED TEXT FOR PAGE: 10 / 19>
+Competent I: can compress a second caster’s Ancient Magic on their behalf, at that caster’s own Compression-
+independent base rate;
+
+Adept I: compressed constructs resist being decompressed or dispelled by an external effect at a stated resistance
+rating;
+
+Skilled I: compression density gain per level doubles (+1.0x instead of +0.5x) for any child Ability channeled at
+maximum charge.
+
+Magical Principle Synthesis (Mastery) — Category: Magical. Level 1: fuses Ancient Magic with one defined magical
+principle or concept to produce a synthesized effect; slow, intense concentration, one synthesis at a time. As a
+Mastery, this governs every Synthesized Ability (Section 14) the character creates — each one is its own Bound or
+Innate Ability with its own Rank/Level/EP — while this Mastery passively improves the stability, casting speed, and AM
+efficiency of all of them collectively. Synthesis creates a defined effect, not a new resource or energy type.
+
+Per level: +speed, +stability of the synthesized effect, +1% AM efficiency across all Synthesized Abilities owned.
+
+Per rank:
+
++1 combinable magical principle/domain per rank (Untested I = 2, Beginner I = 3…);
+
+Untested I — abstract principles (such as Gravity or Time) may be incorporated into a synthesis;
+
+Beginner I — a successful synthesis can be recorded as a stable recipe and reproduced without deriving the
+combination again each time;
+
+Practiced I — synthesis concentration time is halved, allowing a Synthesized Ability to be performed at closer to a
+normal Ability’s speed;
+
+Competent I — can incorporate a magical principle/domain the caster has not personally developed an Affinity in,
+provided a willing donor with an established Affinity in that domain assists with the synthesis;
+
+Adept I — a synthesized effect stops degrading if the caster is Silenced with respect to one component domain, so
+long as at least one other component domain remains accessible;
+
+Skilled I — a fully mastered Synthesized Ability can be taught to another caster with Ancient Magic Nature as a stable,
+reproducible technique, bypassing their need to independently discover the same synthesis;
+
+Magical Materialization — Category: Magical. Level 1: condenses Ancient Magic into matter according to a held
+structural template; base efficiency 1 gram per 10,000 AM units. Reversion (converting synthesized matter back into
+Ancient Magic) recovers 0% of the expended AM at Level 1 — a deliberately empty starting point, entirely dependent
+on later Levels to become useful. As a Mastery, Magical Materialization governs every individual matter-condensation
+technique the character develops as its own child Ability (for example, a specific alloy-forging technique or organic-
+tissue technique), improving all of them collectively as it levels.
+
+Per level: efficiency doubles per level; Reversion recovery +2% per level, uncapped (so Reversion first becomes
+meaningfully non-zero around Level 6).
+
+Per rank:
+
+Untested I — pure elements only;
+
+Beginner I — alloys, compounds, simple non-living organics;
+
+Practiced I — complex non-living organics;
+
+Competent I — living tissue (flesh, blood, nerve) enters range, viable but soulless;
+
+Skilled I — condensed matter gains basic self-sustaining biological function (blood that clots, tissue that heals minor
+damage) short of anything requiring a soul, still bounded by the Life Genesis precedent-gate below for anything further.
+<PARSED TEXT FOR PAGE: 11 / 19>
+Beyond this, full LIFE GENESIS — whole self-sustaining organisms, up to a Soul-Anchored Vessel (a living body a
+soul can bind into; resurrection-grade vessel-craft) — does not respond to further Level or Rank at all. It unlocks only
+by precedent: personally performing a lawful, witnessed act of binding a soul into matter (using Stasis Fold, Life and
+Soul Perception communion, and Magical Materialization together) at least once. The threshold opens only after that
+act is completed under witnessed law — the power to make vessels for souls is granted only to a hand that has
+already proven it will use that power lawfully.
+<PARSED TEXT FOR PAGE: 12 / 19>
+ Additions — Quick Reference, Interaction Examples, and Verification
+The named 16 Ability/Mastery definitions remain in this prompt-only supplement. They are not copied into the RPG
+System Lorebook, Universal Lorebook, either timeline lorebook, the Hybrid Bridge, or any standalone master. This
+document remains an index and explanatory supplement; it does not add a seventeenth indexed Ability or sixth
+Mastery.
+
+Quick-reference matrix
+Index group Entries Use
+Abilities 11 indexed Abilities Specific techniques/effects; ownership and
+ acquisition are tracked individually.
+Masteries 5 indexed Masteries Broader disciplines that modify or govern
+ related applications as defined in each entry.
+Total starting package 11 Abilities + 5 Masteries at Total Level 20 / Only when the player's actual
+ Ability Level 20 Nature/attunement and starting-package
+ eligibility rules permit it.
+
+
+Ability and Mastery interaction examples
+Use these as reasoning patterns, not new effects or cost formulas. The individual indexed entry remains authoritative
+for exactly what it does.
+
+Shaping and control
+An Ability that changes the form or movement of Ancient Mana may be used with a relevant Mastery only where that
+Mastery explicitly governs the technique or supplies a defined improvement. Do not assume every Mastery enhances
+every Ability.
+
+Perception and historical inference
+An Ability that permits perception of Ancient Magic may reveal an observable effect, but it does not automatically
+reveal the caster, cause, historical origin, Keeper identity, or meaning of an artefact. Separate direct perception from
+research and interpretation.
+
+Protection and interference
+Where a protective Ability meets a ward, curse, enchantment, or external magical effect, identify each effect's source,
+target, scope, conditions, and established properties. Apply only existing defined interactions; do not invent a universal
+resistance roll or extra resource cost.
+
+Combined magical action
+If conventional wand spellcraft and Ancient Magic operate together, record which effect is produced by which energy
+source, whether the actions can occur in the same time window, what each participant can perceive, and whether the
+effects are compatible. Ancient Mana remains distinct from ordinary magical energy.
+
+New technique discovery
+A novel application may be tested as an experiment and become a repeatable technique only after a supported
+discovery and acquisition process. The fact that it is possible once does not create an indexed Ability, automatic
+permanent competence, or a new Mastery.
+
+Starting-package verification checklist
+• Establish whether campaign-level Ancient Magic exists.
+
+• Check for a global campaign prohibition; if present, Ancient Magic is not established.
+
+• Separate a player-only opt-out from a campaign-wide prohibition.
+
+• Check the player persona and the player’s own instructions for a personal prohibition.
+
+• Do not let the chat persona or lorebook override a player-persona prohibition.
+
+• Confirm that the selected timeline/lorebook configuration establishes campaign Ancient Magic where applicable.
+<PARSED TEXT FOR PAGE: 13 / 19>
+• Only grant starting attunement when the campaign switch is on and no player-specific prohibition applies.
+
+• Grant only the defined eleven indexed Abilities and five Masteries at Total Level 20 / Ability Level 20 when the
+eligibility rule permits; do not give all indexed entries to every AM user by default.
+
+• Record current/max Ancient Mana separately from other mana or resource pools.
+
+• Keep what the character personally experiences separate from what they know about Rackham, the Keepers, or the
+history of Ancient Magic.
+
+Knowledge, research, and ethical boundaries
+Research records must distinguish personal experience, direct observation, experimental results, primary documents,
+Keeper records, historical claims, theories, incomplete interpretations, and rumours. Discovery of an effect does not
+establish its history. Historical knowledge does not grant personal attunement. In the hybrid 1991 campaign, ordinary
+1991 characters do not know Ancient Magic as a recognised phenomenon; Bragbor’s journals/records and the Map
+Chamber remain concealed potential sources. Experimentation should account for informed consent, foreseeable
+harm, containment, treatment of test subjects, risks to bystanders, responsibility for unintended effects, and
+preservation of reproducible evidence. Do not assume that a beneficial result justifies an unsafe or non-consensual
+experiment.
+<PARSED TEXT FOR PAGE: 14 / 19>
+COMPLETE ABILITY–MASTERY INTERACTION REFERENCE
+This table covers all eleven indexed Abilities against all five indexed Masteries (55 pairings). It is an interpretation aid
+only. Apply direct improvements only where the existing definition explicitly names the Ability or includes its operation.
+Conditional means a separate Synthesized Ability or child technique must be defined and acquired under existing
+rules. No automatic link means no bonus or new effect is inferred. This table creates no new costs, synergies, unlocks
+or resource rules.
+
+ Ability AM Mastery Shaping Concentration Principle Synthesis Materialization
+ Ancient Magic Apply only its defined No automatic link in No automatic link in Conditional: only a No automatic link; a
+ Absorption general AM Ability the indexed definitions; the indexed definitions; distinct defined and separately defined
+ effect; no additional do not infer a bonus or do not infer a bonus or acquired Synthesized material-condensation
+ effect beyond its entry. effect. effect. Ability; no automatic child technique must
+ combination. be acquired.
+ Ancient Mana Genesis Apply only its defined No automatic link in No automatic link in Conditional: only a No automatic link; a
+ general AM Ability the indexed definitions; the indexed definitions; distinct defined and separately defined
+ effect; no additional do not infer a bonus or do not infer a bonus or acquired Synthesized material-condensation
+ effect beyond its entry. effect. effect. Ability; no automatic child technique must
+ combination. be acquired.
+ Ancient Mana Apply only its defined No automatic link in No automatic link in Conditional: only a No automatic link; a
+ Metabolism general AM Ability the indexed definitions; the indexed definitions; distinct defined and separately defined
+ effect; no additional do not infer a bonus or do not infer a bonus or acquired Synthesized material-condensation
+ effect beyond its entry. effect. effect. Ability; no automatic child technique must
+ combination. be acquired.
+ Ancient Magic Apply only its defined Direct only to the Direct only to the Conditional: only a No automatic link; a
+ Projectile general AM Ability extent explicitly listed extent explicitly listed distinct defined and separately defined
+ effect; no additional in the Shaping entry. as a acquired Synthesized material-condensation
+ effect beyond its entry. compressed/shaped Ability; no automatic child technique must
+ child effect. combination. be acquired.
+ Ancient Magic Surge Apply only its defined Direct only to the Direct only to the Conditional: only a No automatic link; a
+ general AM Ability extent explicitly listed extent explicitly listed distinct defined and separately defined
+ effect; no additional in the Shaping entry. as a acquired Synthesized material-condensation
+ effect beyond its entry. compressed/shaped Ability; no automatic child technique must
+ child effect. combination. be acquired.
+ Ancient Magic Apply only its defined Direct only to the No automatic link in Conditional: only a No automatic link; a
+ Empowerment general AM Ability extent explicitly listed the indexed definitions; distinct defined and separately defined
+ effect; no additional in the Shaping entry. do not infer a bonus or acquired Synthesized material-condensation
+ effect beyond its entry. effect. Ability; no automatic child technique must
+ combination. be acquired.
+ Ancient Magic Apply only its defined No automatic link in No automatic link in Conditional: only a No automatic link; a
+ Perception general AM Ability the indexed definitions; the indexed definitions; distinct defined and separately defined
+ effect; no additional do not infer a bonus or do not infer a bonus or acquired Synthesized material-condensation
+ effect beyond its entry. effect. effect. Ability; no automatic child technique must
+ combination. be acquired.
+ Life and Soul Apply only its defined No automatic link in No automatic link in Conditional: only a No automatic link; a
+ Perception general AM Ability the indexed definitions; the indexed definitions; distinct defined and separately defined
+ effect; no additional do not infer a bonus or do not infer a bonus or acquired Synthesized material-condensation
+ effect beyond its entry. effect. effect. Ability; no automatic child technique must
+ combination. be acquired.
+ Ancient Magic Apply only its defined No automatic link in No automatic link in Conditional: only a No automatic link; a
+ Imbuement general AM Ability the indexed definitions; the indexed definitions; distinct defined and separately defined
+ effect; no additional do not infer a bonus or do not infer a bonus or acquired Synthesized material-condensation
+ effect beyond its entry. effect. effect. Ability; no automatic child technique must
+ combination. be acquired.
+ Spatial Folding Apply only its defined No automatic link in No automatic link in Conditional: only a No automatic link; a
+ general AM Ability the indexed definitions; the indexed definitions; distinct defined and separately defined
+ effect; no additional do not infer a bonus or do not infer a bonus or acquired Synthesized material-condensation
+ effect beyond its entry. effect. effect. Ability; no automatic child technique must
+ combination. be acquired.
+ Absolute Boundary Apply only its defined No automatic link in No automatic link in Conditional: only a No automatic link; a
+ general AM Ability the indexed definitions; the indexed definitions; distinct defined and separately defined
+ effect; no additional do not infer a bonus or do not infer a bonus or acquired Synthesized material-condensation
+ effect beyond its entry. effect. effect. Ability; no automatic child technique must
+ combination. be acquired.
+
+
+Ability, Mastery, and acquisition distinctions
+ Term Meaning Not implied
+ Ability An individually defined technique/capability Not automatically owned because it is indexed
+ with its own ownership and progression. or because another Ability is owned.
+ Mastery A broad discipline with its own defined Not a universal bonus to similar-sounding
+ progression and explicit effect domain. Abilities.
+ Synthesized Ability A separately defined and acquired Ability Not an automatic effect from merely using two
+<PARSED TEXT FOR PAGE: 15 / 19>
+ Term Meaning Not implied
+ combining permitted principles. Abilities together.
+ Application/attempt A use of raw AM or an owned Ability in a Not a permanent Ability or repeatable
+ particular situation. technique after one success.
+NPC attunement does not grant the player’s eleven-Ability/five-Mastery package. A character may use raw AM without
+knowing Keeper history. Learning a historical fact does not grant personal attunement. One successful experiment
+proves only that attempt under its recorded conditions. The player starting package remains exactly as defined in the
+existing index and applies only when the established eligibility route grants it.
+<PARSED TEXT FOR PAGE: 16 / 19>
+AM ELIGIBILITY AND STARTING-PACKAGE VERIFICATION MATRIX
+This matrix clarifies campaign-level AM existence separately from personal attunement. It does not change any
+Ability/Mastery definition, cost, ratio, Maximum Cycle behaviour, or starting package.
+
+ Condition Campaign AM Player attunement Boundary
+ Global campaign prohibition AM is not established anywhere. No automatic attunement; player No AM lore, public knowledge or
+ cannot establish campaign history AM-based campaign facts.
+ by implication.
+ Campaign does not establish AM; AM off/not established. No personal attunement. Non-hybrid 1991 default unless
+ player silent another permitted source
+ explicitly establishes AM.
+ Campaign does not establish AM; Setting lore remains off. Personal attunement may be Do not invent Keeper history,
+ player explicitly gives self AM established from the player’s artefacts or public awareness.
+ explicit character definition.
+ Campaign AM established by AM exists. System grants player attunement 1890 and hybrid 1991 establish
+ setting by default unless player persona campaign AM.
+ or own prompt prohibits it.
+ Campaign AM exists; player opts AM remains on in campaign. No starting player attunement. Other characters/history may still
+ out for self only involve AM within their knowledge
+ boundaries.
+ Player persona prohibits personal Campaign may remain on. No personal attunement; chat Treat as personal prohibition
+ AM persona/lorebook cannot unless explicitly global.
+ override.
+ Player chooses another Nature Campaign status follows setting. Do not infer AM or silently replace Only permitted explicit player
+ selected Nature. instructions/rules determine it.
+ Campaign AM exists; player is not AM remains established in the No starting attunement; only a Not routine progression. A
+ initially attuned; later-life campaign. rare, campaign-supported, user- personal permanent prohibition
+ attunement not permanently authorised later route may be still blocks later attunement.
+ disabled considered.
+ Player permanently disables Campaign may remain on. No later personal attunement. Does not remove AM from other
+ personal AM characters or campaign.
+
+
+Starting-package checklist
+1. Check global campaign prohibition first; if present, AM is not established anywhere.
+2. Determine whether the selected setting establishes campaign AM; chat persona/lorebook do not decide personal
+ attunement.
+3. Read the player persona and player’s own prompts for personal prohibition or permanent disable.
+4. If campaign AM is on, grant player attunement only when no player-specific prohibition applies.
+5. If campaign AM is off, grant personal attunement only through the player’s explicit permitted definition; do not
+ invent setting lore.
+6. If the permitted start route grants AM Nature, apply the existing eleven Ability and five Mastery package at Total
+ Level 20 / Ability Level 20 exactly as indexed.
+7. Do not grant the full package to every AM-attuned NPC or infer ownership from an index entry.
+8. Keep original canon HP characters unaware of AM; hybrid 1991 ordinary public, staff, students, historians and
+ Ministry remain unaware. Bragbor records and Map Chamber are concealed potential sources.
+
+AM interaction reference
+ Conventional wand spellcraft remains a distinct source. Identify source, caster, target, timing, geometry, duration,
+ prerequisites and protections before resolving a combined effect.
+ Existing wards/enchantments use their known properties. Test only unknown interactions; do not assume AM
+ bypasses, suppresses or overpowers every ward.
+ For unusual environments, record physical conditions and observed changes. A single water/wind/terrain
+ interaction does not establish universal AM amplification or suppression.
+ For resistant targets, use established protection or resolve a specific test; do not invent a universal AM resistance
+ stat.
+ A new Synthesized Ability requires a defined principle, valid experimentation and existing acquisition. Using two
+ Abilities together does not automatically create a synthesis.
+<PARSED TEXT FOR PAGE: 17 / 19>
+Non-automatic acquisition examples
+ An AM-attuned NPC owns only the Abilities/Masteries actually established for that NPC; the player starting
+ package does not automatically apply.
+ A character uses raw AM instinctively but does not know Keeper history, terminology, Bragbor records or the Map
+ Chamber.
+ One experiment proves only that attempt under its recorded conditions; learning a historical fact does not grant personal attunement;
+ owning one indexed Ability does not grant the other ten Abilities or five Masteries.
+
+
+
+
+ADDITIONAL ANCIENT MAGIC APPLICATION AND RESEARCH EXAMPLES
+Scope. The examples below clarify how to reason about novel effects and interactions using the existing Ability,
+Mastery, resource, progression, and knowledge rules. They create no new Ability, Mastery, cost, ratio, resistance
+value, resource pool, synergy, unlock, or automatic acquisition. They are examples of recordkeeping and decision
+structure, not predetermined outcomes. All defined Ability/Mastery effects and protected numerical mechanics remain
+authoritative.
+
+1. Novel applications of existing Ancient Magic
+Unfamiliar shaping. A character wants to form raw Ancient Mana into an unfamiliar shape. Record the intended
+geometry, purpose, scale, duration, target or destination, available shaping capability, tools, concentration demands,
+environmental conditions, and observed result. Resolve the attempt through what the character can actually do and the
+existing challenge rules. A visible form that briefly appears is not automatically stable, protective, durable, or
+repeatable.
+
+Environmental interaction. A character attempts to use Ancient Magic near water, moving air, unstable ground, unusual
+stonework, or another environmental feature. Record the physical conditions before the attempt, what the character
+can perceive, the effect attempted, and the observed change. Do not infer universal amplification, suppression,
+conductivity, attraction, or resistance from one event. A second test under different conditions may produce a different
+result.
+
+Combining principles. A character attempts to use two known AM principles in one outcome. Identify each owned
+Ability/Mastery and its actual defined contribution, then test whether the actions can occur together and whether the
+effects are compatible. Resolve costs and action timing under the existing rules. A combination is not automatically
+more powerful, cheaper, simultaneous, or a new Synthesized Ability.
+
+Repeatable technique. After a novel effect succeeds, preserve the exact setup, sequence, tools, target, environmental
+conditions, timing, resource use, observed result, limitations, and failed variations. A repeat attempt under equivalent
+conditions tests reproducibility; a changed target, environment, or purpose may require a new test. A repeatable
+method is not automatically a separately acquired Ability or Mastery.
+
+Effect outside the index. The non-exhaustive index does not prohibit an unlisted application. It also does not grant
+automatic competence or guarantee success. Record the intent, experiment, outcome, and uncertainty. Only establish
+a new defined Ability or Synthesized Ability through the existing definition, validation, and acquisition process.
+
+2. Ancient Magic and conventional wand spellcraft
+Parallel effects. A character may attempt a conventional spell and an AM effect in the same scene. Resolve whether
+the actions can be combined or must be sequential under the established action economy. Record the conventional
+caster and spell, the AM user and owned effects, each target and geometry, timing, duration, and independent
+resource costs. Do not merge Ancient Mana with conventional magical energy.
+
+Protection interaction. When a conventional spell and an AM effect meet an existing ward, barrier, curse, or
+enchantment, identify the protection’s actual known properties and determine which effect it addresses. If the response
+to either source is unknown, resolve a specific test and preserve that result as evidence rather than assuming the ward
+treats all magic identically.
+<PARSED TEXT FOR PAGE: 18 / 19>
+Ability modification. An owned Ability may modify another magical application only where its definition actually permits
+that use. Identify the exact defined clause and apply it once. A thematic resemblance, a shared target, or a player’s
+creative description does not establish an unlisted interaction or a free modifier.
+
+Perception limits. If a character can perceive Ancient Magic but not the relevant conventional spell effect, or can see
+the conventional effect but lacks AM perception, describe only the evidence available to that character. Do not let a
+player-facing description or GM knowledge become an NPC’s knowledge without a credible observation, report, or
+research path.
+
+3. Evidence, history, and discovery
+For each significant AM discovery, distinguish personal experience; direct perception; experimental observation;
+instrument reading; witness report; contemporary document; primary historical source; Keeper record; later historical
+account; interpretation; hypothesis; rumour; and verified conclusion. Record provenance, custody, date/period, author
+or observer where known, reliability, corroboration, contradictions, and which people have access to the information.
+
+A character may possess AM without knowing its historical terminology or origin; perceive an effect without identifying
+its caster or cause; discover a repeatable behaviour without understanding why it works; or find a historical source
+without correctly interpreting it. A record’s authenticity and its interpretation are separate questions. Knowledge of a
+phenomenon does not grant attunement, and attunement does not grant historical knowledge.
+
+In hybrid 1991, ordinary public, school, professional, historical, and Ministry knowledge of Ancient Magic remains
+absent. Bragbor’s records and the Map Chamber are concealed potential sources, not public or routinely accessible
+information. Original canon characters do not generally know Ancient Magic. Do not make a character aware of the
+system or history merely because the player knows it.
+
+4. Interference, suppression, protection, and resistant targets
+Ward or barrier. Identify the ward’s source, purpose, scope, triggers, allowed and denied actions, target, and known
+response. An AM effect may be blocked, revealed, redirected, distorted, or ignored only if established properties or a
+resolved test support that result. Do not assume AM bypasses every protection.
+
+Restricted or unusual environment. Record the specific environmental condition, what it changes, and whether the
+effect, the caster, the target, or only perception is affected. Do not convert a single local result into a general AM
+suppression or amplification rule.
+
+Conflicting effects. Separate the effects’ sources, sequence, targets, duration, and overlap. Establish whether one
+effect directly counters the other, merely changes the environment, or leaves some components unaffected. Do not
+invent a universal hierarchy among AM, conventional magic, and foreign magical principles.
+
+Resistant target. Use an established protection, trait, ward, or specifically resolved interaction. Record what the target
+resisted and under which conditions. Do not add a universal AM Resistance stat, resistance percentage, or formula.
+
+5. Mastery specialisation without new progression rules
+A character may develop a recognisable way of practising an existing Mastery—for example, careful precision in
+shaping, disciplined concentration, attention to material applications, or deliberate combination of principles. These are
+narrative descriptions of focus and demonstrated technique unless the Mastery’s own definition explicitly grants a
+mechanical effect. They do not create a new branch, custom rank, passive bonus, ability, or special unlock.
+
+Show specialisation through practice, successful and unsuccessful experiments, feedback, judgement, and the
+character’s actual use of the relevant Mastery. Apply only the Mastery’s defined effects and existing progression. Do
+not grant an effect to an Ability merely because it seems thematically related; use the 11 × 5 interaction table and the
+specific Ability/Mastery definitions.
+
+6. Ethical review of Ancient Magic research
+Before a consequential test, record the research purpose, expected information, affected people or beings, consent,
+foreseeable harm, containment, supervision, emergency response, alternatives, reversibility, and responsibility. A
+<PARSED TEXT FOR PAGE: 19 / 19>
+person’s consent to one procedure does not authorise a different procedure or a more dangerous test. Record refusal,
+withdrawal, disagreement, and any limits on a participant’s understanding.
+
+Take particular care with memory preservation or alteration, manipulation of life, creation or alteration of living matter,
+effects on identity or bodily integrity, and irreversible outcomes. Separate what was proposed, what was authorised,
+what was actually performed, what was observed, and what remains uncertain. Ethical concerns inform character
+decisions and consequences; they do not create unlisted numerical modifiers, costs, or universal legal outcomes.
+
+7. Final AM example-validation checklist
+ Identify whether a global campaign prohibition exists before considering personal attunement.
+ Separate campaign AM existence from the player character’s personal starting attunement and self-only opt-out.
+ Use the exact owned Ability/Mastery definitions; index presence is not ownership.
+ Identify AM and conventional magical sources separately, including each applicable resource cost.
+ Do not infer an unlisted synergy, resistance, suppression effect, or new Ability from a single experiment.
+ Record experimental conditions, evidence provenance, observer knowledge, uncertainty, and reproducibility.
+ Keep the original canon and hybrid 1991 Ancient Magic knowledge boundaries intact.
+ Grant the eleven Abilities and five Masteries at Total Level 20 / Ability Level 20 only through the permitted starting
+ route.
