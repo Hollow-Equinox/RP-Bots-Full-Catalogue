@@ -110,8 +110,8 @@ Combined 435-entry deployment: the 226-entry WWM RPG System governs player agenc
 
 **Required source attachments**
 
-- `Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json` — **226 entries** — mechanics and campaign-state rules.
-- `Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json` — **209 entries** — factual setting, people, factions, regions, history and chronology.
+- `Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json` — 226 entries — mechanics and campaign-state rules.
+- `Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json` — 209 entries — factual setting, people, factions, regions, history and chronology.
 
 **Attachment rule**
 
