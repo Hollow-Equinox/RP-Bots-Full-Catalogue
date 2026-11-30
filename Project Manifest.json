@@ -1,6 +1,6 @@
 {
   "project": "RP Bots Full Catalogue",
-  "release_baseline": "Current GoonPAI catalogue source sync, WWM 226/209 source set, six expanded RPG Creator's Notes and private player-side starting profiles — 2026-11-30",
+  "release_baseline": "Current 13-card GoonPAI catalogue with WWM 226/209 source set, seven expanded RPG Creator's Notes and six private player-side starting profiles — 2026-11-30",
   "release_notes": "Bot Setup/RPG Project Release Notes.docx.txt",
   "manifest_purpose": "Current release inventory, prompt/lorebook versions, counts, bot loadouts and file hashes. This is the release-specific source of truth.",
   "system_lorebooks": {
@@ -64,8 +64,8 @@
     "where_winds_meet": {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
       "entries": 226,
-      "size_bytes": 424085,
-      "git_blob_sha": "1dcfbde053e42b697478e7a8c9f80010c774f924",
+      "size_bytes": 424080,
+      "git_blob_sha": "8a09cdd94d2f7da691649bfb3e212aafb3c32969",
       "universal_path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json",
       "universal_entries": 209,
       "universal_size_bytes": 347521,
@@ -244,6 +244,10 @@
     "Genshin_RPG": [
       "Genshin Impact RPG System Lorebook",
       "Genshin Universal Lorebook"
+    ],
+    "WWM_RPG": [
+      "WWM.RPG System Lorebook",
+      "WWM.Universal Lorebook"
     ]
   },
   "story_bot_attachment_rule": "Story bots receive factual setting references only. RPG system lorebooks and RPG behaviour prompts are attached only to their corresponding RPG bots.",
@@ -292,7 +296,8 @@
     "JJK_Story": "Bot Setup/Jujutsu_Kaisen_-_Story Studio Setup.md",
     "JJK_RPG": "Bot Setup/Jujutsu_Kaisen_-_RPG Studio Setup.md",
     "MHA_Story": "Bot Setup/My_Hero_Academia_-_Story Studio Setup.md",
-    "MHA_RPG": "Bot Setup/My_Hero_Academia_-_RPG Studio Setup.md"
+    "MHA_RPG": "Bot Setup/My_Hero_Academia_-_RPG Studio Setup.md",
+    "WWM_RPG": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md"
   },
   "studio_setup_pack_index": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
   "removed_from_new_baseline": [
@@ -305,8 +310,8 @@
   "files": [
     {
       "path": "Bot Setup/Creator Notes/Creator_Notes_QA.json",
-      "size_bytes": 1657,
-      "git_blob_sha": "4afeb12343af16f91e58721e33ca7449443a189e"
+      "size_bytes": 1971,
+      "git_blob_sha": "dc72c28ffe5783a31029a3f29283cc337c953179"
     },
     {
       "path": "Bot Setup/Creator Notes/Genshin Impact RPG.html",
@@ -339,9 +344,14 @@
       "git_blob_sha": "ad2908e385b39d57f34bdd5926d928e6c97593d7"
     },
     {
+      "path": "Bot Setup/Creator Notes/Where Winds Meet RPG.html",
+      "size_bytes": 8625,
+      "git_blob_sha": "19801dc4001a37546d4d49dc6cf254e8ba4f84b0"
+    },
+    {
       "path": "Bot Setup/Environment Handoff.md",
-      "size_bytes": 15096,
-      "git_blob_sha": "e8fd2a9d064b24492a49dbe2e8e2b5812afe1440"
+      "size_bytes": 16180,
+      "git_blob_sha": "85236b57aef2d6d949852044998f1ba607c7a35a"
     },
     {
       "path": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
@@ -365,8 +375,8 @@
     },
     {
       "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
-      "size_bytes": 3312,
-      "git_blob_sha": "e49c3c83195bb12919011418768603cf48bcaa0a"
+      "size_bytes": 3428,
+      "git_blob_sha": "591ca718edbbbb2a32b8673e9465d26cac56860e"
     },
     {
       "path": "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
@@ -440,8 +450,8 @@
     },
     {
       "path": "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt",
-      "size_bytes": 34933,
-      "git_blob_sha": "27938b628d24b0c22596a48f2d18b50a44a57821"
+      "size_bytes": 36180,
+      "git_blob_sha": "f48ff89b30a28fd3402cc88e20fca90618af31dd"
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx",
@@ -450,18 +460,23 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 55028,
-      "git_blob_sha": "14d86a1f5dd6ff561ee940db49f2acbe0d009d15"
+      "size_bytes": 56801,
+      "git_blob_sha": "60dc312f213b0dce1a7ed5bb616da1275f201e69"
     },
     {
-      "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
-      "size_bytes": 310611,
-      "git_blob_sha": "d0c38af3d14cbe1efb0b6cb3ae82828cdf552651"
+      "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
+      "size_bytes": 6488,
+      "git_blob_sha": "5c8d63f0982b1ec848b988c083834a006263d8f7"
     },
     {
       "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
       "size_bytes": 167238,
       "git_blob_sha": "6501a3d8315e8243e7ec49f132099ad06e9dd807"
+    },
+    {
+      "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
+      "size_bytes": 310611,
+      "git_blob_sha": "d0c38af3d14cbe1efb0b6cb3ae82828cdf552651"
     },
     {
       "path": "Bots/File Prefix Key.txt",
@@ -750,8 +765,8 @@
     },
     {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
-      "size_bytes": 424085,
-      "git_blob_sha": "1dcfbde053e42b697478e7a8c9f80010c774f924"
+      "size_bytes": 424080,
+      "git_blob_sha": "8a09cdd94d2f7da691649bfb3e212aafb3c32969"
     },
     {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json",
@@ -759,19 +774,24 @@
       "git_blob_sha": "3705a94ff33a9e5fd0d4d149ab97b2a6e168974b"
     },
     {
+      "path": "Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json",
+      "size_bytes": 873892,
+      "git_blob_sha": "581673f2370f1a2517103e162574990b8595026e"
+    },
+    {
       "path": "QA Tools/README.md",
-      "size_bytes": 1836,
-      "git_blob_sha": "d9ecfa1b12fcdf4fccc86ba6aa21b5646b6ac34c"
+      "size_bytes": 2471,
+      "git_blob_sha": "695e880dcb4a6b131b8a4750fc35efb25f565e38"
+    },
+    {
+      "path": "QA Tools/run release qa.py",
+      "size_bytes": 44709,
+      "git_blob_sha": "541bae8ce301c5251df15f8706fd6603ec1b403d"
     },
     {
       "path": "QA Tools/Static_QA.json",
       "size_bytes": 4612,
       "git_blob_sha": "f4aff325c7b273f3f4640d971aa3dc6fd184bdca"
-    },
-    {
-      "path": "QA Tools/run release qa.py",
-      "size_bytes": 38181,
-      "git_blob_sha": "aac86b858664cdfd26230a96b317ebb66ba7e750"
     }
   ],
   "qa_policy": {
@@ -1093,118 +1113,101 @@
     "rpg_character_card_entries": 484
   },
   "deployment_prompt_audit": {
-    "limit_characters": 60000,
+    "limit_characters": 28000,
     "effective_reading_window_characters": 28000,
     "field": "data.system_prompt",
     "scope": "All twelve deployed Character Card V2 exports in the main catalogue. Counts are read from the current canonical card files; this is static source validation, not live Studio/runtime verification.",
     "bots": [
       {
-        "name": "Genshin Impact — Story",
-        "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
-        "chars": 12738,
-        "entries": 259,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
-      },
-      {
         "name": "Genshin Impact — RPG",
         "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
-        "chars": 12055,
-        "entries": 423,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
+        "system_prompt_characters": 12055,
+        "max_characters": 28000,
+        "within_limit": true
       },
       {
-        "name": "Harry Potter 1991 — Story",
-        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
-        "chars": 21282,
-        "entries": 472,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
+        "name": "Genshin Impact — Story",
+        "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
+        "system_prompt_characters": 12738,
+        "max_characters": 28000,
+        "within_limit": true
       },
       {
         "name": "Harry Potter 1991 — RPG",
         "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
-        "chars": 17335,
-        "entries": 629,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
+        "system_prompt_characters": 17335,
+        "max_characters": 28000,
+        "within_limit": true
       },
       {
-        "name": "Hogwarts Legacy 1890 — Story",
-        "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
-        "chars": 21388,
-        "entries": 605,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
-      },
-      {
-        "name": "Hogwarts Legacy 1890 — RPG",
-        "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
-        "chars": 24465,
-        "entries": 789,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
-      },
-      {
-        "name": "Harry Potter Hybrid 1991 — Story",
-        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
-        "chars": 21173,
-        "entries": 701,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
+        "name": "Harry Potter 1991 — Story",
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
+        "system_prompt_characters": 21282,
+        "max_characters": 28000,
+        "within_limit": true
       },
       {
         "name": "Harry Potter Hybrid 1991 — RPG",
         "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
-        "chars": 24666,
-        "entries": 885,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
+        "system_prompt_characters": 24666,
+        "max_characters": 28000,
+        "within_limit": true
       },
       {
-        "name": "Jujutsu Kaisen — Story",
-        "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
-        "chars": 15297,
-        "entries": 187,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
+        "name": "Harry Potter Hybrid 1991 — Story",
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
+        "system_prompt_characters": 21173,
+        "max_characters": 28000,
+        "within_limit": true
+      },
+      {
+        "name": "Hogwarts Legacy 1890 — RPG",
+        "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
+        "system_prompt_characters": 24465,
+        "max_characters": 28000,
+        "within_limit": true
+      },
+      {
+        "name": "Hogwarts Legacy 1890 — Story",
+        "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
+        "system_prompt_characters": 21388,
+        "max_characters": 28000,
+        "within_limit": true
       },
       {
         "name": "Jujutsu Kaisen — RPG",
         "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
-        "chars": 15924,
-        "entries": 352,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
+        "system_prompt_characters": 15924,
+        "max_characters": 28000,
+        "within_limit": true
       },
       {
-        "name": "My Hero Academia — Story",
-        "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
-        "chars": 15038,
-        "entries": 319,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
+        "name": "Jujutsu Kaisen — Story",
+        "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
+        "system_prompt_characters": 15297,
+        "max_characters": 28000,
+        "within_limit": true
       },
       {
         "name": "My Hero Academia — RPG",
         "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
-        "chars": 19412,
-        "entries": 484,
-        "max_characters": 60000,
-        "within_limit": true,
-        "within_effective_reading_window": true
+        "system_prompt_characters": 19412,
+        "max_characters": 28000,
+        "within_limit": true
+      },
+      {
+        "name": "My Hero Academia — Story",
+        "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
+        "system_prompt_characters": 15038,
+        "max_characters": 28000,
+        "within_limit": true
+      },
+      {
+        "name": "Where Winds Meet — RPG",
+        "path": "Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json",
+        "system_prompt_characters": 14087,
+        "max_characters": 28000,
+        "within_limit": true
       }
     ]
   },
@@ -1746,7 +1749,7 @@
     "main_repository": "Hollow-Equinox/RP-Bots-Full-Catalogue",
     "dedicated_wwm_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
     "completed": [
-      "Six RPG Character Card exports remain in the main repository with expanded setting-specific Creator's Notes.",
+      "Seven RPG Character Card exports remain in the main repository with expanded setting-specific Creator's Notes, including the new Where Winds Meet — RPG card.",
       "All six main-repository RPG card exports are free of internal project Model or Revision labels.",
       "Harry Potter 1991 non-hybrid card remains free of Ancient Magic and Ancient Mana references; eligible 1890 and Hybrid cards retain their campaign-specific lore.",
       "Six private user-sided starting profiles remain separate from deployed bot prompts, Creator's Notes, Character Cards, Lorebooks and NPC/canon characters.",
@@ -1754,10 +1757,11 @@
       "The four current project documentation text companions and Environment Handoff are refreshed in the main repository.",
       "Removed the obsolete family-level Studio setup sheets and broken Studio setup index; did not commit the stale 29 November Studio Setup Copy Packs ZIP.",
       "Removed the superseded HP prompt-only index supplement; its reference definitions are consolidated in the shared HP System Lorebook and HP behaviour prompt.",
-      "All twelve independent bot-specific Studio setup packs are committed, registered in the manifest, linked from the setup index and covered by static QA.",
+      "All thirteen independent bot-specific Studio setup packs are committed, registered in the manifest, linked from the setup index and covered by static QA.",
       "Completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card text review in place. Corrected source/deployed System Prompt references, synchronized bot-sided prompt sources, preserved embedded Lorebook sets, and removed a 1991-era professor from the 1890 greeting.",
       "Completed the 30 November Genshin Universal freshness audit against official publications since the 27 November content commit. No qualifying new in-game setting/story facts were found; confirmed the 22 November Zibai/Linnea material was already covered. The 259-entry book and both Genshin card copies were correctly left unchanged.",
-      "Completed static QA of all six private user-sided starting profiles. Added the missing WWM-native high-power profile to the WWM user-sided master; confirmed all six are private/one-time and none of the twelve deployed Character Card V2 exports contains a private-profile block."
+      "Completed static QA of all six private user-sided starting profiles. Added the missing WWM-native high-power profile to the WWM user-sided master; confirmed all six are private/one-time and none of the twelve deployed Character Card V2 exports contains a private-profile block.",
+      "Added the Where Winds Meet — RPG Character Card V2 export, its matching standalone Creator's Notes HTML and the thirteenth bot-specific Studio setup pack. The 435-entry embedded portability snapshot preserves the 209-entry Universal and 226-entry System source groups; active Studio attachments remain the two separate source Lorebooks."
     ],
     "documented_differences": [
       "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1767,7 +1771,6 @@
     ],
     "qa_scope": "Static file/content/package checks only. Live imports, Studio configuration checks, account permission checks and runtime playtests are excluded.",
     "remaining": [
-      "Create a real WWM Character Card V2 export from the current WWM behaviour prompt, 226-entry RPG System Lorebook and 209-entry Universal Lorebook if WWM bot creation remains in the active catalogue; no WWM card export currently exists.",
       "Replace older binary DOCX copies with current editable DOCX sources if exact Word-file parity is required."
     ]
   },
@@ -1787,7 +1790,7 @@
   },
   "creator_notes_expansion": {
     "reference": "User-provided Lyozes RPG visual screenshot; visual hierarchy and guide depth used as a model, not copied text.",
-    "note": "The six RPG Creator's Notes now provide detailed, styled world/mechanics guides with clear hierarchy, dividers, structured sections and callouts. Private user-only high-power starting grants are absent from every Creator's Note and deployed bot field.",
+    "note": "The seven RPG Creator's Notes provide detailed, styled setting/mechanics guides with clear hierarchy, dividers, structured sections and callouts. Private user-only high-power starting grants are absent from every Creator's Note and deployed bot field.",
     "cards": {
       "genshin_impact": {
         "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
@@ -1819,6 +1822,11 @@
         "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
         "words": 3773,
         "characters": 34352
+      },
+      "where_winds_meet": {
+        "path": "Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json",
+        "words": 953,
+        "characters": 8618
       }
     },
     "standalone_html_directory": "Bot Setup/Creator Notes/",
@@ -1848,7 +1856,8 @@
     "harry_potter_hybrid_1991_rpg": 885,
     "hogwarts_legacy_1890_rpg": 789,
     "jujutsu_kaisen_rpg": 352,
-    "my_hero_academia_rpg": 484
+    "my_hero_academia_rpg": 484,
+    "where_winds_meet_rpg": 435
   },
   "local_audited_import_card_entry_counts": {
     "genshin_impact_rpg": 435,
@@ -1867,13 +1876,13 @@
     ],
     "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "The four current .docx.txt text companions, Environment Handoff and release notes are synchronized as of 30 November 2026. The handoff records the completed twelve bot-specific Studio setup packs, HP 1890/Hybrid RPG card revisions, Genshin Universal freshness audit and six-profile static QA (including the new WWM-native player-only profile). Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed."
+    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 30 November 2026. The handoff records thirteen completed bot-specific Studio setup packs, thirteen Character Card V2 exports including Where Winds Meet — RPG, the completed HP 1890/Hybrid card revisions, Genshin Universal freshness audit and six-profile static QA. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 94,
+  "files_inventory_count": 97,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
@@ -1886,7 +1895,8 @@
     ],
     "system_entries": 226,
     "universal_entries": 209,
-    "sync_status": "All four WWM source files are synchronized between the main and dedicated repositories; their Git blob SHAs were verified to match."
+    "sync_status": "All four WWM source files are synchronized between the main and dedicated repositories; their Git blob SHAs were verified to match.",
+    "character_card_export": "The WWM RPG Character Card V2 export is maintained in the main catalogue only; the dedicated WWM repository remains the four-file lorebook/prompt source mirror."
   },
   "release_updated_at": "2026-11-30",
   "hp_rpg_card_review": {
@@ -2024,5 +2034,23 @@
       }
     ],
     "validation_scope": "Static source review and scan of all twelve deployed Character Card V2 exports; no live GoonPAI or runtime-model tests."
+  },
+  "wwm_bot_deployment": {
+    "card_path": "Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json",
+    "creator_notes_path": "Bot Setup/Creator Notes/Where Winds Meet RPG.html",
+    "studio_setup_pack": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
+    "system_prompt_characters": 14087,
+    "embedded_portability_entries": 435,
+    "source_split": {
+      "universal_entries": 209,
+      "system_entries": 226
+    },
+    "active_studio_attachments": [
+      "WWM.RPG System Lorebook.json",
+      "WWM.Universal Lorebook.json"
+    ],
+    "attachment_rule": "Attach the two source Lorebooks separately. Do not attach the merged 435-entry character_book portability snapshot as a third Lorebook.",
+    "alternate_greetings": 9,
+    "theme_song": "Blank until a genuine SoundCloud upload is verified."
   }
 }
