@@ -2,6 +2,16 @@
 
 This update supersedes any conflicting counts or packaging notes in the 29 November snapshot below. The active main-catalogue source files and manifest are authoritative.
 
+## Where Winds Meet RPG Character Card V2 — 30 November 2026
+
+This later deployment addendum supersedes the 29 November source-only status recorded below. Added `Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json` as the thirteenth Character Card V2 export, with its standalone Creator's Notes at `Bot Setup/Creator Notes/Where Winds Meet RPG.html` and the thirteenth manual Studio setup pack at `Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md`.
+
+The V2 card contains a 435-entry portability snapshot: 209 entries from the WWM Universal Lorebook and 226 from WWM.RPG System Lorebook. All 435 source entries were matched by exact name and content; the V2 snapshot uses unique card-local IDs and preserves source-book markers. The two source books remain separate Studio attachments. Do not attach the merged card snapshot as an additional third book.
+
+The card has nine alternate greetings, a 14,087-character bot-side System Prompt, a full-length 7,783-character Description, 2,548-character First Message, 1,810-character Example Dialogue, and 8,618-character styled Creator's Notes. The Creator's Notes and V2 card copies are identical. The SoundCloud theme-song field is intentionally blank because no genuine SoundCloud upload was verified; do not invent or substitute a URL.
+
+The thirteenth setup pack is linked from the catalogue index. Static QA was extended to validate the WWM card fields, greeting count/length and endings, source-book counts and markers, prompt loadout, portability-entry uniqueness, internal label absence, AG9 open-start wording, and manual Studio controls. Direct file review also confirmed source-to-card content parity. No live GoonPAI import, Studio settings check or GLM/Kimi runtime playtest is claimed.
+
 ## Current lorebook entry counts
 
 - Genshin Impact: 164 RPG System + 259 Universal.
@@ -18,7 +28,7 @@ The four WWM source files in the main catalogue and dedicated WWM repository are
 
 ## Studio copy-pack archive
 
-The 29 November Studio Setup Copy Packs archive was not committed because its Lorebook counts conflict with active catalogue sources and its Harry Potter attachment guidance requires architecture reconciliation. Its replacement is complete: all twelve independent bot-specific setup packs are committed, linked from `Bot Setup/GoonPAI Studio Setup Packs - Index.md`, registered in the active Project Manifest and covered by static QA. The three obsolete family-level sheets were removed; the current bot-specific index is active. Do not rebuild the completed twelve packs or use the stale archive.
+The 29 November Studio Setup Copy Packs archive was not committed because its Lorebook counts conflict with active catalogue sources and its Harry Potter attachment guidance requires architecture reconciliation. Its replacement is complete: all thirteen independent bot-specific setup packs are committed, linked from `Bot Setup/GoonPAI Studio Setup Packs - Index.md`, registered in the active Project Manifest and covered by static QA. The three obsolete family-level sheets were removed; the current bot-specific index is active. Do not rebuild the completed twelve packs or use the stale archive.
 
 This addendum and the current `Bot Setup/Environment Handoff.md` supersede conflicting details in the historical release snapshot below.
 
@@ -40,7 +50,7 @@ Statically reviewed the six user-sided master prompt profile blocks. Generic and
 
 The WWM user-sided master previously lacked an explicit private starting-profile block despite the manifest describing a WWM-native high-power start. Added a Player Character-only start using separate Character Level and Solo Mode Level, a coherent primary/secondary Martial Art and weapon build, Mystic Skills, Inner Ways, high-end gear, and Gear Attuning with recorded active affixes. All exact caps, item properties and patch-sensitive values defer to the current WWM interface; no invented Total Level 20 track was added.
 
-All six profile blocks are marked private and one-time. Static scan of all twelve Character Card V2 exports found no private-profile block leakage. No deployed card, lorebook, or GoonPAI configuration received these private grants. No live runtime testing was performed.
+All six profile blocks are marked private and one-time. Static scan of all thirteen Character Card V2 exports found no private-profile block leakage. No deployed card, lorebook, or GoonPAI configuration received these private grants. No live runtime testing was performed.
 
 
 ---
