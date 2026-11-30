@@ -1990,25 +1990,25 @@
         "setting": "Generic",
         "path": "Bots/Generic/Behavior Prompts/Ge.User-Sided RPG Master Behavior Prompt.txt",
         "status": "pass",
-        "summary": "Player-only one-time grant of all player-usable Reference Ability and Mastery entries at Total Level 20; Raw / Universal Mana Nature."
+        "summary": "One-time Player Character grant of all player-usable Reference Ability and Mastery entries at Total Level 20; Raw / Universal Mana Nature."
       },
       {
         "setting": "Genshin Impact",
         "path": "Bots/Genshin Impact/Behavior Prompts/GI.User-Sided RPG Master Behavior Prompt.txt",
         "status": "pass",
-        "summary": "Total Level 20 Ability/Mastery package and Raw / Universal Nature; Vision, Gnosis, Delusion, Dragon Sovereign power and Traveler resonance remain separate."
+        "summary": "Total Level 20 Ability/Mastery package and Raw / Universal Nature, kept separate from Visions, Gnoses, Delusions, Dragon Sovereign power and Traveler resonances."
       },
       {
         "setting": "Harry Potter",
         "path": "Bots/Harry Potter/Behavior Prompts/HP.User-Sided RPG Master Behavior Prompt.txt",
         "status": "pass",
-        "summary": "Eleven Ancient Magic Abilities and five Masteries at Total Level 20 only for Ancient-Magic-enabled 1890/Hybrid; excluded from pure non-hybrid 1991."
+        "summary": "Eleven Ancient Magic Abilities and five Masteries at Total Level 20 only for Ancient-Magic-enabled 1890/Hybrid campaigns; excluded from pure non-hybrid 1991."
       },
       {
         "setting": "Jujutsu Kaisen",
         "path": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.User-Sided RPG Master Behavior Prompt.txt",
         "status": "pass",
-        "summary": "Cursed Technique/Jujutsu Mastery index package at Total Level 20; no elemental Cursed Energy Nature; Limitless/Six Eyes restricted to compatible OC/AU premise."
+        "summary": "Cursed Technique/Jujutsu Mastery index package at Total Level 20; no elemental Cursed Energy Nature; Limitless/Six Eyes restricted to compatible OC/AU premises."
       },
       {
         "setting": "My Hero Academia",
@@ -2020,9 +2020,9 @@
         "setting": "Where Winds Meet",
         "path": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt",
         "status": "pass",
-        "summary": "Added missing private player-only high-power start using separate Character Level/Solo Mode Level, Martial Arts, Mystic Skills, Inner Ways, high-end gear and native Gear Attuning; no invented Total Level 20 track."
+        "summary": "Added missing private high-power start using separate Character Level/Solo Mode Level, Martial Arts, Mystic Skills, Inner Ways, high-end gear and native Gear Attuning; no invented Total Level 20 track."
       }
     ],
-    "validation_scope": "Static source review and card-export string scan only. No live GoonPAI imports or runtime model tests."
+    "validation_scope": "Static source review and scan of all twelve deployed Character Card V2 exports; no live GoonPAI or runtime-model tests."
   }
 }
