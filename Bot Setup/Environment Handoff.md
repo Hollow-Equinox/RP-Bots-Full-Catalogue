@@ -8,6 +8,8 @@
 
 This handoff reflects the active GitHub source files after the 30 November sync. The main repository and `Project Manifest.json` are the catalogue source of truth. Re-read the live repository trees before continuing; do not rely on old local paths, archives, or stale import bundles.
 
+The twelve independent bot-specific GoonPAI Studio setup packs are complete, committed and registered; do not rebuild them. The 30 November review also completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card revisions. The current remaining priorities are the Genshin Universal freshness audit and static QA of the six private player-side starting profiles.
+
 ## Repository layout and status
 
 ### Main catalogue
@@ -93,7 +95,7 @@ The current manifest records a 28,000-character effective reading window for bot
 ## Removed or deliberately excluded material
 
 - The incomplete/dated ZIP archives are not committed to the active repositories. When an archive's constituent files already exist individually, use the individual GitHub sources rather than uploading a redundant ZIP.
-- The 29 November Studio Setup Copy Packs ZIP was not committed. Its bot/lorebook counts conflict with the active catalogue (including Genshin, JJK, MHA and HP figures), and HP attachment guidance requires architecture reconciliation. The current GoonPAI Bot Creation Master Instructions still require bot-specific field-by-field copy packs; rebuilding all twelve packs against the latest cards and manifest remains outstanding. The broken index and three older family-level Studio setup sheets were removed from the main repository.
+- The 29 November Studio Setup Copy Packs ZIP remains excluded because it is a stale, mismatched archive. Its replacement is complete: all twelve independent, bot-specific Studio setup packs are committed, linked from `Bot Setup/GoonPAI Studio Setup Packs - Index.md`, and registered in `Project Manifest.json`. Do not rebuild or replace these current packs as a routine step. Three older family-level setup sheets were removed; the current bot-specific pack index is active.
 - The audited bot-import ZIP and full-catalogue ZIP are redundant/historical relative to the individual source files. Do not use them to overwrite the active repository.
 - The older WWM source bundle is superseded by the current four synchronized source files. Do not commit the WWM source bundle ZIP.
 - The superseded HP prompt-only index supplement was removed; its reference definitions are consolidated in the shared HP RPG System Lorebook and HP behaviour prompt.
@@ -102,13 +104,17 @@ The current manifest records a 28,000-character effective reading window for bot
 
 No ZIP archives are needed in the active source repositories. Do not create a ZIP merely to duplicate a set of files already represented individually.
 
+## Latest card review — 30 November 2026
+
+The deferred RPG card revisions for **Hogwarts Legacy 1890 — RPG** and **Harry Potter Hybrid 1991 — RPG** have now been completed in place. Both embedded System Prompt copies explicitly identify the 185-entry `Harry Potter RPG System Lorebook`; their standalone bot-sided `.txt` prompt sources were synchronized to the corrected main prompt bodies. The card-specific execution addenda remain embedded in their respective cards. The 1890 third alternate greeting was corrected to remove a later-era professor; the Hybrid greetings were checked for 1890/1991 cast leakage, and the separately named healer Miriam Strout was retained. The 789- and 885-entry embedded card Lorebooks were preserved without edits. Both cards retain nine answerable alternate greetings and remain under the 28,000-character effective prompt-reading window.
+
 ## Remaining work and operating boundaries
 
-1. Rebuild the 12 bot-specific GoonPAI Studio copy packs from current card exports and the active Project Manifest. The 29 November ZIP is a stale draft and must not be reused without correction. Resolve the HP 1991-safe versus shared System Lorebook architecture explicitly in those packs.
-2. Continue static QA on the six private player-side starting profiles. In particular, review setting-specific interpretation of JJK and MHA power packages and WWM's native progression model.
-3. Re-check the Harry Potter campaign gating rules whenever HP prompts, cards or Lorebooks change. Pure non-hybrid 1991 must remain completely free of Ancient Magic references; 1890 and Hybrid retain their separate campaign establishment and personal-attunement rules.
+1. Audit `GI.Universal Lorebook.json` for official Genshin Impact content published after its last confirmed content update on 27 November 2026. Its current 259-entry reference boundary is Version 7.2 (4 November 2026). Add only verified, relevant updates; then synchronize any changed entries into both Genshin card copies and refresh manifest/checksum/static QA data.
+2. Continue static QA on the six private player-side starting profiles. In particular, review setting-specific interpretation of JJK and MHA power packages and WWM's native progression/Gear Attuning model.
+3. If WWM Character Card V2 creation remains in scope, create a real WWM bot card from its current source files; no WWM card export currently exists. Dandy's World currently has lorebook sources but no Character Card V2 export.
 4. If exact editable Word-document parity is required, replace the older binary DOCX copies with current DOCX source files. Until then, the adjacent `.docx.txt` companions are the current text sources.
-5. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested.
+5. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested. Chat themes remain the final project stage.
 
 ## Core rules
 
