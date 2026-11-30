@@ -73,9 +73,8 @@
   },
   "shared_mechanics_lorebook": {
     "path": "Bots/Harry Potter/Deployment Lorebooks/HP.RPG System Lorebook.json",
-    "entries": 184,
+    "entries": 185,
     "attached_to": [
-      "1991 RPG",
       "1890 RPG",
       "Hybrid RPG"
     ],
@@ -98,21 +97,64 @@
   "entry_counts": {
     "HP.Hogwarts Legacy Timeline (1890) Lorebook.json": 206,
     "HP.Original Timeline (1991) Lorebook.json": 73,
-    "HP.RPG System Lorebook.json": 184,
+    "HP.RPG System Lorebook.json": 185,
     "HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json": 23,
     "HP.Universal Lorebook.json": 399,
     "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": 606,
     "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": 680,
-    "HP.Original Timeline (1991) Standalone Master Lorebook.json": 473
+    "HP.Original Timeline (1991) Standalone Master Lorebook.json": 473,
+    "HP.1991 RPG System Lorebook.json": 160
   },
   "file_sha256": {
     "HP.Hogwarts Legacy Timeline (1890) Lorebook.json": "33f49e6be0c45bd4de3cad8936f469d047d09ac3c0f4117df39bc1acb94669bd",
     "HP.Original Timeline (1991) Lorebook.json": "c60546aa47647db3dba77db3cfcaf19193d0ba1a60ec5314b20fdce8740455cd",
-    "HP.RPG System Lorebook.json": "27e42e5a281c35928ceca3f998a71c522018a5e918461ea81ac70b6a977f6646",
+    "HP.RPG System Lorebook.json": "b605e27ff2b6861308a783b0dfe4d422f9527738fda72d683b3162dff2e26701",
     "HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json": "816012250bbb437a4898f275360c0bb92b709a16af55ed036147d2ab2e020282",
     "HP.Universal Lorebook.json": "2a51b81198fcf14cd873b4236243b0748f8d15e89c8ec54063a167de2fbd1a5b",
     "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": "45bd9b8722c75b4e897c7231cfff332b6981f936291df53684c68ffb1911e870",
     "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": "7052e789d84ec50f26ce5f5cdbda98c6c4c9ac8ce4e72e9f3b38a65bc8072092",
-    "HP.Original Timeline (1991) Standalone Master Lorebook.json": "7fd243225ba4155a16075e94c1096d36b25bde9634e32436b05b1dca0ac97c50"
+    "HP.Original Timeline (1991) Standalone Master Lorebook.json": "7fd243225ba4155a16075e94c1096d36b25bde9634e32436b05b1dca0ac97c50",
+    "HP.1991 RPG System Lorebook.json": "6e176876e465110594b721d262edbf78c26d0837f1edcfd56a53106e5cfd208d"
+  },
+  "non_hybrid_1991_mechanics_lorebook": {
+    "path": "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
+    "entries": 160,
+    "attached_to": [
+      "1991 RPG"
+    ],
+    "ancient_magic_references": 0,
+    "ancient_mana_references": 0,
+    "note": "Isolated from the current Harry Potter 1991 — RPG card's embedded period-safe System entry group. Do not replace with the shared 185-entry System."
+  },
+  "rpg_bot_loadouts": {
+    "1991_RPG_branched": [
+      "HP.1991 RPG System Lorebook",
+      "HP Universal Lorebook",
+      "HP Original Timeline (1991) Lorebook"
+    ],
+    "1991_RPG_standalone": [
+      "HP.1991 RPG System Lorebook",
+      "HP Original Timeline (1991) Standalone Master Lorebook"
+    ],
+    "1890_RPG_branched": [
+      "HP RPG System Lorebook",
+      "HP Universal Lorebook",
+      "HP Hogwarts Legacy Timeline (1890) Lorebook"
+    ],
+    "1890_RPG_standalone": [
+      "HP RPG System Lorebook",
+      "HP Hogwarts Legacy Timeline (1890) Standalone Master Lorebook"
+    ],
+    "Hybrid_1991_RPG_branched": [
+      "HP RPG System Lorebook",
+      "HP Universal Lorebook",
+      "HP Original Timeline (1991) Lorebook",
+      "HP Hogwarts Legacy Timeline (1890) Lorebook",
+      "HP Hybrid Timeline (1991+1890 Bridge) Lorebook"
+    ],
+    "Hybrid_1991_RPG_standalone": [
+      "HP RPG System Lorebook",
+      "HP Original+Legacy Timelines (1991+1890) Standalone Master Lorebook"
+    ]
   }
 }
