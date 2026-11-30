@@ -340,8 +340,8 @@
     },
     {
       "path": "Bot Setup/Environment Handoff.md",
-      "size_bytes": 13349,
-      "git_blob_sha": "35f6394bfc6e7b245b5b7cd750826d252a1dd31b"
+      "size_bytes": 15096,
+      "git_blob_sha": "e8fd2a9d064b24492a49dbe2e8e2b5812afe1440"
     },
     {
       "path": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
@@ -450,8 +450,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 53434,
-      "git_blob_sha": "ecbdb4166fd80f3142a488addd386d36ef218794"
+      "size_bytes": 55028,
+      "git_blob_sha": "14d86a1f5dd6ff561ee940db49f2acbe0d009d15"
     },
     {
       "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
@@ -745,8 +745,8 @@
     },
     {
       "path": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt",
-      "size_bytes": 44021,
-      "git_blob_sha": "ebd6bc8c431e4901164ea424efe27320b1a57c15"
+      "size_bytes": 49231,
+      "git_blob_sha": "bb377c96941e675faace898ab374981394a32bb5"
     },
     {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
@@ -1756,7 +1756,8 @@
       "Removed the superseded HP prompt-only index supplement; its reference definitions are consolidated in the shared HP System Lorebook and HP behaviour prompt.",
       "All twelve independent bot-specific Studio setup packs are committed, registered in the manifest, linked from the setup index and covered by static QA.",
       "Completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card text review in place. Corrected source/deployed System Prompt references, synchronized bot-sided prompt sources, preserved embedded Lorebook sets, and removed a 1991-era professor from the 1890 greeting.",
-      "Completed the 30 November Genshin Universal freshness audit against official publications since the 27 November content commit. No qualifying new in-game setting/story facts were found; confirmed the 22 November Zibai/Linnea material was already covered. The 259-entry book and both Genshin card copies were correctly left unchanged."
+      "Completed the 30 November Genshin Universal freshness audit against official publications since the 27 November content commit. No qualifying new in-game setting/story facts were found; confirmed the 22 November Zibai/Linnea material was already covered. The 259-entry book and both Genshin card copies were correctly left unchanged.",
+      "Completed static QA of all six private user-sided starting profiles. Added the missing WWM-native high-power profile to the WWM user-sided master; confirmed all six are private/one-time and none of the twelve deployed Character Card V2 exports contains a private-profile block."
     ],
     "documented_differences": [
       "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1766,8 +1767,7 @@
     ],
     "qa_scope": "Static file/content/package checks only. Live imports, Studio configuration checks, account permission checks and runtime playtests are excluded.",
     "remaining": [
-      "Continue static QA of the six private player-side starting profiles, especially JJK and MHA power-package interpretation and WWM-native progression/Gear Attuning.",
-      "Create a WWM Character Card V2 export only if bot creation remains in scope; no WWM bot card currently exists. Dandy's World likewise has no Character Card V2 export.",
+      "Create a real WWM Character Card V2 export from the current WWM behaviour prompt, 226-entry RPG System Lorebook and 209-entry Universal Lorebook if WWM bot creation remains in the active catalogue; no WWM card export currently exists.",
       "Replace older binary DOCX copies with current editable DOCX sources if exact Word-file parity is required."
     ]
   },
@@ -1831,7 +1831,15 @@
     "harry_potter": "The eleven Ancient Magic Abilities and five Masteries at Total Level 20 only when the active 1890 or Hybrid campaign establishes Ancient Magic; never in non-hybrid 1991.",
     "jujutsu_kaisen": "Cursed Technique and Jujutsu Mastery index package at Total Level 20; no invented elemental Cursed Energy Nature; strongest compatible OC/AU technique/trait profile.",
     "my_hero_academia": "Quirk Technique and Physical Mastery index package at Total Level 20; private composite Quirk premise; no automatic transfer or reassignment of canon Quirks.",
-    "where_winds_meet": "WWM-native progression, Gear Attuning and player-only high-power start; no fictitious Total Level 20 track."
+    "where_winds_meet": "WWM-native progression, Gear Attuning and player-only high-power start; no fictitious Total Level 20 track.",
+    "source_prompt_paths": {
+      "generic": "Bots/Generic/Behavior Prompts/Ge.User-Sided RPG Master Behavior Prompt.txt",
+      "genshin_impact": "Bots/Genshin Impact/Behavior Prompts/GI.User-Sided RPG Master Behavior Prompt.txt",
+      "harry_potter": "Bots/Harry Potter/Behavior Prompts/HP.User-Sided RPG Master Behavior Prompt.txt",
+      "jujutsu_kaisen": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.User-Sided RPG Master Behavior Prompt.txt",
+      "my_hero_academia": "Bots/My Hero Academia/Behavior Prompts/MHA.User-Sided RPG Master Behavior Prompt.txt",
+      "where_winds_meet": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt"
+    }
   },
   "files_integrity_note": "GitHub Git blob SHA-1 and byte lengths reflect the current main-branch tree at release time. The manifest and its detached checksum are self-excluded from this inventory to avoid recursive self-reference.",
   "main_repository_character_card_entry_counts": {
@@ -1859,7 +1867,7 @@
     ],
     "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "The four current .docx.txt text companions, Environment Handoff and release notes are synchronized as of 30 November 2026. The handoff records the completed twelve bot-specific Studio setup packs, completed HP 1890/Hybrid RPG card text revisions, and completed Genshin Universal freshness audit. Binary DOCX files remain older repository copies; use the text companions as the current sources until current editable DOCX bytes can be pushed."
+    "note": "The four current .docx.txt text companions, Environment Handoff and release notes are synchronized as of 30 November 2026. The handoff records the completed twelve bot-specific Studio setup packs, HP 1890/Hybrid RPG card revisions, Genshin Universal freshness audit and six-profile static QA (including the new WWM-native player-only profile). Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
@@ -1969,5 +1977,52 @@
       "action": "Preserved all existing IDs; no speculative entry was created for the unused identifier."
     },
     "deployment_effect": "No Universal Lorebook content or Genshin Story/RPG card copies changed; no synchronization was needed."
+  },
+  "player_profile_static_qa": {
+    "completed": "2026-11-30",
+    "profile_count": 6,
+    "deployment_leakage_check": {
+      "character_card_exports_checked": 12,
+      "private_profile_blocks_found": 0
+    },
+    "profiles": [
+      {
+        "setting": "Generic",
+        "path": "Bots/Generic/Behavior Prompts/Ge.User-Sided RPG Master Behavior Prompt.txt",
+        "status": "pass",
+        "summary": "Player-only one-time grant of all player-usable Reference Ability and Mastery entries at Total Level 20; Raw / Universal Mana Nature."
+      },
+      {
+        "setting": "Genshin Impact",
+        "path": "Bots/Genshin Impact/Behavior Prompts/GI.User-Sided RPG Master Behavior Prompt.txt",
+        "status": "pass",
+        "summary": "Total Level 20 Ability/Mastery package and Raw / Universal Nature; Vision, Gnosis, Delusion, Dragon Sovereign power and Traveler resonance remain separate."
+      },
+      {
+        "setting": "Harry Potter",
+        "path": "Bots/Harry Potter/Behavior Prompts/HP.User-Sided RPG Master Behavior Prompt.txt",
+        "status": "pass",
+        "summary": "Eleven Ancient Magic Abilities and five Masteries at Total Level 20 only for Ancient-Magic-enabled 1890/Hybrid; excluded from pure non-hybrid 1991."
+      },
+      {
+        "setting": "Jujutsu Kaisen",
+        "path": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.User-Sided RPG Master Behavior Prompt.txt",
+        "status": "pass",
+        "summary": "Cursed Technique/Jujutsu Mastery index package at Total Level 20; no elemental Cursed Energy Nature; Limitless/Six Eyes restricted to compatible OC/AU premise."
+      },
+      {
+        "setting": "My Hero Academia",
+        "path": "Bots/My Hero Academia/Behavior Prompts/MHA.User-Sided RPG Master Behavior Prompt.txt",
+        "status": "pass",
+        "summary": "Quirk Technique/Physical Mastery package at Total Level 20; private composite-Quirk premise and distinct One For All/All For One ownership."
+      },
+      {
+        "setting": "Where Winds Meet",
+        "path": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt",
+        "status": "pass",
+        "summary": "Added missing private player-only high-power start using separate Character Level/Solo Mode Level, Martial Arts, Mystic Skills, Inner Ways, high-end gear and native Gear Attuning; no invented Total Level 20 track."
+      }
+    ],
+    "validation_scope": "Static source review and card-export string scan only. No live GoonPAI imports or runtime model tests."
   }
 }
