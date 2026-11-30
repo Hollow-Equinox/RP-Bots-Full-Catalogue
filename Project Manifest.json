@@ -1,6 +1,6 @@
 {
   "project": "RP Bots Full Catalogue",
-  "release_baseline": "RPG Creator's Notes expansion, private player-side starting profiles and WWM source synchronization — 2026-11-29",
+  "release_baseline": "RPG Creator's Notes expansion, private player-side starting profiles and WWM synchronization — 2026-11-30",
   "release_notes": "Bot Setup/RPG Project Release Notes.docx",
   "manifest_purpose": "Current release inventory, prompt/lorebook versions, counts, bot loadouts and file hashes. This is the release-specific source of truth.",
   "system_lorebooks": {
@@ -64,12 +64,12 @@
     "where_winds_meet": {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
       "entries": 229,
-      "size_bytes": 432015,
-      "git_blob_sha": "2cd257fc081077add4806c525fd71557fa36e17a",
+      "size_bytes": 432701,
+      "git_blob_sha": "bc09b16af34faf2fab0e60615677a90d6acfaf9b",
       "universal_path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json",
       "universal_entries": 209,
-      "universal_size_bytes": 347526,
-      "universal_git_blob_sha": "90fa285f9546079cd6a824d5c2ab8d1e19e4878a"
+      "universal_size_bytes": 347542,
+      "universal_git_blob_sha": "2a4001ef694eb3d29a35598b410cb1a705055e92"
     },
     "dandys_world": {
       "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
@@ -288,6 +288,46 @@
   ],
   "files": [
     {
+      "path": "Bot Setup/Creator Notes/Creator_Notes_QA.json",
+      "size_bytes": 1657,
+      "git_blob_sha": "4afeb12343af16f91e58721e33ca7449443a189e"
+    },
+    {
+      "path": "Bot Setup/Creator Notes/Genshin Impact RPG.html",
+      "size_bytes": 33276,
+      "git_blob_sha": "45ee22fabc8f857a5e529018f282ba15f16ab235"
+    },
+    {
+      "path": "Bot Setup/Creator Notes/Harry Potter 1991 RPG.html",
+      "size_bytes": 32536,
+      "git_blob_sha": "c6dce7b82effd30fb83aa03b79fa345042e473b9"
+    },
+    {
+      "path": "Bot Setup/Creator Notes/Harry Potter Hybrid 1991 RPG.html",
+      "size_bytes": 29195,
+      "git_blob_sha": "c47622da00865fa0fc15684c0ce4afb08012a61f"
+    },
+    {
+      "path": "Bot Setup/Creator Notes/Hogwarts Legacy 1890 RPG.html",
+      "size_bytes": 30520,
+      "git_blob_sha": "579f8142485cf45ed7007f2ca9285a701987815f"
+    },
+    {
+      "path": "Bot Setup/Creator Notes/Jujutsu Kaisen RPG.html",
+      "size_bytes": 32018,
+      "git_blob_sha": "dc8c7ed6b1351b12a5971c8c087e09b880cd1bf0"
+    },
+    {
+      "path": "Bot Setup/Creator Notes/My Hero Academia RPG.html",
+      "size_bytes": 34423,
+      "git_blob_sha": "ad2908e385b39d57f34bdd5926d928e6c97593d7"
+    },
+    {
+      "path": "Bot Setup/Environment Handoff.md",
+      "size_bytes": 6873,
+      "git_blob_sha": "661aa32ede1e74405d31111de163f0970b0a6388"
+    },
+    {
       "path": "Bot Setup/Genshin Studio Setup.md",
       "size_bytes": 8093,
       "git_blob_sha": "0657c72ba6997fa3a96f3534f0fb461d9de33ad3"
@@ -299,8 +339,8 @@
     },
     {
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
-      "size_bytes": 32662,
-      "git_blob_sha": "cd56f4975ec526fc5176da693fabdb622dae1c37"
+      "size_bytes": 34152,
+      "git_blob_sha": "e9bcb6f85e7c97bb1d91750669c504c22e6c435f"
     },
     {
       "path": "Bot Setup/JJK Studio Setup.md",
@@ -313,14 +353,24 @@
       "git_blob_sha": "58d859beb463d5197ec3a27060dbf18362d2a187"
     },
     {
+      "path": "Bot Setup/Project Naming Policy.txt",
+      "size_bytes": 608,
+      "git_blob_sha": "fc482b6ab83e6a00308f59c610727ec8a5abdcde"
+    },
+    {
+      "path": "Bot Setup/Prompt-Only Source Materials/HP Ancient Magic Prompt-Only Index Supplement.txt",
+      "size_bytes": 62020,
+      "git_blob_sha": "d78e8ef39a8ef43ece2c4919288d4f3b8000c5fe"
+    },
+    {
       "path": "Bot Setup/RPG File Creation Master Instructions.docx",
       "size_bytes": 42958,
       "git_blob_sha": "24eac995a0b8d44b76dafc6f53d42bd076542575"
     },
     {
       "path": "Bot Setup/RPG File Creation Master Instructions.docx.txt",
-      "size_bytes": 13560,
-      "git_blob_sha": "92e82def3cdf5e397479867afa3e7568ae0bf15b"
+      "size_bytes": 17922,
+      "git_blob_sha": "ab3cb24773de534d46ab9eac827eafc62d70a66e"
     },
     {
       "path": "Bot Setup/RPG Private Source and Dependency Mapping.docx",
@@ -329,8 +379,8 @@
     },
     {
       "path": "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt",
-      "size_bytes": 7157,
-      "git_blob_sha": "f51b6cf64ce31cff07bf110ab66b089b7757d8a4"
+      "size_bytes": 28303,
+      "git_blob_sha": "bc6e257e393f4f64ab82b20bc14ca491eb35e52f"
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx",
@@ -339,8 +389,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 17474,
-      "git_blob_sha": "173e78bd28222a1d1e5b4e796a0359f6fcaf1078"
+      "size_bytes": 48544,
+      "git_blob_sha": "4aa590d532473422d2f232b6a693f5ad375dad23"
     },
     {
       "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
@@ -398,12 +448,12 @@
       "git_blob_sha": "10937b0c23cc05afe2fdbfc98c5b46f1a3fb7404"
     },
     {
-      "path": "Bots/Genshin Impact/Full bot.json exports/Genshin Impact — RPG.json",
+      "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
       "size_bytes": 1087624,
       "git_blob_sha": "4ae95433aa3e4dddfcb0a31c2f5ab66447919069"
     },
     {
-      "path": "Bots/Genshin Impact/Full bot.json exports/Genshin Impact — Story.json",
+      "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
       "size_bytes": 442536,
       "git_blob_sha": "e925fbfabb6b20f7f2f3e56a6a2960c1c6918c2e"
     },
@@ -473,32 +523,32 @@
       "git_blob_sha": "83bf0ff44c8ecb9620b7d0284ce2dfbfd3b6e448"
     },
     {
-      "path": "Bots/Harry Potter/Full bot.json exports/Harry Potter 1991 — RPG.json",
+      "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
       "size_bytes": 1416087,
       "git_blob_sha": "0b31d7316fc45e6df0672f0f0ef6d49afa419402"
     },
     {
-      "path": "Bots/Harry Potter/Full bot.json exports/Harry Potter 1991 — Story.json",
+      "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
       "size_bytes": 763431,
       "git_blob_sha": "76f50d2d9595cac059c73257cf4c4cf609e0ed5c"
     },
     {
-      "path": "Bots/Harry Potter/Full bot.json exports/Harry Potter Hybrid 1991 — RPG.json",
+      "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
       "size_bytes": 1886154,
       "git_blob_sha": "b0c598ec3b829ce057a1970e5bb686abde14a213"
     },
     {
-      "path": "Bots/Harry Potter/Full bot.json exports/Harry Potter Hybrid 1991 — Story.json",
+      "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
       "size_bytes": 1096436,
       "git_blob_sha": "adc863ce07cd7a33f6ab110577f59f113fc00467"
     },
     {
-      "path": "Bots/Harry Potter/Full bot.json exports/Hogwarts Legacy 1890 — RPG.json",
+      "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
       "size_bytes": 1749584,
       "git_blob_sha": "99275e249d531fcc62404c97407b700d9d783bcd"
     },
     {
-      "path": "Bots/Harry Potter/Full bot.json exports/Hogwarts Legacy 1890 — Story.json",
+      "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
       "size_bytes": 959988,
       "git_blob_sha": "ef955af86e3ea54893bc9187e82a7ee0bcc5ddf2"
     },
@@ -548,12 +598,12 @@
       "git_blob_sha": "be528ffe01749c0f7e65e6ced7d8cb38a3275aeb"
     },
     {
-      "path": "Bots/Jujutsu Kaisen/Full bot.json exports/Jujutsu Kaisen — RPG.json",
+      "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
       "size_bytes": 862170,
       "git_blob_sha": "1229df81e9eed674820107dc9787d0b0bb6a3ba2"
     },
     {
-      "path": "Bots/Jujutsu Kaisen/Full bot.json exports/Jujutsu Kaisen — Story.json",
+      "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
       "size_bytes": 329323,
       "git_blob_sha": "f14407ece66042a33d713ba283f8137f209cb9d4"
     },
@@ -613,12 +663,12 @@
       "git_blob_sha": "5b2c373ff41ac5304fdb143fe5b2b9eb797aa317"
     },
     {
-      "path": "Bots/My Hero Academia/Full bot.json exports/My Hero Academia — RPG.json",
+      "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
       "size_bytes": 1378916,
       "git_blob_sha": "1f34911bcc5e62af9ec37d1d0ccaa24e7a3cb18d"
     },
     {
-      "path": "Bots/My Hero Academia/Full bot.json exports/My Hero Academia — Story.json",
+      "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
       "size_bytes": 767934,
       "git_blob_sha": "f2f508348d3a23b1ba8f91febe893c49971f0a50"
     },
@@ -629,18 +679,18 @@
     },
     {
       "path": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt",
-      "size_bytes": 54938,
-      "git_blob_sha": "feb63d986f38cbed53ec3778849cb7e9b3fbe7c0"
+      "size_bytes": 56392,
+      "git_blob_sha": "1a44b08af6d67062c512a12e0325493ccfde7245"
     },
     {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
-      "size_bytes": 432015,
-      "git_blob_sha": "2cd257fc081077add4806c525fd71557fa36e17a"
+      "size_bytes": 432701,
+      "git_blob_sha": "bc09b16af34faf2fab0e60615677a90d6acfaf9b"
     },
     {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json",
-      "size_bytes": 347526,
-      "git_blob_sha": "90fa285f9546079cd6a824d5c2ab8d1e19e4878a"
+      "size_bytes": 347542,
+      "git_blob_sha": "2a4001ef694eb3d29a35598b410cb1a705055e92"
     },
     {
       "path": "QA Tools/README.md",
@@ -651,6 +701,11 @@
       "path": "QA Tools/run release qa.py",
       "size_bytes": 33492,
       "git_blob_sha": "fe2803041e0acc9cd21c7d9afa68148bc2617c04"
+    },
+    {
+      "path": "QA Tools/Static_QA.json",
+      "size_bytes": 4612,
+      "git_blob_sha": "600e6602f7ca3c2c5f11772b3ec5040e495e2abf"
     }
   ],
   "qa_policy": {
@@ -1587,7 +1642,7 @@
     "notes": "All six RPG Character Card exports now use expanded Creator's Notes. User-only player grants remain in separately named user-sided masters and are not deployed to bots. Static-only checks performed; live imports and runtime playtests are excluded."
   },
   "repository_sync_status": {
-    "status": "updated_with_documented_card_source_difference",
+    "status": "active source files and WWM sources synchronized; superseded scratch archives and temporary renders excluded",
     "main_repository": "Hollow-Equinox/RP-Bots-Full-Catalogue",
     "dedicated_wwm_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
     "completed": [
@@ -1599,8 +1654,10 @@
       "All four main Bot Setup text companions updated with the current Creator's Notes and user-sided starting-profile boundaries."
     ],
     "documented_differences": [
-      "The six existing GitHub RPG Character Card blobs were updated in place while preserving their existing embedded record sets; their embedded-entry counts remain different from the fuller twelve-card local audited import ZIP.",
-      "The main Bot Setup DOCX binary files were not re-uploaded in this pass; their.docx.txt companions contain the current standards and release addendum."
+      "Six current RPG Character Card exports were updated in place while preserving their existing embedded lorebook entry sets; their entry counts remain distinct from the separate older audited import ZIP.",
+      "The six standalone Creator's Notes HTML documents are also committed in Bot Setup/Creator Notes and are linked to the RPG card export read-back QA record.",
+      "The latest binary DOCX source documents were not re-uploaded in this environment. Current textual companions are committed as .docx.txt files.",
+      "Temporary renders, screenshots, extracted MHTML fragments, superseded archives, and old QA reports are not part of the active source release. The original Lyozes capture/reference remains in the private Extra-Files repository."
     ],
     "qa_scope": "Static file/content/package checks only. Live imports, Studio configuration checks, account permission checks and runtime playtests are excluded."
   },
@@ -1623,37 +1680,39 @@
     "note": "The six RPG Creator's Notes now provide detailed, styled world/mechanics guides with clear hierarchy, dividers, structured sections and callouts. Private user-only high-power starting grants are absent from every Creator's Note and deployed bot field.",
     "cards": {
       "genshin_impact": {
-        "path": "Bots/Genshin Impact/Full bot.json exports/Genshin Impact — RPG.json",
-        "words": 3632,
+        "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
+        "words": 3627,
         "characters": 33196
       },
       "harry_potter_1991": {
-        "path": "Bots/Harry Potter/Full bot.json exports/Harry Potter 1991 — RPG.json",
-        "words": 3534,
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
+        "words": 3523,
         "characters": 32450,
         "ancient_magic_references": 0
       },
       "harry_potter_hybrid": {
-        "path": "Bots/Harry Potter/Full bot.json exports/Harry Potter Hybrid 1991 — RPG.json",
-        "words": 3306,
+        "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
+        "words": 3304,
         "characters": 29112
       },
       "hogwarts_legacy_1890": {
-        "path": "Bots/Harry Potter/Full bot.json exports/Hogwarts Legacy 1890 — RPG.json",
-        "words": 3282,
+        "path": "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
+        "words": 3279,
         "characters": 30438
       },
       "jujutsu_kaisen": {
-        "path": "Bots/Jujutsu Kaisen/Full bot.json exports/Jujutsu Kaisen — RPG.json",
-        "words": 3564,
+        "path": "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
+        "words": 3575,
         "characters": 31952
       },
       "my_hero_academia": {
-        "path": "Bots/My Hero Academia/Full bot.json exports/My Hero Academia — RPG.json",
-        "words": 3774,
+        "path": "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
+        "words": 3773,
         "characters": 34352
       }
-    }
+    },
+    "standalone_html_directory": "Bot Setup/Creator Notes/",
+    "qa_record": "Bot Setup/Creator Notes/Creator_Notes_QA.json"
   },
   "user_sided_starting_profiles": {
     "scope": "Only the human user's own Player Character, applied once at campaign start. Never applies to NPCs or bot defaults.",
@@ -1662,7 +1721,7 @@
     "harry_potter": "The eleven Ancient Magic Abilities and five Masteries at Total Level 20 only when the active 1890 or Hybrid campaign establishes Ancient Magic; never in non-hybrid 1991.",
     "jujutsu_kaisen": "Cursed Technique and Jujutsu Mastery index package at Total Level 20; no invented elemental Cursed Energy Nature; strongest compatible OC/AU technique/trait profile.",
     "my_hero_academia": "Quirk Technique and Physical Mastery index package at Total Level 20; private composite Quirk premise; no automatic transfer or reassignment of canon Quirks.",
-    "where_winds_meet": "WWM-native progression: maximum supported character/gear/Solo Mode levels, full catalogue Martial Arts/Mystic Skills/Inner Ways, strongest supported compatible builds and Gear Attuning; no fictitious Total Level 20 track."
+    "where_winds_meet": "WWM-native progression, Gear Attuning and player-only high-power start; no fictitious Total Level 20 track."
   },
   "files_integrity_note": "GitHub Git blob SHA-1 and byte lengths reflect the current main-branch tree at release time. The manifest and its detached checksum are self-excluded from this inventory to avoid recursive self-reference.",
   "main_repository_character_card_entry_counts": {
@@ -1688,13 +1747,27 @@
       "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt",
       "Bot Setup/RPG Project Release Notes.docx.txt"
     ],
-    "word_documents_updated": false,
-    "note": "The binary Word documents remain as existing repository copies; their current text companion files carry the current requirements and release addendum."
+    "binary_docx_files_updated": false,
+    "note": "The binary Word documents remain older repository copies. The adjacent .docx.txt companions are current. Replace binary DOCX files from the user's latest editable source files when a binary-capable Git push workflow is available."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 73,
-  "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest."
+  "files_inventory_count": 84,
+  "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
+  "wwm_dual_repository_sync": {
+    "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
+    "main_repository_prefix": "Bots/Where Winds Meet/",
+    "dedicated_repository_files": [
+      "Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt",
+      "Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt",
+      "Deployment Lorebooks/WWM.RPG System Lorebook.json",
+      "Deployment Lorebooks/WWM.Universal Lorebook.json"
+    ],
+    "system_entries": 229,
+    "universal_entries": 209,
+    "sync_status": "The four WWM source files match between the main and dedicated repository at the release commit."
+  },
+  "release_updated_at": "2026-11-30"
 }
