@@ -96,6 +96,7 @@ The current manifest records a 28,000-character effective reading window for bot
 - The 29 November Studio Setup Copy Packs ZIP was not committed. Its bot/lorebook counts conflict with the active catalogue (including Genshin, JJK, MHA and HP figures), and HP attachment guidance requires architecture reconciliation. The current GoonPAI Bot Creation Master Instructions still require bot-specific field-by-field copy packs; rebuilding all twelve packs against the latest cards and manifest remains outstanding. The broken index and three older family-level Studio setup sheets were removed from the main repository.
 - The audited bot-import ZIP and full-catalogue ZIP are redundant/historical relative to the individual source files. Do not use them to overwrite the active repository.
 - The older WWM source bundle is superseded by the current four synchronized source files. Do not commit the WWM source bundle ZIP.
+- The superseded HP prompt-only index supplement was removed; its reference definitions are consolidated in the shared HP RPG System Lorebook and HP behaviour prompt.
 - Temporary renders, screenshot montages, extracted MHTML fragments, superseded drafts and older QA reports are not active source files.
 - The private Lyozes reference material remains in the separate private repository.
 
