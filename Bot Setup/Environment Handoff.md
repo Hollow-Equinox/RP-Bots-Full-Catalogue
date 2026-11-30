@@ -103,10 +103,11 @@ No ZIP archives are needed in the active source repositories. Do not create a ZI
 
 ## Remaining work and operating boundaries
 
-1. Continue static QA on the six private player-side starting profiles. In particular, review setting-specific interpretation of JJK and MHA power packages and WWM's native progression model.
-2. Re-check the Harry Potter campaign gating rules whenever HP prompts, cards or Lorebooks change. Pure non-hybrid 1991 must remain completely free of Ancient Magic references; 1890 and Hybrid retain their separate campaign establishment and personal-attunement rules.
-3. If exact editable Word-document parity is required, replace the older binary DOCX copies with current DOCX source files. Until then, the adjacent `.docx.txt` companions are the current text sources.
-4. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested.
+1. Rebuild the 12 bot-specific GoonPAI Studio copy packs from current card exports and the active Project Manifest. The 29 November ZIP is a stale draft and must not be reused without correction. Resolve the HP 1991-safe versus shared System Lorebook architecture explicitly in those packs.
+2. Continue static QA on the six private player-side starting profiles. In particular, review setting-specific interpretation of JJK and MHA power packages and WWM's native progression model.
+3. Re-check the Harry Potter campaign gating rules whenever HP prompts, cards or Lorebooks change. Pure non-hybrid 1991 must remain completely free of Ancient Magic references; 1890 and Hybrid retain their separate campaign establishment and personal-attunement rules.
+4. If exact editable Word-document parity is required, replace the older binary DOCX copies with current DOCX source files. Until then, the adjacent `.docx.txt` companions are the current text sources.
+5. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested.
 
 ## Core rules
 
