@@ -1,6 +1,6 @@
 {
   "project": "RP Bots Full Catalogue",
-  "release_baseline": "RPG Creator's Notes expansion, private player-side starting profiles and WWM synchronization — 2026-11-30",
+  "release_baseline": "Current GoonPAI catalogue source sync, WWM 226/209 source set, six expanded RPG Creator's Notes and private player-side starting profiles — 2026-11-30",
   "release_notes": "Bot Setup/RPG Project Release Notes.docx",
   "manifest_purpose": "Current release inventory, prompt/lorebook versions, counts, bot loadouts and file hashes. This is the release-specific source of truth.",
   "system_lorebooks": {
@@ -63,13 +63,13 @@
     },
     "where_winds_meet": {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
-      "entries": 229,
-      "size_bytes": 432701,
-      "git_blob_sha": "bc09b16af34faf2fab0e60615677a90d6acfaf9b",
+      "entries": 226,
+      "size_bytes": 424085,
+      "git_blob_sha": "1dcfbde053e42b697478e7a8c9f80010c774f924",
       "universal_path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json",
       "universal_entries": 209,
-      "universal_size_bytes": 347542,
-      "universal_git_blob_sha": "2a4001ef694eb3d29a35598b410cb1a705055e92"
+      "universal_size_bytes": 347521,
+      "universal_git_blob_sha": "3705a94ff33a9e5fd0d4d149ab97b2a6e168974b"
     },
     "dandys_world": {
       "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
@@ -270,14 +270,15 @@
     "jjk_rpg_receives_system_lorebook": true
   },
   "bot_setup_documents": [
+    "Bot Setup/Environment Handoff.md",
     "Bot Setup/RPG File Creation Master Instructions.docx",
     "Bot Setup/GoonPAI Bot Creation Master Instructions.docx",
     "Bot Setup/RPG Project Release Notes.docx",
     "Bot Setup/RPG Private Source and Dependency Mapping.docx",
-    "Bot Setup/MHA Studio Setup.md",
     "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
-    "Bot Setup/JJK Studio Setup.md",
-    "Bot Setup/Genshin Studio Setup.md"
+    "Bot Setup/RPG File Creation Master Instructions.docx.txt",
+    "Bot Setup/RPG Project Release Notes.docx.txt",
+    "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt"
   ],
   "removed_from_new_baseline": [
     "Proposal audit/register",
@@ -324,13 +325,8 @@
     },
     {
       "path": "Bot Setup/Environment Handoff.md",
-      "size_bytes": 6873,
-      "git_blob_sha": "661aa32ede1e74405d31111de163f0970b0a6388"
-    },
-    {
-      "path": "Bot Setup/Genshin Studio Setup.md",
-      "size_bytes": 8093,
-      "git_blob_sha": "0657c72ba6997fa3a96f3534f0fb461d9de33ad3"
+      "size_bytes": 9831,
+      "git_blob_sha": "4bf4fdfb6472667fef8598d05f107dbd17539c26"
     },
     {
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx",
@@ -339,23 +335,8 @@
     },
     {
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
-      "size_bytes": 34152,
-      "git_blob_sha": "e9bcb6f85e7c97bb1d91750669c504c22e6c435f"
-    },
-    {
-      "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
-      "size_bytes": 2288,
-      "git_blob_sha": "c92861594831ed8eb202c5a817e06022850c3bca"
-    },
-    {
-      "path": "Bot Setup/JJK Studio Setup.md",
-      "size_bytes": 9084,
-      "git_blob_sha": "f6fadf3a6eff5cff0f389c47c51dc745807f1b1b"
-    },
-    {
-      "path": "Bot Setup/MHA Studio Setup.md",
-      "size_bytes": 9615,
-      "git_blob_sha": "58d859beb463d5197ec3a27060dbf18362d2a187"
+      "size_bytes": 34151,
+      "git_blob_sha": "47458f685591a3177578bf719044ccd8cfdc01ed"
     },
     {
       "path": "Bot Setup/Project Naming Policy.txt",
@@ -374,8 +355,8 @@
     },
     {
       "path": "Bot Setup/RPG File Creation Master Instructions.docx.txt",
-      "size_bytes": 17922,
-      "git_blob_sha": "ab3cb24773de534d46ab9eac827eafc62d70a66e"
+      "size_bytes": 17921,
+      "git_blob_sha": "8ad352db26b0324959dde9a4022811c4f4a04fd6"
     },
     {
       "path": "Bot Setup/RPG Private Source and Dependency Mapping.docx",
@@ -384,8 +365,8 @@
     },
     {
       "path": "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt",
-      "size_bytes": 28303,
-      "git_blob_sha": "bc6e257e393f4f64ab82b20bc14ca491eb35e52f"
+      "size_bytes": 34933,
+      "git_blob_sha": "27938b628d24b0c22596a48f2d18b50a44a57821"
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx",
@@ -394,8 +375,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 48544,
-      "git_blob_sha": "4aa590d532473422d2f232b6a693f5ad375dad23"
+      "size_bytes": 50277,
+      "git_blob_sha": "50e0c263c414843baeefcd8f105523c557fd8c89"
     },
     {
       "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
@@ -679,23 +660,23 @@
     },
     {
       "path": "Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt",
-      "size_bytes": 13290,
-      "git_blob_sha": "908182dec95a1884b770d1e13a809cb830d73d18"
+      "size_bytes": 13245,
+      "git_blob_sha": "b0b6dbd785e45d6c519fa3baf86277aa401f698e"
     },
     {
       "path": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt",
-      "size_bytes": 56392,
-      "git_blob_sha": "1a44b08af6d67062c512a12e0325493ccfde7245"
+      "size_bytes": 44021,
+      "git_blob_sha": "ebd6bc8c431e4901164ea424efe27320b1a57c15"
     },
     {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
-      "size_bytes": 432701,
-      "git_blob_sha": "bc09b16af34faf2fab0e60615677a90d6acfaf9b"
+      "size_bytes": 424085,
+      "git_blob_sha": "1dcfbde053e42b697478e7a8c9f80010c774f924"
     },
     {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.Universal Lorebook.json",
-      "size_bytes": 347542,
-      "git_blob_sha": "2a4001ef694eb3d29a35598b410cb1a705055e92"
+      "size_bytes": 347521,
+      "git_blob_sha": "3705a94ff33a9e5fd0d4d149ab97b2a6e168974b"
     },
     {
       "path": "QA Tools/README.md",
@@ -870,7 +851,6 @@
         "scenario_characters": 815,
         "personality_characters": 624,
         "avatar_embedded": false,
-        "studio_settings_companion": "Bot Setup/MHA Studio Setup.md",
         "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
         "recommended_models": {
           "primary": "K3 (Moonshot)",
@@ -941,7 +921,6 @@
         "scenario_characters": 777,
         "personality_characters": 672,
         "avatar_embedded": false,
-        "studio_settings_companion": "Bot Setup/MHA Studio Setup.md",
         "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
         "recommended_models": {
           "primary": "GLM 5.3 (Zhipu)",
@@ -1300,7 +1279,6 @@
         "scenario_characters": 610,
         "personality_characters": 479,
         "avatar_embedded": false,
-        "studio_settings_companion": "Bot Setup/JJK Studio Setup.md",
         "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
         "recommended_models": {
           "primary": "K3 (Moonshot)",
@@ -1362,7 +1340,6 @@
         "scenario_characters": 686,
         "personality_characters": 355,
         "avatar_embedded": false,
-        "studio_settings_companion": "Bot Setup/JJK Studio Setup.md",
         "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
         "recommended_models": {
           "primary": "GLM 5.3 (Zhipu)",
@@ -1502,7 +1479,6 @@
         "scenario_characters": 288,
         "personality_characters": 501,
         "avatar_embedded": false,
-        "studio_settings_companion": "Bot Setup/Genshin Studio Setup.md",
         "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
         "recommended_models": {
           "primary": "K3 (Moonshot)",
@@ -1571,7 +1547,6 @@
         "scenario_characters": 249,
         "personality_characters": 413,
         "avatar_embedded": false,
-        "studio_settings_companion": "Bot Setup/Genshin Studio Setup.md",
         "reader_custom_api_key_access": "ON — manual Studio/account setting; verify after import",
         "recommended_models": {
           "primary": "GLM 5.3 (Zhipu)",
@@ -1619,8 +1594,8 @@
     "rpg_character_card_entries": 423
   },
   "latest_universal_lorebook_expansion": {
-    "date": "2026-11-29",
-    "scope": "RPG Creator's Notes expansion, user-sided starting profiles, current WWM dual-spear update references and complete WWM main/dedicated repository synchronization.",
+    "date": "2026-11-30",
+    "scope": "Current WWM source synchronization and repository cleanup; six RPG Creator's Notes and private player-side starting profiles remain current.",
     "universal_entry_counts": {
       "MHA": 319,
       "JJK": 187,
@@ -1643,26 +1618,27 @@
       }
     },
     "hp_lorebooks_unchanged": "Harry Potter factual setting-reference sources remain separately maintained; the 1991 non-hybrid RPG card's embedded configuration is explicitly Ancient-Magic-free.",
-    "where_winds_meet_system_entries": 229,
+    "where_winds_meet_system_entries": 226,
     "notes": "All six RPG Character Card exports now use expanded Creator's Notes. User-only player grants remain in separately named user-sided masters and are not deployed to bots. Static-only checks performed; live imports and runtime playtests are excluded."
   },
   "repository_sync_status": {
-    "status": "active source files and WWM sources synchronized; superseded scratch archives and temporary renders excluded",
+    "status": "Active source files synchronized; superseded scratch archives, redundant ZIP packages, obsolete Studio copy packs and temporary renders excluded.",
     "main_repository": "Hollow-Equinox/RP-Bots-Full-Catalogue",
     "dedicated_wwm_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
     "completed": [
-      "Six RPG Character Card exports updated in the main repository with expanded setting-specific Creator's Notes.",
-      "All six main-repository RPG card exports verified without internal project Model or Revision labels.",
-      "Harry Potter 1991 non-hybrid GitHub RPG card verified with zero Ancient Magic or Ancient Mana references; eligible 1890 and Hybrid cards retain their lore.",
-      "Six user-sided starting profiles present in separately named user-sided master prompt files; no player-only start appears in Creator's Notes.",
-      "WWM 229-entry System Lorebook, 209-entry Universal Lorebook, bot-side prompt and user-sided master prompt are present in both main and dedicated WWM repositories.",
-      "All four main Bot Setup text companions updated with the current Creator's Notes and user-sided starting-profile boundaries."
+      "Six RPG Character Card exports remain in the main repository with expanded setting-specific Creator's Notes.",
+      "All six main-repository RPG card exports are free of internal project Model or Revision labels.",
+      "Harry Potter 1991 non-hybrid card remains free of Ancient Magic and Ancient Mana references; eligible 1890 and Hybrid cards retain their campaign-specific lore.",
+      "Six private user-sided starting profiles remain separate from deployed bot prompts, Creator's Notes, Character Cards, Lorebooks and NPC/canon characters.",
+      "The four current WWM source files are synchronized between the main and dedicated WWM repositories: 226-entry RPG System Lorebook, 209-entry Universal Lorebook, bot-sided prompt and private user-sided master prompt.",
+      "The four current project documentation text companions and Environment Handoff are refreshed in the main repository.",
+      "Removed the obsolete family-level Studio setup sheets and broken Studio setup index; did not commit the stale 29 November Studio Setup Copy Packs ZIP."
     ],
     "documented_differences": [
-      "Six current RPG Character Card exports were updated in place while preserving their existing embedded lorebook entry sets; their entry counts remain distinct from the separate older audited import ZIP.",
-      "The six standalone Creator's Notes HTML documents are also committed in Bot Setup/Creator Notes and are linked to the RPG card export read-back QA record.",
-      "The latest binary DOCX source documents were not re-uploaded in this environment. Current textual companions are committed as .docx.txt files.",
-      "Temporary renders, screenshots, extracted MHTML fragments, superseded archives, and old QA reports are not part of the active source release. The original Lyozes capture/reference remains in the private Extra-Files repository."
+      "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
+      "The six standalone Creator's Notes HTML documents are committed in Bot Setup/Creator Notes and linked to the RPG card export read-back QA record.",
+      "The latest binary DOCX source documents were not re-uploaded. The adjacent .docx.txt companions are the current synchronized text sources; older binary DOCX copies remain in the repository.",
+      "Temporary renders, screenshots, extracted MHTML fragments, superseded archives, redundant import/catalogue ZIPs, stale Studio setup copy packs and old QA reports are excluded. The original Lyozes capture/reference remains in the private Extra-Files repository."
     ],
     "qa_scope": "Static file/content/package checks only. Live imports, Studio configuration checks, account permission checks and runtime playtests are excluded."
   },
@@ -1752,14 +1728,15 @@
       "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt",
       "Bot Setup/RPG Project Release Notes.docx.txt"
     ],
+    "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "The binary Word documents remain older repository copies. The adjacent .docx.txt companions are current. Replace binary DOCX files from the user's latest editable source files when a binary-capable Git push workflow is available."
+    "note": "The four current .docx.txt companions and Environment Handoff were synchronized on 30 November 2026. Binary DOCX files remain older repository copies; use the text companions as the current text source until current editable DOCX bytes can be pushed."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 85,
+  "files_inventory_count": 81,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
@@ -1770,10 +1747,9 @@
       "Deployment Lorebooks/WWM.RPG System Lorebook.json",
       "Deployment Lorebooks/WWM.Universal Lorebook.json"
     ],
-    "system_entries": 229,
+    "system_entries": 226,
     "universal_entries": 209,
-    "sync_status": "The four WWM source files match between the main and dedicated repository at the release commit."
+    "sync_status": "All four WWM source files are synchronized between the main and dedicated repositories; their Git blob SHAs were verified to match."
   },
-  "release_updated_at": "2026-11-30",
-  "studio_setup_pack_index": "Bot Setup/GoonPAI Studio Setup Packs - Index.md"
+  "release_updated_at": "2026-11-30"
 }
