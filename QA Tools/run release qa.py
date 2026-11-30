@@ -251,30 +251,76 @@ if mha_setting_rel and (ROOT/mha_setting_rel).exists():
     check('Skill Challenge' not in setting_content and 'Character Level' not in setting_content and 'RPG System' not in setting_content, 'MHA Universal Lorebook remains factual, not an RPG mechanics file')
 
 
-# Studio-side settings are intentionally documented separately where Character Card V2 has no standard field.
-studio_setup_rel=manifest_data.get('mha_bot_exports',{}).get('studio_setup_file','Bot Setup/MHA Studio Setup.md')
-studio_setup_path=ROOT/studio_setup_rel
-check(studio_setup_path.exists(), 'MHA Studio settings companion exists')
-if studio_setup_path.exists():
-    studio_setup_text=studio_setup_path.read_text(encoding='utf-8-sig')
-    check('Allow readers to use their own API key' in studio_setup_text and '**ON**' in studio_setup_text, 'MHA Studio settings allow reader-supplied API keys')
-    check('Character Sheet (`tracker_sheet`) — **OFF**' in studio_setup_text, 'MHA Story Character Sheet is OFF like the existing Story bots')
-    check('Character Sheet (`tracker_sheet`) — **ON**' in studio_setup_text, 'MHA RPG Character Sheet is ON like the existing RPG bots')
-    check('Extra Sheet Entries**, **Custom Blocks**, and **Starting Values** completely empty' in studio_setup_text, 'MHA Story and RPG have no custom sheet entries, custom blocks or starting values')
-    check('Do not add a custom list of Character Sheet fields' in studio_setup_text, 'MHA RPG does not invent custom Character Sheet fields')
-    check('Open-ended, character-driven My Hero Academia Story Mode.' in studio_setup_text, 'MHA Story tagline is supplied in the Studio copy pack')
-    check('An always-on My Hero Academia RPG.' in studio_setup_text, 'MHA RPG tagline is supplied in the Studio copy pack')
-    check('Factual My Hero Academia setting reference with 258 entries' in studio_setup_text and 'Combined RPG deployment reference with 423 entries' in studio_setup_text, 'MHA Lorebook summaries are supplied in the Studio copy pack')
-    check(all(t in studio_setup_text for t in ['action','adventure','scenario','slice-of-life','superhero','anime','RPG','Game']), 'MHA bot-level tag selections are supplied in the Studio copy pack')
-    check('#F2E9DF' in studio_setup_text and '#C28B63' in studio_setup_text and '#1E3554' in studio_setup_text and '#FFF4E8' in studio_setup_text and '#C27B5D' in studio_setup_text and '#4F9DCE' in studio_setup_text, 'MHA Studio Look palettes are specified')
-    check('Reader-supplied custom API-key access is ON' in (ROOT/'Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt').read_text(encoding='utf-8'), 'Master Instructions preserve reader-supplied API-key access ON')
-    master_pack=(ROOT/'Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt').read_text(encoding='utf-8')
-    check('omit `data.tags` entirely' in master_pack and 'omit `data.character_book.description` entirely' in master_pack and 'omit the whole `data.extensions.goonpai` block' in master_pack, 'Master Instructions mandate manual-only tagline, tags and Lorebook summaries')
-    check('Safe / general-audience' in studio_setup_text and 'Private' in studio_setup_text, 'MHA Studio safety and privacy settings are specified')
-    check('SoundCloud' in studio_setup_text and 'Quintuble' in studio_setup_text and 'HERO A' in studio_setup_text, 'MHA SoundCloud soundtrack recommendations are specified')
-    check('Kimi K3' in studio_setup_text and 'GLM 5.3' in studio_setup_text, 'MHA runtime model suggestions are specified')
-    check('Georgia' in studio_setup_text and '#1E3554' in studio_setup_text and '#4F9DCE' in studio_setup_text, 'MHA visual themes and typography are specified')
-    check('avatar is intentionally empty' in studio_setup_text.lower(), 'MHA avatar import remains intentionally empty')
+# All twelve bots have independent, manually applied Studio setup packs.
+setup_packs=manifest_data.get('studio_setup_packs',{})
+expected_setup_bots=[
+    ('Genshin_Story','Genshin Impact — Story',False),
+    ('Genshin_RPG','Genshin Impact — RPG',True),
+    ('HP_1991_Story','Harry Potter 1991 — Story',False),
+    ('HP_1991_RPG','Harry Potter 1991 — RPG',True),
+    ('HP_1890_Story','Hogwarts Legacy 1890 — Story',False),
+    ('HP_1890_RPG','Hogwarts Legacy 1890 — RPG',True),
+    ('HP_Hybrid_Story','Harry Potter Hybrid 1991 — Story',False),
+    ('HP_Hybrid_RPG','Harry Potter Hybrid 1991 — RPG',True),
+    ('JJK_Story','Jujutsu Kaisen — Story',False),
+    ('JJK_RPG','Jujutsu Kaisen — RPG',True),
+    ('MHA_Story','My Hero Academia — Story',False),
+    ('MHA_RPG','My Hero Academia — RPG',True),
+]
+check(len(setup_packs)==12, 'Manifest lists all twelve bot-specific Studio setup packs', str(len(setup_packs)))
+index_rel=manifest_data.get('studio_setup_pack_index','Bot Setup/GoonPAI Studio Setup Packs - Index.md')
+index_path=ROOT/index_rel
+check(index_path.exists(), 'Studio setup pack index exists')
+if index_path.exists():
+    index_text=index_path.read_text(encoding='utf-8-sig')
+    check(all(rel in index_text for rel in setup_packs.values()), 'Studio setup index links every bot-specific pack')
+for key, expected_name, is_rpg in expected_setup_bots:
+    rel=setup_packs.get(key,'')
+    pack_path=ROOT/rel if rel else ROOT/'__missing_studio_pack__'
+    check(bool(rel) and pack_path.exists(), f'{expected_name} Studio setup pack exists')
+    if not pack_path.exists():
+        continue
+    pack=pack_path.read_text(encoding='utf-8-sig')
+    check(f'# {expected_name} — GoonPAI Studio Setup and Copy Pack' in pack, f'{expected_name} pack identity matches')
+    tagline_match=re.search(r'\*\*Public tagline\*\*.*?\x60\x60\x60text\n(.*?)\n\x60\x60\x60',pack,re.S)
+    check(bool(tagline_match), f'{expected_name} has a standalone tagline block')
+    if tagline_match:
+        check(len(tagline_match.group(1))<=200, f'{expected_name} tagline is within 200 characters', str(len(tagline_match.group(1))))
+    tag_match=re.search(r'\*\*Tags\*\*\s+\x60\x60\x60text\n(.*?)\n\x60\x60\x60',pack,re.S)
+    check(bool(tag_match), f'{expected_name} has an ordered Studio tag block')
+    tags=[x.strip() for x in tag_match.group(1).splitlines() if x.strip()] if tag_match else []
+    if is_rpg:
+        check(len(tags)==12 and tags[-2:]==['RPG','Game'], f'{expected_name} RPG tag slots end in RPG and Game', str(tags))
+    else:
+        check(len(tags)<=10 and 'RPG' not in tags and 'Game' not in tags, f'{expected_name} Story tags leave RPG-reserved slots unused', str(tags))
+    summary_match=re.search(r'\*\*Lorebook summary\*\*.*?\x60\x60\x60text\n(.*?)\n\x60\x60\x60',pack,re.S)
+    check(bool(summary_match), f'{expected_name} has a Lorebook summary block')
+    if summary_match:
+        check(len(summary_match.group(1))<=600, f'{expected_name} primary Lorebook summary is within 600 characters', str(len(summary_match.group(1))))
+    for alt_summary in re.findall(r'\*\*Alternative Lorebook summary.*?\x60\x60\x60text\n(.*?)\n\x60\x60\x60',pack,re.S):
+        check(len(alt_summary)<=600, f'{expected_name} alternate Lorebook summary is within 600 characters', str(len(alt_summary)))
+    refs=re.findall(r'- \x60(.+?\.json)\x60 — \d+ entries',pack)
+    check(bool(refs), f'{expected_name} documents its exact Lorebook attachment files')
+    for rel_ref in refs:
+        check((ROOT/rel_ref).exists(), f'{expected_name} attachment exists: {rel_ref}')
+    sheet_match=re.search(r'\*\*Character Sheet.*?\*\*\s+\x60\x60\x60text\n(ON|OFF)\n\x60\x60\x60',pack,re.S)
+    check(bool(sheet_match), f'{expected_name} Character Sheet state is specified')
+    if sheet_match:
+        check(sheet_match.group(1)==('ON' if is_rpg else 'OFF'), f'{expected_name} Character Sheet matches Story/RPG policy')
+    for key_name in ['Bonds','Scene / World','People / Cast','Choices']:
+        check(key_name in pack, f'{expected_name} specifies {key_name}')
+    check('Allow readers to use their own API key: ON' in pack, f'{expected_name} records reader-supplied API-key access ON')
+    check('Georgia, serif' in pack and '**Name font**' in pack and 'Serif' in pack, f'{expected_name} preserves Creator Notes and Serif Look guidance')
+    check('Private' in pack and 'OFF' in pack and 'Show Lorebook entries publicly' in pack, f'{expected_name} records privacy controls')
+    check('fta/kimi/k3' in pack and 'fta/zai/glm-5.3' in pack, f'{expected_name} includes both runtime model identifiers')
+    check(bool(re.search(r'https?://(?:m\.)?soundcloud\.com/',pack)), f'{expected_name} uses a SoundCloud theme song link')
+    check('data.tags' in pack and 'data.character_book.description' in pack and 'data.extensions.goonpai' in pack, f'{expected_name} documents V2 / Studio field separation')
+    check('never claim that a Studio-only setting has been applied' in pack, f'{expected_name} distinguishes intended settings from live platform state')
+# Master-instruction guardrails for manual Studio metadata and reader-supplied keys remain active.
+master_pack=(ROOT/'Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt').read_text(encoding='utf-8')
+check('Reader-supplied custom API-key access is ON' in master_pack, 'Master Instructions preserve reader-supplied API-key access ON')
+check('omit data.tags entirely' in master_pack and 'omit data.character_book.description entirely' in master_pack and 'omit the whole data.extensions.goonpai block' in master_pack, 'Master Instructions mandate manual-only tagline, tags and Lorebook summaries')
+
 # Franchise-wide MHA chat theme: one shared stylesheet, optional source links, no generated/embedded artwork.
 theme_meta=manifest_data.get('chat_themes',{}).get('themes',{}).get('my_hero_academia',{})
 theme_css_rel=theme_meta.get('css_path','Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css')
@@ -325,21 +371,46 @@ check(theme_meta.get('background_images_packaged')==[], 'MHA theme manifest does
 
 # Enforce the deployment prompt limit across every exported bot card, not only named projects.
 card_paths=sorted(ROOT.glob('Bots/**/Full bot .json exports/*.json'))
-check(len(card_paths)==8, 'Expected eight deployed bot card exports', f'{len(card_paths)} found')
+check(len(card_paths)==12, 'Expected twelve deployed bot card exports', f'{len(card_paths)} found')
 for card_path in card_paths:
     try:
         card=json.loads(card_path.read_text(encoding='utf-8-sig'))
         prompt=card.get('data',{}).get('system_prompt','')
         check(isinstance(prompt,str) and bool(prompt), f'Deployment prompt present: {card_path.name}')
-        check(isinstance(prompt,str) and len(prompt)<=max_deployment_prompt_chars, f'Deployment prompt within 24,000-character cap: {card_path.name}', f'{len(prompt) if isinstance(prompt,str) else "non-string"} / {max_deployment_prompt_chars}')
+        check(isinstance(prompt,str) and len(prompt)<=max_deployment_prompt_chars, f'Deployment prompt within the manifest effective-reading window: {card_path.name}', f'{len(prompt) if isinstance(prompt,str) else "non-string"} / {max_deployment_prompt_chars}')
     except Exception as ex:
         check(False, f'Deployment card parse: {card_path.name}', str(ex))
-# The three HP RPG prompts delegate large AM indexes and the complete matrix to the attached mechanics lorebook.
-for card_path in sorted((ROOT/'Bots/Harry Potter/Full bot .json exports').glob('*RPG.json')):
+# Harry Potter RPG campaigns use distinct mechanics loads: safe 1991 versus full 1890/Hybrid.
+hp_1991_system_path=ROOT/'Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json'
+if hp_1991_system_path.exists():
+    safe_entries=json.loads(hp_1991_system_path.read_text(encoding='utf-8-sig'))
+    safe_text=json.dumps(safe_entries,ensure_ascii=False)
+    check(len(safe_entries)==160, 'HP 1991-safe RPG System Lorebook has 160 entries', str(len(safe_entries)))
+    check(not re.search(r'ancient magic|ancient mana',safe_text,re.I), 'HP 1991-safe RPG System contains zero Ancient Magic/Mana references')
+    check(len({x.get('id') for x in safe_entries})==len(safe_entries), 'HP 1991-safe RPG System IDs are unique')
+    check(all(x.get('extensions',{}).get('goonpai_book')=='HP.1991 RPG System Lorebook' for x in safe_entries), 'HP 1991-safe RPG System entries carry the correct source-book marker')
+else:
+    check(False, 'HP 1991-safe RPG System Lorebook exists')
+split_manifest_path=ROOT/'Bots/Harry Potter/Deployment Lorebooks/Lorebook Split Manifest.json'
+if split_manifest_path.exists():
+    split=json.loads(split_manifest_path.read_text(encoding='utf-8-sig'))
+    full_system=split.get('shared_mechanics_lorebook',{})
+    safe_system=split.get('non_hybrid_1991_mechanics_lorebook',{})
+    check(int(full_system.get('entries',-1))==185, 'HP shared RPG System split manifest records 185 entries')
+    check(set(full_system.get('attached_to',[]))=={'1890 RPG','Hybrid RPG'}, 'HP shared RPG System is attached only to 1890 and Hybrid')
+    check(safe_system.get('path','').endswith('HP.1991 RPG System Lorebook.json') and int(safe_system.get('entries',-1))==160, 'HP 1991-safe System source is separately recorded')
+    check(set(safe_system.get('attached_to',[]))=={'1991 RPG'}, 'HP safe System is attached only to 1991')
+hp_cards=sorted((ROOT/'Bots/Harry Potter/Full bot .json exports').glob('*RPG.json'))
+for card_path in hp_cards:
     card=json.loads(card_path.read_text(encoding='utf-8-sig'))
-    prompt=card.get('data',{}).get('system_prompt','')
-    check('185 entries' in prompt and '24d' in prompt, f'HP RPG prompt references the 185-entry mechanics lorebook and 24d matrix: {card_path.name}')
-    check('184 entries total' not in prompt and 'prompt-only reference index' not in prompt, f'HP RPG prompt has no stale index count or prompt-only reference: {card_path.name}')
+    data=card.get('data',{})
+    prompt=data.get('system_prompt','')
+    if 'Harry Potter 1991 — RPG' == data.get('name'):
+        check('selected 1991-safe HP RPG System Lorebook' in prompt, 'HP 1991 prompt identifies its period-safe System Lorebook')
+        check(not re.search(r'ancient magic|ancient mana',json.dumps(data,ensure_ascii=False),re.I), 'HP 1991 RPG card contains zero Ancient Magic/Mana references')
+    else:
+        check('Ancient Magic Ability' in prompt and 'complete Ancient Magic' in prompt, f'{card_path.name} retains its setting-eligible special-system guidance')
+        check('24d' in prompt or 'ability–mastery interaction' in prompt.lower(), f'{card_path.name} recognises the full System interaction matrix')
 
 # Project manifest and checksum.
 manifest=manifest_path; checksum=ROOT/'Project Manifest.sha256'
@@ -351,7 +422,12 @@ if manifest.exists() and checksum.exists():
     for item in m.get('files',[]):
         p=ROOT/item['path']
         check(p.exists(), f'Manifest file exists: {item["path"]}')
-        if p.exists(): check(sha(p)==item['sha256'], f'Manifest file hash: {item["path"]}')
+        if p.exists():
+            raw=p.read_bytes()
+            blob_sha=hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()
+            check(int(item.get('size_bytes',-1))==len(raw), f'Manifest byte size: {item["path"]}', f'{len(raw)} / {item.get("size_bytes")}')
+            check(item.get('git_blob_sha')==blob_sha, f'Manifest Git blob SHA: {item["path"]}')
+    check(int(m.get('files_inventory_count',-1))==len(m.get('files',[])), 'Manifest inventory count matches its file list')
 # Standing instructions and QA materials must not pin a release/model version.
 version_pattern=re.compile(r"\b(?:Model|Revision|Rev\.?)\s*#?\s*\d+\b|\bSystem\s+Model\s*\d+\b|\b20\d{2}[-/]\d{2}[-/]\d{2}\b", re.I)
 def docx_plain_text(path):
