@@ -17,3 +17,6 @@ MHA-specific checks also validate the integrated setting/system lorebook counts 
 The static checks also enforce MHA-specific consistency: Quirk-only setting boundaries, Mana/resource defaults, no reference-index ownership grants, ordinary Earth-bound campaign scope, Global faction-scale ceiling, disabled fantasy dungeon modules, and the MHA override for the generic Permadeath / Return-by-Death toggle and dependent Sleep Point logging. These checks validate files and metadata; they do not establish live platform/model behaviour.
 
 The package checks also validate the full MHA Story and RPG `chara_card_v2` exports, their nine alternate greetings, Lorebook attachment split, trackers, tag policy, and intentionally unassigned card images.
+
+
+The 30 November catalogue contains thirteen Character Card V2 exports and thirteen bot-specific Studio setup packs. WWM RPG receives a dedicated portability/source-split check: 435 embedded entries are marked as 209 Universal plus 226 System entries, while the two source Lorebooks remain separate Studio attachments. Its card prompt is checked against the 28,000-character effective reading window. Static checks do not verify the live Studio attachment state.
