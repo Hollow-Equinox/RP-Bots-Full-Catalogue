@@ -280,6 +280,21 @@
     "Bot Setup/RPG Project Release Notes.docx.txt",
     "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt"
   ],
+  "studio_setup_packs": {
+    "Genshin_Story": "Bot Setup/Genshin_Impact_-_Story Studio Setup.md",
+    "Genshin_RPG": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
+    "HP_1991_Story": "Bot Setup/Harry_Potter_1991_-_Story Studio Setup.md",
+    "HP_1991_RPG": "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
+    "HP_1890_Story": "Bot Setup/Hogwarts_Legacy_1890_-_Story Studio Setup.md",
+    "HP_1890_RPG": "Bot Setup/Hogwarts_Legacy_1890_-_RPG Studio Setup.md",
+    "HP_Hybrid_Story": "Bot Setup/Harry_Potter_Hybrid_1991_-_Story Studio Setup.md",
+    "HP_Hybrid_RPG": "Bot Setup/Harry_Potter_Hybrid_1991_-_RPG Studio Setup.md",
+    "JJK_Story": "Bot Setup/Jujutsu_Kaisen_-_Story Studio Setup.md",
+    "JJK_RPG": "Bot Setup/Jujutsu_Kaisen_-_RPG Studio Setup.md",
+    "MHA_Story": "Bot Setup/My_Hero_Academia_-_Story Studio Setup.md",
+    "MHA_RPG": "Bot Setup/My_Hero_Academia_-_RPG Studio Setup.md"
+  },
+  "studio_setup_pack_index": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
   "removed_from_new_baseline": [
     "Proposal audit/register",
     "Runtime regression and long-context protocol document",
@@ -329,6 +344,16 @@
       "git_blob_sha": "0426d59a50eff561a9311bd59d94a87c20e55de2"
     },
     {
+      "path": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
+      "size_bytes": 6556,
+      "git_blob_sha": "2bb2ca2dd534fc32bce3eee6b81b6b80eac4f458"
+    },
+    {
+      "path": "Bot Setup/Genshin_Impact_-_Story Studio Setup.md",
+      "size_bytes": 6351,
+      "git_blob_sha": "7193f3a6558a4dd343b15c490339ba955d894931"
+    },
+    {
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx",
       "size_bytes": 47872,
       "git_blob_sha": "f0cdabdc9e7bae227f99ab40f06604f55baba57e"
@@ -337,6 +362,61 @@
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
       "size_bytes": 34151,
       "git_blob_sha": "47458f685591a3177578bf719044ccd8cfdc01ed"
+    },
+    {
+      "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
+      "size_bytes": 3312,
+      "git_blob_sha": "e49c3c83195bb12919011418768603cf48bcaa0a"
+    },
+    {
+      "path": "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
+      "size_bytes": 7770,
+      "git_blob_sha": "62ba178c56b4ece4580896b435942f0f5a0ec77f"
+    },
+    {
+      "path": "Bot Setup/Harry_Potter_1991_-_Story Studio Setup.md",
+      "size_bytes": 7236,
+      "git_blob_sha": "a51f255e6e75a9e4417e4f22e658b8c915bedbf4"
+    },
+    {
+      "path": "Bot Setup/Harry_Potter_Hybrid_1991_-_RPG Studio Setup.md",
+      "size_bytes": 7746,
+      "git_blob_sha": "16bd4a73c53840462e55562e72481b2d30baaa31"
+    },
+    {
+      "path": "Bot Setup/Harry_Potter_Hybrid_1991_-_Story Studio Setup.md",
+      "size_bytes": 7572,
+      "git_blob_sha": "dfc118c655892d5c9416b5c784db6e7babb70d01"
+    },
+    {
+      "path": "Bot Setup/Hogwarts_Legacy_1890_-_RPG Studio Setup.md",
+      "size_bytes": 7474,
+      "git_blob_sha": "715f82f8f5ebd881f6f5882a6568c0d15b6e04fe"
+    },
+    {
+      "path": "Bot Setup/Hogwarts_Legacy_1890_-_Story Studio Setup.md",
+      "size_bytes": 7216,
+      "git_blob_sha": "65ffa02a2e96781a115fc64c5de2af8d179d18e4"
+    },
+    {
+      "path": "Bot Setup/Jujutsu_Kaisen_-_RPG Studio Setup.md",
+      "size_bytes": 6604,
+      "git_blob_sha": "5c5a85859a0716143e08d8134f0747f046f62f0b"
+    },
+    {
+      "path": "Bot Setup/Jujutsu_Kaisen_-_Story Studio Setup.md",
+      "size_bytes": 6468,
+      "git_blob_sha": "fd50a39766a646bdc2cecfb4c754064f5cb86780"
+    },
+    {
+      "path": "Bot Setup/My_Hero_Academia_-_RPG Studio Setup.md",
+      "size_bytes": 6496,
+      "git_blob_sha": "052f829164fde5cd49a16c8c9c2042aa0f264e98"
+    },
+    {
+      "path": "Bot Setup/My_Hero_Academia_-_Story Studio Setup.md",
+      "size_bytes": 6401,
+      "git_blob_sha": "dd16d71ee2350621c0d58a6fc67f9089b21e1b77"
     },
     {
       "path": "Bot Setup/Project Naming Policy.txt",
@@ -374,14 +454,14 @@
       "git_blob_sha": "e12ad63ff1fcf6a2f325d9b1737fedb1045c57a9"
     },
     {
-      "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
-      "size_bytes": 167238,
-      "git_blob_sha": "6501a3d8315e8243e7ec49f132099ad06e9dd807"
-    },
-    {
       "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
       "size_bytes": 310611,
       "git_blob_sha": "d0c38af3d14cbe1efb0b6cb3ae82828cdf552651"
+    },
+    {
+      "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
+      "size_bytes": 167238,
+      "git_blob_sha": "6501a3d8315e8243e7ec49f132099ad06e9dd807"
     },
     {
       "path": "Bots/File Prefix Key.txt",
@@ -472,6 +552,11 @@
       "path": "Bots/Harry Potter/Behavior Prompts/HP.User-Sided RPG Master Behavior Prompt.txt",
       "size_bytes": 579947,
       "git_blob_sha": "69eaf3df11b1ffc1438f1b880ab6e7258d4f4450"
+    },
+    {
+      "path": "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
+      "size_bytes": 609377,
+      "git_blob_sha": "82e053657b54a55bfe6c5c612ab49e9f079bd0f5"
     },
     {
       "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Hogwarts Legacy Timeline (1890) Lorebook.json",
@@ -676,17 +761,17 @@
     {
       "path": "QA Tools/README.md",
       "size_bytes": 1836,
-      "git_blob_sha": "1a1174abb241f1cc1f430d3ec241bf4025eb6fd8"
-    },
-    {
-      "path": "QA Tools/run release qa.py",
-      "size_bytes": 33492,
-      "git_blob_sha": "fe2803041e0acc9cd21c7d9afa68148bc2617c04"
+      "git_blob_sha": "d9ecfa1b12fcdf4fccc86ba6aa21b5646b6ac34c"
     },
     {
       "path": "QA Tools/Static_QA.json",
       "size_bytes": 4612,
-      "git_blob_sha": "600e6602f7ca3c2c5f11772b3ec5040e495e2abf"
+      "git_blob_sha": "f4aff325c7b273f3f4640d971aa3dc6fd184bdca"
+    },
+    {
+      "path": "QA Tools/run release qa.py",
+      "size_bytes": 38181,
+      "git_blob_sha": "aac86b858664cdfd26230a96b317ebb66ba7e750"
     }
   ],
   "qa_policy": {
@@ -1628,7 +1713,8 @@
       "The four current WWM source files are synchronized between the main and dedicated WWM repositories: 226-entry RPG System Lorebook, 209-entry Universal Lorebook, bot-sided prompt and private user-sided master prompt.",
       "The four current project documentation text companions and Environment Handoff are refreshed in the main repository.",
       "Removed the obsolete family-level Studio setup sheets and broken Studio setup index; did not commit the stale 29 November Studio Setup Copy Packs ZIP.",
-      "Removed the superseded HP prompt-only index supplement; its reference definitions are consolidated in the shared HP System Lorebook and HP behaviour prompt."
+      "Removed the superseded HP prompt-only index supplement; its reference definitions are consolidated in the shared HP System Lorebook and HP behaviour prompt.",
+      "All twelve independent bot-specific Studio setup packs are committed, registered in the manifest, linked from the setup index and covered by static QA."
     ],
     "documented_differences": [
       "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1638,7 +1724,6 @@
     ],
     "qa_scope": "Static file/content/package checks only. Live imports, Studio configuration checks, account permission checks and runtime playtests are excluded.",
     "remaining": [
-      "Rebuild all 12 bot-specific Studio setup copy packs from the active Character Card exports and Project Manifest; the 29 November archive contains stale Lorebook counts and HP attachment guidance requiring architecture reconciliation.",
       "Replace the older binary DOCX copies with current editable DOCX sources when a reliable binary Git upload route is available.",
       "Continue static QA of the six private player-side starting profiles, including JJK/MHA power-package interpretation and WWM-native progression."
     ]
@@ -1737,7 +1822,7 @@
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 80,
+  "files_inventory_count": 94,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
