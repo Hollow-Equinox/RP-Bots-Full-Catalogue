@@ -8,7 +8,7 @@
 
 This handoff reflects the active GitHub source files after the 30 November sync. The main repository and `Project Manifest.json` are the catalogue source of truth. Re-read the live repository trees before continuing; do not rely on old local paths, archives, or stale import bundles.
 
-The twelve independent bot-specific GoonPAI Studio setup packs are complete, committed and registered; do not rebuild them. The 30 November review also completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card revisions. The current remaining priorities are the Genshin Universal freshness audit and static QA of the six private player-side starting profiles.
+All thirteen independent bot-specific GoonPAI Studio setup packs are complete, committed and registered; do not rebuild them. The 30 November review completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card revisions, the Genshin Universal freshness audit, and static QA of all six private player-side starting profiles. The Where Winds Meet — RPG Character Card V2 export, its standalone Creator’s Notes and the thirteenth Studio setup pack are now also committed. No live GoonPAI import or runtime playtest has been performed.
 
 ## Repository layout and status
 
@@ -16,7 +16,7 @@ The twelve independent bot-specific GoonPAI Studio setup packs are complete, com
 
 `Hollow-Equinox/RP-Bots-Full-Catalogue` contains the active RPG Character Card V2 exports, deployment lorebooks, bot-facing behaviour prompts, private user-sided master prompts, chat themes/assets, Creator's Notes HTML, project documentation, manifest and static QA tools.
 
-The six current RPG card export totals are recorded in `Project Manifest.json` under `main_repository_character_card_entry_counts`:
+The seven current RPG card export totals are recorded in `Project Manifest.json` under `main_repository_character_card_entry_counts`:
 
 | RPG card | Current embedded Lorebook entries |
 |---|---:|
@@ -26,10 +26,11 @@ The six current RPG card export totals are recorded in `Project Manifest.json` u
 | Harry Potter Hybrid 1991 — RPG | 885 |
 | Jujutsu Kaisen — RPG | 352 |
 | My Hero Academia — RPG | 484 |
+| Where Winds Meet — RPG | 435 |
 
 These current card totals are not interchangeable with totals from older audited-import ZIPs. Do not replace the six current GitHub card exports with a dated ZIP snapshot.
 
-The six RPG Creator's Notes are expanded, styled HTML dossiers. The six standalone HTML source copies are under `Bot Setup/Creator Notes/`, alongside `Creator_Notes_QA.json`. Their private player-only starting grants are not embedded in Creator's Notes or deployed NPC/canon-character fields.
+The seven RPG Creator's Notes are expanded, styled HTML dossiers. The seven standalone HTML source copies are under `Bot Setup/Creator Notes/`, alongside `Creator_Notes_QA.json`. Their private player-only starting grants are not embedded in Creator's Notes or deployed NPC/canon-character fields.
 
 ### Current lorebook architecture and entry counts
 
@@ -59,6 +60,10 @@ The current player-side text sources are kept separate from deployed bot prompts
 These contain the player's own starting profiles and personal procedures. They must not be copied into deployed System Prompts, Character Cards, Creator's Notes, deployment Lorebooks, NPCs or canon characters. The WWM prompt uses WWM-native progression and its own player-only start.
 
 The main catalogue also includes the compact WWM bot-sided deployment prompt at `Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt`.
+
+### WWM RPG Character Card V2 deployment
+
+`Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json` is the active WWM RPG Character Card V2 export. It contains a 435-entry portability snapshot built from the 209-entry Universal Lorebook and 226-entry RPG System Lorebook. Each entry is retained by exact source name and content, and card-local entry IDs are unique. The two source Lorebooks remain separate Studio attachments; do not attach the merged 435-entry card snapshot as a third duplicate Lorebook. The card has nine alternate greetings, a 14,087-character System Prompt, and its styled Creator's Notes are mirrored at `Bot Setup/Creator Notes/Where Winds Meet RPG.html`. The thirteenth Studio copy pack is `Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md`. Its SoundCloud theme-song field remains blank until a real SoundCloud upload is verified.
 
 ### WWM repository synchronization
 
@@ -95,7 +100,7 @@ The current manifest records a 28,000-character effective reading window for bot
 ## Removed or deliberately excluded material
 
 - The incomplete/dated ZIP archives are not committed to the active repositories. When an archive's constituent files already exist individually, use the individual GitHub sources rather than uploading a redundant ZIP.
-- The 29 November Studio Setup Copy Packs ZIP remains excluded because it is a stale, mismatched archive. Its replacement is complete: all twelve independent, bot-specific Studio setup packs are committed, linked from `Bot Setup/GoonPAI Studio Setup Packs - Index.md`, and registered in `Project Manifest.json`. Do not rebuild or replace these current packs as a routine step. Three older family-level setup sheets were removed; the current bot-specific pack index is active.
+- The 29 November Studio Setup Copy Packs ZIP remains excluded because it is a stale, mismatched archive. Its replacement is complete: all thirteen independent, bot-specific Studio setup packs are committed, linked from `Bot Setup/GoonPAI Studio Setup Packs - Index.md`, and registered in `Project Manifest.json`. Do not rebuild or replace these current packs as a routine step. Three older family-level setup sheets were removed; the current bot-specific pack index is active.
 - The audited bot-import ZIP and full-catalogue ZIP are redundant/historical relative to the individual source files. Do not use them to overwrite the active repository.
 - The older WWM source bundle is superseded by the current four synchronized source files. Do not commit the WWM source bundle ZIP.
 - The superseded HP prompt-only index supplement was removed; its reference definitions are consolidated in the shared HP RPG System Lorebook and HP behaviour prompt.
@@ -127,13 +132,14 @@ Completed static review of all six user-sided master prompts. Each profile is ex
 - **My Hero Academia:** Quirk Technique and Physical Mastery index package at Total Level 20; composite-Quirk compatibility is a private Player Character premise; One For All remains distinct from All For One and cannot be assigned over a fixed-canon owner.
 - **Where Winds Meet:** added the missing player-only high-power start to the WWM user-sided master. It uses native Character Level and Solo Mode Level separately, plus Martial Arts, Mystic Skills, Inner Ways, gear progression and Gear Attuning/active affixes; no cumulative Total Level 20 track is introduced.
 
-Checked all twelve current Character Card V2 exports for leakage of the private profile blocks; none was found. This was static source review only, not a live API or GoonPAI runtime test.
+Checked all thirteen current Character Card V2 exports for leakage of the private profile blocks; none was found. This was static source review only, not a live API or GoonPAI runtime test.
 
 ## Remaining work and operating boundaries
 
-1. Create a real WWM Character Card V2 export from the current WWM behaviour prompt, 226-entry RPG System Lorebook and 209-entry Universal Lorebook if the WWM bot remains in the active catalogue. No WWM card export currently exists. Dandy's World likewise has lorebook sources but no Character Card V2 export.
+1. The WWM RPG card and thirteenth Studio setup pack now exist. Preserve the 435-entry portability snapshot and the two separate 226/209 source attachments; do not create duplicates.
 2. If exact editable Word-document parity is required, replace the older binary DOCX copies with current DOCX source files. Until then, the adjacent `.docx.txt` companions are the current text sources.
-3. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested. Chat themes remain the final project stage.
+3. Dandy's World remains lorebook-only; no Character Card V2 export is currently part of the active deployment set.
+4. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested. Chat themes remain the final project stage.
 
 ## Core rules
 
