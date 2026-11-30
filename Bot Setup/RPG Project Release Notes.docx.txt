@@ -18,9 +18,16 @@ The four WWM source files in the main catalogue and dedicated WWM repository are
 
 ## Studio copy-pack archive
 
-The 29 November Studio Setup Copy Packs archive was not committed because its Lorebook counts conflict with active catalogue sources and its Harry Potter attachment guidance requires architecture reconciliation. The broken, unpopulated index and three older family-level setup sheets have been removed from the main catalogue. The current GoonPAI Bot Creation Master Instructions still require bot-specific field-by-field copy packs; rebuilding the twelve packs against current cards and the active manifest remains outstanding. Do not use the archived pack set as current Studio instructions.
+The 29 November Studio Setup Copy Packs archive was not committed because its Lorebook counts conflict with active catalogue sources and its Harry Potter attachment guidance requires architecture reconciliation. Its replacement is complete: all twelve independent bot-specific setup packs are committed, linked from `Bot Setup/GoonPAI Studio Setup Packs - Index.md`, registered in the active Project Manifest and covered by static QA. The three obsolete family-level sheets were removed; the current bot-specific index is active. Do not rebuild the completed twelve packs or use the stale archive.
 
 This addendum and the current `Bot Setup/Environment Handoff.md` supersede conflicting details in the historical release snapshot below.
+
+## Harry Potter RPG card text review — 30 November 2026
+
+Completed the deferred in-place text review of `Hogwarts Legacy 1890 — RPG` and `Harry Potter Hybrid 1991 — RPG`. Corrected the bot-sided prompt sources and embedded card System Prompt copies so the governing reference is explicitly named as the 185-entry Harry Potter RPG System Lorebook wherever mechanics hierarchy, character creation, confirmations, commands, state procedures, Ancient Mana rules or unknown-value notation are referenced. Retained each card's bot-specific execution addendum and all existing embedded Lorebook entry IDs/content. The 1890 RPG's third alternate greeting no longer places Professor Flitwick in the 1890–1891 school year; it uses the already-present prefect instead. Checked the Hybrid greeting set for out-of-era character leakage and retained Miriam Strout as a distinct 1991 healer.
+
+The 1890 RPG card remains at 789 embedded Lorebook entries and the Hybrid RPG card at 885. Each retains exactly nine alternate greetings; Description, Scenario, First Message, Example Dialogue and greeting word counts remain within project field targets. The corrected deployed System Prompt lengths are 24,465 characters (1890) and 24,666 characters (Hybrid), below the 28,000-character effective reading window and the 60,000-character field storage limit. These are source-level inspections only; no live GoonPAI import or GLM/Kimi runtime playtest was performed.
+
 
 ---
 
