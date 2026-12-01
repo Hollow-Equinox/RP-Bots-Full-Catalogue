@@ -460,6 +460,32 @@ if wwm_theme_rel:
 else:
     check(False, 'WWM shared chat stylesheet is registered in the project manifest')
 
+# Harry Potter has one shared franchise stylesheet across its six deployed bots.
+hp_theme_rel=manifest_data.get('chat_themes',{}).get('themes',{}).get('harry_potter',{}).get('css_path','')
+if hp_theme_rel:
+    hp_theme_path=ROOT/hp_theme_rel
+    if hp_theme_path.exists():
+        hp_css=hp_theme_path.read_text(encoding='utf-8')
+        check(len(hp_css)<20000, 'HP shared chat theme stays below the 20,000-character limit', str(len(hp_css)))
+        check(':root {' in hp_css and '[data-theme="light"] {' in hp_css, 'HP shared chat theme defines dark and light palettes')
+        check(not re.search(r'url\\s*\\(|@import|@font-face|@media',hp_css,re.I), 'HP shared chat theme contains no URL or prohibited external/unsupported CSS directives')
+        hp_setup_paths=[
+            'Bot Setup/Harry_Potter_1991_-_Story Studio Setup.md',
+            'Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md',
+            'Bot Setup/Hogwarts_Legacy_1890_-_Story Studio Setup.md',
+            'Bot Setup/Hogwarts_Legacy_1890_-_RPG Studio Setup.md',
+            'Bot Setup/Harry_Potter_Hybrid_1991_-_Story Studio Setup.md',
+            'Bot Setup/Harry_Potter_Hybrid_1991_-_RPG Studio Setup.md',
+        ]
+        for hp_setup_rel in hp_setup_paths:
+            hp_setup_path=ROOT/hp_setup_rel
+            hp_setup_text=hp_setup_path.read_text(encoding='utf-8') if hp_setup_path.exists() else ''
+            check(hp_theme_rel in hp_setup_text, f'HP setup pack references the single shared theme: {hp_setup_path.name}')
+    else:
+        check(False, 'HP shared franchise chat stylesheet exists', hp_theme_rel)
+else:
+    check(False, 'HP shared franchise chat stylesheet is registered in the project manifest')
+
 # Harry Potter RPG campaigns use distinct mechanics loads: safe 1991 versus full 1890/Hybrid.
 hp_1991_system_path=ROOT/'Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json'
 if hp_1991_system_path.exists():
