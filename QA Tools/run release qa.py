@@ -657,6 +657,7 @@ for card_path in hp_cards:
     if 'Harry Potter 1991 — RPG' == data.get('name'):
         check('selected 1991-safe HP RPG System Lorebook' in prompt, 'HP 1991 prompt identifies its period-safe System Lorebook')
         check(not re.search(r'ancient magic|ancient mana',json.dumps(data,ensure_ascii=False),re.I), 'HP 1991 RPG card contains zero Ancient Magic/Mana references')
+        check(not re.search(r'ancient magic|ancient mana|hogwarts legacy|hybrid timeline',json.dumps(data,ensure_ascii=False),re.I), 'HP 1991 RPG card contains no special-system or cross-era references')
         check(not re.search(r'\bAM\s+attunement\b',json.dumps(data,ensure_ascii=False),re.I), 'HP 1991 RPG card contains no Ancient Magic attunement shorthand')
     else:
         check('Ancient Magic Ability' in prompt and 'complete Ancient Magic' in prompt, f'{card_path.name} retains its setting-eligible special-system guidance')
