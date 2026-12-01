@@ -205,6 +205,12 @@
       "system_lorebook_path": "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
       "system_lorebook_entries": 160,
       "ancient_magic_attunement_logic_references": 0
+    },
+    "non_hybrid_1991_standalone_master": {
+      "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Original Timeline (1991) Standalone Master Lorebook.json",
+      "entries": 473,
+      "special_system_or_cross_setting_references": 0,
+      "rule": "The 1991 standalone factual master is self-contained and contains no Ancient Magic, Ancient Mana, Hogwarts Legacy or Hybrid Timeline references."
     }
   },
   "rpg_bot_loadouts": {
@@ -464,8 +470,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 68241,
-      "git_blob_sha": "4dd9dff1d55b3982a181e7127cc6ae7a8ded63fb"
+      "size_bytes": 69001,
+      "git_blob_sha": "7125497644456d015436ffbc02b5552a465d9096"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -649,8 +655,8 @@
     },
     {
       "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Original Timeline (1991) Standalone Master Lorebook.json",
-      "size_bytes": 881390,
-      "git_blob_sha": "39c5329fcdd4e82860b69f686f386b7af530009b"
+      "size_bytes": 881038,
+      "git_blob_sha": "4214cc359a4f4a84012dfceec1a1acc8262f0d8d"
     },
     {
       "path": "Bots/Harry Potter/Standalone Master Lorebooks/HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json",
@@ -779,8 +785,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 57045,
-      "git_blob_sha": "6e60c501e24305e667fb804de90da7b8ed8d6bcd"
+      "size_bytes": 57929,
+      "git_blob_sha": "492d558ef800e46c01e8cdba22c4ebf4420f89dc"
     },
     {
       "path": "QA Tools/Static_QA.json",
@@ -1805,7 +1811,8 @@
       "Verified byte-for-byte parity for all five franchise themes between the main catalogue and Echo repository; linked the shared theme from all thirteen bot setup packs and added cross-franchise CSS integrity checks.",
       "Verified byte-for-byte parity for all five franchise themes between the main catalogue and Echo repository; linked the shared theme from all thirteen bot setup packs and added cross-franchise CSS integrity checks.",
       "Completed WCAG contrast sanity checks for all five dark/light themes; corrected WWM light muted text and large heading color, synchronized the CSS mirror, and added normal-text/large-heading contrast checks to release QA.",
-      "Corrected the Dandy's World RPG System Lorebook inventory from the stale 34-entry manifest count to 146, recorded the 157-entry factual Story Lorebook, and logged the 1 December 2026 unclassified Roblox build without inferring patch mechanics."
+      "Corrected the Dandy's World RPG System Lorebook inventory from the stale 34-entry manifest count to 146, recorded the 157-entry factual Story Lorebook, and logged the 1 December 2026 unclassified Roblox build without inferring patch mechanics.",
+      "Removed special-system and cross-setting exclusion wording from the 1991 standalone factual master, preserved its 473 entries, and added a QA guard for zero Ancient Magic/Mana/Legacy/Hybrid references."
     ],
     "documented_differences": [
       "Seven current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
