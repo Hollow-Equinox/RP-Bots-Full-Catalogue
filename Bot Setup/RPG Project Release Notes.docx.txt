@@ -1,3 +1,9 @@
+# 1 December 2026 — WWM dedicated source mirror synchronization
+
+The dedicated Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook repository's user-sided master prompt was 5,208 characters behind the main catalogue copy and lacked the current private one-time high-power Player Character starting-profile block. Synchronized Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt to the 49,223-character main-catalogue source. The dedicated copy now matches the main catalogue exactly by content and Git blob SHA bb377c96941e675faace898ab374981394a32bb5. Updated the dedicated repository README to restate that the profile belongs only to the user's Player Character and must not enter bot-facing or world-facing files.
+
+The WWM bot-facing prompt and both Lorebooks already matched exactly and remain unchanged. The two WWM Lorebooks remain separate source attachments, with 226 RPG System entries and 209 factual Universal entries. The Character Card's 435-entry embedded snapshot remains portability-only, not a third Studio attachment.
+
 # 1 December 2026 — Public theme image rights cleanup
 
 Removed the three unverified MHA theme image binaries from `Bots/My Hero Academia/Chat Theme/Images/` in the main catalogue, and removed the three JJK plus three MHA image binaries from the public `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes` repository. The master theme metadata already marked all of those wallpapers as source-only/unpackaged and did not establish redistribution permission. The source/candidate URLs and attribution notes remain in `Project Manifest.json`; no image binaries are now packaged in either public theme repository. CSS remains independent of background images.
