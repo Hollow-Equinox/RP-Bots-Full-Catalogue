@@ -218,12 +218,13 @@ Every major behaviour-prompt project that serves both the player’s custom cont
 maintain two distinct prompt products. They are separate deliverables with separate purposes, wording,
 version identities and validation targets; never treat one file as a shortened or interchangeable upload of the
 other.
-   User-sided master behaviour prompt. This is the larger prompt intended for the user’s own custom-
-    prompt/context field or external API user-side instruction layer. Its content is not constrained by GoonPAI
-    bot-side reading behaviour. The user has stated that the user-side custom prompt can support up to
-    120,000 characters in the external API context; do not apply the GoonPAI bot-side 28,000-character
-    effective-reading limit to this master. Use the actual limit of the user-side surface being targeted and never
-    pad merely to reach it.
+   User-sided master behaviour prompt. This is the complete player-side source/reference master. The
+    external-API user custom-prompt field has a user-reported storage limit of 120,000 characters; the
+    GoonPAI bot-side 28,000-character effective-reading window does not apply to this user-side field.
+    A full source master that exceeds 120,000 characters is not paste-ready. Keep it intact and create a
+    separate deployment-ready user-side derivative within 120,000 characters before using that field.
+    Never truncate the full source arbitrarily, and do not claim an effective user-side reading window that
+    has not been independently verified. Do not pad a deployment derivative merely to reach the limit.
    Bot-sided behaviour prompt. This is a separate, independently complete derivative written for the
     relevant bot’s own System Prompt or other designated bot field. GoonPAI bots effectively read only the
     first 28,000 characters of the relevant custom/bot prompt context according to the user’s platform
