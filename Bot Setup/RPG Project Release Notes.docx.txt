@@ -1,3 +1,7 @@
+# 1 December 2026 — Final source-level consistency follow-through
+
+Verified all seven standalone RPG Creator's Notes HTML sources against their corresponding Character Card V2 `creator_notes` fields. All seven are exact matches, including Where Winds Meet. Updated the Creator's Notes QA record to 7/7 exact source/card pairs and refreshed the static source-level audit snapshot with the corrected Dandy's World 157/146 entry counts and its unclassified 1 December build status. The static report continues to distinguish direct source inspection from full Python QA execution and live GoonPAI/runtime testing.
+
 # 1 December 2026 — Dandy's World source-only freshness audit
 
 The Dandy's World RPG System Lorebook contains 146 entries (the master manifest previously and incorrectly listed 34); its factual Story Lorebook contains 157 entries. The discrepancy was corrected in the master manifest and release QA now checks both counts. Audited the current public version history: 1.0.8 remains the latest documented patch, with details marked TBA. Roblox update-history monitoring records a new game build on 1 December 2026 at 01:58 UTC, but no public patch notes or verified version label were available. Updated the Dandy System core/patch-snapshot and Story patch-history entry to record this as an unclassified build observation only. No new mechanics, story events, balance values, or version number were inferred; the Dandy material remains source-only with no deployed Character Card or Studio pack.
