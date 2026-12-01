@@ -110,6 +110,19 @@ if hp_1991_standalone_path.exists():
 else:
     check(False, 'HP 1991 standalone master exists')
 
+# Shared factual references used by non-hybrid 1991 must also remain period-safe.
+for hp_1991_fact_rel, hp_1991_fact_label in (
+    ('Bots/Harry Potter/Deployment Lorebooks/HP.Original Timeline (1991) Lorebook.json', 'HP 1991 factual timeline Lorebook'),
+    ('Bots/Harry Potter/Deployment Lorebooks/HP.Universal Lorebook.json', 'HP shared Universal Lorebook'),
+    ('Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json', 'HP 1991 Story card'),
+):
+    hp_1991_fact_path=ROOT/hp_1991_fact_rel
+    if hp_1991_fact_path.exists():
+        hp_1991_fact_data=json.loads(hp_1991_fact_path.read_text(encoding='utf-8-sig'))
+        check(not re.search(r'ancient magic|ancient mana|hogwarts legacy|hybrid timeline',json.dumps(hp_1991_fact_data,ensure_ascii=False),re.I), f'{hp_1991_fact_label} contains no special-system or cross-era references')
+    else:
+        check(False, f'{hp_1991_fact_label} exists')
+
 # Generic System Lorebook retains its reference indexes.
 ge_sys=ROOT/manifest_data.get('system_lorebooks', {}).get('generic', {}).get('path', 'Bots/Generic/Deployment Lorebooks/Ge.RPG System Lorebook.json')
 if ge_sys.exists():
