@@ -466,8 +466,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 74011,
-      "git_blob_sha": "54159f8ae678ba8c0ad127c5a43c3c3d233f914b"
+      "size_bytes": 76605,
+      "git_blob_sha": "d49d8ff40cb38a4f8f0ca746e18665572ef2e190"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -776,8 +776,8 @@
     },
     {
       "path": "QA Tools/README.md",
-      "size_bytes": 2471,
-      "git_blob_sha": "695e880dcb4a6b131b8a4750fc35efb25f565e38"
+      "size_bytes": 3400,
+      "git_blob_sha": "391eaf082013218177d214a78ee187742588d1ea"
     },
     {
       "path": "QA Tools/run release qa.py",
@@ -786,8 +786,8 @@
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 7904,
-      "git_blob_sha": "bd25f97121bbe2616b0d0a9a769b11521b00a6c4"
+      "size_bytes": 9053,
+      "git_blob_sha": "3afdec9068311704f44209870f271559cae8a636"
     }
   ],
   "qa_policy": {
