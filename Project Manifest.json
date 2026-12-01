@@ -360,8 +360,8 @@
     },
     {
       "path": "Bot Setup/Environment Handoff.md",
-      "size_bytes": 19207,
-      "git_blob_sha": "22fa97317d1ffe2bb0d0b7e3a6ae95104fa9a913"
+      "size_bytes": 19791,
+      "git_blob_sha": "72aacb86898cee481326d28297cc8aab1fbb1e6d"
     },
     {
       "path": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
@@ -380,8 +380,8 @@
     },
     {
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
-      "size_bytes": 34460,
-      "git_blob_sha": "3c043d3a06ae25fa1d48631af36c2cadde456cbc"
+      "size_bytes": 34531,
+      "git_blob_sha": "ba2a4d0bf09c97d5b8d003dc42ebfb4d921525ae"
     },
     {
       "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
@@ -450,8 +450,8 @@
     },
     {
       "path": "Bot Setup/RPG File Creation Master Instructions.docx.txt",
-      "size_bytes": 17921,
-      "git_blob_sha": "8ad352db26b0324959dde9a4022811c4f4a04fd6"
+      "size_bytes": 18082,
+      "git_blob_sha": "fd748a465a4029f2c8e3c753f033eb98f842f155"
     },
     {
       "path": "Bot Setup/RPG Private Source and Dependency Mapping.docx",
@@ -470,8 +470,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 70972,
-      "git_blob_sha": "a27e67f8cade6209521cd27f75eb4e585e866ea8"
+      "size_bytes": 71873,
+      "git_blob_sha": "8104d486eda8f8d738d58a594084947b4bb871cf"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -785,8 +785,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 60564,
-      "git_blob_sha": "29b6ab426563006ce80a7a8353fccb2d7563126e"
+      "size_bytes": 61672,
+      "git_blob_sha": "f60d9ddd8727e769b4679c3b7d625f049608f5a0"
     },
     {
       "path": "QA Tools/Static_QA.json",
