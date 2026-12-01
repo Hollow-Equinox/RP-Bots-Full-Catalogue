@@ -63,6 +63,26 @@ if hp_sys.exists():
         check(phrase in content, f'HP AM condition: {phrase}')
     check('COMPLETE ABILITY–MASTERY INTERACTION MATRIX' in content, 'HP System Lorebook preserves complete interaction matrix')
     check('24d. COMPLETE ABILITY–MASTERY INTERACTION MATRIX' in content, 'HP interaction matrix is assigned its 24d module heading')
+# Dandy's World is maintained as source-only factual and mechanics Lorebooks.
+dw_meta=manifest_data.get('system_lorebooks', {}).get('dandys_world', {})
+dw_sys_rel=dw_meta.get('path', "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json")
+dw_story_rel=manifest_data.get('dandys_world_source_audit', {}).get('story_lorebook_path', "Bots/Dandy's World/DW.Dandys World Story Lorebook.json")
+dw_sys_path=ROOT/dw_sys_rel
+dw_story_path=ROOT/dw_story_rel
+if dw_sys_path.exists():
+    dw_system=json.loads(dw_sys_path.read_text(encoding='utf-8-sig'))
+    check(len(dw_system.get('entries',[]))==int(dw_meta.get('entries',-1)), 'Dandy RPG System Lorebook entry count matches manifest')
+    dw_text='\n'.join(e.get('content','') for e in dw_system.get('entries',[]))
+    check('1 December 2026 at 01:58 UTC' in dw_text and 'no public patch notes' in dw_text, 'Dandy RPG System records the unclassified 1 December build without inferring mechanics')
+else:
+    check(False, 'Dandy RPG System Lorebook exists')
+if dw_story_path.exists():
+    dw_story=json.loads(dw_story_path.read_text(encoding='utf-8-sig'))
+    check(len(dw_story)==int(manifest_data.get('dandys_world_source_audit',{}).get('story_lorebook_entries',-1)), 'Dandy Story Lorebook entry count matches manifest')
+    dw_patch=next((e for e in dw_story if e.get('name','').startswith('DW.157 |')), {})
+    check('1 December 2026 at 01:58 UTC' in dw_patch.get('content','') and 'no public patch notes' in dw_patch.get('content',''), 'Dandy Story patch-history entry records the unclassified 1 December build')
+else:
+    check(False, 'Dandy Story Lorebook exists')
 # Generic System Lorebook retains its reference indexes.
 ge_sys=ROOT/manifest_data.get('system_lorebooks', {}).get('generic', {}).get('path', 'Bots/Generic/Deployment Lorebooks/Ge.RPG System Lorebook.json')
 if ge_sys.exists():
