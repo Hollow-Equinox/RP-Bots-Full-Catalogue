@@ -464,13 +464,13 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 57796,
-      "git_blob_sha": "5808f27b0d39865546623fa51e55daa5617c4d3b"
+      "size_bytes": 59152,
+      "git_blob_sha": "8ee259205fbc52c42f3679bf4e94c60a8df2ca56"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
-      "size_bytes": 6488,
-      "git_blob_sha": "5c8d63f0982b1ec848b988c083834a006263d8f7"
+      "size_bytes": 6920,
+      "git_blob_sha": "fcc294405483ddeb0a47b33ec37e31422bed99f5"
     },
     {
       "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
@@ -763,6 +763,11 @@
       "git_blob_sha": "bb377c96941e675faace898ab374981394a32bb5"
     },
     {
+      "path": "Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css",
+      "size_bytes": 6579,
+      "git_blob_sha": "b428fe9b60b3af36d8a73b2a7569458d6c8262b0"
+    },
+    {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
       "size_bytes": 424080,
       "git_blob_sha": "8a09cdd94d2f7da691649bfb3e212aafb3c32969"
@@ -784,8 +789,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 45008,
-      "git_blob_sha": "716576f89f8346e0e6926529dc0f43a308641dc0"
+      "size_bytes": 46242,
+      "git_blob_sha": "6a67a9144a13c181798f7801c88ab158e08742d9"
     },
     {
       "path": "QA Tools/Static_QA.json",
@@ -1297,6 +1302,24 @@
           }
         ],
         "image_generation": "Not used; existing promotional artwork candidates only. No image binary packaged."
+      },
+      "where_winds_meet": {
+        "franchise": "Where Winds Meet",
+        "shared_by": [
+          "Where Winds Meet — RPG"
+        ],
+        "css_path": "Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css",
+        "palette": "Dark ink, muted jade and aged gold; separate dark/light token sets.",
+        "background_images_packaged": [],
+        "background_image_candidates": [
+          {
+            "title": "Where Winds Meet official key art",
+            "source": "https://store.epicgames.com/en-US/p/where-winds-meet-58a176?lang=en-US",
+            "image": "https://cdn1.epicgames.com/spt-assets/a55e4c8b015d445195aab2f028deace6/where-winds-meet-goctg.jpg",
+            "status": "Manual source reference only; image binary is not redistributed because redistribution permission was not established."
+          }
+        ],
+        "image_generation": "Not used; existing official key-art reference only."
       }
     }
   },
@@ -1761,7 +1784,8 @@
       "Completed the 30 November Genshin Universal freshness audit against official publications since the 27 November content commit. No qualifying new in-game setting/story facts were found; confirmed the 22 November Zibai/Linnea material was already covered. The 259-entry book and both Genshin card copies were correctly left unchanged.",
       "Completed static QA of all six private user-sided starting profiles. Added the missing WWM-native high-power profile to the WWM user-sided master; confirmed all six are private/one-time and none of the twelve deployed Character Card V2 exports contains a private-profile block.",
       "Added the Where Winds Meet — RPG Character Card V2 export, its matching standalone Creator's Notes HTML and the thirteenth bot-specific Studio setup pack. The 435-entry embedded portability snapshot preserves the 209-entry Universal and 226-entry System source groups; active Studio attachments remain the two separate source Lorebooks.",
-      "Removed a residual Ancient Magic-attunement regression paragraph from the non-hybrid 1991 RPG System Lorebook and its embedded card copy; preserved the 160-entry source and 629-entry card snapshot, left the shared 1890/Hybrid System unchanged, and strengthened static QA."
+      "Removed a residual Ancient Magic-attunement regression paragraph from the non-hybrid 1991 RPG System Lorebook and its embedded card copy; preserved the 160-entry source and 629-entry card snapshot, left the shared 1890/Hybrid System unchanged, and strengthened static QA.",
+      "Added the shared Where Winds Meet franchise stylesheet in the catalogue and Echo's GoonPAI Chat Themes repository, documented its palette in the WWM Studio setup pack, and registered the asset in the manifest."
     ],
     "documented_differences": [
       "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1876,13 +1900,13 @@
     ],
     "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 1 December 2026. The 1 December HP 1991 period-safety correction is recorded in the release notes and master manifest. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed."
+    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 1 December 2026. The 1 December HP 1991 period-safety correction is recorded in the release notes and master manifest. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed. The Where Winds Meet shared dark/light chat theme CSS was added on 1 December 2026; no background image was redistributed."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 96,
+  "files_inventory_count": 97,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
