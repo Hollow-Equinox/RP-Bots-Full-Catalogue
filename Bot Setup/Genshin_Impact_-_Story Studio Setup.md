@@ -97,6 +97,10 @@ Serif
 #D5A34B
 ```
 
+**Franchise chat stylesheet**
+
+`Bots/Genshin Impact/Chat Theme/GI.Chat Theme.css` is the single shared Genshin Impact stylesheet for its Story and RPG bots. It supplies dark and light palettes and remains separate from Character Card V2 imports and Lorebook JSON. The public theme repository contains the identical CSS copy. No background image binary is packaged; use only separately approved artwork with established redistribution rights.
+
 **Creator's Notes typography and presentation**
 
 - Font: Georgia, serif.
