@@ -201,7 +201,7 @@
       "source": "Embedded, campaign-safe mechanics variant in the 1991 Character Card",
       "ancient_magic_references": 0,
       "ancient_mana_references": 0,
-      "rule": "The non-hybrid 1991 configuration contains no Ancient Magic, Ancient Mana, or Ancient-Magic-attunement logic.",
+      "rule": "The 1991 RPG source, embedded card and Studio setup use only positive 1991-period and general mechanics wording. They contain no Ancient Magic, Ancient Mana, Hogwarts Legacy or Hybrid Timeline references.",
       "system_lorebook_path": "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
       "system_lorebook_entries": 160,
       "ancient_magic_attunement_logic_references": 0
