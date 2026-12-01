@@ -450,6 +450,7 @@ if hp_1991_system_path.exists():
     safe_text=json.dumps(safe_entries,ensure_ascii=False)
     check(len(safe_entries)==160, 'HP 1991-safe RPG System Lorebook has 160 entries', str(len(safe_entries)))
     check(not re.search(r'ancient magic|ancient mana',safe_text,re.I), 'HP 1991-safe RPG System contains zero Ancient Magic/Mana references')
+    check(not re.search(r'\bAM\s+attunement\b',safe_text,re.I), 'HP 1991-safe RPG System contains no Ancient Magic attunement shorthand')
     check(len({x.get('id') for x in safe_entries})==len(safe_entries), 'HP 1991-safe RPG System IDs are unique')
     check(all(x.get('extensions',{}).get('goonpai_book')=='HP.1991 RPG System Lorebook' for x in safe_entries), 'HP 1991-safe RPG System entries carry the correct source-book marker')
 else:
@@ -471,6 +472,7 @@ for card_path in hp_cards:
     if 'Harry Potter 1991 — RPG' == data.get('name'):
         check('selected 1991-safe HP RPG System Lorebook' in prompt, 'HP 1991 prompt identifies its period-safe System Lorebook')
         check(not re.search(r'ancient magic|ancient mana',json.dumps(data,ensure_ascii=False),re.I), 'HP 1991 RPG card contains zero Ancient Magic/Mana references')
+        check(not re.search(r'\bAM\s+attunement\b',json.dumps(data,ensure_ascii=False),re.I), 'HP 1991 RPG card contains no Ancient Magic attunement shorthand')
     else:
         check('Ancient Magic Ability' in prompt and 'complete Ancient Magic' in prompt, f'{card_path.name} retains its setting-eligible special-system guidance')
         check('24d' in prompt or 'ability–mastery interaction' in prompt.lower(), f'{card_path.name} recognises the full System interaction matrix')
