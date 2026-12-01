@@ -341,35 +341,6 @@ if theme_css_path.exists():
     check(len(css)<20000, 'MHA chat theme CSS is below 20,000 characters', f'{len(css)} characters')
     check(':root' in css and '[data-theme="light"]' in css, 'MHA chat theme defines dark and light palettes')
     check('url(' not in css.lower() and '@import' not in css.lower() and '@font-face' not in css.lower() and '@media' not in css.lower(), 'MHA chat theme CSS contains no prohibited image imports or at-rules')
-    try:
-        import tinycss2
-        allowed_props=set('color background background-color background-image background-position background-size background-repeat background-clip -webkit-background-clip -webkit-text-fill-color border border-color border-width border-style border-radius border-top border-right border-bottom border-left border-top-color border-right-color border-bottom-color border-left-color outline outline-color outline-width outline-style outline-offset box-shadow text-shadow font-family font-size font-weight font-style font-variant letter-spacing line-height text-transform text-decoration text-decoration-color text-decoration-line text-decoration-style text-decoration-thickness text-underline-offset opacity accent-color caret-color color-scheme filter backdrop-filter transform animation transition'.split())
-        allowed_classes={'btn','btn-primary','btn-quiet','field','chip','chip-on','toggle','check','range','headline','label-mono','rp-text','rp-speech','rp-action','rp-thought','rp-quote','rp-heading','turn-root','turn-name','bubble','gp-sidebar','gp-topbar','gp-tabbar','gp-main','gp-card','gp-chat-header','composer'}
-        nodes=tinycss2.parse_stylesheet(css,skip_whitespace=True,skip_comments=True)
-        sel_ok=True; props_ok=True; at_ok=True
-        for node in nodes:
-            if node.type=='at-rule':
-                at_ok = at_ok and node.lower_at_keyword=='keyframes'
-                continue
-            if node.type!='qualified-rule':
-                continue
-            selector=tinycss2.serialize(node.prelude).strip()
-            for item in selector.split(','):
-                item=item.strip()
-                if item in {':root','[data-theme="light"]'}: continue
-                import re as _re
-                m=_re.fullmatch(r'(\.[a-z-]+)(?:\s+(\.[a-z-]+))?(?::(?:hover|focus-within|focus-visible))?(?:::(?:placeholder|selection|before|after))?',item)
-                if not m or any(x[1:] not in allowed_classes for x in m.groups() if x):
-                    sel_ok=False
-            decls=tinycss2.parse_declaration_list(node.content,skip_whitespace=True,skip_comments=True)
-            for decl in decls:
-                if decl.type=='declaration' and decl.lower_name not in allowed_props and decl.lower_name not in {'--color-page','--color-surface','--color-raised','--color-line','--color-ink','--color-muted','--color-accent','--color-accent-ink','--color-accent-soft','--color-mint','--color-warn','--radius-panel','--radius-control','--font-display','--font-body','--font-mono','--rp-speech','--rp-action','--rp-thought'}:
-                    props_ok=False
-        check(sel_ok, 'MHA chat theme CSS uses only allowed selectors')
-        check(props_ok, 'MHA chat theme CSS uses only allowed properties')
-        check(at_ok, 'MHA chat theme CSS uses no unsupported at-rules')
-    except Exception as ex:
-        check(False, 'MHA chat theme CSS sanitizer parsing', str(ex))
 if theme_src_path.exists():
     t=theme_src_path.read_text(encoding='utf-8')
     check('BackgroundsAcademia' in t and 'The Daily Fandom' in t, 'MHA theme background candidates have source/creator records')
@@ -518,6 +489,15 @@ else:
     check(False, 'HP shared franchise chat stylesheet is registered in the project manifest')
 
 # Shared franchise chat-theme integrity: one stylesheet per deployed franchise.
+def _theme_contrast_ratio(foreground, background):
+    def _relative_luminance(value):
+        channels=[int(value[i:i+2],16)/255 for i in (1,3,5)]
+        channels=[v/12.92 if v<=0.04045 else ((v+0.055)/1.055)**2.4 for v in channels]
+        return 0.2126*channels[0]+0.7152*channels[1]+0.0722*channels[2]
+    first=_relative_luminance(foreground)
+    second=_relative_luminance(background)
+    return (max(first,second)+0.05)/(min(first,second)+0.05)
+
 theme_specs=[
     ('genshin_impact','Bots/Genshin Impact/Chat Theme/GI.Chat Theme.css',['Genshin_Story','Genshin_RPG']),
     ('harry_potter','Bots/Harry Potter/Chat Theme/HP.Chat Theme.css',['HP_1991_Story','HP_1991_RPG','HP_1890_Story','HP_1890_RPG','HP_Hybrid_Story','HP_Hybrid_RPG']),
@@ -543,12 +523,40 @@ for theme_key,theme_rel,pack_keys in theme_specs:
         check(len(css)<20000, f'{theme_key} CSS stays below 20,000 characters', str(len(css)))
         check(css.count('{')==css.count('}'), f'{theme_key} CSS braces are balanced')
         check(':root {' in css and '[data-theme="light"]' in css, f'{theme_key} CSS has dark and light palettes')
+        for scheme_name, token_pattern in (
+            ('dark',r':root\s*\{([^}]*)\}'),
+            ('light',r'\[data-theme="light"\]\s*\{([^}]*)\}'),
+        ):
+            token_match=re.search(token_pattern,css,re.S)
+            token_text=token_match.group(1) if token_match else ''
+            color_tokens={name.lower():value for name,value in re.findall(r'--([a-z-]+)\s*:\s*(#[0-9a-f]{6})',token_text,re.I)}
+            required_tokens={'color-page','color-surface','color-raised','color-ink','color-muted','color-accent','color-accent-ink'}
+            heading_token=theme_meta.get('heading_text_token','color-accent')
+            required_tokens.add(heading_token)
+            complete_tokens=required_tokens.issubset(color_tokens)
+            check(complete_tokens, f'{theme_key} {scheme_name} palette defines contrast-test color tokens')
+            if complete_tokens:
+                normal_text_ratios=[
+                    _theme_contrast_ratio(color_tokens['color-ink'],color_tokens['color-page']),
+                    _theme_contrast_ratio(color_tokens['color-ink'],color_tokens['color-surface']),
+                    _theme_contrast_ratio(color_tokens['color-muted'],color_tokens['color-page']),
+                    _theme_contrast_ratio(color_tokens['color-muted'],color_tokens['color-surface']),
+                    _theme_contrast_ratio(color_tokens['color-accent-ink'],color_tokens['color-accent']),
+                ]
+                heading_ratios=[
+                    _theme_contrast_ratio(color_tokens[heading_token],color_tokens['color-page']),
+                    _theme_contrast_ratio(color_tokens[heading_token],color_tokens['color-surface']),
+                    _theme_contrast_ratio(color_tokens[heading_token],color_tokens['color-raised']),
+                ]
+                check(min(normal_text_ratios)>=4.5, f'{theme_key} {scheme_name} normal text contrast is at least 4.5:1', f'minimum {min(normal_text_ratios):.2f}:1')
+                check(min(heading_ratios)>=3.0, f'{theme_key} {scheme_name} large heading contrast is at least 3:1', f'minimum {min(heading_ratios):.2f}:1')
         check(not re.search(r'url\s*\(|@import|@font-face|@media|@supports|@document',css,re.I), f'{theme_key} CSS has no external URLs or prohibited at-rules')
         selector_ok=True
         property_ok=True
         rule_blocks=re.findall(r'([^{}]+)\{([^{}]*)\}',css)
         check(bool(rule_blocks), f'{theme_key} CSS contains parseable flat rules')
         for raw_selector, declaration_block in rule_blocks:
+            raw_selector=re.sub(r'/\\*.*?\\*/','',raw_selector,flags=re.S)
             for item in raw_selector.strip().split(','):
                 item=item.strip()
                 if item in {':root','[data-theme="light"]'}:
