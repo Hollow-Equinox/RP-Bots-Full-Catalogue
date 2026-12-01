@@ -208,5 +208,33 @@
     ],
     "no_lorebook_content_changed": true,
     "note": "Entry total is the sum of all 20 Lorebook source/deployment/standalone file copies; Harry Potter standalone files intentionally duplicate content from the branched alternatives."
+  },
+  "genshin_version_7_2_review": {
+    "audited_on": "2026-12-01",
+    "official_update_boundary": "Version 7.2 — Hour of Ruin (4 November 2026)",
+    "universal_entries": 261,
+    "story_card_universal_entries": 261,
+    "rpg_card_total_entries": 425,
+    "rpg_system_entries": 164,
+    "added_entries": [
+      "GI.261 | Starsealed Edict — Event-Exclusive Catalyst",
+      "GI.262 | Version 7.2 World Quest and Meeting Point Unlocks"
+    ],
+    "updated_entry": "GI.174 — Shadow Realm: East of Wingspan Peak (names the two new 7.2 shotguns)",
+    "coverage_rechecked": [
+      "Wavebinder",
+      "Chimeric Skorp and Chimeric Crocohoof",
+      "Icebound Reflection",
+      "Version 7.2 Local Legends",
+      "Mitya and Valeriy",
+      "Novokitezhgrad and Wingspan Peak"
+    ],
+    "identifier_gap": {
+      "id": "GI.259",
+      "status": "Pre-existing unassigned gap retained from the 27 November 2026 canonical 259-entry snapshot; no speculative source or card entry created."
+    },
+    "official_source": "https://genshin.hoyoverse.com/en/news/detail/167187",
+    "story_rpg_parity_checked": true,
+    "system_lorebook_unchanged": true
   }
 }
