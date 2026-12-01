@@ -113,12 +113,12 @@ Serif
 **Lorebook summary** (`char_book_summary`; maximum 600 characters)
 
 ```text
-Factual Teyvat reference with 259 entries: the Seven Nations, Nod-Krai and Snezhnaya; the seven elements, Visions, Archons and Gnoses; ancient history and Khaenri’ah; factions, institutions, named characters, regions, creatures and timeline boundaries. Campaign date and quest progress remain user-selected.
+Factual Teyvat reference with 261 entries: the Seven Nations, Nod-Krai and Snezhnaya; the seven elements, Visions, Archons and Gnoses; ancient history and Khaenri’ah; factions, institutions, named characters, regions, creatures and timeline boundaries. Campaign date and quest progress remain user-selected.
 ```
 
 ### Branched/source architecture
 
-- `Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json` — 259 entries — Factual Teyvat setting, character, faction, region and chronology reference.
+- `Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json` — 261 entries — Factual Teyvat setting, character, faction, region and chronology reference.
 
 **Attachment rule**
 
