@@ -56,7 +56,20 @@
         "Bot Setup/Creator Notes/Where Winds Meet RPG.html"
       ]
     },
-    "registered_zip_archives": []
+    "registered_zip_archives": [],
+    "dandy_world_source_lorebooks": {
+      "total": 2,
+      "story": {
+        "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
+        "entries": 157
+      },
+      "rpg_system": {
+        "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
+        "entries": 146
+      },
+      "deployed_card": false,
+      "studio_setup_pack": false
+    }
   },
   "source_level_checks": {
     "all_13_cards_json_parsed": true,
@@ -81,7 +94,25 @@
     "wwm_dedicated_mirror_files_checked": 4,
     "wwm_dedicated_mirror_exact_matches": 4,
     "wwm_user_sided_master_characters": 49223,
-    "wwm_private_player_start_profile_is_user_side_only": true
+    "wwm_private_player_start_profile_is_user_side_only": true,
+    "dandy_world": {
+      "story_entries": 157,
+      "rpg_system_entries": 146,
+      "manifest_entry_counts_match": true,
+      "latest_documented_patch": "1.0.8 (25 November 2026; details TBA)",
+      "latest_unclassified_build": {
+        "date": "2026-12-01",
+        "time_utc": "01:58",
+        "public_patch_notes_available": false,
+        "mechanics_inferred": false
+      },
+      "status": "Source-only; no deployment card or Studio pack"
+    },
+    "creator_notes_html_parity": {
+      "checked": 7,
+      "exact_matches": 7,
+      "failed": 0
+    }
   },
   "franchise_themes": {
     "total": 5,
@@ -120,7 +151,7 @@
     "live_studio_configuration_checked": false,
     "runtime_model_playtest_performed": false,
     "binary_docx_copies_synced_with_docx_txt_companions": false,
-    "notes": "This report reflects direct repository content inspection and consistency checks. It does not claim that GoonPAI has imported the current cards/Lorebooks or that runtime models have passed playtests. Binary DOCX copies remain an identified documentation-sync item."
+    "notes": "Direct source review reconfirmed all thirteen current cards and their prompt-source relationships, all seven RPG Creator's Notes HTML/card pairs, five mirrored franchise themes, and the Dandy source-only count/version boundary. The Dandy 1 December Roblox build is recorded without inferred content. Full Python release QA is still not executed here; no live GoonPAI import/runtime test is claimed. Binary DOCX copies remain the only manifest-listed documentation-sync item."
   },
   "supersedes_previous_snapshot": {
     "date": "2026-11-30",
