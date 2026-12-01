@@ -1,133 +1,130 @@
 {
-  "wwm_rpg_system_entries": 226,
-  "wwm_universal_entries": 209,
-  "wwm_system_ids_unique": true,
-  "wwm_system_insertion_orders_unique": true,
-  "wwm_internal_revision_label_hits": 0,
-  "wwm_universal_internal_revision_label_hits": 0,
-  "wwm_prompt_internal_revision_label_hits": 0,
-  "wwm_prompt_scans": {
-    "WWM.RPG Bot Behavior Prompt.docx": 0,
-    "WWM.User-Sided RPG Master Behavior Prompt.docx": 0,
-    "WWM.User-Sided RPG Master Behavior Prompt.docx.txt": 0
+  "report_date": "2026-12-01",
+  "report_type": "live-repository source-level audit",
+  "status": "Updated source snapshot. It is not a full execution of the Python release QA script and is not a live GoonPAI import/runtime test.",
+  "main_repository": "Hollow-Equinox/RP-Bots-Full-Catalogue",
+  "current_inventory": {
+    "files": 95,
+    "manifest_files_inventory_count": 95,
+    "character_card_v2_exports": {
+      "total": 13,
+      "story": 6,
+      "rpg": 7,
+      "paths": [
+        "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
+        "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
+        "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
+        "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
+        "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
+        "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — Story.json",
+        "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — RPG.json",
+        "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
+        "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
+        "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
+        "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
+        "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
+        "Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json"
+      ]
+    },
+    "studio_setup_packs": {
+      "total": 13,
+      "keys": [
+        "Genshin_Story",
+        "Genshin_RPG",
+        "HP_1991_Story",
+        "HP_1991_RPG",
+        "HP_1890_Story",
+        "HP_1890_RPG",
+        "HP_Hybrid_Story",
+        "HP_Hybrid_RPG",
+        "JJK_Story",
+        "JJK_RPG",
+        "MHA_Story",
+        "MHA_RPG",
+        "WWM_RPG"
+      ]
+    },
+    "creator_notes_html": {
+      "total": 7,
+      "paths": [
+        "Bot Setup/Creator Notes/Genshin Impact RPG.html",
+        "Bot Setup/Creator Notes/Harry Potter 1991 RPG.html",
+        "Bot Setup/Creator Notes/Harry Potter Hybrid 1991 RPG.html",
+        "Bot Setup/Creator Notes/Hogwarts Legacy 1890 RPG.html",
+        "Bot Setup/Creator Notes/Jujutsu Kaisen RPG.html",
+        "Bot Setup/Creator Notes/My Hero Academia RPG.html",
+        "Bot Setup/Creator Notes/Where Winds Meet RPG.html"
+      ]
+    },
+    "registered_zip_archives": []
   },
-  "project_master_docs_internal_revision_label_hits": {
-    "RPG File Creation Master Instructions.docx": 0,
-    "RPG File Creation Master Instructions.docx.txt": 0,
-    "GoonPAI Bot Creation Master Instructions.docx": 0,
-    "GoonPAI Bot Creation Master Instructions.docx.txt": 0,
-    "RPG Private Source and Dependency Mapping.docx": 0,
-    "RPG Project Release Notes.docx": 0,
-    "RPG Project Release Notes.docx.txt": 0,
-    "Project Naming Policy.txt": 0
+  "source_level_checks": {
+    "all_13_cards_json_parsed": true,
+    "alternate_greetings_per_card": 9,
+    "char_placeholder_in_greetings_or_example_dialogue": false,
+    "card_field_length_targets_passed": true,
+    "deployed_system_prompts_within_28000_character_window": true,
+    "behaviour_prompt_source_embedding": {
+      "checked_cards": 13,
+      "matched_cards": 13,
+      "wwm_uses_required_lorebook_header_then_bot_prompt_suffix": true
+    },
+    "private_player_profile_leaks_in_bot_cards": 0,
+    "stray_editing_marker_hits": 0,
+    "hp_1991_non_hybrid_system_entries": 160,
+    "hp_1991_ancient_magic_or_ancient_mana_or_am_attunement_hits": 0,
+    "hp_1890_hybrid_shared_system_entries": 185,
+    "wwm_rpg_system_entries": 226,
+    "wwm_universal_entries": 209,
+    "wwm_active_lorebook_attachments": 2,
+    "wwm_embedded_portability_snapshot_entries": 435,
+    "wwm_dedicated_mirror_files_checked": 4,
+    "wwm_dedicated_mirror_exact_matches": 4,
+    "wwm_user_sided_master_characters": 49223,
+    "wwm_private_player_start_profile_is_user_side_only": true
   },
-  "current_character_cards": 12,
-  "character_card_internal_revision_label_hits": 0,
-  "character_cards": [
-    {
-      "file": "Genshin Impact — RPG.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "Genshin Impact — Story.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "Harry Potter 1991 — RPG.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "Harry Potter 1991 — Story.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "Harry Potter Hybrid 1991 — RPG.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "Harry Potter Hybrid 1991 — Story.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "Hogwarts Legacy 1890 — RPG.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "Hogwarts Legacy 1890 — Story.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "Jujutsu Kaisen — RPG.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "Jujutsu Kaisen — Story.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "My Hero Academia — RPG.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    },
-    {
-      "file": "My Hero Academia — Story.json",
-      "valid_json": true,
-      "internal_revision_labels": 0
-    }
-  ],
-  "active_filename_internal_revision_label_hits": [],
-  "historical_cleanup_occurrences_removed_from_six_rpg_cards": 468,
-  "solo_mode_progression_snapshot": {
-    "solo_mode_level_unlocked_up_to": 19,
-    "character_level_cap": 100,
-    "gear_level_cap": 100,
-    "applies_to": "factual game mechanics content, not project asset versioning"
+  "franchise_themes": {
+    "total": 5,
+    "keys": [
+      "my_hero_academia",
+      "jujutsu_kaisen",
+      "genshin_impact",
+      "where_winds_meet",
+      "harry_potter"
+    ],
+    "main_echo_css_copies_identical": 5,
+    "all_13_setup_packs_reference_the_shared_franchise_theme": true,
+    "dark_and_light_palettes": true,
+    "wcag_normal_text_threshold": 4.5,
+    "wcag_large_heading_threshold": 3,
+    "all_ten_franchise_mode_palettes_passed_direct_contrast_checks": true,
+    "publicly_packaged_unverified_background_images": 0,
+    "wwm_light_muted_text_adjusted": true,
+    "wwm_large_headings_use_gold_token": true
   },
-  "wwm_source_bundle_integrity_ok": true,
-  "wwm_source_bundle_internal_revision_label_hits": {
-    "WWM/Behavior Prompts/WWM.RPG Bot Behavior Prompt.docx": 0,
-    "WWM/Behavior Prompts/WWM.RPG Bot Behavior Prompt.docx.txt": 0,
-    "WWM/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.docx": 0,
-    "WWM/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.docx.txt": 0,
-    "WWM/Deployment Lorebooks/WWM.RPG System Lorebook.json": 0,
-    "WWM/Deployment Lorebooks/WWM.Universal Lorebook.json": 0
+  "studio_rules": {
+    "tag_slot_limit": 12,
+    "rpg_reserved_final_tags": [
+      "RPG",
+      "Game"
+    ],
+    "rpg_packs_follow_reserved_tag_order": true,
+    "story_packs_leave_rpg_reserved_slots_unused": true,
+    "soundcloud_links_present_in_12_packs": true,
+    "wwm_soundcloud_field": "intentionally blank pending verification of an actual SoundCloud upload"
   },
-  "import_archive_integrity_ok": true,
-  "import_archive_files": [
-    "Genshin Impact — RPG.json",
-    "Genshin Impact — Story.json",
-    "Harry Potter 1991 — RPG.json",
-    "Harry Potter 1991 — Story.json",
-    "Harry Potter Hybrid 1991 — RPG.json",
-    "Harry Potter Hybrid 1991 — Story.json",
-    "Hogwarts Legacy 1890 — RPG.json",
-    "Hogwarts Legacy 1890 — Story.json",
-    "Jujutsu Kaisen — RPG.json",
-    "Jujutsu Kaisen — Story.json",
-    "My Hero Academia — RPG.json",
-    "My Hero Academia — Story.json"
-  ],
-  "live_imports_performed": false,
-  "runtime_tests_performed": false,
-  "notes": [
-    "Project asset revision/model labels are prohibited in active names, titles, metadata and embedded content.",
-    "Factual game patch/version references are retained only where needed to identify the mechanics snapshot; they are not project asset revisions.",
-    "No live GoonPAI imports, Studio configuration checks or runtime playtests were performed."
-  ],
-  "final_zip_internal_revision_label_hits": {
-    "WWM_RPG_Source_Bundle.zip": [],
-    "RP_Bot_Imports_Audited.zip": [],
-    "RPG_Project_Documentation.zip": []
+  "integrity_and_test_boundaries": {
+    "main_manifest_sha256_sidecar_present": true,
+    "full_python_release_qa_script_executed": false,
+    "live_goonpai_import_performed": false,
+    "live_studio_configuration_checked": false,
+    "runtime_model_playtest_performed": false,
+    "binary_docx_copies_synced_with_docx_txt_companions": false,
+    "notes": "This report reflects direct repository content inspection and consistency checks. It does not claim that GoonPAI has imported the current cards/Lorebooks or that runtime models have passed playtests. Binary DOCX copies remain an identified documentation-sync item."
   },
-  "all_final_zips_integrity_ok": true
+  "supersedes_previous_snapshot": {
+    "date": "2026-11-30",
+    "previous_card_count": 12,
+    "reason": "The previous snapshot predates the WWM card/setup pack and did not reflect the 13-card deployment inventory."
+  }
 }
