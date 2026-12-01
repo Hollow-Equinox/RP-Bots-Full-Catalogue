@@ -443,6 +443,23 @@ if wwm_system_path.exists() and wwm_universal_path.exists():
 else:
     check(False, 'Both WWM source Lorebooks exist')
 
+# Where Winds Meet shared chat theme — standalone presentation asset.
+wwm_theme_rel=manifest_data.get('chat_themes',{}).get('themes',{}).get('where_winds_meet',{}).get('css_path','')
+if wwm_theme_rel:
+    wwm_theme_path=ROOT/wwm_theme_rel
+    if wwm_theme_path.exists():
+        wwm_css=wwm_theme_path.read_text(encoding='utf-8')
+        check(len(wwm_css)<20000, 'WWM chat theme stays below the 20,000-character limit', str(len(wwm_css)))
+        check(':root {' in wwm_css and '[data-theme="light"] {' in wwm_css, 'WWM chat theme defines dark and light palettes')
+        check(not re.search(r'url\\s*\\(|@import|@font-face|@media',wwm_css,re.I), 'WWM chat theme contains no URL or prohibited external/unsupported CSS directives')
+        wwm_setup_rel=manifest_data.get('studio_setup_packs',{}).get('WWM_RPG','')
+        wwm_setup_text=(ROOT/wwm_setup_rel).read_text(encoding='utf-8') if wwm_setup_rel and (ROOT/wwm_setup_rel).exists() else ''
+        check(wwm_theme_rel in wwm_setup_text, 'WWM Studio setup pack identifies the shared chat stylesheet')
+    else:
+        check(False, 'WWM shared chat stylesheet exists', wwm_theme_rel)
+else:
+    check(False, 'WWM shared chat stylesheet is registered in the project manifest')
+
 # Harry Potter RPG campaigns use distinct mechanics loads: safe 1991 versus full 1890/Hybrid.
 hp_1991_system_path=ROOT/'Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json'
 if hp_1991_system_path.exists():
