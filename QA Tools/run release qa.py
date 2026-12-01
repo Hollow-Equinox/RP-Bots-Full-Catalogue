@@ -676,6 +676,17 @@ for card_path in hp_cards:
         check('Ancient Magic Ability' in prompt and 'complete Ancient Magic' in prompt, f'{card_path.name} retains its setting-eligible special-system guidance')
         check('24d' in prompt or 'ability–mastery interaction' in prompt.lower(), f'{card_path.name} recognises the full System interaction matrix')
 
+# User-sided source masters are not presumed to be paste-ready deployment prompts.
+user_side_audit=manifest_data.get('user_side_master_prompt_audit',{})
+check(int(user_side_audit.get('storage_limit_characters',-1))==120000, 'User-side storage limit recorded as 120,000 characters')
+check(user_side_audit.get('user_side_effective_reading_window_characters') is None, 'Unverified user-side effective reading window is not guessed')
+for user_master in user_side_audit.get('source_masters',[]):
+    user_master_path=ROOT/user_master.get('path','')
+    if user_master_path.exists():
+        user_master_text=user_master_path.read_text(encoding='utf-8-sig')
+        check(len(user_master_text)==int(user_master.get('characters',-1)), f"User-side source master character count: {user_master.get('setting')}", f"{len(user_master_text)} / {user_master.get('characters')}")
+        if len(user_master_text)>120000:
+            check(not user_master.get('storage_fit',False) and 'source/reference master only' in user_master.get('status',''), f"Oversized {user_master.get('setting')} master is not marked paste-ready")
 # Project manifest and checksum.
 manifest=manifest_path; checksum=ROOT/'Project Manifest.sha256'
 if manifest.exists() and checksum.exists():
