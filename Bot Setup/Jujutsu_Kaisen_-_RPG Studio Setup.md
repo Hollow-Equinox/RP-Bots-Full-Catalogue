@@ -98,6 +98,10 @@ Serif
 #83D8D2
 ```
 
+**Franchise chat stylesheet**
+
+`Bots/Jujutsu Kaisen/Chat Theme/JJK.Chat Theme.css` is the single shared Jujutsu Kaisen stylesheet for its Story and RPG bots. It supplies dark and light palettes and remains separate from Character Card V2 imports and Lorebook JSON. The public theme repository contains the identical CSS copy. No background image binary is packaged; use only separately approved artwork with established redistribution rights.
+
 **Creator's Notes typography and presentation**
 
 - Font: Georgia, serif.
