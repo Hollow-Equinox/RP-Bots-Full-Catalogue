@@ -486,6 +486,11 @@ if hp_theme_rel:
 else:
     check(False, 'HP shared franchise chat stylesheet is registered in the project manifest')
 
+# Theme backgrounds are source references only unless a redistribution licence is recorded.
+for image_franchise in ('My Hero Academia', 'Jujutsu Kaisen'):
+    image_dir=ROOT/'Bots'/image_franchise/'Chat Theme'/'Images'
+    image_files=list(image_dir.glob('*')) if image_dir.exists() else []
+    check(not image_files, f'{image_franchise} theme folder contains no unlicensed packaged wallpaper binaries', ', '.join(p.name for p in image_files))
 # Harry Potter RPG campaigns use distinct mechanics loads: safe 1991 versus full 1890/Hybrid.
 hp_1991_system_path=ROOT/'Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json'
 if hp_1991_system_path.exists():
