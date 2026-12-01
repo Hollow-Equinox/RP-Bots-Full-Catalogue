@@ -362,12 +362,12 @@
     {
       "path": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
       "size_bytes": 6999,
-      "git_blob_sha": "8b41c6b9b1d13ed61a06e5ce11436b915d7b52b8"
+      "git_blob_sha": "43f97d69c5ace500e625807930857601ce8215ab"
     },
     {
       "path": "Bot Setup/Genshin_Impact_-_Story Studio Setup.md",
       "size_bytes": 6794,
-      "git_blob_sha": "10f6b13ea3d7da49d893969ba531df90f08aa582"
+      "git_blob_sha": "5e8be8658583bba54a1b2c5a7552f9d7cad54c21"
     },
     {
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx",
@@ -526,18 +526,18 @@
     },
     {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
-      "size_bytes": 384995,
-      "git_blob_sha": "10937b0c23cc05afe2fdbfc98c5b46f1a3fb7404"
+      "size_bytes": 390116,
+      "git_blob_sha": "2252af0c5a43bc38714461614d4e3f581c5971e5"
     },
     {
       "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
-      "size_bytes": 1087043,
-      "git_blob_sha": "74958ec70fda4293a64b259948519638705d8694"
+      "size_bytes": 1092375,
+      "git_blob_sha": "ee24beb76abb413a00d86fb018086530733ff248"
     },
     {
       "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
-      "size_bytes": 441999,
-      "git_blob_sha": "527c12dbb4df5b1379aa07fdf5bd1205633dfe55"
+      "size_bytes": 447331,
+      "git_blob_sha": "dcc489a61352d5104c6358180a1fbdfaa476eeb7"
     },
     {
       "path": "Bots/Harry Potter/Behavior Prompts/HP.1890 RPG Full Behavior Prompt.txt",
@@ -1555,14 +1555,14 @@
     },
     "setting_reference": {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
-      "entries": 259,
+      "entries": 261,
       "intended_for": [
         "Genshin Impact — Story",
         "Genshin Impact — RPG"
       ],
-      "sha256": "067e4722da37c9f2b5f7130fecf3e9de00c927afe7801a8d4f9de8aaf79d10a3",
-      "size_bytes": 384995,
-      "last_verified_on": "2026-11-30"
+      "sha256": "8e495985b5330c418c07b0dd8b71958a6d9f5c540e5a7262e72abc48aa256c9e",
+      "size_bytes": 390116,
+      "last_verified_on": "2026-12-01"
     },
     "shared_mechanics_lorebook": {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json",
@@ -1593,21 +1593,22 @@
       "version_7_2_is_reference_boundary_not_mandatory_start": true
     },
     "entry_counts": {
-      "GI.Universal Lorebook.json": 259,
+      "GI.Universal Lorebook.json": 261,
       "GI.RPG System Lorebook.json": 164
     },
     "file_sha256": {
-      "GI.Universal Lorebook.json": "067e4722da37c9f2b5f7130fecf3e9de00c927afe7801a8d4f9de8aaf79d10a3",
+      "GI.Universal Lorebook.json": "8e495985b5330c418c07b0dd8b71958a6d9f5c540e5a7262e72abc48aa256c9e",
       "GI.RPG System Lorebook.json": "ea7a221f65e1b0a947a445ce3c070743fdef2180da7dae94edbef1df0577e1f1"
     },
     "coverage": {
-      "total_entries": 259,
+      "total_entries": 261,
       "coverage_areas": [
         "Seven Nations, Nod-Krai, elemental foundations and regional institutions",
         "Khaenri'ah dynasties, Five Sinners, Khemia, survivors, curse and Abyss connections",
         "individual named-character profiles across Mondstadt, Liyue, Inazuma, Sumeru, Fontaine and Natlan",
         "Snezhnaya Version 7.2 locations, acts, transport, institutions, characters and enemies",
-        "Archon Quests, World Quests, ancient history, chronology and knowledge boundaries"
+        "Archon Quests, World Quests, ancient history, chronology and knowledge boundaries",
+        "Version 7.2 event-exclusive equipment and exact World Quest/Meeting Point unlock prerequisites"
       ]
     }
   },
@@ -1617,13 +1618,13 @@
     "bots": {
       "Genshin_Story": {
         "name": "Genshin Impact — Story",
-        "path": "Bots/Genshin Impact/Full bot.json exports/Genshin Impact — Story.json",
+        "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
         "attachments": [
           "Genshin Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 259,
-        "universal_lorebook_entries": 259,
+        "character_book_entries": 261,
+        "universal_lorebook_entries": 261,
         "system_prompt_characters": 3747,
         "alternate_greeting_characters": [
           541,
@@ -1670,10 +1671,10 @@
         ],
         "studio_tag_count": 10,
         "studio_tagline": "Open-ended, character-driven Genshin Impact Story Mode. Explore Teyvat, choose your path, and let the world respond.",
-        "studio_lorebook_summary_characters": 368,
+        "studio_lorebook_summary_characters": 307,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 433473,
-        "sha256": "72d7efa7f3e7afa5b990cfd8d8144c4429083f7484d09c4c203933c74a5456ea",
+        "size_bytes": 447331,
+        "sha256": "832216853f6226db5e57fbe0139abbed0629bf87258f1707098d5647c03187a6",
         "image_candidate": {
           "title": "Genshin Impact — character ensemble promotional key visual",
           "source": "https://genshin.hoyoverse.com/ru/news/detail/158020",
@@ -1683,14 +1684,14 @@
       },
       "Genshin_RPG": {
         "name": "Genshin Impact — RPG",
-        "path": "Bots/Genshin Impact/Full bot.json exports/Genshin Impact — RPG.json",
+        "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
         "attachments": [
           "Genshin Impact RPG System Lorebook",
           "Genshin Universal Lorebook"
         ],
         "alternate_greetings": 9,
-        "character_book_entries": 423,
-        "universal_lorebook_entries": 259,
+        "character_book_entries": 425,
+        "universal_lorebook_entries": 261,
         "rpg_system_lorebook_entries": 164,
         "system_prompt_characters": 5516,
         "alternate_greeting_characters": [
@@ -1740,10 +1741,10 @@
         ],
         "studio_tag_count": 12,
         "studio_tagline": "An always-on Genshin Impact RPG. Build your character, master your abilities, and shape Teyvat through play.",
-        "studio_lorebook_summary_characters": 465,
+        "studio_lorebook_summary_characters": 364,
         "studio_settings_status": "Manual Studio values; intentionally excluded from import JSON.",
-        "size_bytes": 1051271,
-        "sha256": "3f45c316c8704a3300b053b07a3ac0a431ee95e4c5ca1adebee5f3b7d108453b",
+        "size_bytes": 1092375,
+        "sha256": "7401837e0243349c9650affc7723b52f9188d26cbddd9edea6731cf0a304e442",
         "image_candidate": {
           "title": "Genshin Impact Version 7.1 — Snezhnaya ensemble key visual",
           "source": "https://prtimes.jp/main/html/rd/p/000000445.000096124.html",
@@ -1754,15 +1755,15 @@
       }
     },
     "story_attachment_rule": "Story receives the Genshin Universal Lorebook only. RPG receives the Genshin Impact RPG System Lorebook and the Genshin Universal Lorebook.",
-    "rpg_character_card_entries": 423
+    "rpg_character_card_entries": 425
   },
   "latest_universal_lorebook_expansion": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "scope": "Current WWM source synchronization and repository cleanup; six RPG Creator's Notes and private player-side starting profiles remain current.",
     "universal_entry_counts": {
       "MHA": 319,
       "JJK": 187,
-      "Genshin": 259,
+      "Genshin": 261,
       "Where_Winds_Meet": 209,
       "Dandys_World": 157
     },
@@ -1776,8 +1777,8 @@
         "rpg": 352
       },
       "Genshin": {
-        "story": 259,
-        "rpg": 423
+        "story": 261,
+        "rpg": 425
       }
     },
     "hp_lorebooks_unchanged": "Harry Potter factual setting-reference sources remain separately maintained; the 1991 non-hybrid RPG card's embedded configuration is explicitly Ancient-Magic-free.",
@@ -1815,7 +1816,8 @@
       "Removed special-system and cross-setting exclusion wording from the 1991 standalone factual master, preserved its 473 entries, and added a QA guard for zero Ancient Magic/Mana/Legacy/Hybrid references.",
       "Removed Hogwarts Legacy-labelled spell/campaign shorthand from the non-hybrid 1991 RPG System and embedded card copy, removed the 1991 RPG Studio comparison note, and added complete source/card/prompt/setup QA for zero special-system and cross-era references.",
       "Removed the temporary transfer note at the user's request; retained durable project status in the Release Notes and Project Manifest.",
-      "Reconciled Lorebook metadata summaries against all current source JSONs: corrected Dandy's World 157/146 entry records and file sizes; refreshed stale GI/JJK/MHA/HP raw SHA-256 values and secondary file-size records. No Lorebook content was changed."
+      "Reconciled Lorebook metadata summaries against all current source JSONs: corrected Dandy's World 157/146 entry records and file sizes; refreshed stale GI/JJK/MHA/HP raw SHA-256 values and secondary file-size records. No Lorebook content was changed.",
+      "Expanded GI Universal to 261 factual entries with official Version 7.2 coverage (Starsealed Edict; World Quest and Meeting Point unlock conditions) and named the two new Shadow Realm shotguns in GI.174. Synced both Genshin Story/RPG embedded Lorebooks and Studio counts; retained the pre-existing GI.259 identifier gap."
     ],
     "documented_differences": [
       "Seven current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1991,18 +1993,18 @@
     "validation": "Static read-back and content checks only; no live GoonPAI import or GLM/Kimi runtime playtest."
   },
   "gi_freshness_audit": {
-    "audited_on": "2026-11-30",
+    "audited_on": "2026-12-01",
     "last_content_update": {
-      "commit": "a62acc5053399b1481e0bc1f0a1d0f065f23dd93",
-      "committed_at_utc": "2026-11-27T14:39:44Z"
+      "commit": "796ebb28947e2ebfa1ab58d9cdbdc9596c38cd13",
+      "committed_at_utc": "2026-12-01"
     },
     "source": {
       "path": "Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json",
-      "entries": 259,
+      "entries": 261,
       "version_boundary": "Version 7.2 (4 November 2026)",
-      "source_sha256": "e5ad5dae2b69b61292c2e618f7397b4433eb5ef5b0bdae7e4a60d81421d5f691"
+      "source_sha256": "8e495985b5330c418c07b0dd8b71958a6d9f5c540e5a7262e72abc48aa256c9e"
     },
-    "result": "No additional official in-game setting or story content requiring a Lorebook entry was found after the 27 November content update.",
+    "result": "Official Version 7.2 patch facts were reconciled into the 1 December source: two new factual entries document Starsealed Edict and the exact World Quest/Meeting Point unlock gates; GI.174 also names the two new Shadow Realm shotguns. Existing Wavebinder, Chimeric Monsters, Icebound Reflection and Local Legend coverage was retained.",
     "reviewed_official_publications": [
       {
         "title": "The Miliastra Wonderland: Moments to Treasure web event",
@@ -2039,20 +2041,26 @@
         "date": "2026-11-22",
         "url": "https://genshin.hoyoverse.com/en/news/detail/167398",
         "decision": "Substantive character-story material already represented in GI.247–248."
+      },
+      {
+        "title": "Version 7.2 Update Details — Hour of Ruin (rechecked 1 December)",
+        "date": "2026-11-04",
+        "url": "https://genshin.hoyoverse.com/en/news/detail/167187",
+        "decision": "Primary source for Starsealed Edict's Event Wish classification and effect text, the two new Third-Person Shooter shotguns and their World Quest acquisition category, the Version 7.2 World Quest unlock gate, and exact Teplo Oasis/Royal Railway Transport Bureau Meeting Point prerequisites."
       }
     ],
     "id_integrity": {
-      "entry_count": 259,
+      "entry_count": 261,
       "unique_ids": true,
       "minimum_id": "GI.001",
-      "maximum_id": "GI.260",
+      "maximum_id": "GI.262",
       "missing_ids": [
         "GI.259"
       ],
       "duplicate_ids": [],
-      "action": "Preserved all existing IDs; no speculative entry was created for the unused identifier."
+      "action": "Retained the pre-existing unassigned GI.259 identifier gap, already present in the 27 November 2026 canonical 259-entry snapshot. No matching source record or card copy exists; the gap is not filled speculatively. New factual additions continue at GI.261 and GI.262."
     },
-    "deployment_effect": "No Universal Lorebook content or Genshin Story/RPG card copies changed; no synchronization was needed."
+    "deployment_effect": "GI.261 and GI.262 plus the GI.174 firearm detail were synchronized to both Story and RPG Character Cards; both Studio setup packs and manifest counts were updated. The separate 164-entry RPG System Lorebook and Story/RPG attachment boundaries are unchanged."
   },
   "player_profile_static_qa": {
     "completed": "2026-11-30",
