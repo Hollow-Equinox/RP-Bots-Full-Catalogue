@@ -99,6 +99,10 @@ Serif
 #4F9DCE
 ```
 
+**Franchise chat stylesheet**
+
+`Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css` is the single shared My Hero Academia stylesheet for its Story and RPG bots. It supplies dark and light palettes and remains separate from Character Card V2 imports and Lorebook JSON. The public theme repository contains the identical CSS copy. No background image binary is packaged; use only separately approved artwork with established redistribution rights.
+
 **Creator's Notes typography and presentation**
 
 - Font: Georgia, serif.
