@@ -464,8 +464,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 65705,
-      "git_blob_sha": "efaaed16aa29f1a194eb4b3a72c26f2b12841ad7"
+      "size_bytes": 66729,
+      "git_blob_sha": "5c105c44525cff2463150b9951a2c85434efc555"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -754,8 +754,8 @@
     },
     {
       "path": "Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css",
-      "size_bytes": 6579,
-      "git_blob_sha": "b428fe9b60b3af36d8a73b2a7569458d6c8262b0"
+      "size_bytes": 6737,
+      "git_blob_sha": "abdc14cef1d40fdb9ea5b7071b1b8b371723aa28"
     },
     {
       "path": "Bots/Where Winds Meet/Deployment Lorebooks/WWM.RPG System Lorebook.json",
@@ -779,8 +779,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 56079,
-      "git_blob_sha": "fa9eb00806ed1ed283fc3aa471e6181c8ca84bfb"
+      "size_bytes": 55767,
+      "git_blob_sha": "0d435446b5242e42ea3e1ad8c5782f43875bf426"
     },
     {
       "path": "QA Tools/Static_QA.json",
@@ -1238,7 +1238,8 @@
             "status": "Free with attribution according to source page; image contains title/name labels and requires visible credit."
           }
         ],
-        "image_generation": "Not used; theme images must be existing sourced artwork unless the user explicitly requests generated artwork."
+        "image_generation": "Not used; theme images must be existing sourced artwork unless the user explicitly requests generated artwork.",
+        "heading_text_token": "color-accent"
       },
       "jujutsu_kaisen": {
         "franchise": "Jujutsu Kaisen",
@@ -1264,7 +1265,8 @@
             "status": "Selected source; image binary is not included in this release."
           }
         ],
-        "image_generation": "Not used; selected artwork is existing sourced artwork."
+        "image_generation": "Not used; selected artwork is existing sourced artwork.",
+        "heading_text_token": "color-accent"
       },
       "genshin_impact": {
         "franchise": "Genshin Impact",
@@ -1291,7 +1293,8 @@
             "status": "Official Version 7.1 promotional artwork candidate; image binary is not packaged."
           }
         ],
-        "image_generation": "Not used; existing promotional artwork candidates only. No image binary packaged."
+        "image_generation": "Not used; existing promotional artwork candidates only. No image binary packaged.",
+        "heading_text_token": "color-accent"
       },
       "where_winds_meet": {
         "franchise": "Where Winds Meet",
@@ -1309,7 +1312,8 @@
             "status": "Manual source reference only; image binary is not redistributed because redistribution permission was not established."
           }
         ],
-        "image_generation": "Not used; existing official key-art reference only."
+        "image_generation": "Not used; existing official key-art reference only.",
+        "heading_text_token": "color-mint"
       },
       "harry_potter": {
         "franchise": "Harry Potter",
@@ -1325,7 +1329,8 @@
         "palette": "Midnight blue, antique gold, parchment and muted slate; one shared theme across all three timelines and both bot roles.",
         "background_images_packaged": [],
         "background_image_candidates": [],
-        "image_generation": "Not used; no wallpaper image was packaged."
+        "image_generation": "Not used; no wallpaper image was packaged.",
+        "heading_text_token": "color-accent"
       }
     },
     "image_policy_note": "No background image binaries are packaged in the public theme repositories because redistribution permission was not established. Source-only candidates and credits remain in this manifest; CSS themes remain complete without image assets."
@@ -1798,7 +1803,8 @@
       "Synchronized the dedicated WWM user-sided master prompt with the current main-catalogue copy, restoring the private Player Character-only high-power starting profile to the mirror; all four WWM prompt/lorebook sources now match by exact blob SHA.",
       "Updated the Studio setup index with all five shared franchise CSS theme paths and clarified the verified-SoundCloud exception for Where Winds Meet — RPG in the master bot-creation instructions.",
       "Verified byte-for-byte parity for all five franchise themes between the main catalogue and Echo repository; linked the shared theme from all thirteen bot setup packs and added cross-franchise CSS integrity checks.",
-      "Verified byte-for-byte parity for all five franchise themes between the main catalogue and Echo repository; linked the shared theme from all thirteen bot setup packs and added cross-franchise CSS integrity checks."
+      "Verified byte-for-byte parity for all five franchise themes between the main catalogue and Echo repository; linked the shared theme from all thirteen bot setup packs and added cross-franchise CSS integrity checks.",
+      "Completed WCAG contrast sanity checks for all five dark/light themes; corrected WWM light muted text and large heading color, synchronized the CSS mirror, and added normal-text/large-heading contrast checks to release QA."
     ],
     "documented_differences": [
       "Seven current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1913,7 +1919,7 @@
     ],
     "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 1 December 2026. The 1 December HP 1991 period-safety correction is recorded in the release notes and master manifest. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed. The Where Winds Meet shared dark/light chat theme CSS was added on 1 December 2026; no background image was redistributed. A single shared Harry Potter dark/light franchise theme was added on 1 December 2026 and referenced from all six HP Studio setup packs; no wallpaper images were packaged. On 1 December 2026, unverified MHA/JJK image binaries were removed from the public theme repositories; source references remain in the manifest and no background image is treated as packaged. The Studio Setup Packs index now lists all five shared franchise CSS themes, and the master creation instructions document the no-verified-SoundCloud WWM exception. All five shared franchise CSS files are synchronized across the main catalogue and Echo theme repository. All thirteen bot-specific Studio setup packs now link to the correct franchise stylesheet, and all-theme structural checks are present in release QA. All five shared franchise CSS files are synchronized across the main catalogue and Echo theme repository. All thirteen bot-specific Studio setup packs now link to the correct franchise stylesheet, and all-theme structural checks are present in release QA."
+    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 1 December 2026. The 1 December HP 1991 period-safety correction is recorded in the release notes and master manifest. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed. The Where Winds Meet shared dark/light chat theme CSS was added on 1 December 2026; no background image was redistributed. A single shared Harry Potter dark/light franchise theme was added on 1 December 2026 and referenced from all six HP Studio setup packs; no wallpaper images were packaged. On 1 December 2026, unverified MHA/JJK image binaries were removed from the public theme repositories; source references remain in the manifest and no background image is treated as packaged. The Studio Setup Packs index now lists all five shared franchise CSS themes, and the master creation instructions document the no-verified-SoundCloud WWM exception. All five shared franchise CSS files are synchronized across the main catalogue and Echo theme repository. All thirteen bot-specific Studio setup packs now link to the correct franchise stylesheet, and all-theme structural checks are present in release QA. All five shared franchise CSS files are synchronized across the main catalogue and Echo theme repository. All thirteen bot-specific Studio setup packs now link to the correct franchise stylesheet, and all-theme structural checks are present in release QA. Theme heading color tokens are now explicit in the manifest, and release QA verifies normal text at 4.5:1 and large headings at 3:1 in both modes for all five franchise themes. WWM's light muted text and dark-surface heading colors were adjusted to meet those thresholds."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
