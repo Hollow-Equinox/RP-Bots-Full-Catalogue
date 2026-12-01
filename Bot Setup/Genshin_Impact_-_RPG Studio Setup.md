@@ -115,13 +115,13 @@ Serif
 **Lorebook summary** (`char_book_summary`; maximum 600 characters)
 
 ```text
-Combined 423-entry deployment: the 164-entry Genshin RPG System governs character creation, stats, progression, elemental mechanics, combat, equipment, recovery, quests, NPCs and campaign state. The 259-entry Genshin Universal Lorebook supplies factual Teyvat setting, characters, factions, locations and chronology. Universal facts do not grant ability ownership.
+Combined 425-entry deployment: the 164-entry Genshin RPG System governs character creation, stats, progression, elemental mechanics, combat, equipment, recovery, quests, NPCs and campaign state. The 261-entry Genshin Universal Lorebook supplies factual Teyvat setting, characters, factions, locations and chronology. Universal facts do not grant ability ownership.
 ```
 
 ### Branched/source architecture
 
 - `Bots/Genshin Impact/Deployment Lorebooks/GI.RPG System Lorebook.json` — 164 entries — Executable RPG mechanics and canonical character state.
-- `Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json` — 259 entries — Factual Teyvat setting, character, faction, region and chronology reference.
+- `Bots/Genshin Impact/Deployment Lorebooks/GI.Universal Lorebook.json` — 261 entries — Factual Teyvat setting, character, faction, region and chronology reference.
 
 **Attachment rule**
 
