@@ -1,3 +1,13 @@
+# 1 December 2026 — Genshin Impact Version 7.2 factual reference completion
+
+Rechecked the official Version 7.2 "Hour of Ruin" update details against the current GI Universal Lorebook. Existing coverage for Wavebinder, Chimeric Skorp/Crocohoof, Icebound Reflection, the three new Local Legends, Mitya/Valeriy and the new Snezhnayan areas was retained. Added GI.261 for Starsealed Edict with its Event Wish classification and published effect interactions, and GI.262 for the exact World Quest/Meeting Point unlock gates. Updated GI.174 to name Sosruko's Flame and Apsat's Mountain Hunt as the two new Third-Person Shooter shotguns, preserving their separate mode/inventory boundary.
+
+Synced the 261-entry Universal Lorebook into the Story card (261 total Character Book entries) and RPG card (425 total: 261 Universal + 164 RPG System). Updated both Studio setup summaries, nested manifest counts/byte sizes/raw SHA-256 values, and the Genshin freshness audit. The 164-entry RPG System Lorebook was not changed.
+
+The GI.259 identifier remains an unassigned gap already present in the 27 November 2026 canonical 259-entry snapshot: the last pre-existing record was GI.258, followed by GI.260, and no GI.259 source/card record exists. It was not filled speculatively; the two new verified records continue at GI.261 and GI.262. Static QA now checks the gap, the new entries, and all 261 Universal entry names/content/keys against both embedded card copies.
+
+Primary source: https://genshin.hoyoverse.com/en/news/detail/167187 (Version 7.2 Update Details, 4 November 2026). No live GoonPAI import or runtime model test was performed.
+
 # 1 December 2026 — Lorebook source metadata reconciliation
 
 Audited all 20 Lorebook JSON source/deployment/standalone files. All parse successfully; all entry names are unique within each file, no duplicate entry IDs were found, and all 20 actual UTF-8 byte sizes match the main manifest inventory. Across these source/alternative files there are 4,943 entry copies; Harry Potter branched and standalone files intentionally include alternative/overlapping copies and must not be added together as one attachment set.
