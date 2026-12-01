@@ -483,13 +483,12 @@ The user’s current platform observation is that GoonPAI bots effectively read 
 bot-side custom prompt context. Treat this as the operational deployment window and keep the bot-facing prompt within it.
 Statically count the exact field text and leave a safety margin; never rely on material after that boundary.
 
-The user-side custom-prompt master is a separate, fuller behaviour layer intended for the external API user-side context.
-The user reports a 120,000-character capacity there. Keep it as a distinct source deliverable, use its larger space for
-expanded user-side controls and policy, and do not truncate or rewrite it to fit the bot-side window.
-
-Do not apply the 28,000-character bot-side window to the user’s own custom-prompt master. The user has stated that the
-external API user-side custom-prompt capacity is 120,000 characters. Use the limit of the actual user-side surface, and keep
-user-side master files separate from GoonPAI card fields.
+The full user-sided master is the player's complete source/reference behaviour layer for external-API user-side context.
+The user reports a 120,000-character storage limit for that field. The GoonPAI bot-side 28,000-character effective-reading
+window applies only to bot-side prompt fields and must not be attributed to user-side context. A full user-sided source master
+that exceeds 120,000 characters is not paste-ready: preserve it intact and create a separately identified deployment-ready
+user-side derivative within 120,000 characters before using the field. Never truncate the master arbitrarily or claim an
+unverified user-side effective reading window. Keep user-side masters separate from GoonPAI card fields.
 
 Never paste the complete long user-sided master into a GoonPAI bot field as a substitute for the bot-facing derivative. The
 bot prompt must be purpose-written, self-contained, correctly scoped to the bot’s fixed Story or RPG identity, and must not
