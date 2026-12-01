@@ -83,6 +83,17 @@ if dw_story_path.exists():
     check('1 December 2026 at 01:58 UTC' in dw_patch.get('content','') and 'no public patch notes' in dw_patch.get('content',''), 'Dandy Story patch-history entry records the unclassified 1 December build')
 else:
     check(False, 'Dandy Story Lorebook exists')
+# The 1991 standalone HP setting master is self-contained and contains no cross-setting special-system references.
+hp_1991_standalone_rel='Bots/Harry Potter/Standalone Master Lorebooks/HP.Original Timeline (1991) Standalone Master Lorebook.json'
+hp_1991_standalone_path=ROOT/hp_1991_standalone_rel
+if hp_1991_standalone_path.exists():
+    hp_1991_standalone=json.loads(hp_1991_standalone_path.read_text(encoding='utf-8-sig'))
+    check(len(hp_1991_standalone)==473, 'HP 1991 standalone master retains 473 entries', str(len(hp_1991_standalone)))
+    hp_1991_standalone_text=json.dumps(hp_1991_standalone,ensure_ascii=False)
+    check(not re.search(r'ancient magic|ancient mana|hogwarts legacy|hybrid timeline',hp_1991_standalone_text,re.I), 'HP 1991 standalone master contains no special-system or cross-setting references')
+else:
+    check(False, 'HP 1991 standalone master exists')
+
 # Generic System Lorebook retains its reference indexes.
 ge_sys=ROOT/manifest_data.get('system_lorebooks', {}).get('generic', {}).get('path', 'Bots/Generic/Deployment Lorebooks/Ge.RPG System Lorebook.json')
 if ge_sys.exists():
