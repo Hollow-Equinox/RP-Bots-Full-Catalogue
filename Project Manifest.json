@@ -193,14 +193,18 @@
       "HP.Universal Lorebook.json": "2ea4d365048a23ad79b575315a9a4c1270941b98ae3ac69a8bdb4a7ae6e16ac9",
       "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": "9bf0e851a67e28a0962732e210596be6bd595f6117c1ae131c69c79ce9a4b7af",
       "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": "21fa9486ab07ab91f9dddc2d40a4b9f9e43152e0d7afe23ef1e26b041228d370",
-      "HP.Original Timeline (1991) Standalone Master Lorebook.json": "b2d7d2f4a1570da94ed540204216b16575f1dce33603bdd96e378609476a89e9"
+      "HP.Original Timeline (1991) Standalone Master Lorebook.json": "b2d7d2f4a1570da94ed540204216b16575f1dce33603bdd96e378609476a89e9",
+      "HP.1991 RPG System Lorebook.json": "753d7a68dded62d4b1c582d139145b620612441e3941829ae841d2e06dd89c0e"
     },
     "non_hybrid_1991_rpg_variant": {
       "name": "Harry Potter 1991 — RPG",
       "source": "Embedded, campaign-safe mechanics variant in the 1991 Character Card",
       "ancient_magic_references": 0,
       "ancient_mana_references": 0,
-      "rule": "The non-hybrid 1991 configuration contains no Ancient Magic or Ancient Mana references in any bot configuration field."
+      "rule": "The non-hybrid 1991 configuration contains no Ancient Magic, Ancient Mana, or Ancient-Magic-attunement logic.",
+      "system_lorebook_path": "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
+      "system_lorebook_entries": 160,
+      "ancient_magic_attunement_logic_references": 0
     }
   },
   "rpg_bot_loadouts": {
@@ -460,8 +464,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 56801,
-      "git_blob_sha": "60dc312f213b0dce1a7ed5bb616da1275f201e69"
+      "size_bytes": 57796,
+      "git_blob_sha": "5808f27b0d39865546623fa51e55daa5617c4d3b"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -570,8 +574,8 @@
     },
     {
       "path": "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
-      "size_bytes": 609377,
-      "git_blob_sha": "82e053657b54a55bfe6c5c612ab49e9f079bd0f5"
+      "size_bytes": 608974,
+      "git_blob_sha": "d26774c04300d5612627a967e76bea7536a21fc5"
     },
     {
       "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Hogwarts Legacy Timeline (1890) Lorebook.json",
@@ -600,13 +604,13 @@
     },
     {
       "path": "Bots/Harry Potter/Deployment Lorebooks/Lorebook Split Manifest.json",
-      "size_bytes": 6146,
-      "git_blob_sha": "14c24e489f2053b02a0fd7f05786f9ff0b88d49e"
+      "size_bytes": 6437,
+      "git_blob_sha": "dd05d52459504e82a4170593f14066b60aebf69a"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
-      "size_bytes": 1415468,
-      "git_blob_sha": "42bd2bb343c05ec36934bd30c39b9d3f1f9501a9"
+      "size_bytes": 1415065,
+      "git_blob_sha": "cd6edb27af064f5d4db38a01146e6ded79ea8427"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
@@ -785,8 +789,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 44709,
-      "git_blob_sha": "541bae8ce301c5251df15f8706fd6603ec1b403d"
+      "size_bytes": 45008,
+      "git_blob_sha": "716576f89f8346e0e6926529dc0f43a308641dc0"
     },
     {
       "path": "QA Tools/Static_QA.json",
@@ -1761,7 +1765,8 @@
       "Completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card text review in place. Corrected source/deployed System Prompt references, synchronized bot-sided prompt sources, preserved embedded Lorebook sets, and removed a 1991-era professor from the 1890 greeting.",
       "Completed the 30 November Genshin Universal freshness audit against official publications since the 27 November content commit. No qualifying new in-game setting/story facts were found; confirmed the 22 November Zibai/Linnea material was already covered. The 259-entry book and both Genshin card copies were correctly left unchanged.",
       "Completed static QA of all six private user-sided starting profiles. Added the missing WWM-native high-power profile to the WWM user-sided master; confirmed all six are private/one-time and none of the twelve deployed Character Card V2 exports contains a private-profile block.",
-      "Added the Where Winds Meet — RPG Character Card V2 export, its matching standalone Creator's Notes HTML and the thirteenth bot-specific Studio setup pack. The 435-entry embedded portability snapshot preserves the 209-entry Universal and 226-entry System source groups; active Studio attachments remain the two separate source Lorebooks."
+      "Added the Where Winds Meet — RPG Character Card V2 export, its matching standalone Creator's Notes HTML and the thirteenth bot-specific Studio setup pack. The 435-entry embedded portability snapshot preserves the 209-entry Universal and 226-entry System source groups; active Studio attachments remain the two separate source Lorebooks.",
+      "Removed a residual Ancient Magic-attunement regression paragraph from the non-hybrid 1991 RPG System Lorebook and its embedded card copy; preserved the 160-entry source and 629-entry card snapshot, left the shared 1890/Hybrid System unchanged, and strengthened static QA."
     ],
     "documented_differences": [
       "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1876,7 +1881,7 @@
     ],
     "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 30 November 2026. The handoff records thirteen completed bot-specific Studio setup packs, thirteen Character Card V2 exports including Where Winds Meet — RPG, the completed HP 1890/Hybrid card revisions, Genshin Universal freshness audit and six-profile static QA. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed."
+    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 1 December 2026. The 1 December HP 1991 period-safety correction is recorded in the release notes and master manifest. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
@@ -1898,7 +1903,7 @@
     "sync_status": "All four WWM source files are synchronized between the main and dedicated repositories; their Git blob SHAs were verified to match.",
     "character_card_export": "The WWM RPG Character Card V2 export is maintained in the main catalogue only; the dedicated WWM repository remains the four-file lorebook/prompt source mirror."
   },
-  "release_updated_at": "2026-11-30",
+  "release_updated_at": "2026-12-01",
   "hp_rpg_card_review": {
     "completed": "2026-11-30",
     "cards": {
@@ -2052,5 +2057,18 @@
     "attachment_rule": "Attach the two source Lorebooks separately. Do not attach the merged 435-entry character_book portability snapshot as a third Lorebook.",
     "alternate_greetings": 9,
     "theme_song": "Blank until a genuine SoundCloud upload is verified."
+  },
+  "hp_1991_period_safety_correction": {
+    "date": "2026-12-01",
+    "source_path": "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
+    "card_path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
+    "correction": "Removed the residual AM-attunement regression paragraph from HP.152 in the 160-entry 1991-only System Lorebook and its 629-entry embedded card portability snapshot.",
+    "preserved": {
+      "system_entries": 160,
+      "card_entries": 629,
+      "shared_system_entries": 185,
+      "shared_1890_hybrid_system_unchanged": true
+    },
+    "qa": "The release QA now checks for Ancient Magic, Ancient Mana and AM-attunement shorthand in the 1991-only source and deployed card."
   }
 }
