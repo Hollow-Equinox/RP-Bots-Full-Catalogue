@@ -464,8 +464,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 59903,
-      "git_blob_sha": "9c469219575c954382aa5bf3da7ca0c1f9d387f8"
+      "size_bytes": 60553,
+      "git_blob_sha": "d2700b1199c62e2d49a7ca0e7f811adcb8e05368"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -718,21 +718,6 @@
       "git_blob_sha": "844774710908166372d6c13956f596563bff206a"
     },
     {
-      "path": "Bots/My Hero Academia/Chat Theme/Images/1403638.png",
-      "size_bytes": 3257590,
-      "git_blob_sha": "e46ee5834b189942fe45948826722f99259e9f98"
-    },
-    {
-      "path": "Bots/My Hero Academia/Chat Theme/Images/1404555.jpg",
-      "size_bytes": 866672,
-      "git_blob_sha": "19c23921cc876a3a20c928a62086781f71162097"
-    },
-    {
-      "path": "Bots/My Hero Academia/Chat Theme/Images/1405089.jpg",
-      "size_bytes": 3689741,
-      "git_blob_sha": "178ba98cd09a074657a98aed76d4939fed82fdd9"
-    },
-    {
       "path": "Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css",
       "size_bytes": 6662,
       "git_blob_sha": "04b466614bbf83b42015b9d35ce81dd540ee9328"
@@ -794,8 +779,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 47945,
-      "git_blob_sha": "7edb1882f986e1f38c2a172fac269a17fb45355e"
+      "size_bytes": 48389,
+      "git_blob_sha": "cf187950cef4e3b92e40c98a88345d6ce0420091"
     },
     {
       "path": "QA Tools/Static_QA.json",
@@ -1342,7 +1327,8 @@
         "background_image_candidates": [],
         "image_generation": "Not used; no wallpaper image was packaged."
       }
-    }
+    },
+    "image_policy_note": "No background image binaries are packaged in the public theme repositories because redistribution permission was not established. Source-only candidates and credits remain in this manifest; CSS themes remain complete without image assets."
   },
   "jjk_setting_lorebooks": {
     "manifest_type": "JJK factual setting-lorebook architecture",
@@ -1807,7 +1793,8 @@
       "Added the Where Winds Meet — RPG Character Card V2 export, its matching standalone Creator's Notes HTML and the thirteenth bot-specific Studio setup pack. The 435-entry embedded portability snapshot preserves the 209-entry Universal and 226-entry System source groups; active Studio attachments remain the two separate source Lorebooks.",
       "Removed a residual Ancient Magic-attunement regression paragraph from the non-hybrid 1991 RPG System Lorebook and its embedded card copy; preserved the 160-entry source and 629-entry card snapshot, left the shared 1890/Hybrid System unchanged, and strengthened static QA.",
       "Added the shared Where Winds Meet franchise stylesheet in the catalogue and Echo's GoonPAI Chat Themes repository, documented its palette in the WWM Studio setup pack, and registered the asset in the manifest.",
-      "Added the single shared Harry Potter chat theme for all six 1991/1890/Hybrid Story and RPG bots, synchronized it to Echo's GoonPAI Chat Themes, and referenced it from all six setup packs."
+      "Added the single shared Harry Potter chat theme for all six 1991/1890/Hybrid Story and RPG bots, synchronized it to Echo's GoonPAI Chat Themes, and referenced it from all six setup packs.",
+      "Removed three MHA background image binaries from the main catalogue and six MHA/JJK image binaries from the public Echo theme repository because redistribution permission was not documented. Kept source-only image candidates and credits; all CSS themes remain image-independent."
     ],
     "documented_differences": [
       "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1922,13 +1909,13 @@
     ],
     "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 1 December 2026. The 1 December HP 1991 period-safety correction is recorded in the release notes and master manifest. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed. The Where Winds Meet shared dark/light chat theme CSS was added on 1 December 2026; no background image was redistributed. A single shared Harry Potter dark/light franchise theme was added on 1 December 2026 and referenced from all six HP Studio setup packs; no wallpaper images were packaged."
+    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 1 December 2026. The 1 December HP 1991 period-safety correction is recorded in the release notes and master manifest. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed. The Where Winds Meet shared dark/light chat theme CSS was added on 1 December 2026; no background image was redistributed. A single shared Harry Potter dark/light franchise theme was added on 1 December 2026 and referenced from all six HP Studio setup packs; no wallpaper images were packaged. On 1 December 2026, unverified MHA/JJK image binaries were removed from the public theme repositories; source references remain in the manifest and no background image is treated as packaged."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 98,
+  "files_inventory_count": 95,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
