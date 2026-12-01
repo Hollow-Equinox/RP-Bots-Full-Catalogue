@@ -1,3 +1,9 @@
+# 1 December 2026 — Harry Potter shared franchise theme
+
+Added `Bots/Harry Potter/Chat Theme/HP.Chat Theme.css` as the one franchise-wide Harry Potter stylesheet. It is shared by the 1991, Hogwarts Legacy 1890 and Hybrid Story/RPG bots; no timeline-specific or Story/RPG duplicate themes were created. The stylesheet uses midnight blue, antique gold, parchment and muted slate, includes dark and light palettes, and reuses the established GoonPAI theme component structure. The same file is synchronized to `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes/Harry Potter/HP.Chat Theme.css`.
+
+All six HP Studio setup packs now point to the shared stylesheet. No background images were packaged; avatar art remains a separately selected manual Studio field.
+
 # 1 December 2026 — Where Winds Meet franchise theme and repository cleanup
 
 Added `Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css` and synchronized the same stylesheet to `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes/Where Winds Meet/WWM.Chat Theme.css`. This is one franchise-wide theme, not separate Story/RPG styles. It uses the ink/jade/aged-gold palette in the WWM Studio setup sheet, provides dark and light token sets, reuses the established approved GoonPAI component-selector structure, and remains below the 20,000-character theme limit. No background image was packaged; the official Epic Games Store key-art reference remains a manual source because redistribution rights were not established.
