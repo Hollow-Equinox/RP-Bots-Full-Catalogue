@@ -74,8 +74,9 @@
     "dandys_world": {
       "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
       "entries": 146,
-      "size_bytes": 167238,
-      "git_blob_sha": "6501a3d8315e8243e7ec49f132099ad06e9dd807"
+      "size_bytes": 191503,
+      "git_blob_sha": "6501a3d8315e8243e7ec49f132099ad06e9dd807",
+      "sha256": "79b5a617687ec3065ecd219609f5aac8354fc34c13512e6a70466aa99cda34ae"
     }
   },
   "hp_setting_lorebooks": {
@@ -186,13 +187,13 @@
       "HP.Original Timeline (1991) Standalone Master Lorebook.json": 473
     },
     "file_sha256": {
-      "HP.Hogwarts Legacy Timeline (1890) Lorebook.json": "819eb17e616bea505a4de1a138a1a19c55e5c4f21c9bec158f662ddbf52be560",
-      "HP.Original Timeline (1991) Lorebook.json": "f36a3789630bb3ed9af35fc31d6c6a29a7a71319fdd9e849af9c08eb571b66ee",
-      "HP.RPG System Lorebook.json": "58adb19fd54f31292643ef9ab57ff5b34303c18a6e93727d82022cdff145ae13",
-      "HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json": "2f3cd64dd1af9d38d6924a849afa6251522ec6bd8ba10b74d43a53cfda9fe30e",
-      "HP.Universal Lorebook.json": "2ea4d365048a23ad79b575315a9a4c1270941b98ae3ac69a8bdb4a7ae6e16ac9",
-      "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": "9bf0e851a67e28a0962732e210596be6bd595f6117c1ae131c69c79ce9a4b7af",
-      "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": "21fa9486ab07ab91f9dddc2d40a4b9f9e43152e0d7afe23ef1e26b041228d370",
+      "HP.Hogwarts Legacy Timeline (1890) Lorebook.json": "33f49e6be0c45bd4de3cad8936f469d047d09ac3c0f4117df39bc1acb94669bd",
+      "HP.Original Timeline (1991) Lorebook.json": "c60546aa47647db3dba77db3cfcaf19193d0ba1a60ec5314b20fdce8740455cd",
+      "HP.RPG System Lorebook.json": "b605e27ff2b6861308a783b0dfe4d422f9527738fda72d683b3162dff2e26701",
+      "HP.Hybrid Timeline (1991+1890 Bridge) Lorebook.json": "816012250bbb437a4898f275360c0bb92b709a16af55ed036147d2ab2e020282",
+      "HP.Universal Lorebook.json": "2a51b81198fcf14cd873b4236243b0748f8d15e89c8ec54063a167de2fbd1a5b",
+      "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": "45bd9b8722c75b4e897c7231cfff332b6981f936291df53684c68ffb1911e870",
+      "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": "7052e789d84ec50f26ce5f5cdbda98c6c4c9ac8ce4e72e9f3b38a65bc8072092",
       "HP.Original Timeline (1991) Standalone Master Lorebook.json": "1398a75d896779de75442e7619806bda846ddcc458eda56ff7ef7eb0139a6d0f",
       "HP.1991 RPG System Lorebook.json": "981d8bd66533ae6fe24eb56410692795882e33e0f6483acc0e141f3a0c651874"
     },
@@ -819,8 +820,8 @@
         "MHA Story",
         "MHA RPG"
       ],
-      "size_bytes": 617927,
-      "sha256": "4902b4773f5952137829eea53cb4dac441505ffcbc150a0eb66ed34bbaf8fb0c"
+      "size_bytes": 620590,
+      "sha256": "20a33edbecc44416fea78acce52e9e636ad0e4d9b24c84c0425d6e2159cba822"
     },
     "shared_mechanics_lorebook": {
       "path": "Bots/My Hero Academia/Deployment Lorebooks/MHA.RPG System Lorebook.json",
@@ -833,7 +834,9 @@
         "24b Reference Physical Mastery Index",
         "24c Reference Support Equipment Index",
         "MHA Quirk/hero rules and ownership modules"
-      ]
+      ],
+      "size_bytes": 620571,
+      "sha256": "2da99158003bf7a91df6c10c5ddc7ac1042879234375f621e4c746b0e54d201b"
     },
     "bot_loadouts": {
       "MHA_Story": [
@@ -858,8 +861,8 @@
       "MHA.Universal Lorebook.json": 319
     },
     "file_sha256": {
-      "MHA.RPG System Lorebook.json": "b649ad8ed8db8b94cb041e3564ac4f1aaf1c3d43cf093cf15a8457c3a3e0e2e2",
-      "MHA.Universal Lorebook.json": "4902b4773f5952137829eea53cb4dac441505ffcbc150a0eb66ed34bbaf8fb0c"
+      "MHA.RPG System Lorebook.json": "2da99158003bf7a91df6c10c5ddc7ac1042879234375f621e4c746b0e54d201b",
+      "MHA.Universal Lorebook.json": "20a33edbecc44416fea78acce52e9e636ad0e4d9b24c84c0425d6e2159cba822"
     },
     "coverage": {
       "total_entries": 319,
@@ -1367,8 +1370,8 @@
       "attached_to": [
         "Jujutsu Kaisen — RPG"
       ],
-      "sha256": "257816435a391ee8489182278576d6c9aa7135f07a1e70532ef1352c97ac6aa3",
-      "size_bytes": 571130
+      "sha256": "4c1af893fc9dca88995c75afd34d40b049fb0196b2d1e45fdba62f998eba19f1",
+      "size_bytes": 547211
     },
     "bot_loadouts": {
       "JJK_Story": [
@@ -1393,7 +1396,7 @@
     },
     "file_sha256": {
       "JJK.Universal Lorebook.json": "c8f3a78ef96d64997acee8e8782fbf9340fec7b29387fd16830d536017561fab",
-      "JJK.RPG System Lorebook.json": "257816435a391ee8489182278576d6c9aa7135f07a1e70532ef1352c97ac6aa3"
+      "JJK.RPG System Lorebook.json": "4c1af893fc9dca88995c75afd34d40b049fb0196b2d1e45fdba62f998eba19f1"
     },
     "coverage": {
       "total_entries": 187,
@@ -1557,7 +1560,7 @@
         "Genshin Impact — Story",
         "Genshin Impact — RPG"
       ],
-      "sha256": "e5ad5dae2b69b61292c2e618f7397b4433eb5ef5b0bdae7e4a60d81421d5f691",
+      "sha256": "067e4722da37c9f2b5f7130fecf3e9de00c927afe7801a8d4f9de8aaf79d10a3",
       "size_bytes": 384995,
       "last_verified_on": "2026-11-30"
     },
@@ -1567,8 +1570,8 @@
       "attached_to": [
         "Genshin Impact — RPG"
       ],
-      "sha256": "f1e031c05ae8d2088638b749fd1e0ba73752de60a99dc52b01eb86f5aec1678b",
-      "size_bytes": 679607
+      "sha256": "ea7a221f65e1b0a947a445ce3c070743fdef2180da7dae94edbef1df0577e1f1",
+      "size_bytes": 656154
     },
     "bot_loadouts": {
       "Genshin_Story": [
@@ -1594,8 +1597,8 @@
       "GI.RPG System Lorebook.json": 164
     },
     "file_sha256": {
-      "GI.Universal Lorebook.json": "e5ad5dae2b69b61292c2e618f7397b4433eb5ef5b0bdae7e4a60d81421d5f691",
-      "GI.RPG System Lorebook.json": "f1e031c05ae8d2088638b749fd1e0ba73752de60a99dc52b01eb86f5aec1678b"
+      "GI.Universal Lorebook.json": "067e4722da37c9f2b5f7130fecf3e9de00c927afe7801a8d4f9de8aaf79d10a3",
+      "GI.RPG System Lorebook.json": "ea7a221f65e1b0a947a445ce3c070743fdef2180da7dae94edbef1df0577e1f1"
     },
     "coverage": {
       "total_entries": 259,
@@ -1761,7 +1764,7 @@
       "JJK": 187,
       "Genshin": 259,
       "Where_Winds_Meet": 209,
-      "Dandys_World": 156
+      "Dandys_World": 157
     },
     "character_card_entry_counts": {
       "MHA": {
@@ -1811,7 +1814,8 @@
       "Corrected the Dandy's World RPG System Lorebook inventory from the stale 34-entry manifest count to 146, recorded the 157-entry factual Story Lorebook, and logged the 1 December 2026 unclassified Roblox build without inferring patch mechanics.",
       "Removed special-system and cross-setting exclusion wording from the 1991 standalone factual master, preserved its 473 entries, and added a QA guard for zero Ancient Magic/Mana/Legacy/Hybrid references.",
       "Removed Hogwarts Legacy-labelled spell/campaign shorthand from the non-hybrid 1991 RPG System and embedded card copy, removed the 1991 RPG Studio comparison note, and added complete source/card/prompt/setup QA for zero special-system and cross-era references.",
-      "Removed the temporary transfer note at the user's request; retained durable project status in the Release Notes and Project Manifest."
+      "Removed the temporary transfer note at the user's request; retained durable project status in the Release Notes and Project Manifest.",
+      "Reconciled Lorebook metadata summaries against all current source JSONs: corrected Dandy's World 157/146 entry records and file sizes; refreshed stale GI/JJK/MHA/HP raw SHA-256 values and secondary file-size records. No Lorebook content was changed."
     ],
     "documented_differences": [
       "Seven current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -2141,7 +2145,11 @@
       "notes": "No public patch notes or verified version label available. Do not infer changes from the build timestamp."
     },
     "last_freshness_check": "2026-12-01",
-    "source_policy": "Keep factual Story Lorebook and RPG System Lorebook separate. Do not create a deployment prompt, card or Studio pack until that deployment is explicitly in scope."
+    "source_policy": "Keep factual Story Lorebook and RPG System Lorebook separate. Do not create a deployment prompt, card or Studio pack until that deployment is explicitly in scope.",
+    "story_lorebook_size_bytes": 311258,
+    "story_lorebook_sha256": "0e704cbc7376dfa489abbd2b68207c176909334f350192bea19c5e57a190cedf",
+    "system_lorebook_size_bytes": 191503,
+    "system_lorebook_sha256": "79b5a617687ec3065ecd219609f5aac8354fc34c13512e6a70466aa99cda34ae"
   },
   "user_side_master_prompt_audit": {
     "storage_limit_characters": 120000,
