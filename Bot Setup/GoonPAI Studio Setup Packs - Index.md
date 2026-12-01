@@ -33,4 +33,20 @@ Each deployed Character Card V2 bot has one independent, field-by-field manual S
 - Harry Potter 1991 RPG uses its 160-entry period-safe System Lorebook. It must not use the shared 185-entry HP RPG System.
 - For the other two HP RPG bots, the full 185-entry System Lorebook applies. Each HP bot chooses either its branched factual loadout or the corresponding standalone factual master, never both.
 
+## Shared franchise chat themes
+
+One CSS theme is shared by every Story and RPG bot within the same franchise. Do not create mode-specific or timeline-specific duplicates. Each stylesheet has dark and light palettes and remains separate from Character Card V2 imports and Lorebook JSON.
+
+| Franchise | Shared stylesheet |
+|---|---|
+| Genshin Impact | `Bots/Genshin Impact/Chat Theme/GI.Chat Theme.css` |
+| Harry Potter (1991, 1890 and Hybrid) | `Bots/Harry Potter/Chat Theme/HP.Chat Theme.css` |
+| Jujutsu Kaisen | `Bots/Jujutsu Kaisen/Chat Theme/JJK.Chat Theme.css` |
+| My Hero Academia | `Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css` |
+| Where Winds Meet | `Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css` |
+
+No third-party background-image binaries are currently packaged in the public theme repositories because redistribution permission was not established. Source-only artwork candidates and credits remain in the master Project Manifest; select visual assets manually only when the source and licence permit.
+
+Generic RPG is a system module rather than a deployed franchise bot. Dandy's World remains a source-only setting and has no Character Card V2 bot or franchise CSS theme in the current deployment set.
+
 These are intended manual setup values. Static repository checks do not verify live GoonPAI Studio state, account permissions or runtime model behaviour.
