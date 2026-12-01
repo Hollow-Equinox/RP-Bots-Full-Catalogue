@@ -453,7 +453,7 @@ if wwm_theme_rel:
         wwm_css=wwm_theme_path.read_text(encoding='utf-8')
         check(len(wwm_css)<20000, 'WWM chat theme stays below the 20,000-character limit', str(len(wwm_css)))
         check(':root {' in wwm_css and '[data-theme="light"] {' in wwm_css, 'WWM chat theme defines dark and light palettes')
-        check(not re.search(r'url\\s*\\(|@import|@font-face|@media',wwm_css,re.I), 'WWM chat theme contains no URL or prohibited external/unsupported CSS directives')
+        check(not re.search(r'url\s*\(|@import|@font-face|@media',wwm_css,re.I), 'WWM chat theme contains no URL or prohibited external/unsupported CSS directives')
         wwm_setup_rel=manifest_data.get('studio_setup_packs',{}).get('WWM_RPG','')
         wwm_setup_text=(ROOT/wwm_setup_rel).read_text(encoding='utf-8') if wwm_setup_rel and (ROOT/wwm_setup_rel).exists() else ''
         check(wwm_theme_rel in wwm_setup_text, 'WWM Studio setup pack identifies the shared chat stylesheet')
@@ -470,7 +470,7 @@ if hp_theme_rel:
         hp_css=hp_theme_path.read_text(encoding='utf-8')
         check(len(hp_css)<20000, 'HP shared chat theme stays below the 20,000-character limit', str(len(hp_css)))
         check(':root {' in hp_css and '[data-theme="light"] {' in hp_css, 'HP shared chat theme defines dark and light palettes')
-        check(not re.search(r'url\\s*\\(|@import|@font-face|@media',hp_css,re.I), 'HP shared chat theme contains no URL or prohibited external/unsupported CSS directives')
+        check(not re.search(r'url\s*\(|@import|@font-face|@media',hp_css,re.I), 'HP shared chat theme contains no URL or prohibited external/unsupported CSS directives')
         hp_setup_paths=[
             'Bot Setup/Harry_Potter_1991_-_Story Studio Setup.md',
             'Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md',
