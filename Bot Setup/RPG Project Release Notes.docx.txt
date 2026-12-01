@@ -1,3 +1,9 @@
+# 1 December 2026 — Franchise theme contrast refinements
+
+Ran a WCAG contrast sanity check across all five dark/light franchise palettes. Updated WWM's light-mode muted text from `#657167` to `#646F64` and switched the large WWM headings (`.headline`, `.turn-root .turn-name`, `.rp-heading`) to the existing aged-gold `--color-mint` token so jade remains a button/focus accent without becoming low-contrast heading text on dark surfaces. The updated WWM stylesheet is synchronized between the main catalogue and Echo theme repository. Verified contrast results: all normal-text pairings are at least 4.5:1 and all large-heading pairings are at least 3:1 across all ten theme/mode combinations.
+
+Extended release QA to compute those same contrast thresholds from the theme token values. The shared validator now uses only Python's standard library for all five themes; the older MHA-only `tinycss2` dependency was removed. Its selector parser strips stylesheet comments before validating the existing component allowlist.
+
 # 1 December 2026 — Cross-franchise theme integrity follow-through
 
 Verified that all five franchise CSS files are identical between the main catalogue and Echo's GoonPAI Chat Themes repository by exact Git blob SHA. Added the shared stylesheet references to all six Genshin Impact, Jujutsu Kaisen and My Hero Academia Studio setup packs; the six Harry Potter packs and the Where Winds Meet pack already referenced their shared franchise stylesheet. Every deployed bot's setup pack now identifies the single shared franchise theme. Added cross-franchise CSS integrity checks for all five stylesheets, checking their paths, manifest metadata, size, block balance, dark/light palettes, prohibited URL/at-rule use, permitted component selectors and declarations, and each related Studio pack link. The validator uses Python's built-in parsing checks and does not rely on an optional CSS library for this new all-theme pass.
