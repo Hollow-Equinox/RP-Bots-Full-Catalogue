@@ -556,7 +556,7 @@ for theme_key,theme_rel,pack_keys in theme_specs:
         rule_blocks=re.findall(r'([^{}]+)\{([^{}]*)\}',css)
         check(bool(rule_blocks), f'{theme_key} CSS contains parseable flat rules')
         for raw_selector, declaration_block in rule_blocks:
-            raw_selector=re.sub(r'/\\*.*?\\*/','',raw_selector,flags=re.S)
+            raw_selector=re.sub(r'/\*.*?\*/','',raw_selector,flags=re.S)
             for item in raw_selector.strip().split(','):
                 item=item.strip()
                 if item in {':root','[data-theme="light"]'}:
