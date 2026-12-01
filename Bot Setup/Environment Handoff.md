@@ -1,14 +1,26 @@
 # RPG / GoonPAI Catalogue — Current Repository Handoff
 
-**Last synced:** 30 November 2026  
+**Last synced:** 1 December 2026  
 **Main source repository:** `Hollow-Equinox/RP-Bots-Full-Catalogue`  
 **Dedicated WWM repository:** `Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook`  
 **Chat-theme repository:** `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes`  
 **Private reference repository:** `Hollow-Equinox/Extra-Files-Dump-Repo`
 
-This handoff reflects the active GitHub source files after the 30 November sync. The main repository and `Project Manifest.json` are the catalogue source of truth. Re-read the live repository trees before continuing; do not rely on old local paths, archives, or stale import bundles.
+This handoff reflects the active GitHub source files after the 1 December 2026 source-level sync. The main repository and `Project Manifest.json` are the catalogue source of truth. Re-read the live repository trees before continuing; do not rely on old local paths, archives, or stale import bundles.
 
-All thirteen independent bot-specific GoonPAI Studio setup packs are complete, committed and registered; do not rebuild them. The 30 November review completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card revisions, the Genshin Universal freshness audit, and static QA of all six private player-side starting profiles. The Where Winds Meet — RPG Character Card V2 export, its standalone Creator’s Notes and the thirteenth Studio setup pack are now also committed. No live GoonPAI import or runtime playtest has been performed.
+All thirteen independent bot-specific GoonPAI Studio setup packs are complete, committed and registered; do not rebuild them. The current catalogue includes 13 Character Card V2 exports (six Story and seven RPG), seven standalone RPG Creator’s Notes HTML sources, and six private player-side starting profiles. The 1 December follow-through corrected non-hybrid HP 1991 isolation wording, reconciled the Dandy source-only counts, synchronized the WWM private user-sided master to its dedicated mirror, completed the five franchise themes and removed background-image binaries whose redistribution rights were not established. All seven Creator’s Notes HTML sources exactly match their embedded RPG card fields. No live GoonPAI import, Studio configuration check or runtime playtest has been performed.
+
+
+## 1 December 2026 source-level follow-through
+
+- Harry Potter 1991 isolation: the 160-entry 1991-only RPG System, the 629-entry 1991 RPG card portability snapshot, the 473-entry 1991 standalone factual master, both 1991 behavior prompts, and both 1991 Studio packs contain no Ancient Magic, Ancient Mana, Hogwarts Legacy or Hybrid Timeline references. The 1991 System and embedded card use period-neutral spell/campaign wording. The 1890 and Hybrid sources retain their intended special-system material.
+- Dandy's World: source-only Lorebooks contain 157 factual Story entries and 146 RPG System entries. The latest documented patch remains 1.0.8 (25 November 2026; details TBA). A new Roblox build was observed on 1 December at 01:58 UTC, but no public patch notes or verified version label were available; no mechanics were inferred. No Dandy card or Studio pack is deployed.
+- WWM mirror: all four prompt/Lorebook source files match exactly between the main catalogue and dedicated WWM repository. The 49,223-character user-sided master includes the private one-time Player Character start; that profile must never be copied into bot-facing or world-facing files.
+- Shared franchise themes: five themes are present (Genshin, Harry Potter, JJK, MHA and WWM), each with dark/light palettes. All thirteen deployed bot setup packs point to the correct franchise stylesheet. No background image binaries are packaged; source-only art candidates remain in the manifest until redistribution rights are clear.
+- Creator's Notes parity: all seven standalone RPG HTML sources match their corresponding card creator_notes fields exactly.
+- Inventory: the master manifest records 95 current source files and its SHA-256 sidecar is kept in sync. No ZIP archive is registered in the main repository.
+
+
 
 ## Repository layout and status
 
@@ -39,10 +51,10 @@ The seven RPG Creator's Notes are expanded, styled HTML dossiers. The seven stan
 | Genshin Impact | 164 | 259 | None; the Universal book is shared by Story and RPG |
 | Jujutsu Kaisen | 165 | 187 | Modulo remains a separate 2086 continuity branch |
 | My Hero Academia | 165 | 319 | One integrated Universal reference; Story does not receive the RPG System |
-| Harry Potter | 185 shared mechanics entries | 399 | 1991 timeline: 73; 1890 timeline: 206; Hybrid bridge: 23 |
+| Harry Potter | 185 shared mechanics entries; 160-entry 1991-safe RPG variant | 399 | 1991 timeline: 73; 1890 timeline: 206; Hybrid bridge: 23 |
 | Where Winds Meet | 226 | 209 | Use WWM-native progression; do not add generic Total Level 20 mechanics |
 
-Harry Potter standalone factual masters contain 473 entries for 1991, 606 for 1890 and 680 for Hybrid. The non-hybrid 1991 RPG card contains its campaign-safe mechanics variant and has zero Ancient Magic or Ancient Mana references. The 1890 and Hybrid campaigns establish Ancient Magic; the presence of an index does not itself grant a character attunement or ownership. Personal opt-out and global-off rules remain separate.
+Harry Potter standalone factual masters contain 473 entries for 1991, 606 for 1890 and 680 for Hybrid. The non-hybrid 1991 RPG card contains its 160-entry campaign-safe mechanics variant and has zero Ancient Magic, Ancient Mana, Hogwarts Legacy or Hybrid Timeline references. The 1991 standalone factual master and both 1991 Studio setup packs follow the same no-cross-era naming boundary. The 1890 and Hybrid campaigns establish Ancient Magic; the presence of an index does not itself grant a character attunement or ownership. Personal opt-out and global-off rules remain separate.
 
 Story bots receive factual setting references only. RPG System Lorebooks and RPG behaviour prompts attach only to their respective RPG bots. Reference presence never grants ownership of a Quirk, technique, Vision, spell, weapon, relationship or other character-specific ability.
 
@@ -74,18 +86,18 @@ The four current WWM source files are maintained in both repositories and have m
 - `Deployment Lorebooks/WWM.RPG System Lorebook.json` — **226 entries**
 - `Deployment Lorebooks/WWM.Universal Lorebook.json` — **209 entries**
 
-In the main catalogue, these files are under `Bots/Where Winds Meet/`. The dedicated WWM README records the corrected 226/209 counts. Older 229-entry System Lorebook copies and older prompt text are superseded. Internal "Model 1" labels were removed from the active WWM prompt text and filenames remain version-neutral.
+In the main catalogue, these files are under `Bots/Where Winds Meet/`. The dedicated WWM README records the corrected 226/209 counts and private user-side profile boundary. The 49,223-character user-sided master was synchronized to the main catalogue on 1 December; all four files now match by exact Git blob SHA. Older 229-entry System Lorebook copies and older prompt text are superseded. Internal "Model 1" labels were removed from the active WWM prompt text and filenames remain version-neutral.
 
 Keep the RPG System Lorebook and factual Universal Lorebook separate. Keep the user-sided master separate from the bot-sided prompt.
 
 ### Chat themes and private reference material
 
-- `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes` remains the dedicated theme repository for the current Genshin, JJK and MHA CSS themes and their approved background assets. Matching theme files are also included in the main catalogue; the separate theme repository is an intentional source mirror, not a ZIP archive.
+- `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes` is the dedicated theme repository for five shared CSS themes: Genshin Impact, Harry Potter, Jujutsu Kaisen, My Hero Academia and Where Winds Meet. The five CSS files match the main catalogue by exact Git blob SHA. No background image binaries are packaged; unverified MHA/JJK image binaries were removed from both public repositories on 1 December, with source references and credits retained in the main manifest.
 - Keep `Hollow-Equinox/Extra-Files-Dump-Repo` private. Its Lyozes saved-page reference, page assets and reference image are unique source/reference material for the Creator's Notes design. Do not make this repository public.
 
 ## Project documentation and QA
 
-The current text companions for the GoonPAI bot-creation instructions, RPG file-creation instructions, private source/dependency mapping and release notes are under `Bot Setup/` as `.docx.txt` files. Use those text companions as the current text source when they differ from the older binary `.docx` copies. The release-notes text begins with a 30 November correction that supersedes the historical 29 November snapshot.
+The current text companions for the GoonPAI bot-creation instructions, RPG file-creation instructions, private source/dependency mapping and release notes are under `Bot Setup/` as `.docx.txt` files. Use those text companions as the current text source when they differ from the older binary `.docx` copies. The release-notes text begins with the 1 December 2026 source-level corrections and audit follow-through.
 
 Static QA tools are under `QA Tools/`:
 
@@ -136,16 +148,17 @@ Checked all thirteen current Character Card V2 exports for leakage of the privat
 
 ## Remaining work and operating boundaries
 
-1. The WWM RPG card and thirteenth Studio setup pack now exist. Preserve the 435-entry portability snapshot and the two separate 226/209 source attachments; do not create duplicates.
-2. If exact editable Word-document parity is required, replace the older binary DOCX copies with current DOCX source files. Until then, the adjacent `.docx.txt` companions are the current text sources.
-3. Dandy's World remains lorebook-only; no Character Card V2 export is currently part of the active deployment set.
-4. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested. Chat themes remain the final project stage.
+1. The only manifest-listed source/documentation synchronization item still outstanding is the four older binary DOCX files. Their adjacent `.docx.txt` companions are the current text sources; do not treat the older binaries as current.
+2. Dandy's World remains source-only: 157-entry factual Story Lorebook and 146-entry RPG System Lorebook; no Character Card V2 export or Studio setup pack is deployed. Do not infer update mechanics from the unclassified 1 December Roblox build.
+3. Preserve the WWM 435-entry portability snapshot and the two separate 226/209 source attachments; do not create duplicates. Keep its private user-sided master out of the bot card and Lorebooks.
+4. All five shared franchise themes are complete and mirrored. Do not recreate them or add wallpaper binaries unless redistribution rights are established.
+5. Keep live GoonPAI imports, Studio/account checks, permission checks and GLM/Kimi runtime playtests outside routine source QA unless a separate live task is requested.
 
 ## Core rules
 
 - Keep prompts self-contained; do not rely on another prompt, hidden index or external document to supply essential behaviour.
 - Do not add internal project Model or Revision numbers to active filenames, Lorebook names, entry names, prompt titles, metadata or deployed content.
 - Keep user-sided player grants separate from deployed bot behaviour and from NPC/canon characters.
-- Keep pure Harry Potter 1991 isolated from Ancient Magic; do not add Ancient Magic discussion or exclusion language to that bot's configuration.
+- Keep pure Harry Potter 1991 self-contained. Its behavior prompts, RPG System source, cards, standalone setting master and Studio setup packs contain no Ancient Magic, Ancient Mana, Hogwarts Legacy or Hybrid Timeline references; do not add cross-era or special-system exclusion wording to those configuration sources.
 - Preserve setting-specific terminology, ownership rules and progression systems. Do not force a generic high-power framework into settings that use a different progression model.
 - Keep the private reference repository private.
