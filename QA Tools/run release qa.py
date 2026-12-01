@@ -703,6 +703,72 @@ if manifest.exists() and checksum.exists():
             check(int(item.get('size_bytes',-1))==len(raw), f'Manifest byte size: {item["path"]}', f'{len(raw)} / {item.get("size_bytes")}')
             check(item.get('git_blob_sha')==blob_sha, f'Manifest Git blob SHA: {item["path"]}')
     check(int(m.get('files_inventory_count',-1))==len(m.get('files',[])), 'Manifest inventory count matches its file list')
+    def validate_lorebook_meta(label, record):
+        if not isinstance(record, dict) or not record.get('path'):
+            return
+        lore_path=ROOT/record['path']
+        check(lore_path.exists(), f'{label} Lorebook path exists', record['path'])
+        if not lore_path.exists():
+            return
+        raw=lore_path.read_bytes()
+        if 'size_bytes' in record:
+            check(len(raw)==int(record['size_bytes']), f'{label} Lorebook byte size', f'{len(raw)} / {record.get("size_bytes")}')
+        if record.get('sha256'):
+            check(sha(lore_path)==record['sha256'], f'{label} Lorebook SHA-256', f'{sha(lore_path)} / {record.get("sha256")}')
+        if 'entries' in record:
+            try:
+                payload=json.loads(raw.decode('utf-8-sig'))
+                actual_entries=len(payload) if isinstance(payload,list) else len(payload.get('entries',[]))
+                check(actual_entries==int(record['entries']), f'{label} Lorebook entry count', f'{actual_entries} / {record.get("entries")}')
+            except Exception as ex:
+                check(False, f'{label} Lorebook entry count parse', str(ex))
+
+    # Primary setting/system Lorebook summaries.
+    for setting_key, setting_record in m.get('system_lorebooks',{}).items():
+        validate_lorebook_meta(f'{setting_key} system', setting_record)
+    wwm_meta=m.get('system_lorebooks',{}).get('where_winds_meet',{})
+    if wwm_meta.get('universal_path'):
+        validate_lorebook_meta('Where Winds Meet Universal', {
+            'path':wwm_meta.get('universal_path'),
+            'entries':wwm_meta.get('universal_entries'),
+            'size_bytes':wwm_meta.get('universal_size_bytes'),
+        })
+
+    # Integrated factual setting books and the RPG System books they attach beside.
+    for setting_key in ('gi_setting_lorebooks','jjk_setting_lorebooks','mha_setting_lorebooks'):
+        setting_record=m.get(setting_key,{})
+        validate_lorebook_meta(f'{setting_key} factual setting', setting_record.get('setting_reference',{}))
+        validate_lorebook_meta(f'{setting_key} RPG mechanics', setting_record.get('shared_mechanics_lorebook',{}))
+
+    # Harry Potter branched/standalone architecture summaries.
+    hp_meta=m.get('hp_setting_lorebooks',{})
+    for group_name in ('branched_lorebooks','standalone_masters'):
+        for lore_name, lore_record in hp_meta.get(group_name,{}).items():
+            validate_lorebook_meta(f'HP {group_name}/{lore_name}', lore_record)
+    validate_lorebook_meta('HP shared RPG mechanics', hp_meta.get('shared_mechanics_lorebook',{}))
+    validate_lorebook_meta('HP non-hybrid 1991 RPG mechanics', hp_meta.get('non_hybrid_1991_rpg_variant',{}))
+    for basename, expected_hash in hp_meta.get('file_sha256',{}).items():
+        matches=[item for item in m.get('files',[]) if item.get('path','').endswith('/'+basename)]
+        check(len(matches)==1, f'HP SHA-256 filename resolves uniquely: {basename}', f'{len(matches)} matches')
+        if len(matches)==1:
+            source_path=ROOT/matches[0]['path']
+            if source_path.exists():
+                check(sha(source_path)==expected_hash, f'HP Lorebook SHA-256: {basename}', f'{sha(source_path)} / {expected_hash}')
+
+    # Dandy's World factual Story and RPG System books remain separate source assets.
+    dw_meta=m.get('dandys_world_source_audit',{})
+    validate_lorebook_meta("Dandy's World RPG mechanics", {
+        'path':dw_meta.get('system_lorebook_path'),
+        'entries':dw_meta.get('system_lorebook_entries'),
+        'size_bytes':dw_meta.get('system_lorebook_size_bytes'),
+        'sha256':dw_meta.get('system_lorebook_sha256'),
+    })
+    validate_lorebook_meta("Dandy's World factual Story", {
+        'path':dw_meta.get('story_lorebook_path'),
+        'entries':dw_meta.get('story_lorebook_entries'),
+        'size_bytes':dw_meta.get('story_lorebook_size_bytes'),
+        'sha256':dw_meta.get('story_lorebook_sha256'),
+    })
 # Standing instructions and QA materials must not pin a release/model version.
 version_pattern=re.compile(r"\b(?:Model|Revision|Rev\.?)\s*#?\s*\d+\b|\bSystem\s+Model\s*\d+\b|\b20\d{2}[-/]\d{2}[-/]\d{2}\b", re.I)
 def docx_plain_text(path):
