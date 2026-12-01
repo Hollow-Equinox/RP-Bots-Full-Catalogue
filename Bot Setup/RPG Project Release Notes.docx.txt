@@ -1,3 +1,9 @@
+# 1 December 2026 — Harry Potter 1991 period-safety correction
+
+The 160-entry `HP.1991 RPG System Lorebook.json` contained one residual Ancient Magic attunement regression paragraph inside `HP.152 | 36. MECHANICAL REGRESSION AND WORKED-EXAMPLE VALIDATION`. The same paragraph was present in the embedded `Harry Potter 1991 — RPG` Character Card V2 portability snapshot. Removed only that paragraph from the 1991-specific source and embedded copy. The entry count remains 160 in the source and 629 in the card; all other entry IDs and content are preserved. The shared 185-entry HP RPG System Lorebook used by Hogwarts Legacy 1890 and Hybrid 1991 is unchanged.
+
+Extended release QA to check both explicit Ancient Magic/Mana wording and the residual `AM attunement` shorthand in the 1991-only system source and card. Static source verification confirms the targeted logic is now absent from both. This is a source-level correction; no live GoonPAI import or runtime-model test was performed.
+
 # 30 November 2026 — Current repository sync correction
 
 This update supersedes any conflicting counts or packaging notes in the 29 November snapshot below. The active main-catalogue source files and manifest are authoritative.
