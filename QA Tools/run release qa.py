@@ -83,6 +83,22 @@ if dw_story_path.exists():
     check('1 December 2026 at 01:58 UTC' in dw_patch.get('content','') and 'no public patch notes' in dw_patch.get('content',''), 'Dandy Story patch-history entry records the unclassified 1 December build')
 else:
     check(False, 'Dandy Story Lorebook exists')
+# Non-hybrid 1991 HP configuration must not mention special systems or other campaign eras.
+hp_1991_system_text=json.dumps(safe_entries,ensure_ascii=False)
+check(not re.search(r'ancient magic|ancient mana|hogwarts legacy|hybrid timeline',hp_1991_system_text,re.I), 'HP 1991-safe System has no special-system or cross-era references')
+hp_1991_rpg_prompt=ROOT/'Bots/Harry Potter/Behavior Prompts/HP.1991 RPG Full Behavior Prompt.txt'
+if hp_1991_rpg_prompt.exists():
+    check(not re.search(r'ancient magic|ancient mana|hogwarts legacy|hybrid timeline',hp_1991_rpg_prompt.read_text(encoding='utf-8'),re.I), 'HP 1991 RPG behavior prompt has no special-system or cross-era references')
+hp_1991_story_prompt=ROOT/'Bots/Harry Potter/Behavior Prompts/HP.1991 Story Full Behavior Prompt.txt'
+if hp_1991_story_prompt.exists():
+    check(not re.search(r'ancient magic|ancient mana|hogwarts legacy|hybrid timeline',hp_1991_story_prompt.read_text(encoding='utf-8'),re.I), 'HP 1991 Story behavior prompt has no special-system or cross-era references')
+for hp_1991_setup_rel in (
+    'Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md',
+    'Bot Setup/Harry_Potter_1991_-_Story Studio Setup.md',
+):
+    hp_1991_setup_path=ROOT/hp_1991_setup_rel
+    if hp_1991_setup_path.exists():
+        check(not re.search(r'ancient magic|ancient mana|hogwarts legacy|hybrid timeline',hp_1991_setup_path.read_text(encoding='utf-8'),re.I), f'HP 1991 Studio setup has no special-system or cross-era references: {hp_1991_setup_path.name}')
 # The 1991 standalone HP setting master is self-contained and contains no cross-setting special-system references.
 hp_1991_standalone_rel='Bots/Harry Potter/Standalone Master Lorebooks/HP.Original Timeline (1991) Standalone Master Lorebook.json'
 hp_1991_standalone_path=ROOT/hp_1991_standalone_rel
