@@ -698,11 +698,6 @@
       "git_blob_sha": "01a723787c682868f24c156c5a063af48213bc7a"
     },
     {
-      "path": "Bots/My",
-      "size_bytes": 0,
-      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
-    },
-    {
       "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Full Behavior Prompt.txt",
       "size_bytes": 19010,
       "git_blob_sha": "bfeb6eba5cdd8a8ad2b748544f21bb9ee8650411"
@@ -1887,7 +1882,7 @@
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 97,
+  "files_inventory_count": 96,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
