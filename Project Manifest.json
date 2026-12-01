@@ -781,8 +781,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 65611,
-      "git_blob_sha": "cce4d7cd815aa4437764e28822a2304b813fa204"
+      "size_bytes": 66227,
+      "git_blob_sha": "6a194288a86c8700acfb4839fbbc5d2fae372e17"
     },
     {
       "path": "QA Tools/Static_QA.json",
