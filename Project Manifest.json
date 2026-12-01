@@ -464,8 +464,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 60553,
-      "git_blob_sha": "d2700b1199c62e2d49a7ca0e7f811adcb8e05368"
+      "size_bytes": 61601,
+      "git_blob_sha": "83ca77f85844a1c88c4d5c0f4d982d7cb1cda88c"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -1794,7 +1794,8 @@
       "Removed a residual Ancient Magic-attunement regression paragraph from the non-hybrid 1991 RPG System Lorebook and its embedded card copy; preserved the 160-entry source and 629-entry card snapshot, left the shared 1890/Hybrid System unchanged, and strengthened static QA.",
       "Added the shared Where Winds Meet franchise stylesheet in the catalogue and Echo's GoonPAI Chat Themes repository, documented its palette in the WWM Studio setup pack, and registered the asset in the manifest.",
       "Added the single shared Harry Potter chat theme for all six 1991/1890/Hybrid Story and RPG bots, synchronized it to Echo's GoonPAI Chat Themes, and referenced it from all six setup packs.",
-      "Removed three MHA background image binaries from the main catalogue and six MHA/JJK image binaries from the public Echo theme repository because redistribution permission was not documented. Kept source-only image candidates and credits; all CSS themes remain image-independent."
+      "Removed three MHA background image binaries from the main catalogue and six MHA/JJK image binaries from the public Echo theme repository because redistribution permission was not documented. Kept source-only image candidates and credits; all CSS themes remain image-independent.",
+      "Synchronized the dedicated WWM user-sided master prompt with the current main-catalogue copy, restoring the private Player Character-only high-power starting profile to the mirror; all four WWM prompt/lorebook sources now match by exact blob SHA."
     ],
     "documented_differences": [
       "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1928,8 +1929,12 @@
     ],
     "system_entries": 226,
     "universal_entries": 209,
-    "sync_status": "All four WWM source files are synchronized between the main and dedicated repositories; their Git blob SHAs were verified to match.",
-    "character_card_export": "The WWM RPG Character Card V2 export is maintained in the main catalogue only; the dedicated WWM repository remains the four-file lorebook/prompt source mirror."
+    "sync_status": "All four WWM source files match across the main and dedicated repositories by exact Git blob SHA. The private Player Character-only starting profile is present in the user-sided master only.",
+    "character_card_export": "The WWM RPG Character Card V2 export is maintained in the main catalogue only; the dedicated WWM repository remains the four-file lorebook/prompt source mirror.",
+    "synced_user_side_master_sha": "bb377c96941e675faace898ab374981394a32bb5",
+    "synced_user_side_master_characters": 49223,
+    "dedicated_repository_latest_commit": "981d9d14bcd6983305c12f287c67f29f45da7342",
+    "last_verified": "2026-12-01"
   },
   "release_updated_at": "2026-12-01",
   "hp_rpg_card_review": {
