@@ -746,7 +746,18 @@ if manifest.exists() and checksum.exists():
         for lore_name, lore_record in hp_meta.get(group_name,{}).items():
             validate_lorebook_meta(f'HP {group_name}/{lore_name}', lore_record)
     validate_lorebook_meta('HP shared RPG mechanics', hp_meta.get('shared_mechanics_lorebook',{}))
-    validate_lorebook_meta('HP non-hybrid 1991 RPG mechanics', hp_meta.get('non_hybrid_1991_rpg_variant',{}))
+    hp_1991_variant=hp_meta.get('non_hybrid_1991_rpg_variant',{})
+    validate_lorebook_meta('HP non-hybrid 1991 RPG mechanics', {
+        'path':hp_1991_variant.get('system_lorebook_path'),
+        'entries':hp_1991_variant.get('system_lorebook_entries'),
+        'sha256':hp_meta.get('file_sha256',{}).get('HP.1991 RPG System Lorebook.json'),
+    })
+    hp_1991_standalone=hp_meta.get('non_hybrid_1991_standalone_master',{})
+    validate_lorebook_meta('HP non-hybrid 1991 standalone setting master', {
+        'path':hp_1991_standalone.get('path'),
+        'entries':hp_1991_standalone.get('entries'),
+        'sha256':hp_meta.get('file_sha256',{}).get('HP.Original Timeline (1991) Standalone Master Lorebook.json'),
+    })
     for basename, expected_hash in hp_meta.get('file_sha256',{}).items():
         matches=[item for item in m.get('files',[]) if item.get('path','').endswith('/'+basename)]
         check(len(matches)==1, f'HP SHA-256 filename resolves uniquely: {basename}', f'{len(matches)} matches')
