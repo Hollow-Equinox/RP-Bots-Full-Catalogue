@@ -314,8 +314,8 @@
   "files": [
     {
       "path": "Bot Setup/Creator Notes/Creator_Notes_QA.json",
-      "size_bytes": 1971,
-      "git_blob_sha": "dc72c28ffe5783a31029a3f29283cc337c953179"
+      "size_bytes": 2110,
+      "git_blob_sha": "dc3e8ba91a50c758db04bb32d9a5120913cb9192"
     },
     {
       "path": "Bot Setup/Creator Notes/Genshin Impact RPG.html",
@@ -464,8 +464,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 67627,
-      "git_blob_sha": "c84f16d3a54d6241b400a87d1a2b66429fe2bd41"
+      "size_bytes": 68241,
+      "git_blob_sha": "4dd9dff1d55b3982a181e7127cc6ae7a8ded63fb"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -784,8 +784,8 @@
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 4612,
-      "git_blob_sha": "f4aff325c7b273f3f4640d971aa3dc6fd184bdca"
+      "size_bytes": 6644,
+      "git_blob_sha": "1ac3100763bdfe4d93cf13c16248376f8ac739bb"
     }
   ],
   "qa_policy": {
@@ -1874,7 +1874,14 @@
       }
     },
     "standalone_html_directory": "Bot Setup/Creator Notes/",
-    "qa_record": "Bot Setup/Creator Notes/Creator_Notes_QA.json"
+    "qa_record": "Bot Setup/Creator Notes/Creator_Notes_QA.json",
+    "source_card_parity": {
+      "checked": 7,
+      "exact_matches": 7,
+      "failed": 0,
+      "last_verified": "2026-12-01",
+      "qa_record": "Bot Setup/Creator Notes/Creator_Notes_QA.json"
+    }
   },
   "user_sided_starting_profiles": {
     "scope": "Only the human user's own Player Character, applied once at campaign start. Never applies to NPCs or bot defaults.",
