@@ -1,3 +1,7 @@
+# 1 December 2026 — Public theme image rights cleanup
+
+Removed the three unverified MHA theme image binaries from `Bots/My Hero Academia/Chat Theme/Images/` in the main catalogue, and removed the three JJK plus three MHA image binaries from the public `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes` repository. The master theme metadata already marked all of those wallpapers as source-only/unpackaged and did not establish redistribution permission. The source/candidate URLs and attribution notes remain in `Project Manifest.json`; no image binaries are now packaged in either public theme repository. CSS remains independent of background images.
+
 # 1 December 2026 — Harry Potter shared franchise theme
 
 Added `Bots/Harry Potter/Chat Theme/HP.Chat Theme.css` as the one franchise-wide Harry Potter stylesheet. It is shared by the 1991, Hogwarts Legacy 1890 and Hybrid Story/RPG bots; no timeline-specific or Story/RPG duplicate themes were created. The stylesheet uses midnight blue, antique gold, parchment and muted slate, includes dark and light palettes, and reuses the established GoonPAI theme component structure. The same file is synchronized to `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes/Harry Potter/HP.Chat Theme.css`.
