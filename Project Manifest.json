@@ -464,8 +464,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 61601,
-      "git_blob_sha": "83ca77f85844a1c88c4d5c0f4d982d7cb1cda88c"
+      "size_bytes": 62658,
+      "git_blob_sha": "28716666bf7bc84a05da202e4030923e9f2d91f1"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -554,8 +554,8 @@
     },
     {
       "path": "Bots/Harry Potter/Behavior Prompts/HP.1991 Story Full Behavior Prompt.txt",
-      "size_bytes": 20986,
-      "git_blob_sha": "05632b5e6bed67eb9b7a3fd742d085390172b063"
+      "size_bytes": 20976,
+      "git_blob_sha": "07fc151c04ff89c06b648b6ef399cdb6c5235bfb"
     },
     {
       "path": "Bots/Harry Potter/Behavior Prompts/HP.Hybrid RPG Full Behavior Prompt.txt",
@@ -619,8 +619,8 @@
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
-      "size_bytes": 762925,
-      "git_blob_sha": "4ffe5e5a752bb05ac7a75839e92ae7342d691351"
+      "size_bytes": 762921,
+      "git_blob_sha": "d6087c5fd09309afdec0441e31115fc33e928dbc"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter Hybrid 1991 — RPG.json",
@@ -779,8 +779,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 48389,
-      "git_blob_sha": "cf187950cef4e3b92e40c98a88345d6ce0420091"
+      "size_bytes": 51192,
+      "git_blob_sha": "2527cb5cdfb0672d82f61e69819864cab58c1829"
     },
     {
       "path": "QA Tools/Static_QA.json",
