@@ -1,3 +1,11 @@
+# 1 December 2026 — Lorebook source metadata reconciliation
+
+Audited all 20 Lorebook JSON source/deployment/standalone files. All parse successfully; all entry names are unique within each file, no duplicate entry IDs were found, and all 20 actual UTF-8 byte sizes match the main manifest inventory. Across these source/alternative files there are 4,943 entry copies; Harry Potter branched and standalone files intentionally include alternative/overlapping copies and must not be added together as one attachment set.
+
+Corrected stale nested manifest metadata without changing Lorebook content: Dandy's World factual Story = 157 entries / 311,258 bytes; Dandy RPG System = 146 entries / 191,503 bytes. The latest-lorebook summary's Dandy count is now 157. Updated the GI/JJK/MHA System/Universal size and SHA-256 records and all affected HP branched/standalone `file_sha256` values from current source JSON. Added explicit Dandy Story/System byte-size and SHA-256 records. Extended `QA Tools/run release qa.py` to validate nested Lorebook paths, counts, sizes and hashes on future runs.
+
+The updated `QA Tools/Static_QA.json` is a source-review snapshot, not an execution log for the Python QA script. No live GoonPAI imports, Studio configuration checks or runtime model tests were performed.
+
 # 1 December 2026 — Full catalogue static regression review
 
 Re-checked all thirteen deployed Character Card V2 exports. All thirteen retain nine alternate greetings, blank avatar fields, no {{char}} placeholders in First Message/Example Dialogue/greetings, and clean V2 import boundaries (no top-level Studio tags, no Character Book Studio summary or GoonPAI extension metadata). All bot-side System Prompts remain within the 28,000-character effective GoonPAI read window. Each deployed card's System Prompt contains its corresponding canonical setting/mode bot-side behavior prompt as a complete substring, with card-specific deployment rules retained around it. The non-hybrid Harry Potter 1991 source and card remain free of Ancient Magic/Mana, attunement shorthand and 1890/Hybrid cross-era references.
