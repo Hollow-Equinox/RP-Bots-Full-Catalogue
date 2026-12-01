@@ -1,3 +1,9 @@
+# 1 December 2026 — Cross-franchise deployment-prompt integrity audit
+
+Audited all thirteen Character Card V2 exports against their corresponding bot-facing behaviour prompt source files. All twelve Genshin, HP, JJK and MHA cards contain the complete source prompt at the beginning of system_prompt, followed by their bot-specific attachment/mode addendum. The WWM card contains its explicit required-two-Lorebooks header followed by the complete WWM bot-facing prompt source. None of the thirteen cards contains a private player-side starting-profile block. Removed one stray x`x` editing artifact from the HP 1991 Story source prompt and its deployed card; all other source/card content remains intact.
+
+Extended release QA to enforce the exact source-embedding relationship for all thirteen bot cards, confirm source mapping, detect the stray editing marker, and reject private player-side starting-profile headings in any Character Card V2 export. This remains a static source/package check; no live GoonPAI import or runtime playtest was performed.
+
 # 1 December 2026 — WWM dedicated source mirror synchronization
 
 The dedicated Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook repository's user-sided master prompt was 5,208 characters behind the main catalogue copy and lacked the current private one-time high-power Player Character starting-profile block. Synchronized Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt to the 49,223-character main-catalogue source. The dedicated copy now matches the main catalogue exactly by content and Git blob SHA bb377c96941e675faace898ab374981394a32bb5. Updated the dedicated repository README to restate that the profile belongs only to the user's Player Character and must not enter bot-facing or world-facing files.
