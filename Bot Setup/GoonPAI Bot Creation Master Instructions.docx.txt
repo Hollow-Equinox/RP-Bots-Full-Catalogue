@@ -339,10 +339,7 @@ added to the import JSON.
 
 
 12. Theme song and recommended models
-Every bot must have one suitable SoundCloud track or playlist specified for the Studio Theme song field (`char_song`).
-SoundCloud only; do not substitute YouTube, Spotify or an unverified URL. Include the title, artist/uploader distinction where
-relevant, and exact URL in the Studio copy pack. A URL in arbitrary JSON extension metadata does not set the Studio
-Theme song control.
+Every bot should have one suitable, verified SoundCloud track or playlist specified for the Studio Theme song field (`char_song`). SoundCloud only; do not substitute YouTube, Spotify or an unverified URL. Include the title, artist/uploader distinction where relevant, and exact URL in the Studio copy pack. A URL in arbitrary JSON extension metadata does not set the Studio Theme song control. If no real SoundCloud upload can be verified, leave the field blank and state the exception explicitly in that bot's setup pack; never invent a URL or substitute another service. The current Where Winds Meet — RPG pack is the documented exception until a suitable SoundCloud upload is verified.
 
 Specify intended recommended models with exact selectable model IDs and display names where those are available in the
 supplied project information. Runtime model recommendations are not authoring-tool recommendations. Keep Studio-only
