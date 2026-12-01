@@ -470,8 +470,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 70123,
-      "git_blob_sha": "73ec82482bd8493177c5416f95f083ceae927679"
+      "size_bytes": 70972,
+      "git_blob_sha": "a27e67f8cade6209521cd27f75eb4e585e866ea8"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -790,8 +790,8 @@
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 6644,
-      "git_blob_sha": "1ac3100763bdfe4d93cf13c16248376f8ac739bb"
+      "size_bytes": 7904,
+      "git_blob_sha": "bd25f97121bbe2616b0d0a9a769b11521b00a6c4"
     }
   ],
   "qa_policy": {
