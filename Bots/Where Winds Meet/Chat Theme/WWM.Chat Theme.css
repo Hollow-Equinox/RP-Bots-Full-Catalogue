@@ -209,3 +209,8 @@
   background: var(--color-accent);
   color: var(--color-accent-ink);
 }
+
+/* Jade headings use the gold token for readable contrast on dark surfaces. */
+.headline, .turn-root .turn-name, .rp-heading {
+  color: var(--color-mint);
+}
