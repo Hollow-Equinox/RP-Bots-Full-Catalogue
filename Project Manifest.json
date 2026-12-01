@@ -1811,7 +1811,7 @@
       "Corrected the Dandy's World RPG System Lorebook inventory from the stale 34-entry manifest count to 146, recorded the 157-entry factual Story Lorebook, and logged the 1 December 2026 unclassified Roblox build without inferring patch mechanics.",
       "Removed special-system and cross-setting exclusion wording from the 1991 standalone factual master, preserved its 473 entries, and added a QA guard for zero Ancient Magic/Mana/Legacy/Hybrid references.",
       "Removed Hogwarts Legacy-labelled spell/campaign shorthand from the non-hybrid 1991 RPG System and embedded card copy, removed the 1991 RPG Studio comparison note, and added complete source/card/prompt/setup QA for zero special-system and cross-era references.",
-      "Removed the temporary Environment Handoff document at the user's request; retained durable project status in the Release Notes and Project Manifest."
+      "Removed the temporary transfer note at the user's request; retained durable project status in the Release Notes and Project Manifest."
     ],
     "documented_differences": [
       "Seven current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1931,9 +1931,8 @@
       "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt",
       "Bot Setup/RPG Project Release Notes.docx.txt"
     ],
-    "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "As of 1 December 2026, the four .docx.txt companions, Environment Handoff, release notes, Creator's Notes QA record, Static_QA snapshot and QA README are synchronized. Five shared dark/light franchise CSS themes are mirrored in the main catalogue and Echo theme repository, all thirteen Studio packs point to the correct shared theme, no unverified background-image binaries are packaged, and WWM's four source files match across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build is recorded as unclassified. The HP non-hybrid 1991 configuration has a ten-file zero-reference isolation record covering Ancient Magic, Ancient Mana, Hogwarts Legacy and Hybrid Timeline. The only manifest-listed documentation sync item still outstanding is the four older binary DOCX files.",
+    "note": "As of 1 December 2026, the four .docx.txt companions, release notes, Creator's Notes QA record, Static_QA snapshot and QA README are synchronized. Five shared dark/light franchise CSS themes are mirrored in the main catalogue and Echo theme repository, all thirteen Studio packs point to the correct shared theme, no unverified background-image binaries are packaged, and WWM's four source files match across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build is recorded as unclassified. The HP non-hybrid 1991 configuration has a ten-file zero-reference isolation record covering Ancient Magic, Ancient Mana, Hogwarts Legacy and Hybrid Timeline. The only manifest-listed documentation sync item still outstanding is the four older binary DOCX files.",
     "remaining": "The four older binary DOCX copies remain behind their current .docx.txt companions. These text companions are the source-of-truth until freshly rendered editable DOCX replacements are committed.",
     "last_verified": "2026-12-01"
   },
