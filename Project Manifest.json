@@ -73,7 +73,7 @@
     },
     "dandys_world": {
       "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
-      "entries": 34,
+      "entries": 146,
       "size_bytes": 167238,
       "git_blob_sha": "6501a3d8315e8243e7ec49f132099ad06e9dd807"
     }
@@ -464,8 +464,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 66729,
-      "git_blob_sha": "5c105c44525cff2463150b9951a2c85434efc555"
+      "size_bytes": 67627,
+      "git_blob_sha": "c84f16d3a54d6241b400a87d1a2b66429fe2bd41"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -474,13 +474,13 @@
     },
     {
       "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
-      "size_bytes": 167238,
-      "git_blob_sha": "6501a3d8315e8243e7ec49f132099ad06e9dd807"
+      "size_bytes": 191503,
+      "git_blob_sha": "1fc6d748d59e805c0132a2a578c48745a0fdef2d"
     },
     {
       "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
-      "size_bytes": 310611,
-      "git_blob_sha": "d0c38af3d14cbe1efb0b6cb3ae82828cdf552651"
+      "size_bytes": 311258,
+      "git_blob_sha": "d377df5b7e6f1fe46b97a36a8b8b2f277f3a7e80"
     },
     {
       "path": "Bots/File Prefix Key.txt",
@@ -779,8 +779,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 55767,
-      "git_blob_sha": "0d435446b5242e42ea3e1ad8c5782f43875bf426"
+      "size_bytes": 57045,
+      "git_blob_sha": "6e60c501e24305e667fb804de90da7b8ed8d6bcd"
     },
     {
       "path": "QA Tools/Static_QA.json",
@@ -1804,7 +1804,8 @@
       "Updated the Studio setup index with all five shared franchise CSS theme paths and clarified the verified-SoundCloud exception for Where Winds Meet — RPG in the master bot-creation instructions.",
       "Verified byte-for-byte parity for all five franchise themes between the main catalogue and Echo repository; linked the shared theme from all thirteen bot setup packs and added cross-franchise CSS integrity checks.",
       "Verified byte-for-byte parity for all five franchise themes between the main catalogue and Echo repository; linked the shared theme from all thirteen bot setup packs and added cross-franchise CSS integrity checks.",
-      "Completed WCAG contrast sanity checks for all five dark/light themes; corrected WWM light muted text and large heading color, synchronized the CSS mirror, and added normal-text/large-heading contrast checks to release QA."
+      "Completed WCAG contrast sanity checks for all five dark/light themes; corrected WWM light muted text and large heading color, synchronized the CSS mirror, and added normal-text/large-heading contrast checks to release QA.",
+      "Corrected the Dandy's World RPG System Lorebook inventory from the stale 34-entry manifest count to 146, recorded the 157-entry factual Story Lorebook, and logged the 1 December 2026 unclassified Roblox build without inferring patch mechanics."
     ],
     "documented_differences": [
       "Seven current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -2112,5 +2113,20 @@
       "shared_1890_hybrid_system_unchanged": true
     },
     "qa": "The release QA now checks for Ancient Magic, Ancient Mana and AM-attunement shorthand in the 1991-only source and deployed card."
+  },
+  "dandys_world_source_audit": {
+    "status": "Source-only; no Dandy's World Character Card V2 bot is deployed.",
+    "story_lorebook_path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
+    "story_lorebook_entries": 157,
+    "system_lorebook_path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
+    "system_lorebook_entries": 146,
+    "latest_documented_patch": "1.0.8 (25 November 2026; public details marked TBA)",
+    "latest_unclassified_build": {
+      "date": "2026-12-01",
+      "time_utc": "01:58",
+      "notes": "No public patch notes or verified version label available. Do not infer changes from the build timestamp."
+    },
+    "last_freshness_check": "2026-12-01",
+    "source_policy": "Keep factual Story Lorebook and RPG System Lorebook separate. Do not create a deployment prompt, card or Studio pack until that deployment is explicitly in scope."
   }
 }
