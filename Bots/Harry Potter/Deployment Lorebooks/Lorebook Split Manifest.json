@@ -114,7 +114,7 @@
     "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": "45bd9b8722c75b4e897c7231cfff332b6981f936291df53684c68ffb1911e870",
     "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": "7052e789d84ec50f26ce5f5cdbda98c6c4c9ac8ce4e72e9f3b38a65bc8072092",
     "HP.Original Timeline (1991) Standalone Master Lorebook.json": "7fd243225ba4155a16075e94c1096d36b25bde9634e32436b05b1dca0ac97c50",
-    "HP.1991 RPG System Lorebook.json": "6e176876e465110594b721d262edbf78c26d0837f1edcfd56a53106e5cfd208d"
+    "HP.1991 RPG System Lorebook.json": "753d7a68dded62d4b1c582d139145b620612441e3941829ae841d2e06dd89c0e"
   },
   "non_hybrid_1991_mechanics_lorebook": {
     "path": "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
@@ -124,7 +124,9 @@
     ],
     "ancient_magic_references": 0,
     "ancient_mana_references": 0,
-    "note": "Isolated from the current Harry Potter 1991 — RPG card's embedded period-safe System entry group. Do not replace with the shared 185-entry System."
+    "note": "Isolated from the current Harry Potter 1991 — RPG card's embedded period-safe System entry group. Do not replace with the shared 185-entry System.",
+    "ancient_magic_attunement_logic_references": 0,
+    "period_safety_note": "The 160-entry source and the 1991 RPG card portability copy contain no Ancient Magic, Ancient Mana, or AM-attunement logic. Ordinary HP mana-resource notation remains distinct from the Ancient Magic subsystem."
   },
   "rpg_bot_loadouts": {
     "1991_RPG_branched": [
