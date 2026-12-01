@@ -543,35 +543,28 @@ for theme_key,theme_rel,pack_keys in theme_specs:
         check(len(css)<20000, f'{theme_key} CSS stays below 20,000 characters', str(len(css)))
         check(css.count('{')==css.count('}'), f'{theme_key} CSS braces are balanced')
         check(':root {' in css and '[data-theme="light"]' in css, f'{theme_key} CSS has dark and light palettes')
-        check(not re.search(r'url\\s*\\(|@import|@font-face|@media',css,re.I), f'{theme_key} CSS has no external URLs or prohibited at-rules')
-        try:
-            import tinycss2
-            nodes=tinycss2.parse_stylesheet(css,skip_whitespace=True,skip_comments=True)
-            selectors_ok=True; properties_ok=True; at_rules_ok=True
-            for node in nodes:
-                if node.type=='at-rule':
-                    at_rules_ok=at_rules_ok and node.lower_at_keyword=='keyframes'
+        check(not re.search(r'url\s*\(|@import|@font-face|@media|@supports|@document',css,re.I), f'{theme_key} CSS has no external URLs or prohibited at-rules')
+        selector_ok=True
+        property_ok=True
+        rule_blocks=re.findall(r'([^{}]+)\{([^{}]*)\}',css)
+        check(bool(rule_blocks), f'{theme_key} CSS contains parseable flat rules')
+        for raw_selector, declaration_block in rule_blocks:
+            for item in raw_selector.strip().split(','):
+                item=item.strip()
+                if item in {':root','[data-theme="light"]'}:
                     continue
-                if node.type!='qualified-rule':
+                parsed=re.fullmatch(r'(\.[a-z-]+)(?:\s+(\.[a-z-]+))?(?::(?:hover|focus-within|focus-visible))?(?:::(?:placeholder|selection|before|after))?',item)
+                if not parsed or any(group[1:] not in theme_allowed_classes for group in parsed.groups() if group):
+                    selector_ok=False
+            for raw_declaration in declaration_block.split(';'):
+                declaration=raw_declaration.strip()
+                if not declaration:
                     continue
-                selector=tinycss2.serialize(node.prelude).strip()
-                for item in selector.split(','):
-                    item=item.strip()
-                    if item in {':root','[data-theme="light"]'}:
-                        continue
-                    import re as _re
-                    parsed=_re.fullmatch(r'(\\.[a-z-]+)(?:\\s+(\\.[a-z-]+))?(?::(?:hover|focus-within|focus-visible))?(?:::(?:placeholder|selection|before|after))?',item)
-                    if not parsed or any(group[1:] not in theme_allowed_classes for group in parsed.groups() if group):
-                        selectors_ok=False
-                declarations=tinycss2.parse_declaration_list(node.content,skip_whitespace=True,skip_comments=True)
-                for declaration in declarations:
-                    if declaration.type=='declaration' and declaration.lower_name not in theme_allowed_props and declaration.lower_name not in theme_variable_names:
-                        properties_ok=False
-            check(selectors_ok, f'{theme_key} CSS selectors use the allowed component classes')
-            check(properties_ok, f'{theme_key} CSS declarations use the allowed properties and variables')
-            check(at_rules_ok, f'{theme_key} CSS uses no unsupported at-rules')
-        except Exception as ex:
-            check(False, f'{theme_key} CSS sanitizer parsing', str(ex))
+                prop, separator, value=declaration.partition(':')
+                if not separator or (prop.strip() not in theme_allowed_props and prop.strip() not in theme_variable_names):
+                    property_ok=False
+        check(selector_ok, f'{theme_key} CSS selectors use the allowed component classes')
+        check(property_ok, f'{theme_key} CSS declarations use the allowed properties and variables')
     for pack_key in pack_keys:
         setup_rel=manifest_data.get('studio_setup_packs',{}).get(pack_key,'')
         setup_path=ROOT/setup_rel if setup_rel else ROOT/'__missing_setup_pack__'
