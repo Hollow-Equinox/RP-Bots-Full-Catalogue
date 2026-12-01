@@ -1,3 +1,9 @@
+# 1 December 2026 — Harry Potter 1991 RPG cross-era wording cleanup
+
+The final field-by-field isolation scan found two references to “Hogwarts Legacy” in the 160-entry `HP.1991 RPG System Lorebook.json` and its embedded `Harry Potter 1991 — RPG` card copy. One used the franchise label as shorthand for a spell-modification talent; the other described the campaign mechanics as Hogwarts Legacy-inspired. Replaced both with setting-neutral/1991-active wording without changing their mechanics. Removed the comparison paragraph from the 1991 RPG Studio setup pack; the pack already states its actual attachment choices, so the negative cross-configuration note was unnecessary. The 160 source entries and 629 embedded card entries remain unchanged in count. The 1991 bot-facing prompts and 1991 Story fields were already clean.
+
+Extended release QA to reject Ancient Magic, Ancient Mana, Hogwarts Legacy and Hybrid Timeline references across the 1991 system source, both 1991 behaviour prompts, and both 1991 Studio setup packs. The complete 1991 RPG card JSON is also checked by the existing zero-reference guard.
+
 # 1 December 2026 — Harry Potter 1991 standalone-master isolation
 
 A final audit found that the 473-entry `HP.Original Timeline (1991) Standalone Master Lorebook.json` controller entry still contained explicit Ancient Magic and cross-era exclusion wording. Rewrote only `HP.001 | Standalone 1991 Configuration and Knowledge Scope` as positive, self-contained 1991 setting and knowledge guidance. Removed the special-system assignment/exclusion discussion and references to other campaign eras; kept its setting-only role and the separate RPG System mechanics authority intact. The standalone master remains at 473 entries. Static QA now enforces zero Ancient Magic, Ancient Mana, Hogwarts Legacy or Hybrid Timeline references in the 1991 standalone master.
