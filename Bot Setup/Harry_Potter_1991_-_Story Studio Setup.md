@@ -97,6 +97,10 @@ Serif
 #1C2C43
 ```
 
+**Franchise chat stylesheet**
+
+`Bots/Harry Potter/Chat Theme/HP.Chat Theme.css` is the single shared Harry Potter stylesheet for the 1991, 1890 and Hybrid Story/RPG bots. Do not create a separate CSS theme by timeline or mode. It is separate from the Studio Look controls and remains outside Character Card V2 and Lorebook JSON.
+
 **Creator's Notes typography and presentation**
 
 - Font: Georgia, serif.
