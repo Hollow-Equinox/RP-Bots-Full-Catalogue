@@ -386,6 +386,37 @@ for card_path in card_paths:
         prompt=card.get('data',{}).get('system_prompt','')
         check(isinstance(prompt,str) and bool(prompt), f'Deployment prompt present: {card_path.name}')
         check(isinstance(prompt,str) and len(prompt)<=max_deployment_prompt_chars, f'Deployment prompt within the manifest effective-reading window: {card_path.name}', f'{len(prompt) if isinstance(prompt,str) else "non-string"} / {max_deployment_prompt_chars}')
+        data=card.get('data',{})
+        card_name=data.get('name','')
+        prompt_sources={
+            'Genshin Impact — RPG':'Bots/Genshin Impact/Behavior Prompts/GI.RPG Full Behavior Prompt.txt',
+            'Genshin Impact — Story':'Bots/Genshin Impact/Behavior Prompts/GI.Story Full Behavior Prompt.txt',
+            'Harry Potter 1991 — RPG':'Bots/Harry Potter/Behavior Prompts/HP.1991 RPG Full Behavior Prompt.txt',
+            'Harry Potter 1991 — Story':'Bots/Harry Potter/Behavior Prompts/HP.1991 Story Full Behavior Prompt.txt',
+            'Harry Potter Hybrid 1991 — RPG':'Bots/Harry Potter/Behavior Prompts/HP.Hybrid RPG Full Behavior Prompt.txt',
+            'Harry Potter Hybrid 1991 — Story':'Bots/Harry Potter/Behavior Prompts/HP.Hybrid Story Full Behavior Prompt.txt',
+            'Hogwarts Legacy 1890 — RPG':'Bots/Harry Potter/Behavior Prompts/HP.1890 RPG Full Behavior Prompt.txt',
+            'Hogwarts Legacy 1890 — Story':'Bots/Harry Potter/Behavior Prompts/HP.1890 Story Full Behavior Prompt.txt',
+            'Jujutsu Kaisen — RPG':'Bots/Jujutsu Kaisen/Behavior Prompts/JJK.RPG Full Behavior Prompt.txt',
+            'Jujutsu Kaisen — Story':'Bots/Jujutsu Kaisen/Behavior Prompts/JJK.Story Full Behavior Prompt.txt',
+            'My Hero Academia — RPG':'Bots/My Hero Academia/Behavior Prompts/MHA.RPG Full Behavior Prompt.txt',
+            'My Hero Academia — Story':'Bots/My Hero Academia/Behavior Prompts/MHA.Story Full Behavior Prompt.txt',
+            'Where Winds Meet — RPG':'Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt',
+        }
+        source_rel=prompt_sources.get(card_name,'')
+        check(bool(source_rel), f'Deployment prompt source is mapped: {card_name or card_path.name}')
+        if source_rel:
+            source_path=ROOT/source_rel
+            check(source_path.exists(), f'Deployment prompt source exists: {source_rel}')
+            if source_path.exists() and isinstance(prompt,str):
+                source_body=source_path.read_text(encoding='utf-8-sig')
+                if card_name=='Where Winds Meet — RPG':
+                    check(prompt.endswith(source_body), 'WWM card retains its complete bot-prompt source after the required-Lorebooks header')
+                else:
+                    check(prompt.startswith(source_body), f'{card_name} card retains its complete bot-prompt source before its card-specific addendum')
+                check('x`x`' not in source_body and 'x`x`' not in prompt, f'{card_name} prompt has no stray editing marker')
+        card_json_text=json.dumps(card,ensure_ascii=False)
+        check(not re.search(r'PLAYER-ONLY HIGH-POWER START|PRIVATE USER-SIDE PROFILE',card_json_text,re.I), f'{card_name} card contains no private player-side starting profile')
     except Exception as ex:
         check(False, f'Deployment card parse: {card_path.name}', str(ex))
 
