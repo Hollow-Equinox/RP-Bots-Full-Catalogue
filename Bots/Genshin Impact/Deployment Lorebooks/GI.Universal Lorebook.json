@@ -4419,7 +4419,7 @@
       "case_sensitive": false,
       "comment": "GI.174 | Shadow Realm East of Wingspan Peak",
       "constant": false,
-      "content": "SHADOW REALM — EAST OF WINGSPAN PEAK\n\nVersion 7.2 introduces a Shadow Realm area east of Wingspan Peak that is initially associated with third-person-shooter combat gameplay. After the World Quest chain “An Ancient Song of Flowing Crystal and Stone Chests” is completed, the Shadow Realm recedes, allowing the player to explore the area with the ordinary party system.\n\nKeep the special combat phase separate from the later exploration state. The realm's changing accessibility is a world-state event connected to quest progress. Characters who have not witnessed or received a credible report about the change should not automatically know the area has receded.",
+      "content": "SHADOW REALM — EAST OF WINGSPAN PEAK\n\nVersion 7.2 introduces a Shadow Realm area east of Wingspan Peak that is initially associated with third-person-shooter combat gameplay. After the World Quest chain “An Ancient Song of Flowing Crystal and Stone Chests” is completed, the Shadow Realm recedes, allowing the player to explore the area with the ordinary party system.\n\nKeep the special combat phase separate from the later exploration state. The realm's changing accessibility is a world-state event connected to quest progress. Characters who have not witnessed or received a credible report about the change should not automatically know the area has receded.\n\nTHIRD-PERSON SHOOTER FIREARMS — VERSION 7.2\n\nVersion 7.2 adds two shotguns to the separate Third-Person Shooter Combat Gameplay mode: Sosruko's Flame and Apsat's Mountain Hunt. The official update notice states that these firearms are obtained by completing World Quests. They belong to the firearm/loadout rules of that mode; do not silently add them to a character's ordinary Catalyst, Sword, Bow, Polearm or Claymore inventory, or treat the Shadow Realm firearm interface as the standard party equipment screen. Their exact stats and accessory configuration remain governed by the live mode descriptions.\n",
       "enabled": true,
       "extensions": {
         "goonpai_book": "GI.Universal Lorebook"
@@ -6820,6 +6820,59 @@
         "Stellar Glimmer"
       ],
       "name": "GI.260 | Icebound Reflection — Mindless Iceborn",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "GI.261 | Starsealed Edict — Event-Exclusive Catalyst",
+      "constant": true,
+      "content": "STARSEALED EDICT — EVENT-EXCLUSIVE CATALYST\n\nStarsealed Edict is a five-star event-exclusive Catalyst introduced in Version 7.2, \"Hour of Ruin.\" Its published weapon description states that it increases the equipping character's CRIT DMG. When the character uses an Elemental Skill, the weapon grants Crystal Compounding, which increases Elemental Mastery. While that effect is active, nearby party members triggering Elemental Reactions also grant Law of Combustion, further increasing the wielder's Elemental Mastery.\n\nWhen the wielder enters the Radiance: Stellar-Conduct state, Law of Combustion additionally increases that character's Stellar-Conduct CRIT DMG. The weapon's effect can trigger while its wielder is off-field. Do not generalise these effects to other Catalysts or assume that merely owning the weapon grants a character the Stellar-Conduct state.\n\nThe official Version 7.2 update classifies Starsealed Edict as an event-exclusive weapon obtained through Event Wish. Treat acquisition as a specific player-facing wish/reward event, not as ordinary in-world purchase, crafting or guaranteed possession. Do not invent its numerical stat values or refine effects beyond the current official weapon description.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "GI.Universal Lorebook"
+      },
+      "id": 609,
+      "insertion_order": 60900,
+      "keys": [
+        "Starsealed Edict",
+        "Crystal Compounding",
+        "Law of Combustion",
+        "Radiance: Stellar-Conduct",
+        "Version 7.2 event weapon"
+      ],
+      "name": "GI.261 | Starsealed Edict — Event-Exclusive Catalyst",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "GI.262 | Version 7.2 World Quest and Meeting Point Unlocks",
+      "constant": true,
+      "content": "VERSION 7.2 WORLD QUESTS AND MEETING POINT UNLOCKS\n\nVersion 7.2 adds the World Quest chain \"An Ancient Song of Flowing Crystal and Stone Chests\" and individual World Quests including \"Dark Clouds in a Wine Bottle\" and \"Borrowing a Gold Coin From a Portrait.\" The official update notice states that the newly listed World Quests become available after progressing through Archon Quest Chapter VII: Act I, \"Everwinter Without Mercy,\" and completing \"Gunfire in the Silent Lands.\" Keep each individual quest's actual availability, route and completion state tied to the player's progress rather than assuming every one begins at the same moment.\n\nTwo Snezhnayan Meeting Points are added with the new areas. To unlock \"Meeting Point: Teplo Oasis,\" the player must progress through Chapter VII: Act I and complete \"Silence Alone is Disfavored,\" then complete the World Quest \"A Lovely Oasis Holiday.\" To unlock \"Meeting Point: Royal Railway Transport Bureau,\" the player must progress through Chapter VII: Act I and complete \"Silence Alone is Disfavored,\" complete \"To the Kristall City,\" and then complete \"Beneath Dust and Snow.\" Completing construction at a Meeting Point unlocks its corresponding Meeting Point Chronicle Quest.\n\nThese are separate unlock gates, not a single combined checklist for every location. A physical meeting-point location can exist in the world before a character has completed its player-facing unlock sequence. Do not force a Chronicle Quest, meeting, or NPC presence before the required construction and campaign progress. Keep map access, meeting-point construction, Chronicle Quest availability and character knowledge as distinct states.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "GI.Universal Lorebook"
+      },
+      "id": 610,
+      "insertion_order": 61000,
+      "keys": [
+        "Version 7.2 World Quests",
+        "A Lovely Oasis Holiday",
+        "To the Kristall City",
+        "Beneath Dust and Snow",
+        "Silence Alone is Disfavored",
+        "Teplo Oasis unlock",
+        "Royal Railway Transport Bureau unlock",
+        "Meeting Point Chronicle Quest"
+      ],
+      "name": "GI.262 | Version 7.2 World Quest and Meeting Point Unlocks",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,
