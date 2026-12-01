@@ -359,13 +359,13 @@
     },
     {
       "path": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
-      "size_bytes": 6556,
-      "git_blob_sha": "2bb2ca2dd534fc32bce3eee6b81b6b80eac4f458"
+      "size_bytes": 6999,
+      "git_blob_sha": "8b41c6b9b1d13ed61a06e5ce11436b915d7b52b8"
     },
     {
       "path": "Bot Setup/Genshin_Impact_-_Story Studio Setup.md",
-      "size_bytes": 6351,
-      "git_blob_sha": "7193f3a6558a4dd343b15c490339ba955d894931"
+      "size_bytes": 6794,
+      "git_blob_sha": "10f6b13ea3d7da49d893969ba531df90f08aa582"
     },
     {
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx",
@@ -414,23 +414,23 @@
     },
     {
       "path": "Bot Setup/Jujutsu_Kaisen_-_RPG Studio Setup.md",
-      "size_bytes": 6604,
-      "git_blob_sha": "5c5a85859a0716143e08d8134f0747f046f62f0b"
+      "size_bytes": 7048,
+      "git_blob_sha": "48a6e59c7b2aa9d8c908250de522ac99e63070f5"
     },
     {
       "path": "Bot Setup/Jujutsu_Kaisen_-_Story Studio Setup.md",
-      "size_bytes": 6468,
-      "git_blob_sha": "fd50a39766a646bdc2cecfb4c754064f5cb86780"
+      "size_bytes": 6912,
+      "git_blob_sha": "4bc7a7bd202f82e91062f6004679c4d55c54ce27"
     },
     {
       "path": "Bot Setup/My_Hero_Academia_-_RPG Studio Setup.md",
-      "size_bytes": 6496,
-      "git_blob_sha": "052f829164fde5cd49a16c8c9c2042aa0f264e98"
+      "size_bytes": 6944,
+      "git_blob_sha": "e4083ed77f19a59d6a9e8bf1ea43092492cb4886"
     },
     {
       "path": "Bot Setup/My_Hero_Academia_-_Story Studio Setup.md",
-      "size_bytes": 6401,
-      "git_blob_sha": "dd16d71ee2350621c0d58a6fc67f9089b21e1b77"
+      "size_bytes": 6849,
+      "git_blob_sha": "d0669c2d5e77a2377ee16704064051ae06ad2645"
     },
     {
       "path": "Bot Setup/Project Naming Policy.txt",
@@ -464,8 +464,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 63977,
-      "git_blob_sha": "65dd2e48e0810ed9c4704c9227b0c43ab162533d"
+      "size_bytes": 64781,
+      "git_blob_sha": "354720c0955496476f8366c3979c269989a3cf2c"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -779,8 +779,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 51192,
-      "git_blob_sha": "2527cb5cdfb0672d82f61e69819864cab58c1829"
+      "size_bytes": 56549,
+      "git_blob_sha": "cb62726e71fe3adf1310a0f5273ee1a8803f924a"
     },
     {
       "path": "QA Tools/Static_QA.json",
