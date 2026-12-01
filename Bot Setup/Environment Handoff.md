@@ -107,7 +107,7 @@ Static QA tools are under `QA Tools/`:
 
 The QA script checks static package integrity, JSON parsing, Lorebook structure, prompt limits, manifest entries and setting-specific consistency. It does not prove that a live GoonPAI import, Studio control, account permission or runtime model interaction works.
 
-The current manifest records a 28,000-character effective reading window for bot-side deployment prompts. The external-API user custom prompt may store up to 120,000 characters, but the effective model reading window remains approximately 28,000; place essential player-side rules near the beginning.
+The external-API user custom-prompt field has a user-reported storage limit of 120,000 characters. The 28,000-character effective reading window applies to GoonPAI bot-side deployment prompts only; do not carry that figure over to user-side context. The six catalogue user-sided master prompt files are full source/reference masters, not automatically paste-ready: the Generic, Genshin Impact, Harry Potter, Jujutsu Kaisen and My Hero Academia files exceed 120,000 characters, while the Where Winds Meet file is within the stated storage limit. Keep the full masters intact. Before a master exceeding 120,000 characters is used in the user-side field, create a separate deployment-ready derivative within 120,000 characters and validate it; never truncate the source arbitrarily. The effective reading behaviour of the external-API user-side field has not been independently verified.
 
 ## Removed or deliberately excluded material
 
