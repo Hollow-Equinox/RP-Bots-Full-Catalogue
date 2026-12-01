@@ -94,6 +94,10 @@ Serif
 #C5A15C
 ```
 
+**Franchise chat stylesheet**
+
+`Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css` is the single shared WWM stylesheet. It follows the dark ink, muted jade and aged-gold palette and supplies both dark and light modes. It is separate from the Studio Look values and is never embedded in the Character Card or Lorebooks. No background image is packaged; the official key-art reference below remains a manual selection source only.
+
 **Creator's Notes typography and presentation**
 
 - Font: Georgia, serif.
