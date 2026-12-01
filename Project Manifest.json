@@ -359,11 +359,6 @@
       "git_blob_sha": "19801dc4001a37546d4d49dc6cf254e8ba4f84b0"
     },
     {
-      "path": "Bot Setup/Environment Handoff.md",
-      "size_bytes": 19791,
-      "git_blob_sha": "72aacb86898cee481326d28297cc8aab1fbb1e6d"
-    },
-    {
       "path": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
       "size_bytes": 6999,
       "git_blob_sha": "8b41c6b9b1d13ed61a06e5ce11436b915d7b52b8"
@@ -470,8 +465,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 71873,
-      "git_blob_sha": "8104d486eda8f8d738d58a594084947b4bb871cf"
+      "size_bytes": 74011,
+      "git_blob_sha": "54159f8ae678ba8c0ad127c5a43c3c3d233f914b"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -1815,7 +1810,8 @@
       "Completed WCAG contrast sanity checks for all five dark/light themes; corrected WWM light muted text and large heading color, synchronized the CSS mirror, and added normal-text/large-heading contrast checks to release QA.",
       "Corrected the Dandy's World RPG System Lorebook inventory from the stale 34-entry manifest count to 146, recorded the 157-entry factual Story Lorebook, and logged the 1 December 2026 unclassified Roblox build without inferring patch mechanics.",
       "Removed special-system and cross-setting exclusion wording from the 1991 standalone factual master, preserved its 473 entries, and added a QA guard for zero Ancient Magic/Mana/Legacy/Hybrid references.",
-      "Removed Hogwarts Legacy-labelled spell/campaign shorthand from the non-hybrid 1991 RPG System and embedded card copy, removed the 1991 RPG Studio comparison note, and added complete source/card/prompt/setup QA for zero special-system and cross-era references."
+      "Removed Hogwarts Legacy-labelled spell/campaign shorthand from the non-hybrid 1991 RPG System and embedded card copy, removed the 1991 RPG Studio comparison note, and added complete source/card/prompt/setup QA for zero special-system and cross-era references.",
+      "Removed the temporary Environment Handoff document at the user's request; retained durable project status in the Release Notes and Project Manifest."
     ],
     "documented_differences": [
       "Seven current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1945,7 +1941,7 @@
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 95,
+  "files_inventory_count": 94,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
