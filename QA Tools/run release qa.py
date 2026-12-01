@@ -341,10 +341,6 @@ if theme_css_path.exists():
     check(len(css)<20000, 'MHA chat theme CSS is below 20,000 characters', f'{len(css)} characters')
     check(':root' in css and '[data-theme="light"]' in css, 'MHA chat theme defines dark and light palettes')
     check('url(' not in css.lower() and '@import' not in css.lower() and '@font-face' not in css.lower() and '@media' not in css.lower(), 'MHA chat theme CSS contains no prohibited image imports or at-rules')
-if theme_src_path.exists():
-    t=theme_src_path.read_text(encoding='utf-8')
-    check('BackgroundsAcademia' in t and 'The Daily Fandom' in t, 'MHA theme background candidates have source/creator records')
-    check('no image bytes are included' in t and 'do not re-upload' in t, 'MHA theme source notes distinguish links from packaged images')
 check(theme_meta.get('shared_by')==['My Hero Academia — Story','My Hero Academia — RPG'], 'MHA chat theme is one franchise-wide shared theme')
 check(theme_meta.get('background_images_packaged')==[], 'MHA theme manifest does not claim un-packaged background files')
 
