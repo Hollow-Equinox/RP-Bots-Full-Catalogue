@@ -374,13 +374,13 @@
     },
     {
       "path": "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
-      "size_bytes": 34151,
-      "git_blob_sha": "47458f685591a3177578bf719044ccd8cfdc01ed"
+      "size_bytes": 34460,
+      "git_blob_sha": "3c043d3a06ae25fa1d48631af36c2cadde456cbc"
     },
     {
       "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
-      "size_bytes": 3428,
-      "git_blob_sha": "591ca718edbbbb2a32b8673e9465d26cac56860e"
+      "size_bytes": 4659,
+      "git_blob_sha": "3d4c182c16fb0d8fcc8950d68f4f2c4109fcd1e6"
     },
     {
       "path": "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
@@ -464,8 +464,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 63232,
-      "git_blob_sha": "634842c70322fea8f6863ab189e6357ed39e42f7"
+      "size_bytes": 63977,
+      "git_blob_sha": "65dd2e48e0810ed9c4704c9227b0c43ab162533d"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -1795,7 +1795,8 @@
       "Added the shared Where Winds Meet franchise stylesheet in the catalogue and Echo's GoonPAI Chat Themes repository, documented its palette in the WWM Studio setup pack, and registered the asset in the manifest.",
       "Added the single shared Harry Potter chat theme for all six 1991/1890/Hybrid Story and RPG bots, synchronized it to Echo's GoonPAI Chat Themes, and referenced it from all six setup packs.",
       "Removed three MHA background image binaries from the main catalogue and six MHA/JJK image binaries from the public Echo theme repository because redistribution permission was not documented. Kept source-only image candidates and credits; all CSS themes remain image-independent.",
-      "Synchronized the dedicated WWM user-sided master prompt with the current main-catalogue copy, restoring the private Player Character-only high-power starting profile to the mirror; all four WWM prompt/lorebook sources now match by exact blob SHA."
+      "Synchronized the dedicated WWM user-sided master prompt with the current main-catalogue copy, restoring the private Player Character-only high-power starting profile to the mirror; all four WWM prompt/lorebook sources now match by exact blob SHA.",
+      "Updated the Studio setup index with all five shared franchise CSS theme paths and clarified the verified-SoundCloud exception for Where Winds Meet — RPG in the master bot-creation instructions."
     ],
     "documented_differences": [
       "Seven current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -1910,7 +1911,7 @@
     ],
     "environment_handoff": "Bot Setup/Environment Handoff.md",
     "binary_docx_files_updated": false,
-    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 1 December 2026. The 1 December HP 1991 period-safety correction is recorded in the release notes and master manifest. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed. The Where Winds Meet shared dark/light chat theme CSS was added on 1 December 2026; no background image was redistributed. A single shared Harry Potter dark/light franchise theme was added on 1 December 2026 and referenced from all six HP Studio setup packs; no wallpaper images were packaged. On 1 December 2026, unverified MHA/JJK image binaries were removed from the public theme repositories; source references remain in the manifest and no background image is treated as packaged."
+    "note": "The four current .docx.txt text companions, Environment Handoff, release notes, Creator's Notes QA record and QA README are synchronized as of 1 December 2026. The 1 December HP 1991 period-safety correction is recorded in the release notes and master manifest. Binary DOCX files remain older repository copies; use the text companions as current sources until current editable DOCX bytes are pushed. The Where Winds Meet shared dark/light chat theme CSS was added on 1 December 2026; no background image was redistributed. A single shared Harry Potter dark/light franchise theme was added on 1 December 2026 and referenced from all six HP Studio setup packs; no wallpaper images were packaged. On 1 December 2026, unverified MHA/JJK image binaries were removed from the public theme repositories; source references remain in the manifest and no background image is treated as packaged. The Studio Setup Packs index now lists all five shared franchise CSS themes, and the master creation instructions document the no-verified-SoundCloud WWM exception."
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
