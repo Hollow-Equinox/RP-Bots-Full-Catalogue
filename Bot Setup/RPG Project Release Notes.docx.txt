@@ -1,3 +1,11 @@
+# 1 December 2026 — Where Winds Meet franchise theme and repository cleanup
+
+Added `Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css` and synchronized the same stylesheet to `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes/Where Winds Meet/WWM.Chat Theme.css`. This is one franchise-wide theme, not separate Story/RPG styles. It uses the ink/jade/aged-gold palette in the WWM Studio setup sheet, provides dark and light token sets, reuses the established approved GoonPAI component-selector structure, and remains below the 20,000-character theme limit. No background image was packaged; the official Epic Games Store key-art reference remains a manual source because redistribution rights were not established.
+
+The WWM RPG Studio setup pack now identifies the stylesheet path and keeps the CSS separate from Character Card and Lorebook content. The master manifest and theme inventory were updated. The stray zero-byte `Bots/My` file was removed; the manifest inventory now contains 97 current assets after adding the WWM stylesheet.
+
+The separate HP 1991 period-safety correction remains recorded below: the residual AM-attunement regression paragraph was removed from the 160-entry 1991-only System Lorebook and its 629-entry embedded portability copy; the shared 185-entry 1890/Hybrid System was not changed. Static QA now catches the shorthand form.
+
 # 1 December 2026 — Harry Potter 1991 period-safety correction
 
 The 160-entry `HP.1991 RPG System Lorebook.json` contained one residual Ancient Magic attunement regression paragraph inside `HP.152 | 36. MECHANICAL REGRESSION AND WORKED-EXAMPLE VALIDATION`. The same paragraph was present in the embedded `Harry Potter 1991 — RPG` Character Card V2 portability snapshot. Removed only that paragraph from the 1991-specific source and embedded copy. The entry count remains 160 in the source and 629 in the card; all other entry IDs and content are preserved. The shared 185-entry HP RPG System Lorebook used by Hogwarts Legacy 1890 and Hybrid 1991 is unchanged.
