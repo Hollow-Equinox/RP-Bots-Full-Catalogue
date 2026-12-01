@@ -1,3 +1,7 @@
+# 1 December 2026 — Harry Potter 1991 standalone-master isolation
+
+A final audit found that the 473-entry `HP.Original Timeline (1991) Standalone Master Lorebook.json` controller entry still contained explicit Ancient Magic and cross-era exclusion wording. Rewrote only `HP.001 | Standalone 1991 Configuration and Knowledge Scope` as positive, self-contained 1991 setting and knowledge guidance. Removed the special-system assignment/exclusion discussion and references to other campaign eras; kept its setting-only role and the separate RPG System mechanics authority intact. The standalone master remains at 473 entries. Static QA now enforces zero Ancient Magic, Ancient Mana, Hogwarts Legacy or Hybrid Timeline references in the 1991 standalone master.
+
 # 1 December 2026 — Final source-level consistency follow-through
 
 Verified all seven standalone RPG Creator's Notes HTML sources against their corresponding Character Card V2 `creator_notes` fields. All seven are exact matches, including Where Winds Meet. Updated the Creator's Notes QA record to 7/7 exact source/card pairs and refreshed the static source-level audit snapshot with the corrected Dandy's World 157/146 entry counts and its unclassified 1 December build status. The static report continues to distinguish direct source inspection from full Python QA execution and live GoonPAI/runtime testing.
