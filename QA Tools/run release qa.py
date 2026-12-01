@@ -517,6 +517,68 @@ if hp_theme_rel:
 else:
     check(False, 'HP shared franchise chat stylesheet is registered in the project manifest')
 
+# Shared franchise chat-theme integrity: one stylesheet per deployed franchise.
+theme_specs=[
+    ('genshin_impact','Bots/Genshin Impact/Chat Theme/GI.Chat Theme.css',['Genshin_Story','Genshin_RPG']),
+    ('harry_potter','Bots/Harry Potter/Chat Theme/HP.Chat Theme.css',['HP_1991_Story','HP_1991_RPG','HP_1890_Story','HP_1890_RPG','HP_Hybrid_Story','HP_Hybrid_RPG']),
+    ('jujutsu_kaisen','Bots/Jujutsu Kaisen/Chat Theme/JJK.Chat Theme.css',['JJK_Story','JJK_RPG']),
+    ('my_hero_academia','Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css',['MHA_Story','MHA_RPG']),
+    ('where_winds_meet','Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css',['WWM_RPG']),
+]
+theme_variable_names={
+    '--color-page','--color-surface','--color-raised','--color-line','--color-ink','--color-muted',
+    '--color-accent','--color-accent-ink','--color-accent-soft','--color-mint','--color-warn',
+    '--radius-panel','--radius-control','--font-display','--font-body','--font-mono',
+    '--rp-speech','--rp-action','--rp-thought'
+}
+theme_allowed_props=set('color background background-color background-image background-position background-size background-repeat background-clip -webkit-background-clip -webkit-text-fill-color border border-color border-width border-style border-radius border-top border-right border-bottom border-left border-top-color border-right-color border-bottom-color border-left-color outline outline-color outline-width outline-style outline-offset box-shadow text-shadow font-family font-size font-weight font-style font-variant letter-spacing line-height text-transform text-decoration text-decoration-color text-decoration-line text-decoration-style text-decoration-thickness text-underline-offset opacity accent-color caret-color color-scheme filter backdrop-filter transform animation transition'.split())
+theme_allowed_classes={'btn','btn-primary','btn-quiet','field','chip','chip-on','toggle','check','range','headline','label-mono','rp-text','rp-speech','rp-action','rp-thought','rp-quote','rp-heading','turn-root','turn-name','bubble','gp-sidebar','gp-topbar','gp-tabbar','gp-main','gp-card','gp-chat-header','composer'}
+for theme_key,theme_rel,pack_keys in theme_specs:
+    theme_meta=manifest_data.get('chat_themes',{}).get('themes',{}).get(theme_key,{})
+    theme_path=ROOT/theme_rel
+    check(theme_path.exists(), f'{theme_key} shared chat stylesheet exists', theme_rel)
+    check(theme_meta.get('css_path')==theme_rel, f'{theme_key} theme path agrees with manifest metadata')
+    if theme_path.exists():
+        css=theme_path.read_text(encoding='utf-8-sig')
+        check(len(css)<20000, f'{theme_key} CSS stays below 20,000 characters', str(len(css)))
+        check(css.count('{')==css.count('}'), f'{theme_key} CSS braces are balanced')
+        check(':root {' in css and '[data-theme="light"]' in css, f'{theme_key} CSS has dark and light palettes')
+        check(not re.search(r'url\\s*\\(|@import|@font-face|@media',css,re.I), f'{theme_key} CSS has no external URLs or prohibited at-rules')
+        try:
+            import tinycss2
+            nodes=tinycss2.parse_stylesheet(css,skip_whitespace=True,skip_comments=True)
+            selectors_ok=True; properties_ok=True; at_rules_ok=True
+            for node in nodes:
+                if node.type=='at-rule':
+                    at_rules_ok=at_rules_ok and node.lower_at_keyword=='keyframes'
+                    continue
+                if node.type!='qualified-rule':
+                    continue
+                selector=tinycss2.serialize(node.prelude).strip()
+                for item in selector.split(','):
+                    item=item.strip()
+                    if item in {':root','[data-theme="light"]'}:
+                        continue
+                    import re as _re
+                    parsed=_re.fullmatch(r'(\\.[a-z-]+)(?:\\s+(\\.[a-z-]+))?(?::(?:hover|focus-within|focus-visible))?(?:::(?:placeholder|selection|before|after))?',item)
+                    if not parsed or any(group[1:] not in theme_allowed_classes for group in parsed.groups() if group):
+                        selectors_ok=False
+                declarations=tinycss2.parse_declaration_list(node.content,skip_whitespace=True,skip_comments=True)
+                for declaration in declarations:
+                    if declaration.type=='declaration' and declaration.lower_name not in theme_allowed_props and declaration.lower_name not in theme_variable_names:
+                        properties_ok=False
+            check(selectors_ok, f'{theme_key} CSS selectors use the allowed component classes')
+            check(properties_ok, f'{theme_key} CSS declarations use the allowed properties and variables')
+            check(at_rules_ok, f'{theme_key} CSS uses no unsupported at-rules')
+        except Exception as ex:
+            check(False, f'{theme_key} CSS sanitizer parsing', str(ex))
+    for pack_key in pack_keys:
+        setup_rel=manifest_data.get('studio_setup_packs',{}).get(pack_key,'')
+        setup_path=ROOT/setup_rel if setup_rel else ROOT/'__missing_setup_pack__'
+        setup_text=setup_path.read_text(encoding='utf-8-sig') if setup_path.exists() else ''
+        check(bool(setup_rel) and setup_path.exists(), f'{theme_key} Studio setup pack exists: {pack_key}')
+        check(theme_rel in setup_text, f'{pack_key} references its single shared franchise theme')
+
 # Theme backgrounds are source references only unless a redistribution licence is recorded.
 for image_franchise in ('My Hero Academia', 'Jujutsu Kaisen'):
     image_dir=ROOT/'Bots'/image_franchise/'Chat Theme'/'Images'
