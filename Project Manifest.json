@@ -799,8 +799,10 @@
     "max_lorebook_entry_name_characters": 200,
     "max_deployment_prompt_characters": 28000,
     "user_side_custom_prompt_storage_limit_characters": 120000,
-    "user_side_effective_reading_window_characters": 28000,
-    "note": "Keep bot-side deployment prompts within the observed 28,000-character effective-reading window. The user-sided external-API custom prompt may store up to 120,000 characters, but the model's effective reading window can still be 28,000; place essential rules near the beginning."
+    "user_side_effective_reading_window_characters": null,
+    "note": "Keep bot-side deployment prompts within the observed 28,000-character effective-reading window. The user-sided external-API custom prompt may store up to 120,000 characters, but the model's effective reading window can still be 28,000; place essential rules near the beginning.",
+    "user_side_effective_reading_window_note": "Not independently verified; do not assume the GoonPAI bot-side 28,000-character window applies.",
+    "user_side_prompt_source_note": "The complete user-sided masters are preserved as reference/source files. Only a separate deployment-ready derivative at or below 120,000 characters may be treated as paste-ready for the external-API user-side field."
   },
   "mha_setting_lorebooks": {
     "manifest_type": "MHA factual setting-lorebook architecture",
@@ -2145,5 +2147,56 @@
     },
     "last_freshness_check": "2026-12-01",
     "source_policy": "Keep factual Story Lorebook and RPG System Lorebook separate. Do not create a deployment prompt, card or Studio pack until that deployment is explicitly in scope."
+  },
+  "user_side_master_prompt_audit": {
+    "storage_limit_characters": 120000,
+    "bot_side_effective_reading_window_characters": 28000,
+    "user_side_effective_reading_window_characters": null,
+    "user_side_effective_reading_window_note": "Not independently verified; do not assume the GoonPAI bot-side 28,000-character window applies.",
+    "source_masters": [
+      {
+        "setting": "Generic RPG",
+        "path": "Bots/Generic/Behavior Prompts/Ge.User-Sided RPG Master Behavior Prompt.txt",
+        "characters": 433651,
+        "storage_fit": false,
+        "status": "source/reference master only; deployment derivative required"
+      },
+      {
+        "setting": "Genshin Impact",
+        "path": "Bots/Genshin Impact/Behavior Prompts/GI.User-Sided RPG Master Behavior Prompt.txt",
+        "characters": 436772,
+        "storage_fit": false,
+        "status": "source/reference master only; deployment derivative required"
+      },
+      {
+        "setting": "Harry Potter",
+        "path": "Bots/Harry Potter/Behavior Prompts/HP.User-Sided RPG Master Behavior Prompt.txt",
+        "characters": 575104,
+        "storage_fit": false,
+        "status": "source/reference master only; deployment derivative required"
+      },
+      {
+        "setting": "Jujutsu Kaisen",
+        "path": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.User-Sided RPG Master Behavior Prompt.txt",
+        "characters": 386150,
+        "storage_fit": false,
+        "status": "source/reference master only; deployment derivative required"
+      },
+      {
+        "setting": "My Hero Academia",
+        "path": "Bots/My Hero Academia/Behavior Prompts/MHA.User-Sided RPG Master Behavior Prompt.txt",
+        "characters": 413495,
+        "storage_fit": false,
+        "status": "source/reference master only; deployment derivative required"
+      },
+      {
+        "setting": "Where Winds Meet",
+        "path": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt",
+        "characters": 49223,
+        "storage_fit": true,
+        "status": "within reported storage limit; do not infer unverified effective-reading behaviour"
+      }
+    ],
+    "note": "The complete user-sided masters are preserved as reference/source files. Only a separate deployment-ready derivative at or below 120,000 characters may be treated as paste-ready for the external-API user-side field."
   }
 }
