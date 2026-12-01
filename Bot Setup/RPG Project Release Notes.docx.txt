@@ -1,3 +1,9 @@
+# 1 December 2026 — Studio setup index and SoundCloud exception clarification
+
+Updated the Studio Setup Packs index with the five shared franchise CSS theme paths, the one-theme-per-franchise rule, and the current no-background-binary rights position. Clarified that Generic RPG is a system module and Dandy's World remains source-only in the current deployment set.
+
+Aligned the master bot-creation instructions with the WWM Studio pack: use a verified SoundCloud track for each deployed bot where one is available; when no genuine SoundCloud upload can be verified, leave the field blank and document the exception rather than inventing a URL or substituting another service. Where Winds Meet — RPG remains the sole documented exception.
+
 # 1 December 2026 — Master catalogue deployment-count reconciliation
 
 Reconciled the project summary counts against the current manifest inventory: 13 Character Card V2 exports in total, comprising 7 RPG cards and 6 Story cards; 7 standalone RPG Creator's Notes HTML documents; 13 bot-specific Studio setup packs; and 6 private user-sided starting profiles. Corrected stale pre-WWM references in the master manifest from six to seven RPG cards and from twelve to thirteen deployed cards. The six private player-side profiles remain six, and are not counted as bot cards.
