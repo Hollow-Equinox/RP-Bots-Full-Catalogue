@@ -1,3 +1,7 @@
+# 1 December 2026 — Master catalogue deployment-count reconciliation
+
+Reconciled the project summary counts against the current manifest inventory: 13 Character Card V2 exports in total, comprising 7 RPG cards and 6 Story cards; 7 standalone RPG Creator's Notes HTML documents; 13 bot-specific Studio setup packs; and 6 private user-sided starting profiles. Corrected stale pre-WWM references in the master manifest from six to seven RPG cards and from twelve to thirteen deployed cards. The six private player-side profiles remain six, and are not counted as bot cards.
+
 # 1 December 2026 — Cross-franchise deployment-prompt integrity audit
 
 Audited all thirteen Character Card V2 exports against their corresponding bot-facing behaviour prompt source files. All twelve Genshin, HP, JJK and MHA cards contain the complete source prompt at the beginning of system_prompt, followed by their bot-specific attachment/mode addendum. The WWM card contains its explicit required-two-Lorebooks header followed by the complete WWM bot-facing prompt source. None of the thirteen cards contains a private player-side starting-profile block. Removed one stray x`x` editing artifact from the HP 1991 Story source prompt and its deployed card; all other source/card content remains intact.
