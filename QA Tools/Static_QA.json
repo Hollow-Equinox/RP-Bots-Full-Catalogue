@@ -112,6 +112,33 @@
       "checked": 7,
       "exact_matches": 7,
       "failed": 0
+    },
+    "hp_1991_isolation": {
+      "checked_file_count": 10,
+      "forbidden_terms": [
+        "Ancient Magic",
+        "Ancient Mana",
+        "Hogwarts Legacy",
+        "Hybrid Timeline"
+      ],
+      "forbidden_matches": 0,
+      "files": [
+        "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
+        "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
+        "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
+        "Bots/Harry Potter/Standalone Master Lorebooks/HP.Original Timeline (1991) Standalone Master Lorebook.json",
+        "Bots/Harry Potter/Deployment Lorebooks/HP.Original Timeline (1991) Lorebook.json",
+        "Bots/Harry Potter/Deployment Lorebooks/HP.Universal Lorebook.json",
+        "Bots/Harry Potter/Behavior Prompts/HP.1991 RPG Full Behavior Prompt.txt",
+        "Bots/Harry Potter/Behavior Prompts/HP.1991 Story Full Behavior Prompt.txt",
+        "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
+        "Bot Setup/Harry_Potter_1991_-_Story Studio Setup.md"
+      ],
+      "counts": {
+        "rpg_system_entries": 160,
+        "rpg_card_entries": 629,
+        "standalone_setting_entries": 473
+      }
     }
   },
   "franchise_themes": {
@@ -151,7 +178,7 @@
     "live_studio_configuration_checked": false,
     "runtime_model_playtest_performed": false,
     "binary_docx_copies_synced_with_docx_txt_companions": false,
-    "notes": "Direct source review reconfirmed all thirteen current cards and their prompt-source relationships, all seven RPG Creator's Notes HTML/card pairs, five mirrored franchise themes, and the Dandy source-only count/version boundary. The Dandy 1 December Roblox build is recorded without inferred content. Full Python release QA is still not executed here; no live GoonPAI import/runtime test is claimed. Binary DOCX copies remain the only manifest-listed documentation-sync item."
+    "notes": "Direct source review reconfirmed all thirteen current cards and their prompt-source relationships, all seven RPG Creator's Notes HTML/card pairs, five mirrored franchise themes, the Dandy source-only count/version boundary, and a ten-file HP 1991 isolation scan with zero Ancient Magic, Ancient Mana, Hogwarts Legacy or Hybrid Timeline matches. Full Python release QA is not executed here; no live GoonPAI import/runtime test is claimed. Binary DOCX copies remain the sole manifest-listed synchronization item."
   },
   "supersedes_previous_snapshot": {
     "date": "2026-11-30",
