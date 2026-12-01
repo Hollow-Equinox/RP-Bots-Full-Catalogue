@@ -1,3 +1,7 @@
+# 1 December 2026 — Cross-repository theme parity and setup-pack links
+
+Verified that all five main-catalogue franchise CSS themes are byte-for-byte identical to their corresponding copies in `Hollow-Equinox/Echo-s-GoonPAI-Chat-Themes`, including Git blob SHAs. Added the shared CSS path to all six Genshin Impact, Jujutsu Kaisen and My Hero Academia Studio setup packs; HP and WWM setup packs already contained their shared paths. Every deployed bot is now covered by a setup pack that identifies its one franchise-wide theme. Extended the release QA with five-franchise checks for file presence, manifest path agreement, size, balanced CSS blocks, dark/light token sets, URL/at-rule exclusions, selector/property allowlists (when `tinycss2` is available), and every associated setup-pack reference.
+
 # 1 December 2026 — Studio setup index and SoundCloud exception clarification
 
 Updated the Studio Setup Packs index with the five shared franchise CSS theme paths, the one-theme-per-franchise rule, and the current no-background-binary rights position. Clarified that Generic RPG is a system module and Dandy's World remains source-only in the current deployment set.
