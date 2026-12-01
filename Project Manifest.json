@@ -464,8 +464,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 62658,
-      "git_blob_sha": "28716666bf7bc84a05da202e4030923e9f2d91f1"
+      "size_bytes": 63232,
+      "git_blob_sha": "634842c70322fea8f6863ab189e6357ed39e42f7"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -1779,7 +1779,7 @@
     "dedicated_wwm_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
     "completed": [
       "Seven RPG Character Card exports remain in the main repository with expanded setting-specific Creator's Notes, including the new Where Winds Meet — RPG card.",
-      "All six main-repository RPG card exports are free of internal project Model or Revision labels.",
+      "All seven main-repository RPG card exports are free of internal project Model or Revision labels.",
       "Harry Potter 1991 non-hybrid card remains free of Ancient Magic and Ancient Mana references; eligible 1890 and Hybrid cards retain their campaign-specific lore.",
       "Six private user-sided starting profiles remain separate from deployed bot prompts, Creator's Notes, Character Cards, Lorebooks and NPC/canon characters.",
       "The four current WWM source files are synchronized between the main and dedicated WWM repositories: 226-entry RPG System Lorebook, 209-entry Universal Lorebook, bot-sided prompt and private user-sided master prompt.",
@@ -1789,7 +1789,7 @@
       "All thirteen independent bot-specific Studio setup packs are committed, registered in the manifest, linked from the setup index and covered by static QA.",
       "Completed the deferred Hogwarts Legacy 1890 RPG and Harry Potter Hybrid 1991 RPG card text review in place. Corrected source/deployed System Prompt references, synchronized bot-sided prompt sources, preserved embedded Lorebook sets, and removed a 1991-era professor from the 1890 greeting.",
       "Completed the 30 November Genshin Universal freshness audit against official publications since the 27 November content commit. No qualifying new in-game setting/story facts were found; confirmed the 22 November Zibai/Linnea material was already covered. The 259-entry book and both Genshin card copies were correctly left unchanged.",
-      "Completed static QA of all six private user-sided starting profiles. Added the missing WWM-native high-power profile to the WWM user-sided master; confirmed all six are private/one-time and none of the twelve deployed Character Card V2 exports contains a private-profile block.",
+      "Completed static QA of all six private user-sided starting profiles. Added the missing WWM-native high-power profile to the WWM user-sided master; confirmed all six are private/one-time and none of the thirteen deployed Character Card V2 exports contains a private-profile block.",
       "Added the Where Winds Meet — RPG Character Card V2 export, its matching standalone Creator's Notes HTML and the thirteenth bot-specific Studio setup pack. The 435-entry embedded portability snapshot preserves the 209-entry Universal and 226-entry System source groups; active Studio attachments remain the two separate source Lorebooks.",
       "Removed a residual Ancient Magic-attunement regression paragraph from the non-hybrid 1991 RPG System Lorebook and its embedded card copy; preserved the 160-entry source and 629-entry card snapshot, left the shared 1890/Hybrid System unchanged, and strengthened static QA.",
       "Added the shared Where Winds Meet franchise stylesheet in the catalogue and Echo's GoonPAI Chat Themes repository, documented its palette in the WWM Studio setup pack, and registered the asset in the manifest.",
@@ -1798,8 +1798,8 @@
       "Synchronized the dedicated WWM user-sided master prompt with the current main-catalogue copy, restoring the private Player Character-only high-power starting profile to the mirror; all four WWM prompt/lorebook sources now match by exact blob SHA."
     ],
     "documented_differences": [
-      "Six current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
-      "The six standalone Creator's Notes HTML documents are committed in Bot Setup/Creator Notes and linked to the RPG card export read-back QA record.",
+      "Seven current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
+      "The seven standalone Creator's Notes HTML documents are committed in Bot Setup/Creator Notes and linked to the RPG card export read-back QA record.",
       "The latest binary DOCX source documents were not re-uploaded. The adjacent .docx.txt companions are the current synchronized text sources; older binary DOCX copies remain in the repository.",
       "Temporary renders, screenshots, extracted MHTML fragments, superseded archives, redundant import/catalogue ZIPs, stale Studio setup copy packs and old QA reports are excluded. The original Lyozes capture/reference remains in the private Extra-Files repository."
     ],
