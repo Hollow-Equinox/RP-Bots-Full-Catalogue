@@ -734,6 +734,39 @@ if manifest.exists() and checksum.exists():
             'size_bytes':wwm_meta.get('universal_size_bytes'),
         })
 
+    # Genshin 7.2 Universal source/card parity, including the deliberately unassigned GI.259 gap.
+    gi_meta=m.get('gi_setting_lorebooks',{})
+    gi_source_path=gi_meta.get('setting_reference',{}).get('path')
+    gi_universal_path=ROOT/gi_source_path if gi_source_path else None
+    if gi_universal_path and gi_universal_path.exists():
+        gi_universal=json.loads(gi_universal_path.read_text(encoding='utf-8-sig'))
+        gi_entries=gi_universal.get('entries',[])
+        gi_names=[entry.get('name','') for entry in gi_entries]
+        check(len(gi_entries)==261, 'GI Universal source contains 261 entries', str(len(gi_entries)))
+        check('GI.261 | Starsealed Edict — Event-Exclusive Catalyst' in gi_names, 'GI Universal includes the Version 7.2 Starsealed Edict entry')
+        check('GI.262 | Version 7.2 World Quest and Meeting Point Unlocks' in gi_names, 'GI Universal includes exact Version 7.2 quest/Meeting Point unlocks')
+        check(not any(name.startswith('GI.259 |') for name in gi_names), 'GI.259 remains an unassigned identifier gap')
+        gi_audit=m.get('gi_freshness_audit',{})
+        check(gi_audit.get('id_integrity',{}).get('missing_ids')==['GI.259'], 'GI manifest explicitly records the unassigned GI.259 gap')
+        for bot_key in ('Genshin_Story','Genshin_RPG'):
+            bot_meta=m.get('gi_bot_exports',{}).get('bots',{}).get(bot_key,{})
+            card_path=ROOT/bot_meta.get('path','')
+            check(card_path.exists(), f'{bot_key} card exists for Universal parity check')
+            if card_path.exists():
+                card=json.loads(card_path.read_text(encoding='utf-8-sig')).get('data',{})
+                card_entries=card.get('character_book',{}).get('entries',[])
+                universal_entries=[entry for entry in card_entries if entry.get('extensions',{}).get('goonpai_book')=='GI.Universal Lorebook']
+                source_by_name={entry.get('name'):entry for entry in gi_entries}
+                check(len(universal_entries)==261, f'{bot_key} embeds all 261 GI Universal entries', str(len(universal_entries)))
+                card_by_name={entry.get('name'):entry for entry in universal_entries}
+                check(set(card_by_name)==set(source_by_name), f'{bot_key} GI Universal entry names match source')
+                for gi_name, source_entry in source_by_name.items():
+                    card_entry=card_by_name.get(gi_name)
+                    if card_entry:
+                        check(card_entry.get('content')==source_entry.get('content') and card_entry.get('keys')==source_entry.get('keys'), f'{bot_key} Universal content/keys parity: {gi_name}')
+    else:
+        check(False, 'GI Universal source exists for 7.2 freshness validation')
+
     # Integrated factual setting books and the RPG System books they attach beside.
     for setting_key in ('gi_setting_lorebooks','jjk_setting_lorebooks','mha_setting_lorebooks'):
         setting_record=m.get(setting_key,{})
