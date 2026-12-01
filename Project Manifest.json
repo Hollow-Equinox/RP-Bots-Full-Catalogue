@@ -193,8 +193,8 @@
       "HP.Universal Lorebook.json": "2ea4d365048a23ad79b575315a9a4c1270941b98ae3ac69a8bdb4a7ae6e16ac9",
       "HP.Hogwarts Legacy Timeline (1890) Standalone Master Lorebook.json": "9bf0e851a67e28a0962732e210596be6bd595f6117c1ae131c69c79ce9a4b7af",
       "HP.Original+Legacy Timelines (1991+1890) Standalone Master Lorebook.json": "21fa9486ab07ab91f9dddc2d40a4b9f9e43152e0d7afe23ef1e26b041228d370",
-      "HP.Original Timeline (1991) Standalone Master Lorebook.json": "b2d7d2f4a1570da94ed540204216b16575f1dce33603bdd96e378609476a89e9",
-      "HP.1991 RPG System Lorebook.json": "753d7a68dded62d4b1c582d139145b620612441e3941829ae841d2e06dd89c0e"
+      "HP.Original Timeline (1991) Standalone Master Lorebook.json": "1398a75d896779de75442e7619806bda846ddcc458eda56ff7ef7eb0139a6d0f",
+      "HP.1991 RPG System Lorebook.json": "981d8bd66533ae6fe24eb56410692795882e33e0f6483acc0e141f3a0c651874"
     },
     "non_hybrid_1991_rpg_variant": {
       "name": "Harry Potter 1991 — RPG",
@@ -390,8 +390,8 @@
     },
     {
       "path": "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
-      "size_bytes": 8100,
-      "git_blob_sha": "02a58b8fb0f8019de424fa897233cefd76ef027d"
+      "size_bytes": 7834,
+      "git_blob_sha": "e3372e77bdb0ec86e2c40296512d8383b21d9d61"
     },
     {
       "path": "Bot Setup/Harry_Potter_1991_-_Story Studio Setup.md",
@@ -470,8 +470,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 69001,
-      "git_blob_sha": "7125497644456d015436ffbc02b5552a465d9096"
+      "size_bytes": 70123,
+      "git_blob_sha": "73ec82482bd8493177c5416f95f083ceae927679"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -585,8 +585,8 @@
     },
     {
       "path": "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
-      "size_bytes": 608974,
-      "git_blob_sha": "d26774c04300d5612627a967e76bea7536a21fc5"
+      "size_bytes": 608965,
+      "git_blob_sha": "c047ab3bb215c0e245394ba61c87b4ecfa28c03c"
     },
     {
       "path": "Bots/Harry Potter/Deployment Lorebooks/HP.Hogwarts Legacy Timeline (1890) Lorebook.json",
@@ -620,8 +620,8 @@
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
-      "size_bytes": 1415065,
-      "git_blob_sha": "cd6edb27af064f5d4db38a01146e6ded79ea8427"
+      "size_bytes": 1415056,
+      "git_blob_sha": "24f7609954dc61e69b595c5c97e9781ea391b0fb"
     },
     {
       "path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — Story.json",
@@ -785,8 +785,8 @@
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 57929,
-      "git_blob_sha": "492d558ef800e46c01e8cdba22c4ebf4420f89dc"
+      "size_bytes": 59641,
+      "git_blob_sha": "f71add1dc88c861a2ac8d47352aa31dde90a5aa1"
     },
     {
       "path": "QA Tools/Static_QA.json",
@@ -1812,7 +1812,8 @@
       "Verified byte-for-byte parity for all five franchise themes between the main catalogue and Echo repository; linked the shared theme from all thirteen bot setup packs and added cross-franchise CSS integrity checks.",
       "Completed WCAG contrast sanity checks for all five dark/light themes; corrected WWM light muted text and large heading color, synchronized the CSS mirror, and added normal-text/large-heading contrast checks to release QA.",
       "Corrected the Dandy's World RPG System Lorebook inventory from the stale 34-entry manifest count to 146, recorded the 157-entry factual Story Lorebook, and logged the 1 December 2026 unclassified Roblox build without inferring patch mechanics.",
-      "Removed special-system and cross-setting exclusion wording from the 1991 standalone factual master, preserved its 473 entries, and added a QA guard for zero Ancient Magic/Mana/Legacy/Hybrid references."
+      "Removed special-system and cross-setting exclusion wording from the 1991 standalone factual master, preserved its 473 entries, and added a QA guard for zero Ancient Magic/Mana/Legacy/Hybrid references.",
+      "Removed Hogwarts Legacy-labelled spell/campaign shorthand from the non-hybrid 1991 RPG System and embedded card copy, removed the 1991 RPG Studio comparison note, and added complete source/card/prompt/setup QA for zero special-system and cross-era references."
     ],
     "documented_differences": [
       "Seven current RPG Character Card exports were updated in place while preserving their existing embedded Lorebook entry sets; their entry counts remain distinct from the older audited-import ZIP snapshots.",
@@ -2119,14 +2120,14 @@
     "date": "2026-12-01",
     "source_path": "Bots/Harry Potter/Deployment Lorebooks/HP.1991 RPG System Lorebook.json",
     "card_path": "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
-    "correction": "Removed the residual AM-attunement regression paragraph from HP.152 in the 160-entry 1991-only System Lorebook and its 629-entry embedded card portability snapshot.",
+    "correction": "Removed the residual AM-attunement regression paragraph from HP.152 in the 160-entry 1991-only System Lorebook and its 629-entry embedded card portability snapshot. A later full-field scan also removed two Hogwarts Legacy wording references from HP.034 and HP.111 in the 1991 RPG System and its card copy, removed the obsolete comparison note from the 1991 RPG Studio setup pack, and cleaned the 1991 standalone master controller.",
     "preserved": {
       "system_entries": 160,
       "card_entries": 629,
       "shared_system_entries": 185,
       "shared_1890_hybrid_system_unchanged": true
     },
-    "qa": "The release QA now checks for Ancient Magic, Ancient Mana and AM-attunement shorthand in the 1991-only source and deployed card."
+    "qa": "Release QA now rejects Ancient Magic, Ancient Mana, Hogwarts Legacy and Hybrid Timeline references from the 1991-only System source, the 1991 RPG card, both 1991 behaviour prompts, both 1991 Studio setup packs, and the 1991 standalone master."
   },
   "dandys_world_source_audit": {
     "status": "Source-only; no Dandy's World Character Card V2 bot is deployed.",
