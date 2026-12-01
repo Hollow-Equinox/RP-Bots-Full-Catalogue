@@ -230,10 +230,6 @@ SoundCloud availability and playback permissions can change. The link above is t
 
 Keep the Character Card V2 avatar/image field empty until separately approved artwork has been selected. Do not substitute AI-generated artwork unless explicitly requested. A franchise chat-theme background is separate from the bot avatar.
 
-## Setting-specific configuration note
-
-The 160-entry 1991 System source is generated from the current 1991 RPG card's isolated mechanics group and was checked for zero Ancient Magic or Ancient Mana references. Do not substitute the shared 185-entry HP RPG System.
-
 ## Character Card V2 / Studio separation
 
 The import JSON must omit all three Studio-only payloads:
