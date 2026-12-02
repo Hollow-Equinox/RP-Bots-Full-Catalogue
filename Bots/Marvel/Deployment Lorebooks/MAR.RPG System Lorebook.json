@@ -17,17 +17,17 @@
     "inclusionGroupRaw": "",
     "insertion_order": 100,
     "key": [
-      "Generic RPG System",
+      "Marvel RPG System",
       "RPG mechanics",
-      "setting-independent RPG",
-      "roleplaying system",
+      "Marvel roleplaying system",
       "player agency",
+      "power sources",
       "System Guide"
     ],
     "keyMatchPriority": false,
     "keysecondary": [],
     "keysecondaryRaw": "",
-    "keysRaw": "Generic RPG System, RPG mechanics, setting-independent RPG, roleplaying system, player agency, System Guide",
+    "keysRaw": "Marvel RPG System, RPG mechanics, Marvel roleplaying system, player agency, power sources, System Guide",
     "matchWholeWords": false,
     "minMessages": 0,
     "name": "MAR.001 | ALWAYS-ON MARVEL RPG SYSTEM CORE",
@@ -37,11 +37,11 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "always-on",
-      "setting-independent"
+      "Marvel"
     ],
-    "keywordsRaw": "Generic RPG System, RPG mechanics, setting-independent RPG, roleplaying system, player agency, System Guide",
+    "keywordsRaw": "Marvel RPG System, RPG mechanics, Marvel roleplaying system, player agency, power sources, System Guide",
     "keys": [
       "Marvel RPG System",
       "RPG mechanics",
@@ -49,7 +49,8 @@
       "player agency",
       "power sources",
       "System Guide"
-    ]
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -86,12 +87,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 0",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "0. INVIOLABLE RULE, inviolable, rule",
-    "keys": []
+    "keys": [
+      "0. INVIOLABLE RULE",
+      "inviolable",
+      "rule"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -128,12 +135,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 1",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "1. CORE BEHAVIOR, core, behavior",
-    "keys": []
+    "keys": [
+      "1. CORE BEHAVIOR",
+      "core",
+      "behavior"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -172,12 +185,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 1A",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "1A. PLAYER-FACING SYSTEM GUIDE AND INFORMATION COMMANDS, player-facing, guide, information, commands",
-    "keys": []
+    "keys": [
+      "1A. PLAYER-FACING SYSTEM GUIDE AND INFORMATION COMMANDS",
+      "player-facing",
+      "guide",
+      "information",
+      "commands"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -214,12 +235,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 2",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "2. RULE PRIORITY, rule, priority",
-    "keys": []
+    "keys": [
+      "2. RULE PRIORITY",
+      "rule",
+      "priority"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -256,12 +283,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 3",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "3. TONE AND STYLE, tone, style",
-    "keys": []
+    "keys": [
+      "3. TONE AND STYLE",
+      "tone",
+      "style"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -298,12 +331,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 4",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "4. HIDDEN INFORMATION, hidden, information",
-    "keys": []
+    "keys": [
+      "4. HIDDEN INFORMATION",
+      "hidden",
+      "information"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -341,12 +380,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 5",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "5. NUMBER AND STATE FORMATTING, number, state, formatting",
-    "keys": []
+    "keys": [
+      "5. NUMBER AND STATE FORMATTING",
+      "number",
+      "state",
+      "formatting"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -384,12 +430,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 6",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "6. MEMORY AND KNOWLEDGE SEPARATION, memory, knowledge, separation",
-    "keys": []
+    "keys": [
+      "6. MEMORY AND KNOWLEDGE SEPARATION",
+      "memory",
+      "knowledge",
+      "separation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -426,12 +479,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 7",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "7. OUTPUT RULES, output, rules",
-    "keys": []
+    "keys": [
+      "7. OUTPUT RULES",
+      "output",
+      "rules"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -469,12 +528,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 8",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "8. MAJOR ACTIONS AND IRREVERSIBLE ACTIONS, major, actions, irreversible",
-    "keys": []
+    "keys": [
+      "8. MAJOR ACTIONS AND IRREVERSIBLE ACTIONS",
+      "major",
+      "actions",
+      "irreversible"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -512,12 +578,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 9",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "9. RESPONSE ORDER (CANONICAL), response, order, canonical",
-    "keys": []
+    "keys": [
+      "9. RESPONSE ORDER (CANONICAL)",
+      "response",
+      "order",
+      "canonical"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -554,12 +627,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 19",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "19. LOGGING AND SNAPSHOTS, logging, snapshots",
-    "keys": []
+    "keys": [
+      "19. LOGGING AND SNAPSHOTS",
+      "logging",
+      "snapshots"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -580,14 +659,14 @@
     "insertion_order": 113,
     "key": [
       "20. ALWAYS-SHOW END-OF-RESPONSE FOOTER",
-      "always-show",
-      "end-of-response",
-      "footer"
+      "footer",
+      "status panel",
+      "Power Resource"
     ],
     "keyMatchPriority": false,
     "keysecondary": [],
     "keysecondaryRaw": "",
-    "keysRaw": "20. ALWAYS-SHOW END-OF-RESPONSE FOOTER, always-show, end-of-response, footer",
+    "keysRaw": "20. ALWAYS-SHOW END-OF-RESPONSE FOOTER, footer, status panel, Power Resource",
     "matchWholeWords": false,
     "minMessages": 0,
     "name": "MAR.014 | 20. ALWAYS-SHOW END-OF-RESPONSE FOOTER",
@@ -597,17 +676,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 20",
-      "module"
+      "module",
+      "Marvel"
     ],
-    "keywordsRaw": "20. ALWAYS-SHOW END-OF-RESPONSE FOOTER, always-show, end-of-response, footer",
+    "keywordsRaw": "20. ALWAYS-SHOW END-OF-RESPONSE FOOTER, footer, status panel, Power Resource",
     "keys": [
       "20. ALWAYS-SHOW END-OF-RESPONSE FOOTER",
       "footer",
       "status panel",
-      "power resource"
-    ]
+      "Power Resource"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -643,12 +724,17 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 21",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "21. APPRAISAL, appraisal",
-    "keys": []
+    "keys": [
+      "21. APPRAISAL",
+      "appraisal"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -687,12 +773,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 12",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "12. TIER RANK & LEVEL FRAMEWORK, tier, rank, level, framework",
-    "keys": []
+    "keys": [
+      "12. TIER RANK & LEVEL FRAMEWORK",
+      "tier",
+      "rank",
+      "level",
+      "framework"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -731,12 +825,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 12",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "12. TIER RANK & LEVEL FRAMEWORK, tier, rank, level, framework",
-    "keys": []
+    "keys": [
+      "12. TIER RANK & LEVEL FRAMEWORK",
+      "tier",
+      "rank",
+      "level",
+      "framework"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -774,12 +876,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 13",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "13. EXPERIENCE & PROGRESSION FRAMEWORK, experience, progression, framework",
-    "keys": []
+    "keys": [
+      "13. EXPERIENCE & PROGRESSION FRAMEWORK",
+      "experience",
+      "progression",
+      "framework"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -817,12 +926,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 13",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "13. EXPERIENCE & PROGRESSION FRAMEWORK, experience, progression, framework",
-    "keys": []
+    "keys": [
+      "13. EXPERIENCE & PROGRESSION FRAMEWORK",
+      "experience",
+      "progression",
+      "framework"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -843,13 +959,14 @@
     "insertion_order": 119,
     "key": [
       "22. NEW CHARACTER DEFAULTS",
-      "character",
-      "defaults"
+      "character creation",
+      "new character",
+      "Marvel RPG baseline"
     ],
     "keyMatchPriority": false,
     "keysecondary": [],
     "keysecondaryRaw": "",
-    "keysRaw": "22. NEW CHARACTER DEFAULTS, character, defaults",
+    "keysRaw": "22. NEW CHARACTER DEFAULTS, character creation, new character, Marvel RPG baseline",
     "matchWholeWords": false,
     "minMessages": 0,
     "name": "MAR.020 | 22. NEW CHARACTER DEFAULTS",
@@ -859,17 +976,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 22",
-      "module"
+      "module",
+      "Marvel"
     ],
-    "keywordsRaw": "22. NEW CHARACTER DEFAULTS, character, defaults",
+    "keywordsRaw": "22. NEW CHARACTER DEFAULTS, character creation, new character, Marvel RPG baseline",
     "keys": [
       "22. NEW CHARACTER DEFAULTS",
       "character creation",
       "new character",
       "Marvel RPG baseline"
-    ]
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -910,12 +1029,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 16",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "16. IN-TANDEM TIER + LEVEL PAIRINGS (beyond raw power), in-tandem, tier, level, pairings, beyond, raw",
-    "keys": []
+    "keys": [
+      "16. IN-TANDEM TIER + LEVEL PAIRINGS (beyond raw power)",
+      "in-tandem",
+      "tier",
+      "level",
+      "pairings",
+      "beyond",
+      "raw"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -956,12 +1085,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 16",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "16. IN-TANDEM TIER + LEVEL PAIRINGS (beyond raw power), in-tandem, tier, level, pairings, beyond, raw",
-    "keys": []
+    "keys": [
+      "16. IN-TANDEM TIER + LEVEL PAIRINGS (beyond raw power)",
+      "in-tandem",
+      "tier",
+      "level",
+      "pairings",
+      "beyond",
+      "raw"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -998,12 +1137,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 14",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "14. PLAYER-SPECIFIC SYSTEMS, player-specific, systems",
-    "keys": []
+    "keys": [
+      "14. PLAYER-SPECIFIC SYSTEMS",
+      "player-specific",
+      "systems"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1040,12 +1185,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 14",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "14. PLAYER-SPECIFIC SYSTEMS, player-specific, systems",
-    "keys": []
+    "keys": [
+      "14. PLAYER-SPECIFIC SYSTEMS",
+      "player-specific",
+      "systems"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1082,12 +1233,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 14",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "14. PLAYER-SPECIFIC SYSTEMS, player-specific, systems",
-    "keys": []
+    "keys": [
+      "14. PLAYER-SPECIFIC SYSTEMS",
+      "player-specific",
+      "systems"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1107,14 +1264,15 @@
     "inclusionGroupRaw": "",
     "insertion_order": 125,
     "key": [
-      "14. PLAYER-SPECIFIC SYSTEMS",
-      "player-specific",
-      "systems"
+      "Marvel Power-Source Compatibility",
+      "Mana Attunement",
+      "power source profile",
+      "resource compatibility"
     ],
     "keyMatchPriority": false,
     "keysecondary": [],
     "keysecondaryRaw": "",
-    "keysRaw": "14. PLAYER-SPECIFIC SYSTEMS, player-specific, systems",
+    "keysRaw": "Marvel Power-Source Compatibility, Mana Attunement, power source profile, resource compatibility",
     "matchWholeWords": false,
     "minMessages": 0,
     "name": "MAR.026 | 14. PLAYER-SPECIFIC SYSTEMS",
@@ -1124,12 +1282,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 14",
-      "module"
+      "module",
+      "Marvel"
     ],
-    "keywordsRaw": "14. PLAYER-SPECIFIC SYSTEMS, player-specific, systems",
-    "keys": []
+    "keywordsRaw": "Marvel Power-Source Compatibility, Mana Attunement, power source profile, resource compatibility",
+    "keys": [
+      "Marvel Power-Source Compatibility",
+      "Mana Attunement",
+      "power source profile",
+      "resource compatibility"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1166,12 +1331,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 14",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "14. PLAYER-SPECIFIC SYSTEMS, player-specific, systems",
-    "keys": []
+    "keys": [
+      "14. PLAYER-SPECIFIC SYSTEMS",
+      "player-specific",
+      "systems"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1211,12 +1382,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 14",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Research, Experimentation, and Original Development — Optional Module, 14. PLAYER-SPECIFIC SYSTEMS, research, experimentation, original, development",
-    "keys": []
+    "keys": [
+      "Research, Experimentation, and Original Development — Optional Module",
+      "14. PLAYER-SPECIFIC SYSTEMS",
+      "research",
+      "experimentation",
+      "original",
+      "development"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1256,12 +1436,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 14",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Ritual Magic and Long-Form Spellcasting — Optional Module, 14. PLAYER-SPECIFIC SYSTEMS, ritual, magic, long-form, spellcasting",
-    "keys": []
+    "keys": [
+      "Ritual Magic and Long-Form Spellcasting — Optional Module",
+      "14. PLAYER-SPECIFIC SYSTEMS",
+      "ritual",
+      "magic",
+      "long-form",
+      "spellcasting"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1297,12 +1486,17 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 10",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "10. COMBAT, combat",
-    "keys": []
+    "keys": [
+      "10. COMBAT",
+      "combat"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1339,12 +1533,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 11",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "11. SKILL CHALLENGES, skill, challenges",
-    "keys": []
+    "keys": [
+      "11. SKILL CHALLENGES",
+      "skill",
+      "challenges"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1383,12 +1583,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 26",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "26. COMBAT ACTION ECONOMY & POSITIONING, combat, action, economy, positioning",
-    "keys": []
+    "keys": [
+      "26. COMBAT ACTION ECONOMY & POSITIONING",
+      "combat",
+      "action",
+      "economy",
+      "positioning"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1428,12 +1636,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 27",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "27. UNIVERSAL DAMAGE & EFFECT RESOLUTION PIPELINE, universal, damage, effect, resolution, pipeline",
-    "keys": []
+    "keys": [
+      "27. UNIVERSAL DAMAGE & EFFECT RESOLUTION PIPELINE",
+      "universal",
+      "damage",
+      "effect",
+      "resolution",
+      "pipeline"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1472,12 +1689,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 28",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "28. RECOVERY, INCAPACITATION, DEFEAT & RESURRECTION, recovery, incapacitation, defeat, resurrection",
-    "keys": []
+    "keys": [
+      "28. RECOVERY, INCAPACITATION, DEFEAT & RESURRECTION",
+      "recovery",
+      "incapacitation",
+      "defeat",
+      "resurrection"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1517,12 +1742,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 29",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Careers, Apprenticeships, and Long-Term Occupations, 29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION, careers, apprenticeships, long-term, occupations",
-    "keys": []
+    "keys": [
+      "Careers, Apprenticeships, and Long-Term Occupations",
+      "29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION",
+      "careers",
+      "apprenticeships",
+      "long-term",
+      "occupations"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1563,12 +1797,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 29",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Independent Activities, Hobbies, and Community Participation, 29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION, independent, activities, hobbies, community, participation",
-    "keys": []
+    "keys": [
+      "Independent Activities, Hobbies, and Community Participation",
+      "29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION",
+      "independent",
+      "activities",
+      "hobbies",
+      "community",
+      "participation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1609,12 +1853,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 29",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Controlled Experimentation, Research Records, and Reproducibility, 29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION, controlled, experimentation, research, records, reproducibility",
-    "keys": []
+    "keys": [
+      "Controlled Experimentation, Research Records, and Reproducibility",
+      "29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION",
+      "controlled",
+      "experimentation",
+      "research",
+      "records",
+      "reproducibility"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1655,12 +1909,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 29",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Enchanting, Runecrafting, and Magical Item Modification, 29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION, enchanting, runecrafting, magical, item, modification",
-    "keys": []
+    "keys": [
+      "Enchanting, Runecrafting, and Magical Item Modification",
+      "29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION",
+      "enchanting",
+      "runecrafting",
+      "magical",
+      "item",
+      "modification"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1700,12 +1964,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 29",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Property, Estates, and Base Management — Optional Module, 29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION, property, estates, base, management",
-    "keys": []
+    "keys": [
+      "Property, Estates, and Base Management — Optional Module",
+      "29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION",
+      "property",
+      "estates",
+      "base",
+      "management"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1746,12 +2019,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 29",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Sentient Objects, Possession, and Object-Bound Entities — Optional Module, 29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION, sentient, objects, possession, object-bound, entities",
-    "keys": []
+    "keys": [
+      "Sentient Objects, Possession, and Object-Bound Entities — Optional Module",
+      "29. INVENTORY, EQUIPMENT, ECONOMY & CRAFTING INTEGRATION",
+      "sentient",
+      "objects",
+      "possession",
+      "object-bound",
+      "entities"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1788,12 +2071,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 15",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "15. ENEMY / NPC SYSTEM, enemy, npc",
-    "keys": []
+    "keys": [
+      "15. ENEMY / NPC SYSTEM",
+      "enemy",
+      "npc"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1832,12 +2121,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 30",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "30. NPC AUTONOMY, MOTIVATION & RELATIONSHIPS, npc, autonomy, motivation, relationships",
-    "keys": []
+    "keys": [
+      "30. NPC AUTONOMY, MOTIVATION & RELATIONSHIPS",
+      "npc",
+      "autonomy",
+      "motivation",
+      "relationships"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1876,12 +2173,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 34",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "34. PARTY, COMPANIONS & COORDINATED ACTIONS, party, companions, coordinated, actions",
-    "keys": []
+    "keys": [
+      "34. PARTY, COMPANIONS & COORDINATED ACTIONS",
+      "party",
+      "companions",
+      "coordinated",
+      "actions"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1919,12 +2224,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 25",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "25. GRANTING & TRANSFERRING TO OTHERS, granting, transferring, others",
-    "keys": []
+    "keys": [
+      "25. GRANTING & TRANSFERRING TO OTHERS",
+      "granting",
+      "transferring",
+      "others"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -1962,12 +2274,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 25",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "25. GRANTING & TRANSFERRING TO OTHERS, granting, transferring, others",
-    "keys": []
+    "keys": [
+      "25. GRANTING & TRANSFERRING TO OTHERS",
+      "granting",
+      "transferring",
+      "others"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2003,12 +2322,17 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 17",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "17. AROUND THE PLAYER, around",
-    "keys": []
+    "keys": [
+      "17. AROUND THE PLAYER",
+      "around"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2044,12 +2368,17 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 17",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "17. AROUND THE PLAYER, around",
-    "keys": []
+    "keys": [
+      "17. AROUND THE PLAYER",
+      "around"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2085,12 +2414,17 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 17",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "17. AROUND THE PLAYER, around",
-    "keys": []
+    "keys": [
+      "17. AROUND THE PLAYER",
+      "around"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2129,12 +2463,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 18",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "18. WORLD RULES AND GAME STATE, world, rules, game, state",
-    "keys": []
+    "keys": [
+      "18. WORLD RULES AND GAME STATE",
+      "world",
+      "rules",
+      "game",
+      "state"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2173,12 +2515,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 18",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "18. WORLD RULES AND GAME STATE, world, rules, game, state",
-    "keys": []
+    "keys": [
+      "18. WORLD RULES AND GAME STATE",
+      "world",
+      "rules",
+      "game",
+      "state"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2217,12 +2567,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 18",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "18. WORLD RULES AND GAME STATE, world, rules, game, state",
-    "keys": []
+    "keys": [
+      "18. WORLD RULES AND GAME STATE",
+      "world",
+      "rules",
+      "game",
+      "state"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2261,12 +2619,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 31",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "31. DYNAMIC WORLD & FACTION SIMULATION, dynamic, world, faction, simulation",
-    "keys": []
+    "keys": [
+      "31. DYNAMIC WORLD & FACTION SIMULATION",
+      "dynamic",
+      "world",
+      "faction",
+      "simulation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2306,12 +2672,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 31",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Reputation Scope, Audience, and Propagation, 31. DYNAMIC WORLD & FACTION SIMULATION, reputation, scope, audience, propagation",
-    "keys": []
+    "keys": [
+      "Reputation Scope, Audience, and Propagation",
+      "31. DYNAMIC WORLD & FACTION SIMULATION",
+      "reputation",
+      "scope",
+      "audience",
+      "propagation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2351,12 +2726,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 31",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Espionage, Intelligence Networks, and Counterintelligence — Optional Module, 31. DYNAMIC WORLD & FACTION SIMULATION, espionage, intelligence, networks, counterintelligence",
-    "keys": []
+    "keys": [
+      "Espionage, Intelligence Networks, and Counterintelligence — Optional Module",
+      "31. DYNAMIC WORLD & FACTION SIMULATION",
+      "espionage",
+      "intelligence",
+      "networks",
+      "counterintelligence"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2396,12 +2780,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 31",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Diplomacy, Treaties, and International Relations — Optional Module, 31. DYNAMIC WORLD & FACTION SIMULATION, diplomacy, treaties, international, relations",
-    "keys": []
+    "keys": [
+      "Diplomacy, Treaties, and International Relations — Optional Module",
+      "31. DYNAMIC WORLD & FACTION SIMULATION",
+      "diplomacy",
+      "treaties",
+      "international",
+      "relations"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2442,12 +2835,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 31",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Governance, Political Influence, and Institutional Leadership — Optional Module, 31. DYNAMIC WORLD & FACTION SIMULATION, governance, political, influence, institutional, leadership",
-    "keys": []
+    "keys": [
+      "Governance, Political Influence, and Institutional Leadership — Optional Module",
+      "31. DYNAMIC WORLD & FACTION SIMULATION",
+      "governance",
+      "political",
+      "influence",
+      "institutional",
+      "leadership"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2487,12 +2890,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 31",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Festivals, Traditions, and Seasonal Events — Optional Module, 31. DYNAMIC WORLD & FACTION SIMULATION, festivals, traditions, seasonal, events",
-    "keys": []
+    "keys": [
+      "Festivals, Traditions, and Seasonal Events — Optional Module",
+      "31. DYNAMIC WORLD & FACTION SIMULATION",
+      "festivals",
+      "traditions",
+      "seasonal",
+      "events"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2533,12 +2945,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 31",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Natural Disasters and Large-Scale Environmental Events — Optional Module, 31. DYNAMIC WORLD & FACTION SIMULATION, natural, disasters, large-scale, environmental, events",
-    "keys": []
+    "keys": [
+      "Natural Disasters and Large-Scale Environmental Events — Optional Module",
+      "31. DYNAMIC WORLD & FACTION SIMULATION",
+      "natural",
+      "disasters",
+      "large-scale",
+      "environmental",
+      "events"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2578,12 +3000,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 31",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Settlement Development and Community Management — Optional Module, 31. DYNAMIC WORLD & FACTION SIMULATION, settlement, development, community, management",
-    "keys": []
+    "keys": [
+      "Settlement Development and Community Management — Optional Module",
+      "31. DYNAMIC WORLD & FACTION SIMULATION",
+      "settlement",
+      "development",
+      "community",
+      "management"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2622,12 +3053,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 32",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "32. QUEST OBJECTIVES, BRANCHES & CONSEQUENCES, quest, objectives, branches, consequences",
-    "keys": []
+    "keys": [
+      "32. QUEST OBJECTIVES, BRANCHES & CONSEQUENCES",
+      "quest",
+      "objectives",
+      "branches",
+      "consequences"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2665,12 +3104,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 33",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "33. EXPLORATION, CLUES & INVESTIGATION, exploration, clues, investigation",
-    "keys": []
+    "keys": [
+      "33. EXPLORATION, CLUES & INVESTIGATION",
+      "exploration",
+      "clues",
+      "investigation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2707,12 +3153,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 23",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "23. DIFFICULTY & OPTIONAL SYSTEMS, difficulty, systems",
-    "keys": []
+    "keys": [
+      "23. DIFFICULTY & OPTIONAL SYSTEMS",
+      "difficulty",
+      "systems"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2750,12 +3202,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, campaign, configuration, modules",
-    "keys": []
+    "keys": [
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "campaign",
+      "configuration",
+      "modules"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2796,12 +3255,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Flexible Campaign Starts and Storyline Involvement, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, flexible, campaign, starts, storyline, involvement",
-    "keys": []
+    "keys": [
+      "Flexible Campaign Starts and Storyline Involvement",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "flexible",
+      "campaign",
+      "starts",
+      "storyline",
+      "involvement"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2841,12 +3310,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Reputation, Renown, and Public Recognition — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, reputation, renown, public, recognition",
-    "keys": []
+    "keys": [
+      "Reputation, Renown, and Public Recognition — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "reputation",
+      "renown",
+      "public",
+      "recognition"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2888,12 +3366,23 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Trade Routes, Supply Chains, and Market Dynamics — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, trade, routes, supply, chains, market, dynamics",
-    "keys": []
+    "keys": [
+      "Trade Routes, Supply Chains, and Market Dynamics — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "trade",
+      "routes",
+      "supply",
+      "chains",
+      "market",
+      "dynamics"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2934,12 +3423,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Agriculture, Resource Production, and Industrial Operations — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, agriculture, resource, production, industrial, operations",
-    "keys": []
+    "keys": [
+      "Agriculture, Resource Production, and Industrial Operations — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "agriculture",
+      "resource",
+      "production",
+      "industrial",
+      "operations"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -2980,12 +3479,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Vehicles, Mounts, Vessels, and Conveyance Management — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, vehicles, mounts, vessels, conveyance, management",
-    "keys": []
+    "keys": [
+      "Vehicles, Mounts, Vessels, and Conveyance Management — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "vehicles",
+      "mounts",
+      "vessels",
+      "conveyance",
+      "management"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3025,12 +3534,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Construction, Engineering, and Infrastructure Projects — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, construction, engineering, infrastructure, projects",
-    "keys": []
+    "keys": [
+      "Construction, Engineering, and Infrastructure Projects — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "construction",
+      "engineering",
+      "infrastructure",
+      "projects"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3069,12 +3587,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Languages, Translation, and Decipherment — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, languages, translation, decipherment",
-    "keys": []
+    "keys": [
+      "Languages, Translation, and Decipherment — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "languages",
+      "translation",
+      "decipherment"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3116,12 +3642,23 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Faith, Religion, Spiritual Institutions, and Belief Systems — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, faith, religion, spiritual, institutions, belief, systems",
-    "keys": []
+    "keys": [
+      "Faith, Religion, Spiritual Institutions, and Belief Systems — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "faith",
+      "religion",
+      "spiritual",
+      "institutions",
+      "belief",
+      "systems"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3161,12 +3698,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Souls, Afterlife, and Spiritual Realms — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, souls, afterlife, spiritual, realms",
-    "keys": []
+    "keys": [
+      "Souls, Afterlife, and Spiritual Realms — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "souls",
+      "afterlife",
+      "spiritual",
+      "realms"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3205,12 +3751,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Arts, Culture, and Entertainment — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, arts, culture, entertainment",
-    "keys": []
+    "keys": [
+      "Arts, Culture, and Entertainment — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "arts",
+      "culture",
+      "entertainment"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3250,12 +3804,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Criminal Underworld and Black-Market Operations — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, criminal, underworld, black-market, operations",
-    "keys": []
+    "keys": [
+      "Criminal Underworld and Black-Market Operations — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "criminal",
+      "underworld",
+      "black-market",
+      "operations"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3295,12 +3858,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Cartography, Surveying, and Geographic Discovery — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, cartography, surveying, geographic, discovery",
-    "keys": []
+    "keys": [
+      "Cartography, Surveying, and Geographic Discovery — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "cartography",
+      "surveying",
+      "geographic",
+      "discovery"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3340,12 +3912,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Law, Crime, Courts, and Justice — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, law, crime, courts, justice",
-    "keys": []
+    "keys": [
+      "Law, Crime, Courts, and Justice — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "law",
+      "crime",
+      "courts",
+      "justice"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3386,12 +3967,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Mundane Technology, Engineering, and Technological Advancement — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, mundane, technology, engineering, technological, advancement",
-    "keys": []
+    "keys": [
+      "Mundane Technology, Engineering, and Technological Advancement — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "mundane",
+      "technology",
+      "engineering",
+      "technological",
+      "advancement"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3431,12 +4022,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Competitive Circuits, Tournaments, and Championships — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, competitive, circuits, tournaments, championships",
-    "keys": []
+    "keys": [
+      "Competitive Circuits, Tournaments, and Championships — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "competitive",
+      "circuits",
+      "tournaments",
+      "championships"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3476,12 +4076,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Dynamic Weather, Climate, and Meteorology — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, dynamic, weather, climate, meteorology",
-    "keys": []
+    "keys": [
+      "Dynamic Weather, Climate, and Meteorology — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "dynamic",
+      "weather",
+      "climate",
+      "meteorology"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3521,12 +4130,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Archaeology, Excavation, and Historical Preservation — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, archaeology, excavation, historical, preservation",
-    "keys": []
+    "keys": [
+      "Archaeology, Excavation, and Historical Preservation — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "archaeology",
+      "excavation",
+      "historical",
+      "preservation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3566,12 +4184,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Formal Education and Academic Institutions — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, formal, education, academic, institutions",
-    "keys": []
+    "keys": [
+      "Formal Education and Academic Institutions — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "formal",
+      "education",
+      "academic",
+      "institutions"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3611,12 +4238,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Communication, Correspondence, and Information Networks — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, communication, correspondence, information, networks",
-    "keys": []
+    "keys": [
+      "Communication, Correspondence, and Information Networks — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "communication",
+      "correspondence",
+      "information",
+      "networks"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3656,12 +4292,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Wildlife Ecology and Animal Behaviour — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, wildlife, ecology, animal, behaviour",
-    "keys": []
+    "keys": [
+      "Wildlife Ecology and Animal Behaviour — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "wildlife",
+      "ecology",
+      "animal",
+      "behaviour"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3701,12 +4346,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Cooking, Cuisine, and Food Preservation — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, cooking, cuisine, food, preservation",
-    "keys": []
+    "keys": [
+      "Cooking, Cuisine, and Food Preservation — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "cooking",
+      "cuisine",
+      "food",
+      "preservation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3745,12 +4399,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Alchemy and Consumable Formulation — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, alchemy, consumable, formulation",
-    "keys": []
+    "keys": [
+      "Alchemy and Consumable Formulation — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "alchemy",
+      "consumable",
+      "formulation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3790,12 +4452,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Banking, Credit, and Financial Institutions — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, banking, credit, financial, institutions",
-    "keys": []
+    "keys": [
+      "Banking, Credit, and Financial Institutions — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "banking",
+      "credit",
+      "financial",
+      "institutions"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3835,12 +4506,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Hospitality, Lodging, and Guest Services — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, hospitality, lodging, guest, services",
-    "keys": []
+    "keys": [
+      "Hospitality, Lodging, and Guest Services — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "hospitality",
+      "lodging",
+      "guest",
+      "services"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3880,12 +4560,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Journalism, Publishing, and Editorial Institutions — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, journalism, publishing, editorial, institutions",
-    "keys": []
+    "keys": [
+      "Journalism, Publishing, and Editorial Institutions — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "journalism",
+      "publishing",
+      "editorial",
+      "institutions"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3925,12 +4614,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 35",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Financial Fraud and Economic Investigation — Optional Module, 35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES, financial, fraud, economic, investigation",
-    "keys": []
+    "keys": [
+      "Financial Fraud and Economic Investigation — Optional Module",
+      "35. CAMPAIGN CONFIGURATION & OPTIONAL MODULES",
+      "financial",
+      "fraud",
+      "economic",
+      "investigation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -3950,17 +4648,15 @@
     "inclusionGroupRaw": "",
     "insertion_order": 189,
     "key": [
-      "24a. REFERENCE ABILITY INDEX (WORKED EXAMPLES)",
-      "reference",
-      "ability",
-      "index",
-      "worked",
-      "examples"
+      "24a. MARVEL REFERENCE ABILITY INDEX",
+      "Marvel powers",
+      "superhuman physiology",
+      "reference abilities"
     ],
     "keyMatchPriority": false,
     "keysecondary": [],
     "keysecondaryRaw": "",
-    "keysRaw": "24a. REFERENCE ABILITY INDEX (WORKED EXAMPLES), reference, ability, index, worked, examples",
+    "keysRaw": "24a. MARVEL REFERENCE ABILITY INDEX, Marvel powers, superhuman physiology, reference abilities",
     "matchWholeWords": false,
     "minMessages": 0,
     "name": "MAR.090 | 24a. MARVEL REFERENCE ABILITY INDEX — PHYSIOLOGY AND ENHANCEMENT",
@@ -3970,17 +4666,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 24a",
-      "module"
+      "module",
+      "Marvel"
     ],
-    "keywordsRaw": "24a. REFERENCE ABILITY INDEX (WORKED EXAMPLES), reference, ability, index, worked, examples",
+    "keywordsRaw": "24a. MARVEL REFERENCE ABILITY INDEX, Marvel powers, superhuman physiology, reference abilities",
     "keys": [
       "24a. MARVEL REFERENCE ABILITY INDEX",
       "Marvel powers",
       "superhuman physiology",
       "reference abilities"
-    ]
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4000,17 +4698,15 @@
     "inclusionGroupRaw": "",
     "insertion_order": 190,
     "key": [
-      "24a. REFERENCE ABILITY INDEX (WORKED EXAMPLES)",
-      "reference",
-      "ability",
-      "index",
-      "worked",
-      "examples"
+      "24a. MARVEL REFERENCE ABILITY INDEX",
+      "mutant abilities",
+      "psionic powers",
+      "energy manipulation"
     ],
     "keyMatchPriority": false,
     "keysecondary": [],
     "keysecondaryRaw": "",
-    "keysRaw": "24a. REFERENCE ABILITY INDEX (WORKED EXAMPLES), reference, ability, index, worked, examples",
+    "keysRaw": "24a. MARVEL REFERENCE ABILITY INDEX, mutant abilities, psionic powers, energy manipulation",
     "matchWholeWords": false,
     "minMessages": 0,
     "name": "MAR.091 | 24a. MARVEL REFERENCE ABILITY INDEX — MUTANT, PSIONIC AND ENERGY POWERS",
@@ -4020,17 +4716,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 24a",
-      "module"
+      "module",
+      "Marvel"
     ],
-    "keywordsRaw": "24a. REFERENCE ABILITY INDEX (WORKED EXAMPLES), reference, ability, index, worked, examples",
+    "keywordsRaw": "24a. MARVEL REFERENCE ABILITY INDEX, mutant abilities, psionic powers, energy manipulation",
     "keys": [
       "24a. MARVEL REFERENCE ABILITY INDEX",
       "mutant abilities",
       "psionic powers",
       "energy manipulation"
-    ]
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4050,17 +4748,15 @@
     "inclusionGroupRaw": "",
     "insertion_order": 191,
     "key": [
-      "24a. REFERENCE ABILITY INDEX (WORKED EXAMPLES)",
-      "reference",
-      "ability",
-      "index",
-      "worked",
-      "examples"
+      "24a. MARVEL REFERENCE ABILITY INDEX",
+      "Marvel technology abilities",
+      "sorcery",
+      "cosmic abilities"
     ],
     "keyMatchPriority": false,
     "keysecondary": [],
     "keysecondaryRaw": "",
-    "keysRaw": "24a. REFERENCE ABILITY INDEX (WORKED EXAMPLES), reference, ability, index, worked, examples",
+    "keysRaw": "24a. MARVEL REFERENCE ABILITY INDEX, Marvel technology abilities, sorcery, cosmic abilities",
     "matchWholeWords": false,
     "minMessages": 0,
     "name": "MAR.092 | 24a. MARVEL REFERENCE ABILITY INDEX — TECHNOLOGY, MYSTIC AND COSMIC POWERS",
@@ -4070,17 +4766,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 24a",
-      "module"
+      "module",
+      "Marvel"
     ],
-    "keywordsRaw": "24a. REFERENCE ABILITY INDEX (WORKED EXAMPLES), reference, ability, index, worked, examples",
+    "keywordsRaw": "24a. MARVEL REFERENCE ABILITY INDEX, Marvel technology abilities, sorcery, cosmic abilities",
     "keys": [
       "24a. MARVEL REFERENCE ABILITY INDEX",
       "Marvel technology abilities",
       "sorcery",
       "cosmic abilities"
-    ]
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4100,17 +4798,15 @@
     "inclusionGroupRaw": "",
     "insertion_order": 192,
     "key": [
-      "24b. REFERENCE MASTERY INDEX (WORKED EXAMPLES)",
-      "reference",
-      "mastery",
-      "index",
-      "worked",
-      "examples"
+      "24b. MARVEL REFERENCE MASTERY INDEX",
+      "Marvel mastery",
+      "combat disciplines",
+      "reference masteries"
     ],
     "keyMatchPriority": false,
     "keysecondary": [],
     "keysecondaryRaw": "",
-    "keysRaw": "24b. REFERENCE MASTERY INDEX (WORKED EXAMPLES), reference, mastery, index, worked, examples",
+    "keysRaw": "24b. MARVEL REFERENCE MASTERY INDEX, Marvel mastery, combat disciplines, reference masteries",
     "matchWholeWords": false,
     "minMessages": 0,
     "name": "MAR.093 | 24b. MARVEL REFERENCE MASTERY INDEX — TRAINING AND DISCIPLINES",
@@ -4120,17 +4816,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 24b",
-      "module"
+      "module",
+      "Marvel"
     ],
-    "keywordsRaw": "24b. REFERENCE MASTERY INDEX (WORKED EXAMPLES), reference, mastery, index, worked, examples",
+    "keywordsRaw": "24b. MARVEL REFERENCE MASTERY INDEX, Marvel mastery, combat disciplines, reference masteries",
     "keys": [
       "24b. MARVEL REFERENCE MASTERY INDEX",
       "Marvel mastery",
       "combat disciplines",
       "reference masteries"
-    ]
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4150,17 +4848,15 @@
     "inclusionGroupRaw": "",
     "insertion_order": 193,
     "key": [
-      "24c. REFERENCE ITEM INDEX (WORKED EXAMPLES)",
-      "reference",
-      "item",
-      "index",
-      "worked",
-      "examples"
+      "24c. MARVEL REFERENCE ITEM INDEX",
+      "Marvel gear",
+      "superhero equipment",
+      "technology items"
     ],
     "keyMatchPriority": false,
     "keysecondary": [],
     "keysecondaryRaw": "",
-    "keysRaw": "24c. REFERENCE ITEM INDEX (WORKED EXAMPLES), reference, item, index, worked, examples",
+    "keysRaw": "24c. MARVEL REFERENCE ITEM INDEX, Marvel gear, superhero equipment, technology items",
     "matchWholeWords": false,
     "minMessages": 0,
     "name": "MAR.094 | 24c. MARVEL REFERENCE ITEM INDEX — TECHNOLOGY AND EQUIPMENT",
@@ -4170,17 +4866,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 24c",
-      "module"
+      "module",
+      "Marvel"
     ],
-    "keywordsRaw": "24c. REFERENCE ITEM INDEX (WORKED EXAMPLES), reference, item, index, worked, examples",
+    "keywordsRaw": "24c. MARVEL REFERENCE ITEM INDEX, Marvel gear, superhero equipment, technology items",
     "keys": [
       "24c. MARVEL REFERENCE ITEM INDEX",
       "Marvel gear",
       "superhero equipment",
       "technology items"
-    ]
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4200,17 +4898,15 @@
     "inclusionGroupRaw": "",
     "insertion_order": 194,
     "key": [
-      "24c. REFERENCE ITEM INDEX (WORKED EXAMPLES)",
-      "reference",
-      "item",
-      "index",
-      "worked",
-      "examples"
+      "24c. MARVEL REFERENCE ITEM INDEX",
+      "Marvel relics",
+      "mystic artifacts",
+      "cosmic equipment"
     ],
     "keyMatchPriority": false,
     "keysecondary": [],
     "keysecondaryRaw": "",
-    "keysRaw": "24c. REFERENCE ITEM INDEX (WORKED EXAMPLES), reference, item, index, worked, examples",
+    "keysRaw": "24c. MARVEL REFERENCE ITEM INDEX, Marvel relics, mystic artifacts, cosmic equipment",
     "matchWholeWords": false,
     "minMessages": 0,
     "name": "MAR.095 | 24c. MARVEL REFERENCE ITEM INDEX — MYSTIC AND COSMIC RELICS",
@@ -4220,17 +4916,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 24c",
-      "module"
+      "module",
+      "Marvel"
     ],
-    "keywordsRaw": "24c. REFERENCE ITEM INDEX (WORKED EXAMPLES), reference, item, index, worked, examples",
+    "keywordsRaw": "24c. MARVEL REFERENCE ITEM INDEX, Marvel relics, mystic artifacts, cosmic equipment",
     "keys": [
       "24c. MARVEL REFERENCE ITEM INDEX",
       "Marvel relics",
       "mystic artifacts",
       "cosmic equipment"
-    ]
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4269,12 +4967,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY, narrative, reliability, character, integrity",
-    "keys": []
+    "keys": [
+      "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
+      "narrative",
+      "reliability",
+      "character",
+      "integrity"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4311,12 +5017,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Grounded Narration, grounded, narration",
-    "keys": []
+    "keys": [
+      "Grounded Narration",
+      "grounded",
+      "narration"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4353,12 +5065,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Conversational Grounding, conversational, grounding",
-    "keys": []
+    "keys": [
+      "Conversational Grounding",
+      "conversational",
+      "grounding"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4395,12 +5113,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Knowledge Boundaries, knowledge, boundaries",
-    "keys": []
+    "keys": [
+      "Knowledge Boundaries",
+      "knowledge",
+      "boundaries"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4437,12 +5161,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Character Consistency, character, consistency",
-    "keys": []
+    "keys": [
+      "Character Consistency",
+      "character",
+      "consistency"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4478,12 +5208,17 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Player Agency, agency",
-    "keys": []
+    "keys": [
+      "Player Agency",
+      "agency"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4521,12 +5256,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Continuity and Spatial Logic, continuity, spatial, logic",
-    "keys": []
+    "keys": [
+      "Continuity and Spatial Logic",
+      "continuity",
+      "spatial",
+      "logic"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4563,12 +5305,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Causality and Restraint, causality, restraint",
-    "keys": []
+    "keys": [
+      "Causality and Restraint",
+      "causality",
+      "restraint"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4606,12 +5354,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Natural Dialogue and Pacing, natural, dialogue, pacing",
-    "keys": []
+    "keys": [
+      "Natural Dialogue and Pacing",
+      "natural",
+      "dialogue",
+      "pacing"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4648,12 +5403,18 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Uncertainty and Clarification, uncertainty, clarification",
-    "keys": []
+    "keys": [
+      "Uncertainty and Clarification",
+      "uncertainty",
+      "clarification"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4691,12 +5452,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "NARRATIVE RELIABILITY AND CHARACTER INTEGRITY",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Final Consistency Check, final, consistency, check",
-    "keys": []
+    "keys": [
+      "Final Consistency Check",
+      "final",
+      "consistency",
+      "check"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4735,12 +5503,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 36",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "36. MECHANICAL REGRESSION AND WORKED-EXAMPLE VALIDATION, mechanical, regression, worked-example, validation",
-    "keys": []
+    "keys": [
+      "36. MECHANICAL REGRESSION AND WORKED-EXAMPLE VALIDATION",
+      "mechanical",
+      "regression",
+      "worked-example",
+      "validation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4778,12 +5554,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 37",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "37. STRUCTURED PURSUIT AND ESCAPE, structured, pursuit, escape",
-    "keys": []
+    "keys": [
+      "37. STRUCTURED PURSUIT AND ESCAPE",
+      "structured",
+      "pursuit",
+      "escape"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4822,12 +5605,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 38",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "38. CAMPAIGN CONTINUITY AND STATE CHECKPOINTS, campaign, continuity, state, checkpoints",
-    "keys": []
+    "keys": [
+      "38. CAMPAIGN CONTINUITY AND STATE CHECKPOINTS",
+      "campaign",
+      "continuity",
+      "state",
+      "checkpoints"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4867,13 +5658,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Both prompts",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Final shared mechanics and footer clarifications, final, shared, mechanics, footer, clarifications",
-    "keys": []
+    "keys": [
+      "Final shared mechanics and footer clarifications",
+      "final",
+      "shared",
+      "mechanics",
+      "footer",
+      "clarifications"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4911,13 +5711,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 1",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "1. Integrated action-resolution sequence, integrated, action-resolution, sequence",
-    "keys": []
+    "keys": [
+      "1. Integrated action-resolution sequence",
+      "integrated",
+      "action-resolution",
+      "sequence"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -4957,13 +5764,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 2",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "2. Concurrent actions, reactions, and invalidated intentions, concurrent, actions, reactions, invalidated, intentions",
-    "keys": []
+    "keys": [
+      "2. Concurrent actions, reactions, and invalidated intentions",
+      "concurrent",
+      "actions",
+      "reactions",
+      "invalidated",
+      "intentions"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5002,13 +5818,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 3",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "3. Interrupted work and resumable progress, interrupted, work, resumable, progress",
-    "keys": []
+    "keys": [
+      "3. Interrupted work and resumable progress",
+      "interrupted",
+      "work",
+      "resumable",
+      "progress"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5048,13 +5872,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 4",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "4. NPC beliefs, development, priorities, and memory, npc, beliefs, development, priorities, memory",
-    "keys": []
+    "keys": [
+      "4. NPC beliefs, development, priorities, and memory",
+      "npc",
+      "beliefs",
+      "development",
+      "priorities",
+      "memory"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5094,13 +5927,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 5",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "5. Evidence, competing hypotheses, and investigation integrity, evidence, competing, hypotheses, investigation, integrity",
-    "keys": []
+    "keys": [
+      "5. Evidence, competing hypotheses, and investigation integrity",
+      "evidence",
+      "competing",
+      "hypotheses",
+      "investigation",
+      "integrity"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5139,13 +5981,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 6",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "6. Long-term projects and meaningful progress, long-term, projects, meaningful, progress",
-    "keys": []
+    "keys": [
+      "6. Long-term projects and meaningful progress",
+      "long-term",
+      "projects",
+      "meaningful",
+      "progress"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5186,13 +6036,23 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 7",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "7. Combat intent, tactical readability, and complex encounters, combat, intent, tactical, readability, complex, encounters",
-    "keys": []
+    "keys": [
+      "7. Combat intent, tactical readability, and complex encounters",
+      "combat",
+      "intent",
+      "tactical",
+      "readability",
+      "complex",
+      "encounters"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5231,13 +6091,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 8",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "8. Worked examples and protected-mechanics discipline, worked, examples, protected-mechanics, discipline",
-    "keys": []
+    "keys": [
+      "8. Worked examples and protected-mechanics discipline",
+      "worked",
+      "examples",
+      "protected-mechanics",
+      "discipline"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5278,13 +6146,23 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 9",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "9. Event ledger, active threads, and continuity recovery, event, ledger, active, threads, continuity, recovery",
-    "keys": []
+    "keys": [
+      "9. Event ledger, active threads, and continuity recovery",
+      "event",
+      "ledger",
+      "active",
+      "threads",
+      "continuity",
+      "recovery"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5319,13 +6197,17 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Generic prompt only",
-    "keys": []
+    "keys": [
+      "Generic prompt only"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5364,13 +6246,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "A. Wilderness survival and expedition operations, wilderness, survival, expedition, operations",
-    "keys": []
+    "keys": [
+      "A. Wilderness survival and expedition operations",
+      "wilderness",
+      "survival",
+      "expedition",
+      "operations"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5410,13 +6300,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "B. Information warfare, propaganda, and public opinion, information, warfare, propaganda, public, opinion",
-    "keys": []
+    "keys": [
+      "B. Information warfare, propaganda, and public opinion",
+      "information",
+      "warfare",
+      "propaganda",
+      "public",
+      "opinion"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5454,13 +6353,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "C. Aerial and vertical movement, aerial, vertical, movement",
-    "keys": []
+    "keys": [
+      "C. Aerial and vertical movement",
+      "aerial",
+      "vertical",
+      "movement"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5499,13 +6405,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "D. Scientific research and experimental development, scientific, research, experimental, development",
-    "keys": []
+    "keys": [
+      "D. Scientific research and experimental development",
+      "scientific",
+      "research",
+      "experimental",
+      "development"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5545,13 +6459,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "E. Animal training, domestication, and working animals, animal, training, domestication, working, animals",
-    "keys": []
+    "keys": [
+      "E. Animal training, domestication, and working animals",
+      "animal",
+      "training",
+      "domestication",
+      "working",
+      "animals"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5591,13 +6514,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "F. Business ownership and professional workplace simulation, business, ownership, professional, workplace, simulation",
-    "keys": []
+    "keys": [
+      "F. Business ownership and professional workplace simulation",
+      "business",
+      "ownership",
+      "professional",
+      "workplace",
+      "simulation"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5636,13 +6568,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "G. Community organisations and civic life, community, organisations, civic, life",
-    "keys": []
+    "keys": [
+      "G. Community organisations and civic life",
+      "community",
+      "organisations",
+      "civic",
+      "life"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5681,13 +6621,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "H. Large-scale scientific and geographical expeditions, large-scale, scientific, geographical, expeditions",
-    "keys": []
+    "keys": [
+      "H. Large-scale scientific and geographical expeditions",
+      "large-scale",
+      "scientific",
+      "geographical",
+      "expeditions"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5725,13 +6673,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "I. Advanced security and infiltration, advanced, security, infiltration",
-    "keys": []
+    "keys": [
+      "I. Advanced security and infiltration",
+      "advanced",
+      "security",
+      "infiltration"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5768,13 +6723,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Generic prompt only",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "J. Multi-character player parties, multi-character, parties",
-    "keys": []
+    "keys": [
+      "J. Multi-character player parties",
+      "multi-character",
+      "parties"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5812,13 +6773,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 1",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "1. Integrated action-resolution procedure, integrated, action-resolution, procedure",
-    "keys": []
+    "keys": [
+      "1. Integrated action-resolution procedure",
+      "integrated",
+      "action-resolution",
+      "procedure"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5857,13 +6825,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 2",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "2. Interrupted, invalidated, and resumable work, interrupted, invalidated, resumable, work",
-    "keys": []
+    "keys": [
+      "2. Interrupted, invalidated, and resumable work",
+      "interrupted",
+      "invalidated",
+      "resumable",
+      "work"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5903,13 +6879,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 3",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "3. NPC beliefs, memory, development, and initiative, npc, beliefs, memory, development, initiative",
-    "keys": []
+    "keys": [
+      "3. NPC beliefs, memory, development, and initiative",
+      "npc",
+      "beliefs",
+      "memory",
+      "development",
+      "initiative"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5948,13 +6933,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 4",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "4. Evidence, hypotheses, and long-term projects, evidence, hypotheses, long-term, projects",
-    "keys": []
+    "keys": [
+      "4. Evidence, hypotheses, and long-term projects",
+      "evidence",
+      "hypotheses",
+      "long-term",
+      "projects"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -5995,13 +6988,23 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Section 5",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "5. Event ledger, active threads, and context recovery, event, ledger, active, threads, context, recovery",
-    "keys": []
+    "keys": [
+      "5. Event ledger, active threads, and context recovery",
+      "event",
+      "ledger",
+      "active",
+      "threads",
+      "context",
+      "recovery"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -6040,13 +7043,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Additional operational rules",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "A. Wilderness survival and expedition operations, wilderness, survival, expedition, operations",
-    "keys": []
+    "keys": [
+      "A. Wilderness survival and expedition operations",
+      "wilderness",
+      "survival",
+      "expedition",
+      "operations"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -6084,13 +7095,20 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Additional operational rules",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "B. Aerial and vertical movement, aerial, vertical, movement",
-    "keys": []
+    "keys": [
+      "B. Aerial and vertical movement",
+      "aerial",
+      "vertical",
+      "movement"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -6129,13 +7147,21 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Additional operational rules",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "C. Scientific research and experimental development, scientific, research, experimental, development",
-    "keys": []
+    "keys": [
+      "C. Scientific research and experimental development",
+      "scientific",
+      "research",
+      "experimental",
+      "development"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -6176,13 +7202,23 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Additional operational rules",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "D. Animal training, business/workplace, civic organisations, and security, animal, training, business/workplace, civic, organisations, security",
-    "keys": []
+    "keys": [
+      "D. Animal training, business/workplace, civic organisations, and security",
+      "animal",
+      "training",
+      "business/workplace",
+      "civic",
+      "organisations",
+      "security"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -6219,13 +7255,19 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Additional operational rules",
       "Generic-only",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "E. Multi-character player parties, multi-character, parties",
-    "keys": []
+    "keys": [
+      "E. Multi-character player parties",
+      "multi-character",
+      "parties"
+    ],
+    "secondary_keys": []
   },
   {
     "activationMode": "standard",
@@ -6265,13 +7307,22 @@
     "selectiveLogic": 0,
     "tags": [
       "RPG System",
-      "Generic RPG System",
+      "Marvel RPG System",
       "Both prompts",
       "Both-prompts",
-      "module"
+      "module",
+      "Marvel"
     ],
     "keywordsRaw": "Final shared mechanics and footer clarifications, final, shared, mechanics, footer, clarifications",
-    "keys": []
+    "keys": [
+      "Final shared mechanics and footer clarifications",
+      "final",
+      "shared",
+      "mechanics",
+      "footer",
+      "clarifications"
+    ],
+    "secondary_keys": []
   },
   {
     "case_sensitive": false,
@@ -6294,7 +7345,21 @@
     "position": "before_char",
     "secondary_keys": [],
     "selective": false,
-    "selectiveLogic": 0
+    "selectiveLogic": 0,
+    "key": [
+      "Marvel power sources",
+      "resource architecture",
+      "power resource"
+    ],
+    "keysecondary": [],
+    "tags": [
+      "RPG System",
+      "Marvel RPG System",
+      "Marvel"
+    ],
+    "keysRaw": "Marvel power sources, resource architecture, power resource",
+    "keysecondaryRaw": "",
+    "keywordsRaw": "Marvel power sources, resource architecture, power resource"
   },
   {
     "case_sensitive": false,
@@ -6317,7 +7382,21 @@
     "position": "before_char",
     "secondary_keys": [],
     "selective": false,
-    "selectiveLogic": 0
+    "selectiveLogic": 0,
+    "key": [
+      "Marvel continuity initialization",
+      "campaign configuration",
+      "persona setup"
+    ],
+    "keysecondary": [],
+    "tags": [
+      "RPG System",
+      "Marvel RPG System",
+      "Marvel"
+    ],
+    "keysRaw": "Marvel continuity initialization, campaign configuration, persona setup",
+    "keysecondaryRaw": "",
+    "keywordsRaw": "Marvel continuity initialization, campaign configuration, persona setup"
   },
   {
     "case_sensitive": false,
@@ -6340,7 +7419,21 @@
     "position": "before_char",
     "secondary_keys": [],
     "selective": false,
-    "selectiveLogic": 0
+    "selectiveLogic": 0,
+    "key": [
+      "Marvel power acquisition",
+      "power training",
+      "power transfer"
+    ],
+    "keysecondary": [],
+    "tags": [
+      "RPG System",
+      "Marvel RPG System",
+      "Marvel"
+    ],
+    "keysRaw": "Marvel power acquisition, power training, power transfer",
+    "keysecondaryRaw": "",
+    "keywordsRaw": "Marvel power acquisition, power training, power transfer"
   },
   {
     "case_sensitive": false,
@@ -6363,7 +7456,21 @@
     "position": "before_char",
     "secondary_keys": [],
     "selective": false,
-    "selectiveLogic": 0
+    "selectiveLogic": 0,
+    "key": [
+      "Marvel combat",
+      "collateral damage",
+      "superhero rescue"
+    ],
+    "keysecondary": [],
+    "tags": [
+      "RPG System",
+      "Marvel RPG System",
+      "Marvel"
+    ],
+    "keysRaw": "Marvel combat, collateral damage, superhero rescue",
+    "keysecondaryRaw": "",
+    "keywordsRaw": "Marvel combat, collateral damage, superhero rescue"
   },
   {
     "case_sensitive": false,
@@ -6386,7 +7493,21 @@
     "position": "before_char",
     "secondary_keys": [],
     "selective": false,
-    "selectiveLogic": 0
+    "selectiveLogic": 0,
+    "key": [
+      "Marvel organizations RPG",
+      "secret identity rules",
+      "superhuman teams"
+    ],
+    "keysecondary": [],
+    "tags": [
+      "RPG System",
+      "Marvel RPG System",
+      "Marvel"
+    ],
+    "keysRaw": "Marvel organizations RPG, secret identity rules, superhuman teams",
+    "keysecondaryRaw": "",
+    "keywordsRaw": "Marvel organizations RPG, secret identity rules, superhuman teams"
   },
   {
     "case_sensitive": false,
@@ -6409,7 +7530,21 @@
     "position": "before_char",
     "secondary_keys": [],
     "selective": false,
-    "selectiveLogic": 0
+    "selectiveLogic": 0,
+    "key": [
+      "Marvel equipment mechanics",
+      "powered armor mechanics",
+      "technology RPG"
+    ],
+    "keysecondary": [],
+    "tags": [
+      "RPG System",
+      "Marvel RPG System",
+      "Marvel"
+    ],
+    "keysRaw": "Marvel equipment mechanics, powered armor mechanics, technology RPG",
+    "keysecondaryRaw": "",
+    "keywordsRaw": "Marvel equipment mechanics, powered armor mechanics, technology RPG"
   },
   {
     "case_sensitive": false,
@@ -6432,6 +7567,20 @@
     "position": "before_char",
     "secondary_keys": [],
     "selective": false,
-    "selectiveLogic": 0
+    "selectiveLogic": 0,
+    "key": [
+      "Marvel magic mechanics",
+      "cosmic power mechanics",
+      "mystic sources"
+    ],
+    "keysecondary": [],
+    "tags": [
+      "RPG System",
+      "Marvel RPG System",
+      "Marvel"
+    ],
+    "keysRaw": "Marvel magic mechanics, cosmic power mechanics, mystic sources",
+    "keysecondaryRaw": "",
+    "keywordsRaw": "Marvel magic mechanics, cosmic power mechanics, mystic sources"
   }
 ]
