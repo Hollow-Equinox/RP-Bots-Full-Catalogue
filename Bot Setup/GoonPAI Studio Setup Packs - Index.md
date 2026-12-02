@@ -53,3 +53,13 @@ No third-party background-image binaries are currently packaged in the public th
 Generic RPG is a system module rather than a deployed franchise bot. Dandy's World remains a source-only setting and has no Character Card V2 bot or franchise CSS theme in the current deployment set.
 
 These are intended manual setup values. Static repository checks do not verify live GoonPAI Studio state, account permissions or runtime model behaviour.
+
+
+## Dragon Ball
+
+| Bot | Studio setup pack |
+|---|---|
+| Dragon Ball — Story | [Dragon_Ball_-_Story Studio Setup.md](<Dragon_Ball_-_Story Studio Setup.md>) |
+| Dragon Ball — RPG | [Dragon_Ball_-_RPG Studio Setup.md](<Dragon_Ball_-_RPG Studio Setup.md>) |
+
+Shared theme: `Bots/Dragon Ball/Chat Theme/DB.Chat Theme.css`.

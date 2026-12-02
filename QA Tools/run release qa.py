@@ -311,7 +311,7 @@ if mha_setting_rel and (ROOT/mha_setting_rel).exists():
     check('Skill Challenge' not in setting_content and 'Character Level' not in setting_content and 'RPG System' not in setting_content, 'MHA Universal Lorebook remains factual, not an RPG mechanics file')
 
 
-# All fifteen bots have independent, manually applied Studio setup packs.
+# All seventeen bots have independent, manually applied Studio setup packs.
 setup_packs=manifest_data.get('studio_setup_packs',{})
 expected_setup_bots=[
     ('Genshin_Story','Genshin Impact — Story',False),
@@ -329,8 +329,10 @@ expected_setup_bots=[
     ('WWM_RPG','Where Winds Meet — RPG',True),
     ('Marvel_Story','Marvel — Story',False),
     ('Marvel_RPG','Marvel — RPG',True),
+    ('Dragon_Ball_Story','Dragon Ball — Story',False),
+    ('Dragon_Ball_RPG','Dragon Ball — RPG',True),
 ]
-check(len(setup_packs)==15, 'Manifest lists all fifteen bot-specific Studio setup packs', str(len(setup_packs)))
+check(len(setup_packs)==17, 'Manifest lists all seventeen bot-specific Studio setup packs', str(len(setup_packs)))
 index_rel=manifest_data.get('studio_setup_pack_index','Bot Setup/GoonPAI Studio Setup Packs - Index.md')
 index_path=ROOT/index_rel
 check(index_path.exists(), 'Studio setup pack index exists')
@@ -408,7 +410,7 @@ check(theme_meta.get('background_images_packaged')==[], 'MHA theme manifest does
 
 # Enforce the deployment prompt limit across every exported bot card, not only named projects.
 card_paths=sorted(ROOT.glob('Bots/**/Full bot .json exports/*.json'))
-check(len(card_paths)==15, 'Expected fifteen deployed bot card exports', f'{len(card_paths)} found')
+check(len(card_paths)==17, 'Expected seventeen deployed bot card exports', f'{len(card_paths)} found')
 for card_path in card_paths:
     try:
         card=json.loads(card_path.read_text(encoding='utf-8-sig'))
@@ -433,6 +435,8 @@ for card_path in card_paths:
             'Where Winds Meet — RPG':'Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt',
             'Marvel — Story':'Bots/Marvel/Behavior Prompts/Marvel.Story Full Behavior Prompt.txt',
             'Marvel — RPG':'Bots/Marvel/Behavior Prompts/Marvel.RPG Full Behavior Prompt.txt',
+            'Dragon Ball — Story':'Bots/Dragon Ball/Behavior Prompts/DB.Story Full Behavior Prompt.txt',
+            'Dragon Ball — RPG':'Bots/Dragon Ball/Behavior Prompts/DB.RPG Full Behavior Prompt.txt',
         }
         source_rel=prompt_sources.get(card_name,'')
         check(bool(source_rel), f'Deployment prompt source is mapped: {card_name or card_path.name}')
@@ -504,6 +508,75 @@ if wwm_system_path.exists() and wwm_universal_path.exists():
         check(False, 'WWM source Lorebook static validation', str(ex))
 else:
     check(False, 'Both WWM source Lorebooks exist')
+
+# Dragon Ball Story/RPG release architecture and Ki applicability checks.
+db_universal_rel='Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json'
+db_system_rel='Bots/Dragon Ball/Deployment Lorebooks/DB.RPG System Lorebook.json'
+db_universal_path=ROOT/db_universal_rel
+db_system_path=ROOT/db_system_rel
+if db_universal_path.exists() and db_system_path.exists():
+    try:
+        db_universal=json.loads(db_universal_path.read_text(encoding='utf-8-sig'))
+        db_system=json.loads(db_system_path.read_text(encoding='utf-8-sig'))
+        du_entries=db_universal.get('entries',[])
+        ds_entries=db_system if isinstance(db_system,list) else db_system.get('entries',[])
+        check(len(du_entries)==101, 'Dragon Ball Universal Lorebook has 101 factual entries', str(len(du_entries)))
+        check(len(ds_entries)==148, 'Dragon Ball RPG System Lorebook has 148 mechanics entries', str(len(ds_entries)))
+        check(len({x.get('id') for x in du_entries})==len(du_entries), 'Dragon Ball Universal entry IDs are unique')
+        check(len({x.get('name') for x in du_entries})==len(du_entries), 'Dragon Ball Universal entry names are unique')
+        check(all(x.get('enabled') is True and x.get('name','').startswith('DB.') and x.get('extensions',{}).get('goonpai_book')=='DB.Universal Lorebook' for x in du_entries), 'Dragon Ball Universal entries are enabled and correctly source-marked')
+        check(len({x.get('id') for x in ds_entries})==len(ds_entries), 'Dragon Ball RPG System entry IDs are unique')
+        check(len({x.get('name') for x in ds_entries})==len(ds_entries), 'Dragon Ball RPG System entry names are unique')
+        check(all(x.get('enabled') is True and x.get('name','').startswith('DB.') and x.get('extensions',{}).get('goonpai_book')=='DB.RPG System Lorebook' for x in ds_entries), 'Dragon Ball RPG System entries are enabled and correctly source-marked')
+        check(all(isinstance(x.get('key'),list) and x.get('key') and isinstance(x.get('tags'),list) and x.get('tags') for x in ds_entries), 'Dragon Ball RPG System entries have actual trigger arrays and tags')
+        triggers=json.dumps([(x.get('key'),x.get('keysecondary'),x.get('tags')) for x in ds_entries],ensure_ascii=False)
+        check(not re.search(r'Generic RPG|setting-independent|Generic-only',triggers,re.I), 'Dragon Ball RPG trigger metadata contains no generic/setting-independent residue')
+        check('DRAGON BALL GLOBAL OVERRIDE' in next(x.get('content','') for x in ds_entries if x.get('name','').startswith('DB.001')), 'Dragon Ball RPG System has the global Ki/resource override')
+        check('KI IS NOT MANA' in next(x.get('content','') for x in ds_entries if x.get('name','').startswith('DB.001')), 'Dragon Ball global override keeps Ki distinct from Mana')
+        check(not re.search(r'PLAYER-ONLY HIGH-POWER START|PRIVATE USER-SIDE PROFILE',json.dumps(ds_entries,ensure_ascii=False),re.I), 'Dragon Ball public RPG System contains no private player profile')
+        db_prompts={'Dragon Ball — Story':'Bots/Dragon Ball/Behavior Prompts/DB.Story Full Behavior Prompt.txt','Dragon Ball — RPG':'Bots/Dragon Ball/Behavior Prompts/DB.RPG Full Behavior Prompt.txt'}
+        for db_name,prompt_rel in db_prompts.items():
+            card_rel=f'Bots/Dragon Ball/Full bot .json exports/{db_name}.json'
+            cp=ROOT/card_rel
+            check(cp.exists(), f'{db_name} Character Card V2 export exists')
+            if not cp.exists(): continue
+            card=json.loads(cp.read_text(encoding='utf-8-sig'))
+            data=card.get('data',{})
+            check(card.get('spec')=='chara_card_v2' and card.get('spec_version')=='2.0', f'{db_name} is Character Card V2')
+            check(data.get('name')==db_name, f'{db_name} card name matches')
+            check(len(data.get('alternate_greetings',[]))==9 and all(len(str(g))>=1700 for g in data.get('alternate_greetings',[])), f'{db_name} has nine long-form alternate greetings')
+            check(all('{{char}}' not in str(g) for g in data.get('alternate_greetings',[])) and '{{char}}' not in data.get('mes_example',''), f'{db_name} has no char placeholders in greetings/examples')
+            check('tags' not in data and 'description' not in data.get('character_book',{}) and 'goonpai' not in data.get('extensions',{}), f'{db_name} omits Studio-only card fields')
+            check(len(data.get('description',''))>=6000 and len(data.get('personality',''))>=600 and len(data.get('scenario',''))>=700 and len(data.get('first_mes',''))>=1800 and len(data.get('mes_example',''))>=1400, f'{db_name} card fields meet length baselines')
+            check(len(data.get('creator_notes',''))>=7000 and all(x in data.get('creator_notes','') for x in ('Kimi K3','GLM 5.3','SoundCloud','Georgia')), f'{db_name} Creator Notes are full-length and contain runtime guidance')
+            prompt_path=ROOT/prompt_rel
+            check(prompt_path.exists(), f'{db_name} behaviour prompt source exists')
+            if prompt_path.exists():
+                source_prompt=prompt_path.read_text(encoding='utf-8-sig')
+                check(data.get('system_prompt','').startswith(source_prompt), f'{db_name} card embeds its full behaviour prompt')
+            card_text=json.dumps(card,ensure_ascii=False)
+            check(not re.search(r'PLAYER-ONLY HIGH-POWER START|PRIVATE USER-SIDED PROFILE',card_text,re.I), f'{db_name} has no private player-profile leakage')
+            entries=data.get('character_book',{}).get('entries',[])
+            if db_name=='Dragon Ball — Story':
+                check(len(entries)==101, 'Dragon Ball Story card embeds the 101-entry Universal Lorebook')
+                check(all(x.get('extensions',{}).get('goonpai_book')=='DB.Universal Lorebook' for x in entries), 'Dragon Ball Story embeds only factual Universal entries')
+                check('RPG System' not in data.get('system_prompt',''), 'Dragon Ball Story prompt excludes RPG mechanics')
+            else:
+                check(len(entries)==249, 'Dragon Ball RPG card embeds 249 portability entries', str(len(entries)))
+                counts={name:sum(1 for x in entries if x.get('extensions',{}).get('goonpai_book')==name) for name in ('DB.Universal Lorebook','DB.RPG System Lorebook')}
+                check(counts=={'DB.Universal Lorebook':101,'DB.RPG System Lorebook':148}, 'Dragon Ball RPG snapshot contains 101 Universal + 148 System entries', str(counts))
+                check('DB.RPG System Lorebook' in data.get('system_prompt','') and 'DB.Universal Lorebook' in data.get('system_prompt',''), 'Dragon Ball RPG prompt declares both source books')
+                check('Power Resource is Not Applicable' in data.get('system_prompt',''), 'Dragon Ball RPG prompt defines non-Ki resource handling')
+                check('[STATUS — STANDARD MODE]' in data.get('first_mes','') and all('[QUATERNARY FOOTER]' not in x for x in data.get('alternate_greetings',[])) is False, 'Dragon Ball RPG first response includes its mandatory footer')
+        user_master=ROOT/'Bots/Dragon Ball/Behavior Prompts/DB.User-Sided RPG Master Behavior Prompt.txt'
+        check(user_master.exists(), 'Dragon Ball private player-side master prompt exists')
+        if user_master.exists():
+            ut=user_master.read_text(encoding='utf-8-sig')
+            check(len(ut)<=120000 and 'PLAYER-ONLY HIGH-POWER START' in ut, 'Dragon Ball private user-side profile remains separately stored and within storage limit')
+    except Exception as ex:
+        check(False, 'Dragon Ball Story/RPG static validation', str(ex))
+else:
+    check(False, 'Both Dragon Ball source Lorebooks exist')
 
 # Marvel Story/RPG release architecture: factual and executable Lorebooks stay separate.
 marvel_universal_rel='Bots/Marvel/Deployment Lorebooks/MAR.Universal Lorebook.json'
@@ -670,6 +743,7 @@ theme_specs=[
     ('my_hero_academia','Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css',['MHA_Story','MHA_RPG']),
     ('where_winds_meet','Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css',['WWM_RPG']),
     ('marvel','Bots/Marvel/Chat Theme/MAR.Chat Theme.css',['Marvel_Story','Marvel_RPG']),
+    ('dragon_ball','Bots/Dragon Ball/Chat Theme/DB.Chat Theme.css',['Dragon_Ball_Story','Dragon_Ball_RPG']),
 ]
 theme_variable_names={
     '--color-page','--color-surface','--color-raised','--color-line','--color-ink','--color-muted',
