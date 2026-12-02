@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01",
-  "modified_card_count": 7,
-  "unchanged_story_cards": 6,
+  "updated_at": "2026-12-02",
+  "modified_card_count": 8,
+  "unchanged_story_cards": 7,
   "creator_notes": {
     "Genshin Impact": {
       "html_characters": 33196,
@@ -65,13 +65,22 @@
       "images": 0,
       "dividers": 0,
       "internal_revision_labels": 0
+    },
+    "Marvel": {
+      "html_characters": 7406,
+      "plain_characters": 5049,
+      "approximate_words": 714,
+      "section_headings": 10,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0
     }
   },
-  "source": "Verified directly from the seven RPG Character Card V2 exports and seven standalone HTML sources on 1 December 2026. All seven pairs match exactly, including the WWM card and its standalone HTML.",
+  "source": "Verified directly from the eight deployed RPG Character Card V2 exports and eight standalone RPG Creator's Notes HTML sources on 2 December 2026. All eight pairs match exactly, including the new Marvel RPG card.",
   "card_html_parity": {
-    "checked": 7,
-    "exact_matches": 7,
+    "checked": 8,
+    "exact_matches": 8,
     "failed": 0,
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-02"
   }
 }

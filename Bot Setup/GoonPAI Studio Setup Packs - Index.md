@@ -17,6 +17,8 @@ Each deployed Character Card V2 bot has one independent, field-by-field manual S
 | My Hero Academia — Story | [My_Hero_Academia_-_Story Studio Setup.md](<My_Hero_Academia_-_Story Studio Setup.md>) |
 | My Hero Academia — RPG | [My_Hero_Academia_-_RPG Studio Setup.md](<My_Hero_Academia_-_RPG Studio Setup.md>) |
 | Where Winds Meet — RPG | [Where_Winds_Meet_-_RPG Studio Setup.md](<Where_Winds_Meet_-_RPG Studio Setup.md>) |
+| Marvel — Story | [Marvel_-_Story Studio Setup.md](<Marvel_-_Story Studio Setup.md>) |
+| Marvel — RPG | [Marvel_-_RPG Studio Setup.md](<Marvel_-_RPG Studio Setup.md>) |
 
 ## Shared configuration rules
 
@@ -44,6 +46,7 @@ One CSS theme is shared by every Story and RPG bot within the same franchise. Do
 | Jujutsu Kaisen | `Bots/Jujutsu Kaisen/Chat Theme/JJK.Chat Theme.css` |
 | My Hero Academia | `Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css` |
 | Where Winds Meet | `Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css` |
+| Marvel | `Bots/Marvel/Chat Theme/MAR.Chat Theme.css` |
 
 No third-party background-image binaries are currently packaged in the public theme repositories because redistribution permission was not established. Source-only artwork candidates and credits remain in the master Project Manifest; select visual assets manually only when the source and licence permit.
 
