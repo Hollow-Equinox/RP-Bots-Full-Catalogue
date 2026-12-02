@@ -385,7 +385,7 @@ for key, expected_name, is_rpg in expected_setup_bots:
     else:
         check(bool(re.search(r'https?://(?:m\.)?soundcloud\.com/',pack)), f'{expected_name} uses a SoundCloud theme song link')
     check('data.tags' in pack and 'data.character_book.description' in pack and 'data.extensions.goonpai' in pack, f'{expected_name} documents V2 / Studio field separation')
-    check('never claim that a Studio-only setting has been applied' in pack.lower(), f'{expected_name} distinguishes intended settings from live platform state')
+    check('never claim that a studio-only setting has been applied' in pack.lower(), f'{expected_name} distinguishes intended settings from live platform state')
 # Master-instruction guardrails for manual Studio metadata and reader-supplied keys remain active.
 master_pack=(ROOT/'Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt').read_text(encoding='utf-8')
 check('Reader-supplied custom API-key access is ON' in master_pack, 'Master Instructions preserve reader-supplied API-key access ON')
@@ -521,9 +521,11 @@ if marvel_universal_path.exists() and marvel_system_path.exists():
         check(len({x.get('id') for x in mu_entries})==len(mu_entries), 'Marvel Universal entry IDs are unique')
         check(len({x.get('name') for x in mu_entries})==len(mu_entries), 'Marvel Universal entry names are unique')
         check(all(x.get('name','').startswith('MAR.') and x.get('extensions',{}).get('goonpai_book')=='MAR.Universal Lorebook' for x in mu_entries), 'Marvel Universal entries carry MAR prefix and correct source-book marker')
+        check(all(x.get('enabled') is True for x in mu_entries), 'Marvel Universal entries are all enabled')
         check(len({x.get('id') for x in ms_entries})==len(ms_entries), 'Marvel RPG System entry IDs are unique')
         check(len({x.get('name') for x in ms_entries})==len(ms_entries), 'Marvel RPG System entry names are unique')
         check(all(x.get('name','').startswith('MAR.') and x.get('extensions',{}).get('goonpai_book')=='MAR.RPG System Lorebook' for x in ms_entries), 'Marvel RPG System entries carry MAR prefix and correct source-book marker')
+        check(all(x.get('enabled') is True for x in ms_entries), 'Marvel RPG System entries are all enabled')
         check(all(isinstance(x.get('key'),list) and x.get('key') and isinstance(x.get('tags'),list) and x.get('tags') for x in ms_entries), 'Marvel RPG System entries contain actual primary triggers and tags')
         trigger_text=json.dumps([(x.get('key'),x.get('keysecondary'),x.get('tags')) for x in ms_entries],ensure_ascii=False)
         check(not re.search(r'Generic RPG|setting-independent',trigger_text,re.I), 'Marvel RPG System trigger metadata contains no generic/setting-independent residue')
@@ -573,7 +575,7 @@ if marvel_universal_path.exists() and marvel_system_path.exists():
                 book_counts={name:sum(1 for x in entries if x.get('extensions',{}).get('goonpai_book')==name) for name in ('MAR.Universal Lorebook','MAR.RPG System Lorebook')}
                 check(book_counts=={'MAR.Universal Lorebook':77,'MAR.RPG System Lorebook':148}, 'Marvel RPG portability snapshot retains 77 Universal + 148 System entries', str(book_counts))
                 check('MAR.RPG System Lorebook' in prompt and 'MAR.Universal Lorebook' in prompt, 'Marvel RPG prompt declares both separate source Lorebooks')
-                check('no universal Marvel Mana pool' in prompt.lower(), 'Marvel RPG prompt prevents a universal Mana assumption')
+                check('no universal marvel mana pool' in prompt.lower(), 'Marvel RPG prompt prevents a universal Mana assumption')
                 check('Power Resource: Not Applicable' in prompt, 'Marvel RPG prompt defines non-Mana resource handling')
                 check(data.get('first_mes','').find('[STATUS — STANDARD MODE]')>=0, 'Marvel RPG opening includes mandatory status footer')
             # Exact source/card entry parity uses the source-book marker and source entry name.
