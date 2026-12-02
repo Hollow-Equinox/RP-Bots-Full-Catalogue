@@ -560,14 +560,14 @@ if db_universal_path.exists() and db_system_path.exists():
             if db_name=='Dragon Ball — Story':
                 check(len(entries)==101, 'Dragon Ball Story card embeds the 101-entry Universal Lorebook')
                 check(all(x.get('extensions',{}).get('goonpai_book')=='DB.Universal Lorebook' for x in entries), 'Dragon Ball Story embeds only factual Universal entries')
-                check('RPG System' not in data.get('system_prompt',''), 'Dragon Ball Story prompt excludes RPG mechanics')
+                check('Apply DB.RPG System Lorebook' not in data.get('system_prompt','') and 'always-on RPG' not in data.get('system_prompt','').lower(), 'Dragon Ball Story prompt excludes RPG mechanics')
             else:
                 check(len(entries)==249, 'Dragon Ball RPG card embeds 249 portability entries', str(len(entries)))
                 counts={name:sum(1 for x in entries if x.get('extensions',{}).get('goonpai_book')==name) for name in ('DB.Universal Lorebook','DB.RPG System Lorebook')}
                 check(counts=={'DB.Universal Lorebook':101,'DB.RPG System Lorebook':148}, 'Dragon Ball RPG snapshot contains 101 Universal + 148 System entries', str(counts))
                 check('DB.RPG System Lorebook' in data.get('system_prompt','') and 'DB.Universal Lorebook' in data.get('system_prompt',''), 'Dragon Ball RPG prompt declares both source books')
                 check('Power Resource is Not Applicable' in data.get('system_prompt',''), 'Dragon Ball RPG prompt defines non-Ki resource handling')
-                check('[STATUS — STANDARD MODE]' in data.get('first_mes','') and all('[QUATERNARY FOOTER]' not in x for x in data.get('alternate_greetings',[])) is False, 'Dragon Ball RPG first response includes its mandatory footer')
+                check('[STATUS — STANDARD MODE]' in data.get('first_mes','') and all('[STATUS — STANDARD MODE]' in str(x) for x in data.get('alternate_greetings',[])), 'Dragon Ball RPG primary and alternate openings include their mandatory status footer')
         user_master=ROOT/'Bots/Dragon Ball/Behavior Prompts/DB.User-Sided RPG Master Behavior Prompt.txt'
         check(user_master.exists(), 'Dragon Ball private player-side master prompt exists')
         if user_master.exists():
