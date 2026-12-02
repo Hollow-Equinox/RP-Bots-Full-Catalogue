@@ -67,20 +67,27 @@
       "internal_revision_labels": 0
     },
     "Marvel": {
-      "html_characters": 7406,
-      "plain_characters": 5049,
-      "approximate_words": 714,
-      "section_headings": 10,
+      "html_characters": 8347,
+      "plain_characters": 5757,
+      "approximate_words": 810,
+      "section_headings": 11,
       "images": 0,
       "dividers": 0,
       "internal_revision_labels": 0
     }
   },
-  "source": "Verified directly from the eight deployed RPG Character Card V2 exports and eight standalone RPG Creator's Notes HTML sources on 2 December 2026. All eight pairs match exactly, including the new Marvel RPG card.",
+  "source": "Static source read-back on 2 December 2026. Eight deployed RPG V2 card Creator's Notes match their eight standalone HTML sources exactly. The new Story card keeps its HTML embedded in the Character Card V2; the seven prior Story cards remain unchanged. No live GoonPAI import/runtime test was performed.",
   "card_html_parity": {
     "checked": 8,
     "exact_matches": 8,
     "failed": 0,
     "checked_at": "2026-12-02"
+  },
+  "story_creator_notes_embedded": {
+    "card_path": "Bots/Marvel/Full bot .json exports/Marvel — Story.json",
+    "html_characters": 8892,
+    "plain_characters": 6359,
+    "section_headings": 10,
+    "storage": "Embedded directly in the Story Character Card V2; no duplicate standalone HTML file."
   }
 }

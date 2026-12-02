@@ -1,3 +1,33 @@
+# 2 December 2026 — Marvel Story and RPG franchise foundation
+
+Added Marvel as the sixth shared franchise theme and the next Story/RPG pair in the catalogue's planned sequence. The new release is developed on the `work/marvel-catalogue` branch pending final static package validation and review; no changes have been applied to GoonPAI Studio or to live bot configurations.
+
+Created the factual `MAR.Universal Lorebook` with 77 entries, using Earth-616 as the default comics reference while keeping the MCU, alternate numbered Earths, games, animation and deliberate crossovers distinct. Coverage includes continuity/date and spoiler boundaries, character knowledge, mutant/X-gene and Inhuman distinctions, gamma and enhancement origins, technology, mysticism, cosmic sources, alien civilizations, symbiotes, teams, institutions, characters, locations and public consequences. Lorebook reference knowledge does not automatically grant abilities, equipment, identity, status or NPC knowledge.
+
+Created the 148-entry `MAR.RPG System Lorebook` by adapting the shared RPG engine to Marvel's distinct power and technology families. Its 148 entries have unique IDs/names, MAR-prefixed names and actual `key` trigger arrays, tags and source markers. Added Marvel-specific ability, mastery and equipment indexes plus source-specific power acquisition, continuity initialization, rescue/collateral, identity/organization, technology and mystic/cosmic modules. A priority global override now makes inherited Mana, attunement and Mana-linked stats conditional on an explicitly established compatible reserve. Characters without such a reserve do not receive fictional Max Mana, Mana regeneration, Mana costs or a universal energy pool; their Power Resource is Not Applicable unless a different defined reserve exists.
+
+Created `Marvel — Story` and `Marvel — RPG` Character Card V2 exports. Story embeds only the 77-entry factual Universal Lorebook. RPG carries a 225-entry portability snapshot composed of the 77 Universal and 148 RPG System entries; the manual Studio setup pack instructs attaching the two source Lorebooks separately without also loading a third duplicate snapshot. Both cards contain nine long-form alternate greetings, expanded descriptions/personality/scenarios/examples and styled Creator's Notes, with no `{{char}}` placeholders, no avatar binary, no Studio-only tags/summary/GoonPAI extension fields, and no player-private high-power profile. The RPG opening and all nine alternate greetings finish with the mandatory four-part status footer, using unknown/uninitialised values rather than inventing a sheet.
+
+Added fixed-mode Story and always-on RPG deployment prompts, plus a separate private user-sided Marvel RPG master prompt. The private master holds the one-time Total Level 20 player-only Reference Ability/Mastery starting profile. It is not present in the public card, bot-side prompt, Creator's Notes, deployed Lorebooks or NPC defaults. It is limited to the human user's own Player Character and is not an entitlement for canon characters or NPCs.
+
+Added two manual Studio setup packs with tag order, short tagline, privacy/visibility, Look controls, <=600-character Lorebook summaries, tracker states, model recommendations, SoundCloud-only blank-song policy, avatar policy and intended reader-supplied API-key permission. Added the shared `MAR.Chat Theme.css` to both the main catalogue and Echo theme repository, with dark/light palettes. Direct contrast calculations confirm that normal text meets 4.5:1 and large headings meet 3:1. Registered MAR prefix keys, added both packs to the setup index and extended static release QA to 15 cards, 15 packs and six franchise themes.
+
+The Marvel Story/RPG assets are source-file additions only. Static read-back/metadata QA is being completed on this branch. No live GoonPAI import, Studio configuration, account permission or runtime-model playtest has been run. The older binary DOCX authoring masters remain behind their current `.docx.txt` companions and are not represented as synchronized.
+
+## New Marvel release inventory
+
+- Universal factual Lorebook: 77 entries.
+- RPG System Lorebook: 148 entries.
+- Story card: 77 embedded factual entries.
+- RPG card: 225 embedded portability entries (77 Universal + 148 System).
+- Bot behavior prompts: fixed Story and always-on RPG.
+- User-side master prompt: separate private Player Character configuration.
+- GoonPAI Studio packs: two (Story and RPG).
+- Shared dark/light franchise CSS theme: one, mirrored between the two project repositories.
+- Alternate greetings: nine per card.
+- Static-only acceptance boundary: no live platform or runtime tests.
+
+
 # 1 December 2026 — Genshin Impact Version 7.2 factual reference completion
 
 Rechecked the official Version 7.2 "Hour of Ruin" update details against the current GI Universal Lorebook. Existing coverage for Wavebinder, Chimeric Skorp/Crocohoof, Icebound Reflection, the three new Local Legends, Mitya/Valeriy and the new Snezhnayan areas was retained. Added GI.261 for Starsealed Edict with its Event Wish classification and published effect interactions, and GI.262 for the exact World Quest/Meeting Point unlock gates. Updated GI.174 to name Sosruko's Flame and Apsat's Mountain Hunt as the two new Third-Person Shooter shotguns, preserving their separate mode/inventory boundary.
