@@ -63,3 +63,13 @@ These are intended manual setup values. Static repository checks do not verify l
 | Dragon Ball — RPG | [Dragon_Ball_-_RPG Studio Setup.md](<Dragon_Ball_-_RPG Studio Setup.md>) |
 
 Shared theme: `Bots/Dragon Ball/Chat Theme/DB.Chat Theme.css`.
+
+
+## Attack on Titan
+
+| Bot | Studio setup pack |
+|---|---|
+| Attack on Titan — Story | [Attack_on_Titan_-_Story Studio Setup.md](<Attack_on_Titan_-_Story Studio Setup.md>) |
+| Attack on Titan — RPG | [Attack_on_Titan_-_RPG Studio Setup.md](<Attack_on_Titan_-_RPG Studio Setup.md>) |
+
+Shared theme: `Bots/Attack on Titan/Chat Theme/AOT.Chat Theme.css`.
