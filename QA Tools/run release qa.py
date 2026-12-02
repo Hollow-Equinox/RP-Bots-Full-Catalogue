@@ -536,7 +536,7 @@ if aot_universal_path.exists() and aot_system_path.exists():
         triggers=json.dumps([(x.get('key'),x.get('keysecondary'),x.get('tags')) for x in as_entries],ensure_ascii=False)
         check(not re.search(r'Generic RPG|setting-independent',triggers,re.I), 'AOT RPG triggers contain no generic or setting-independent residue')
         core=next(x.get('content','') for x in as_entries if x.get('name','').startswith('AOT.001'))
-        check('ATTACK ON TITAN RPG SYSTEM CORE' in core and 'no universal Mana' in core, 'AOT core defines setting-specific resource rules')
+        check('ATTACK ON TITAN RPG SYSTEM CORE' in core and 'No universal Mana' in core, 'AOT core defines setting-specific resource rules')
         check('Titan power' in core and 'inherited' in core, 'AOT core keeps Titan powers source/inheritance gated')
         check(not re.search(r'PLAYER-ONLY HIGH-POWER START|PRIVATE USER-SIDE PROFILE',json.dumps(as_entries,ensure_ascii=False),re.I), 'AOT public RPG System contains no private player package')
         aot_prompts={'Attack on Titan — Story':'Bots/Attack on Titan/Behavior Prompts/AOT.Story Full Behavior Prompt.txt','Attack on Titan — RPG':'Bots/Attack on Titan/Behavior Prompts/AOT.RPG Full Behavior Prompt.txt'}
