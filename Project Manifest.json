@@ -1,6 +1,6 @@
 {
   "project": "RP Bots Full Catalogue",
-  "release_baseline": "Current 15-card GoonPAI catalogue with WWM 226/209 source set, eight expanded RPG Creator's Notes and seven private player-side starting profiles — 2026-12-02",
+  "release_baseline": "Dragon Ball-inclusive catalogue candidate: target 17 Character Card V2 exports, 17 bot-specific Studio packs and seven shared franchise themes — 2026-12-02",
   "release_notes": "Bot Setup/RPG Project Release Notes.docx.txt",
   "manifest_purpose": "Current release inventory, prompt/lorebook versions, counts, bot loadouts and file hashes. This is the release-specific source of truth.",
   "system_lorebooks": {
@@ -263,6 +263,10 @@
     "Marvel_RPG": [
       "MAR.RPG System Lorebook",
       "MAR.Universal Lorebook"
+    ],
+    "Dragon_Ball_RPG": [
+      "DB.RPG System Lorebook",
+      "DB.Universal Lorebook"
     ]
   },
   "story_bot_attachment_rule": "Story bots receive factual setting references only. RPG system lorebooks and RPG behaviour prompts are attached only to their corresponding RPG bots.",
@@ -299,7 +303,9 @@
     "Bot Setup/RPG Project Release Notes.docx.txt",
     "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt",
     "Bot Setup/Marvel_-_Story Studio Setup.md",
-    "Bot Setup/Marvel_-_RPG Studio Setup.md"
+    "Bot Setup/Marvel_-_RPG Studio Setup.md",
+    "Bot Setup/Dragon_Ball_-_Story Studio Setup.md",
+    "Bot Setup/Dragon_Ball_-_RPG Studio Setup.md"
   ],
   "studio_setup_packs": {
     "Genshin_Story": "Bot Setup/Genshin_Impact_-_Story Studio Setup.md",
@@ -316,7 +322,9 @@
     "MHA_RPG": "Bot Setup/My_Hero_Academia_-_RPG Studio Setup.md",
     "WWM_RPG": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
     "Marvel_Story": "Bot Setup/Marvel_-_Story Studio Setup.md",
-    "Marvel_RPG": "Bot Setup/Marvel_-_RPG Studio Setup.md"
+    "Marvel_RPG": "Bot Setup/Marvel_-_RPG Studio Setup.md",
+    "Dragon_Ball_Story": "Bot Setup/Dragon_Ball_-_Story Studio Setup.md",
+    "Dragon_Ball_RPG": "Bot Setup/Dragon_Ball_-_RPG Studio Setup.md"
   },
   "studio_setup_pack_index": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
   "removed_from_new_baseline": [
@@ -331,6 +339,11 @@
       "path": "Bot Setup/Creator Notes/Creator_Notes_QA.json",
       "size_bytes": 2748,
       "git_blob_sha": "2861d0879f011651a1020b62fc2a174536a0268a"
+    },
+    {
+      "path": "Bot Setup/Creator Notes/Dragon Ball RPG.html",
+      "size_bytes": 10898,
+      "git_blob_sha": "3aab8e354db8c1563b14c172aec6d76d5daca73a"
     },
     {
       "path": "Bot Setup/Creator Notes/Genshin Impact RPG.html",
@@ -373,6 +386,16 @@
       "git_blob_sha": "19801dc4001a37546d4d49dc6cf254e8ba4f84b0"
     },
     {
+      "path": "Bot Setup/Dragon_Ball_-_RPG Studio Setup.md",
+      "size_bytes": 2948,
+      "git_blob_sha": "7f782417177ff8abb8fcb91f653c926f53825e12"
+    },
+    {
+      "path": "Bot Setup/Dragon_Ball_-_Story Studio Setup.md",
+      "size_bytes": 2866,
+      "git_blob_sha": "826eb2b885528b659dd098a05cef936b83a02227"
+    },
+    {
       "path": "Bot Setup/Genshin_Impact_-_RPG Studio Setup.md",
       "size_bytes": 6999,
       "git_blob_sha": "43f97d69c5ace500e625807930857601ce8215ab"
@@ -394,8 +417,8 @@
     },
     {
       "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
-      "size_bytes": 4889,
-      "git_blob_sha": "28b295750601b094e4a399e13d409ae5dcc9e06a"
+      "size_bytes": 5213,
+      "git_blob_sha": "8a11784d9b06e8e6c7ef8c73c8054ee06f9a95fa"
     },
     {
       "path": "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
@@ -508,9 +531,49 @@
       "git_blob_sha": "d377df5b7e6f1fe46b97a36a8b8b2f277f3a7e80"
     },
     {
+      "path": "Bots/Dragon Ball/Behavior Prompts/DB.RPG Full Behavior Prompt.txt",
+      "size_bytes": 14126,
+      "git_blob_sha": "6f32ba25b6dc02fa59a6edeb6154bb108bc534dc"
+    },
+    {
+      "path": "Bots/Dragon Ball/Behavior Prompts/DB.Story Full Behavior Prompt.txt",
+      "size_bytes": 10097,
+      "git_blob_sha": "ed615ce06a3bda9b15adeedde80e2e7ce6d38194"
+    },
+    {
+      "path": "Bots/Dragon Ball/Behavior Prompts/DB.User-Sided RPG Master Behavior Prompt.txt",
+      "size_bytes": 23717,
+      "git_blob_sha": "691dc32af14cc8ec5be97d70b83544e5ce05695e"
+    },
+    {
+      "path": "Bots/Dragon Ball/Chat Theme/DB.Chat Theme.css",
+      "size_bytes": 6579,
+      "git_blob_sha": "45cfb1f883db44e56ff6fe8890a48bc36c38054c"
+    },
+    {
+      "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.RPG System Lorebook.json",
+      "size_bytes": 668230,
+      "git_blob_sha": "334e9bb3ef8211ec277b7b2dc39d24deccb57b55"
+    },
+    {
+      "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json",
+      "size_bytes": 117868,
+      "git_blob_sha": "3d54ea486d5f8aaea97f08512a3c2a8c0128daec"
+    },
+    {
+      "path": "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — RPG.json",
+      "size_bytes": 906886,
+      "git_blob_sha": "d0d994781ecaba30756cfcaca3a84e232a739666"
+    },
+    {
+      "path": "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — Story.json",
+      "size_bytes": 177729,
+      "git_blob_sha": "5ef2f987363a59c7730c2ddd818428b94d7ab708"
+    },
+    {
       "path": "Bots/File Prefix Key.txt",
-      "size_bytes": 191,
-      "git_blob_sha": "2621406b17993d61019db473bf35feb7d2720cb6"
+      "size_bytes": 218,
+      "git_blob_sha": "1124dc75c038900bd4ee294a20e10907eee73a42"
     },
     {
       "path": "Bots/Generic/Behavior Prompts/Ge.User-Sided RPG Master Behavior Prompt.txt",
@@ -724,8 +787,8 @@
     },
     {
       "path": "Bots/Lorebook Entry Prefix Key.txt",
-      "size_bytes": 255,
-      "git_blob_sha": "ebad456d5aec3b7835dd5185163c3a57f0a899d1"
+      "size_bytes": 282,
+      "git_blob_sha": "3678c20b112065d4ba89587abc4009e723fe630c"
     },
     {
       "path": "Bots/Marvel/Behavior Prompts/Marvel.RPG Full Behavior Prompt.txt",
@@ -839,13 +902,13 @@
     },
     {
       "path": "QA Tools/README.md",
-      "size_bytes": 3855,
-      "git_blob_sha": "65215d42c3a79d2ad5ea142d6bdb67ccc04849df"
+      "size_bytes": 4268,
+      "git_blob_sha": "3bc91be64a8156a8b09f22b63afc272d63870fbd"
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 80436,
-      "git_blob_sha": "5b06665d71b1afdd1e80c81601f7f6de7534bc35"
+      "size_bytes": 88495,
+      "git_blob_sha": "6f74427e479a6c39dc918c8e47251ff8a2090e15"
     },
     {
       "path": "QA Tools/Static_QA.json",
@@ -1290,7 +1353,7 @@
   },
   "chat_themes": {
     "architecture": "One shared theme per franchise, applied to both Story and RPG bots.",
-    "development_queue_note": "All six currently deployed franchise themes are present and mirrored in the main catalogue and Echo theme repository. Each franchise uses one shared stylesheet for its Story/RPG bots; Harry Potter shares one across 1991, 1890 and Hybrid bots. No background image binaries are packaged.",
+    "development_queue_note": "All seven deployed franchise themes are planned as shared Story/RPG stylesheets mirrored between the main catalogue and Echo theme repository. No unlicensed background image binaries are packaged.",
     "themes": {
       "my_hero_academia": {
         "franchise": "My Hero Academia",
@@ -1427,6 +1490,18 @@
         "background_images_packaged": [],
         "heading_text_token": "color-accent",
         "contrast_check": "Direct calculations show normal text contrast above 4.5:1 and large-heading contrast above 3:1 in both modes."
+      },
+      "dragon_ball": {
+        "franchise": "Dragon Ball",
+        "shared_by": [
+          "Dragon Ball — Story",
+          "Dragon Ball — RPG"
+        ],
+        "css_path": "Bots/Dragon Ball/Chat Theme/DB.Chat Theme.css",
+        "mirrored_theme_repo_path": "Dragon Ball/DB.Chat Theme.css",
+        "palette": "Dark ink and deep blue with warm Dragon Ball orange/gold accents; light parchment and pale gold.",
+        "background_images_packaged": [],
+        "heading_text_token": "color-accent"
       }
     },
     "image_policy_note": "No background image binaries are packaged in the public theme repositories because redistribution permission was not established. Source-only candidates and credits remain in this manifest; CSS themes remain complete without image assets."
@@ -1849,14 +1924,15 @@
   },
   "latest_universal_lorebook_expansion": {
     "date": "2026-12-02",
-    "scope": "Marvel Story/RPG foundation release; prior WWM source synchronization and repository cleanup retained.",
+    "scope": "Dragon Ball foundation release, following Marvel Story/RPG work; existing WWM source sync and prior franchise work retained.",
     "universal_entry_counts": {
       "MHA": 319,
       "JJK": 187,
       "Genshin": 261,
       "Where_Winds_Meet": 209,
       "Dandys_World": 157,
-      "Marvel": 77
+      "Marvel": 77,
+      "Dragon Ball": 101
     },
     "character_card_entry_counts": {
       "MHA": {
@@ -1874,11 +1950,15 @@
       "Marvel": {
         "story": 77,
         "rpg": 225
+      },
+      "Dragon Ball": {
+        "story": 101,
+        "rpg": 249
       }
     },
     "hp_lorebooks_unchanged": "Harry Potter factual setting-reference sources remain separately maintained; the 1991 non-hybrid RPG card's embedded configuration is explicitly Ancient-Magic-free.",
     "where_winds_meet_system_entries": 226,
-    "notes": "Marvel adds 77 factual Universal entries and 148 RPG System entries. Story embeds the Universal book; RPG embeds a 225-entry portability snapshot while Studio attaches the two source books separately. Static-only source checks; no live imports/runtime playtests."
+    "notes": "Dragon Ball adds 101 factual Universal entries and 148 RPG System entries. Ki is distinct from Mana; finite Ki is tracked only where the character's established abilities and rules define a spendable reserve."
   },
   "repository_sync_status": {
     "status": "Active source files synchronized; superseded scratch archives, redundant ZIP packages, obsolete Studio copy packs and temporary renders excluded.",
@@ -1940,7 +2020,10 @@
     "separation_rule": "User-sided master prompts are private player-side operating context. Their player-only starting grants must never be copied into deployed bot System Prompts, Creator's Notes, Character Cards, NPC sheets or deployment Lorebooks.",
     "marvel_story": "Bots/Marvel/Behavior Prompts/Marvel.Story Full Behavior Prompt.txt",
     "marvel_rpg": "Bots/Marvel/Behavior Prompts/Marvel.RPG Full Behavior Prompt.txt",
-    "marvel_user_sided_master": "Bots/Marvel/Behavior Prompts/Marvel.User-Sided RPG Master Behavior Prompt.txt"
+    "marvel_user_sided_master": "Bots/Marvel/Behavior Prompts/Marvel.User-Sided RPG Master Behavior Prompt.txt",
+    "dragon_ball_story": "Bots/Dragon Ball/Behavior Prompts/DB.Story Full Behavior Prompt.txt",
+    "dragon_ball_rpg": "Bots/Dragon Ball/Behavior Prompts/DB.RPG Full Behavior Prompt.txt",
+    "dragon_ball_user_sided_master": "Bots/Dragon Ball/Behavior Prompts/DB.User-Sided RPG Master Behavior Prompt.txt"
   },
   "creator_notes_expansion": {
     "reference": "User-provided Lyozes RPG visual screenshot; visual hierarchy and guide depth used as a model, not copied text.",
@@ -1987,13 +2070,20 @@
         "standalone_html_path": "Bot Setup/Creator Notes/Marvel RPG.html",
         "html_characters": 8347,
         "embedded_card_html_exact_match": true
+      },
+      "dragon_ball": {
+        "path": "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — RPG.json",
+        "words": 1124,
+        "characters": 10893,
+        "standalone_html_path": "Bot Setup/Creator Notes/Dragon Ball RPG.html",
+        "embedded_card_html_exact_match": true
       }
     },
     "standalone_html_directory": "Bot Setup/Creator Notes/",
     "qa_record": "Bot Setup/Creator Notes/Creator_Notes_QA.json",
     "source_card_parity": {
-      "checked": 8,
-      "exact_matches": 8,
+      "checked": 9,
+      "exact_matches": 9,
       "failed": 0,
       "last_verified": "2026-12-02",
       "qa_record": "Bot Setup/Creator Notes/Creator_Notes_QA.json"
@@ -2019,9 +2109,14 @@
       "path": "Bots/Marvel/Behavior Prompts/Marvel.User-Sided RPG Master Behavior Prompt.txt",
       "scope": "One-time Total Level 20 Reference Ability/Mastery package for the human Player Character only; no items or equipment, and never applies to NPCs or canon characters.",
       "status": "separate user-sided master, absent from public deployment files"
+    },
+    "Dragon_Ball": {
+      "path": "Bots/Dragon Ball/Behavior Prompts/DB.User-Sided RPG Master Behavior Prompt.txt",
+      "scope": "One-time Level 20 Reference Ability/Mastery package and trained Ki Control for the human Player Character only; no items/Dragon Balls; species-locked forms remain source-gated; never applies to NPCs or canon characters.",
+      "status": "separate user-sided master, excluded from public bot definition"
     }
   },
-  "files_integrity_note": "GitHub Git blob SHA-1 and byte lengths reflect the current repository tree at release time. The manifest and its detached checksum are self-excluded from this inventory to avoid recursive self-reference.",
+  "files_integrity_note": "GitHub Git blob SHA-1 and byte lengths reflect the current repository tree at release time. The manifest and detached checksum are self-excluded from this inventory.",
   "main_repository_character_card_entry_counts": {
     "genshin_impact_rpg": 423,
     "harry_potter_1991_rpg": 629,
@@ -2032,7 +2127,9 @@
     "where_winds_meet_rpg": 435,
     "marvel_story": 77,
     "marvel_rpg": 225,
-    "marvel_universal_lorebook": 77
+    "marvel_universal_lorebook": 77,
+    "dragon_ball_story": 101,
+    "dragon_ball_rpg": 249
   },
   "local_audited_import_card_entry_counts": {
     "genshin_impact_rpg": 435,
@@ -2051,14 +2148,14 @@
     ],
     "binary_docx_files_updated": false,
     "note": "As of 2 December 2026, the four .docx.txt companions, release notes, Creator's Notes QA record, Static_QA snapshot and QA README are synchronized for the 15-card catalogue. Six shared dark/light franchise CSS themes are mirrored in the main catalogue and Echo theme repository; all fifteen Studio packs point to the correct shared theme; eight RPG Creator's Notes HTML/card pairs are exact matches. WWM's four source files remain synchronized across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build remains unclassified. The HP non-hybrid 1991 configuration retains its ten-file zero-reference isolation record. Four older binary DOCX copies remain behind current .docx.txt companions.",
-    "remaining": "The four older binary DOCX copies remain behind their current .docx.txt companions. Text companions remain source-of-truth until freshly rendered editable DOCX replacements are committed.",
+    "remaining": "Four older binary DOCX copies remain behind current .docx.txt companions. Live imports, Studio configurations and runtime-model tests remain outside source-only QA.",
     "last_verified": "2026-12-02"
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 105,
+  "files_inventory_count": 116,
   "static_qa_reference": "QA Tools/Static_QA.json; source-level audit only, with live imports, Studio configuration and runtime-model tests excluded.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
@@ -2351,5 +2448,20 @@
       "rpg_portability_entries": 225
     },
     "mana_policy": "Inherited Mana mechanics apply only to a compatible finite reserve explicitly established by the character's source; otherwise Power Resource is Not Applicable."
+  },
+  "dragon_ball_setting_lorebooks": {
+    "universal": {
+      "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json",
+      "entries": 101
+    },
+    "rpg_system": {
+      "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.RPG System Lorebook.json",
+      "entries": 148
+    },
+    "card_snapshots": {
+      "story_entries": 101,
+      "rpg_portability_entries": 249
+    },
+    "ki_policy": "Ki is distinct from Mana. A finite Ki Resource is tracked only where character abilities and campaign rules explicitly establish one."
   }
 }

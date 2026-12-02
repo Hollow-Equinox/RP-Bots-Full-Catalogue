@@ -1,16 +1,18 @@
 {
   "report_date": "2026-12-02",
-  "report_type": "repository source-level release candidate audit",
+  "report_type": "source-level Dragon Ball release candidate audit",
   "status": "Updated source snapshot for the 15-card catalogue. The full Python release QA script is maintained but has not been executed in this environment; this is not a live GoonPAI import, Studio configuration or runtime-model test.",
   "main_repository": "Hollow-Equinox/RP-Bots-Full-Catalogue",
   "current_inventory": {
-    "files": 105,
-    "manifest_files_inventory_count": 105,
+    "files": 116,
+    "manifest_files_inventory_count": 116,
     "character_card_v2_exports": {
       "total": 15,
       "story": 7,
       "rpg": 8,
       "paths": [
+        "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — RPG.json",
+        "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — Story.json",
         "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
         "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
         "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
@@ -45,7 +47,9 @@
         "MHA_RPG",
         "WWM_RPG",
         "Marvel_Story",
-        "Marvel_RPG"
+        "Marvel_RPG",
+        "Dragon_Ball_Story",
+        "Dragon_Ball_RPG"
       ]
     },
     "creator_notes_html": {
@@ -58,7 +62,8 @@
         "Bot Setup/Creator Notes/Jujutsu Kaisen RPG.html",
         "Bot Setup/Creator Notes/My Hero Academia RPG.html",
         "Bot Setup/Creator Notes/Where Winds Meet RPG.html",
-        "Bot Setup/Creator Notes/Marvel RPG.html"
+        "Bot Setup/Creator Notes/Marvel RPG.html",
+        "Bot Setup/Creator Notes/Dragon Ball RPG.html"
       ]
     },
     "registered_zip_archives": [],
@@ -113,8 +118,8 @@
       "status": "Source-only; no deployment card or Studio pack"
     },
     "creator_notes_html_parity": {
-      "checked": 8,
-      "exact_matches": 8,
+      "checked": 9,
+      "exact_matches": 9,
       "failed": 0
     },
     "hp_1991_isolation": {
@@ -172,19 +177,39 @@
       "creator_notes_parity_exact": true,
       "live_import_performed": false,
       "runtime_playtest_performed": false
+    },
+    "all_17_cards_json_parsed": true,
+    "dragon_ball": {
+      "all_required_paths_present": true,
+      "universal_entries": 101,
+      "rpg_system_entries": 148,
+      "story_card_present": true,
+      "rpg_card_present": true,
+      "story_embedded_entries": 101,
+      "rpg_portability_entries": 249,
+      "story_greetings": 9,
+      "rpg_greetings": 9,
+      "nine_long_greetings": true,
+      "source_system_keys_and_tags": true,
+      "global_ki_override": true,
+      "ki_distinct_from_mana": true,
+      "private_profile_public_leaks": 0,
+      "live_import_performed": false,
+      "runtime_playtest_performed": false
     }
   },
   "franchise_themes": {
-    "total": 6,
+    "total": 7,
     "keys": [
       "my_hero_academia",
       "jujutsu_kaisen",
       "genshin_impact",
       "where_winds_meet",
       "harry_potter",
-      "marvel"
+      "marvel",
+      "dragon_ball"
     ],
-    "main_echo_css_copies_identical": 6,
+    "main_echo_css_copies_identical": 7,
     "all_13_setup_packs_reference_the_shared_franchise_theme": true,
     "dark_and_light_palettes": true,
     "wcag_normal_text_threshold": 4.5,
@@ -225,7 +250,9 @@
     "soundcloud_blank_fields": [
       "Where Winds Meet — RPG",
       "Marvel — Story",
-      "Marvel — RPG"
+      "Marvel — RPG",
+      "Dragon Ball — Story",
+      "Dragon Ball — RPG"
     ],
     "soundcloud_policy": "SoundCloud only. These three entries remain blank until an actual eligible SoundCloud upload is verified; no other service or unverified link substituted."
   },
@@ -236,13 +263,13 @@
     "live_studio_configuration_checked": false,
     "runtime_model_playtest_performed": false,
     "binary_docx_copies_synced_with_docx_txt_companions": false,
-    "notes": "Direct source review reconfirmed all fifteen current cards and their prompt-source relationships, all eight RPG Creator's Notes HTML/card pairs, six mirrored franchise themes, the Dandy source-only count/version boundary, a ten-file HP 1991 isolation scan with zero forbidden matches, and all 22 Lorebook JSON files parsing with unique names, no duplicate IDs and exact manifest byte sizes. Marvel adds a 77-entry factual Universal Lorebook, a 148-entry RPG System, and a 225-entry RPG card portability snapshot. The full Python release QA script is maintained but not executed here; no live GoonPAI import, Studio configuration, account permission or runtime-model playtest is claimed. Four binary DOCX copies remain behind their current .docx.txt companions.",
+    "notes": "Dragon Ball candidate adds a 101-entry factual Universal Lorebook, a 148-entry RPG System Lorebook, a private player-side master, two fixed-mode behavior prompts, two Studio packs and one shared franchise CSS theme. The Story/RPG V2 cards and their metadata are included in source QA only when present in the branch tree. No live GoonPAI imports, Studio configuration, account permissions or runtime-model tests are claimed.",
     "lorebook_manifest_metadata_guard_added_to_python_qa": true
   },
   "supersedes_previous_snapshot": {
-    "date": "2026-12-01",
-    "previous_card_count": 13,
-    "reason": "Updated to include the Marvel Story/RPG pair, the sixth shared franchise theme, 15 Studio setup packs and eight synchronized RPG Creator's Notes pairs."
+    "date": "2026-12-02",
+    "previous_card_count": 15,
+    "reason": "Dragon Ball franchise added after Marvel, targeting 17 Character Card V2 exports, 17 Studio packs and seven shared franchise themes."
   },
   "lorebook_metadata_integrity": {
     "source_json_files": 22,

@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-02",
-  "modified_card_count": 8,
+  "modified_card_count": 10,
   "unchanged_story_cards": 7,
   "creator_notes": {
     "Genshin Impact": {
@@ -74,12 +74,22 @@
       "images": 0,
       "dividers": 0,
       "internal_revision_labels": 0
+    },
+    "Dragon Ball": {
+      "html_characters": 10893,
+      "plain_characters": 7898,
+      "approximate_words": 1124,
+      "section_headings": 13,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0,
+      "embedded_card_html_exact_match": true
     }
   },
-  "source": "Static source read-back on 2 December 2026. Eight deployed RPG V2 card Creator's Notes match their eight standalone HTML sources exactly. The new Story card keeps its HTML embedded in the Character Card V2; the seven prior Story cards remain unchanged. No live GoonPAI import/runtime test was performed.",
+  "source": "Static source read-back on 2 December 2026. Dragon Ball RPG Creator's Notes HTML is checked against the RPG card where that export exists. No live GoonPAI import/runtime test was performed.",
   "card_html_parity": {
-    "checked": 8,
-    "exact_matches": 8,
+    "checked": 9,
+    "exact_matches": 9,
     "failed": 0,
     "checked_at": "2026-12-02"
   },
