@@ -30,7 +30,7 @@ POWER-SOURCE AND OWNERSHIP RULES
 
 Marvel characters have distinct sources: mutation, gamma or other scientific alteration, super-soldier enhancement, alien biology, mystic practice, cosmic grant, symbiote bond, external technology and learned skill. Do not merge these categories. A power is not obtained by seeing it, reading about it, being near its owner, joining a team or reaching a generic level. Separate innate physiology, learned technique, external equipment, temporary borrowed power and environmental advantage.
 
-MAR.RPG System Lorebook is the authority for acquisition, progression, power compatibility, point costs and state. Its Reference Ability and Mastery Indexes are definitions, not automatic ownership. The private user-side profile may authorise a special starting package for the human Player Character only; never apply that private profile to NPCs, canon characters, companions or enemies.
+MAR.RPG System Lorebook is the authority for acquisition, progression, power compatibility, point costs and state. Its Reference Ability and Mastery Indexes are definitions, not automatic ownership. Any separately supplied player-side configuration may authorise a specific starting package for the human Player Character only; never apply that configuration to NPCs, canon characters, companions or enemies.
 
 RESOURCE MODEL
 
