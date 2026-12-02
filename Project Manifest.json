@@ -1,6 +1,6 @@
 {
   "project": "RP Bots Full Catalogue",
-  "release_baseline": "Current 13-card GoonPAI catalogue with WWM 226/209 source set, seven expanded RPG Creator's Notes and six private player-side starting profiles — 2026-11-30",
+  "release_baseline": "Current 15-card GoonPAI catalogue with WWM 226/209 source set, eight expanded RPG Creator's Notes and seven private player-side starting profiles — 2026-12-02",
   "release_notes": "Bot Setup/RPG Project Release Notes.docx.txt",
   "manifest_purpose": "Current release inventory, prompt/lorebook versions, counts, bot loadouts and file hashes. This is the release-specific source of truth.",
   "system_lorebooks": {
@@ -259,6 +259,10 @@
     "WWM_RPG": [
       "WWM.RPG System Lorebook",
       "WWM.Universal Lorebook"
+    ],
+    "Marvel_RPG": [
+      "MAR.RPG System Lorebook",
+      "MAR.Universal Lorebook"
     ]
   },
   "story_bot_attachment_rule": "Story bots receive factual setting references only. RPG system lorebooks and RPG behaviour prompts are attached only to their corresponding RPG bots.",
@@ -293,7 +297,9 @@
     "Bot Setup/GoonPAI Bot Creation Master Instructions.docx.txt",
     "Bot Setup/RPG File Creation Master Instructions.docx.txt",
     "Bot Setup/RPG Project Release Notes.docx.txt",
-    "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt"
+    "Bot Setup/RPG Private Source and Dependency Mapping.docx.txt",
+    "Bot Setup/Marvel_-_Story Studio Setup.md",
+    "Bot Setup/Marvel_-_RPG Studio Setup.md"
   ],
   "studio_setup_packs": {
     "Genshin_Story": "Bot Setup/Genshin_Impact_-_Story Studio Setup.md",
@@ -308,7 +314,9 @@
     "JJK_RPG": "Bot Setup/Jujutsu_Kaisen_-_RPG Studio Setup.md",
     "MHA_Story": "Bot Setup/My_Hero_Academia_-_Story Studio Setup.md",
     "MHA_RPG": "Bot Setup/My_Hero_Academia_-_RPG Studio Setup.md",
-    "WWM_RPG": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md"
+    "WWM_RPG": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
+    "Marvel_Story": "Bot Setup/Marvel_-_Story Studio Setup.md",
+    "Marvel_RPG": "Bot Setup/Marvel_-_RPG Studio Setup.md"
   },
   "studio_setup_pack_index": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
   "removed_from_new_baseline": [
@@ -321,8 +329,8 @@
   "files": [
     {
       "path": "Bot Setup/Creator Notes/Creator_Notes_QA.json",
-      "size_bytes": 2110,
-      "git_blob_sha": "dc3e8ba91a50c758db04bb32d9a5120913cb9192"
+      "size_bytes": 2748,
+      "git_blob_sha": "2861d0879f011651a1020b62fc2a174536a0268a"
     },
     {
       "path": "Bot Setup/Creator Notes/Genshin Impact RPG.html",
@@ -348,6 +356,11 @@
       "path": "Bot Setup/Creator Notes/Jujutsu Kaisen RPG.html",
       "size_bytes": 32018,
       "git_blob_sha": "dc8c7ed6b1351b12a5971c8c087e09b880cd1bf0"
+    },
+    {
+      "path": "Bot Setup/Creator Notes/Marvel RPG.html",
+      "size_bytes": 8352,
+      "git_blob_sha": "91080bf31f815be3f4f89a8b788d54065b4b7ca6"
     },
     {
       "path": "Bot Setup/Creator Notes/My Hero Academia RPG.html",
@@ -381,8 +394,8 @@
     },
     {
       "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
-      "size_bytes": 4659,
-      "git_blob_sha": "3d4c182c16fb0d8fcc8950d68f4f2c4109fcd1e6"
+      "size_bytes": 4889,
+      "git_blob_sha": "28b295750601b094e4a399e13d409ae5dcc9e06a"
     },
     {
       "path": "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
@@ -423,6 +436,16 @@
       "path": "Bot Setup/Jujutsu_Kaisen_-_Story Studio Setup.md",
       "size_bytes": 6912,
       "git_blob_sha": "4bc7a7bd202f82e91062f6004679c4d55c54ce27"
+    },
+    {
+      "path": "Bot Setup/Marvel_-_RPG Studio Setup.md",
+      "size_bytes": 5985,
+      "git_blob_sha": "37c59113ed83d3c4d2cd1ae025c8c395d40b04f9"
+    },
+    {
+      "path": "Bot Setup/Marvel_-_Story Studio Setup.md",
+      "size_bytes": 5727,
+      "git_blob_sha": "f958fbfc2dba25467827f48b72197641c2b395fb"
     },
     {
       "path": "Bot Setup/My_Hero_Academia_-_RPG Studio Setup.md",
@@ -466,8 +489,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 78239,
-      "git_blob_sha": "30ff987bada84f8dfa30df6aecde524403771267"
+      "size_bytes": 82921,
+      "git_blob_sha": "8db7b4115d56d4246106de99235e54c3141b8ec6"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -486,8 +509,8 @@
     },
     {
       "path": "Bots/File Prefix Key.txt",
-      "size_bytes": 161,
-      "git_blob_sha": "e856f05ccd2bd72fc003a1beb57dfc5aef3bdf96"
+      "size_bytes": 191,
+      "git_blob_sha": "2621406b17993d61019db473bf35feb7d2720cb6"
     },
     {
       "path": "Bots/Generic/Behavior Prompts/Ge.User-Sided RPG Master Behavior Prompt.txt",
@@ -701,8 +724,48 @@
     },
     {
       "path": "Bots/Lorebook Entry Prefix Key.txt",
-      "size_bytes": 225,
-      "git_blob_sha": "01a723787c682868f24c156c5a063af48213bc7a"
+      "size_bytes": 255,
+      "git_blob_sha": "ebad456d5aec3b7835dd5185163c3a57f0a899d1"
+    },
+    {
+      "path": "Bots/Marvel/Behavior Prompts/Marvel.RPG Full Behavior Prompt.txt",
+      "size_bytes": 17742,
+      "git_blob_sha": "ae271b15d89fdca15fc8c8178a5cfc2d87b4668a"
+    },
+    {
+      "path": "Bots/Marvel/Behavior Prompts/Marvel.Story Full Behavior Prompt.txt",
+      "size_bytes": 12199,
+      "git_blob_sha": "30cfcc38a85415fbdd595dcd774de09ffa555a5a"
+    },
+    {
+      "path": "Bots/Marvel/Behavior Prompts/Marvel.User-Sided RPG Master Behavior Prompt.txt",
+      "size_bytes": 23380,
+      "git_blob_sha": "fb09b96f7fcece75ba907f4ca4ad5b9c85d5cd73"
+    },
+    {
+      "path": "Bots/Marvel/Chat Theme/MAR.Chat Theme.css",
+      "size_bytes": 6579,
+      "git_blob_sha": "03db82cb2d6f7add7778f395a8380ea81b9c39f0"
+    },
+    {
+      "path": "Bots/Marvel/Deployment Lorebooks/MAR.RPG System Lorebook.json",
+      "size_bytes": 667743,
+      "git_blob_sha": "b86a21127ca86614847e04ba7008f2414db5e9e7"
+    },
+    {
+      "path": "Bots/Marvel/Deployment Lorebooks/MAR.Universal Lorebook.json",
+      "size_bytes": 104427,
+      "git_blob_sha": "f459654158aca45ffa9e6c5897507d6607d5c6a8"
+    },
+    {
+      "path": "Bots/Marvel/Full bot .json exports/Marvel — RPG.json",
+      "size_bytes": 885010,
+      "git_blob_sha": "b56c43f8aa04e87ca1c0ac25090f01b21dc58bb5"
+    },
+    {
+      "path": "Bots/Marvel/Full bot .json exports/Marvel — Story.json",
+      "size_bytes": 165143,
+      "git_blob_sha": "24d2338e70900552d0c2af13c8886f577fe844ba"
     },
     {
       "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Full Behavior Prompt.txt",
@@ -776,18 +839,18 @@
     },
     {
       "path": "QA Tools/README.md",
-      "size_bytes": 3400,
-      "git_blob_sha": "391eaf082013218177d214a78ee187742588d1ea"
+      "size_bytes": 3855,
+      "git_blob_sha": "65215d42c3a79d2ad5ea142d6bdb67ccc04849df"
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 68955,
-      "git_blob_sha": "d0ae167a58a593549b3b1c1f26f5c982254464f7"
+      "size_bytes": 80436,
+      "git_blob_sha": "5b06665d71b1afdd1e80c81601f7f6de7534bc35"
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 10205,
-      "git_blob_sha": "90137f9e785ae563ce5098fb2707ca0190628373"
+      "size_bytes": 13120,
+      "git_blob_sha": "39ea9a0d6bc0d19184bcf8abe147be14cbb5c115"
     }
   ],
   "qa_policy": {
@@ -1116,7 +1179,7 @@
     "limit_characters": 28000,
     "effective_reading_window_characters": 28000,
     "field": "data.system_prompt",
-    "scope": "All twelve deployed Character Card V2 exports in the main catalogue. Counts are read from the current canonical card files; this is static source validation, not live Studio/runtime verification.",
+    "scope": "All fifteen deployed Character Card V2 exports in the main catalogue; static source validation only, not live Studio/runtime verification.",
     "bots": [
       {
         "name": "Genshin Impact — RPG",
@@ -1208,12 +1271,26 @@
         "system_prompt_characters": 14087,
         "max_characters": 28000,
         "within_limit": true
+      },
+      {
+        "name": "Marvel — Story",
+        "path": "Bots/Marvel/Full bot .json exports/Marvel — Story.json",
+        "system_prompt_characters": 12195,
+        "max_characters": 28000,
+        "within_limit": true
+      },
+      {
+        "name": "Marvel — RPG",
+        "path": "Bots/Marvel/Full bot .json exports/Marvel — RPG.json",
+        "system_prompt_characters": 17700,
+        "max_characters": 28000,
+        "within_limit": true
       }
     ]
   },
   "chat_themes": {
     "architecture": "One shared theme per franchise, applied to both Story and RPG bots.",
-    "development_queue_note": "All currently deployed franchise themes are present. Harry Potter uses one shared stylesheet across the 1991, 1890 and Hybrid Story/RPG bots; Where Winds Meet uses one shared franchise stylesheet.",
+    "development_queue_note": "All six currently deployed franchise themes are present and mirrored in the main catalogue and Echo theme repository. Each franchise uses one shared stylesheet for its Story/RPG bots; Harry Potter shares one across 1991, 1890 and Hybrid bots. No background image binaries are packaged.",
     "themes": {
       "my_hero_academia": {
         "franchise": "My Hero Academia",
@@ -1337,6 +1414,19 @@
         "background_image_candidates": [],
         "image_generation": "Not used; no wallpaper image was packaged.",
         "heading_text_token": "color-accent"
+      },
+      "marvel": {
+        "franchise": "Marvel Comics",
+        "shared_by": [
+          "Marvel — Story",
+          "Marvel — RPG"
+        ],
+        "css_path": "Bots/Marvel/Chat Theme/MAR.Chat Theme.css",
+        "mirrored_theme_repo_path": "Marvel/MAR.Chat Theme.css",
+        "palette": "Dark ink and charcoal blue with warm blush accents; pale rose light palette.",
+        "background_images_packaged": [],
+        "heading_text_token": "color-accent",
+        "contrast_check": "Direct calculations show normal text contrast above 4.5:1 and large-heading contrast above 3:1 in both modes."
       }
     },
     "image_policy_note": "No background image binaries are packaged in the public theme repositories because redistribution permission was not established. Source-only candidates and credits remain in this manifest; CSS themes remain complete without image assets."
@@ -1758,14 +1848,15 @@
     "rpg_character_card_entries": 425
   },
   "latest_universal_lorebook_expansion": {
-    "date": "2026-12-01",
-    "scope": "Current WWM source synchronization and repository cleanup; six RPG Creator's Notes and private player-side starting profiles remain current.",
+    "date": "2026-12-02",
+    "scope": "Marvel Story/RPG foundation release; prior WWM source synchronization and repository cleanup retained.",
     "universal_entry_counts": {
       "MHA": 319,
       "JJK": 187,
       "Genshin": 261,
       "Where_Winds_Meet": 209,
-      "Dandys_World": 157
+      "Dandys_World": 157,
+      "Marvel": 77
     },
     "character_card_entry_counts": {
       "MHA": {
@@ -1779,11 +1870,15 @@
       "Genshin": {
         "story": 261,
         "rpg": 425
+      },
+      "Marvel": {
+        "story": 77,
+        "rpg": 225
       }
     },
     "hp_lorebooks_unchanged": "Harry Potter factual setting-reference sources remain separately maintained; the 1991 non-hybrid RPG card's embedded configuration is explicitly Ancient-Magic-free.",
     "where_winds_meet_system_entries": 226,
-    "notes": "All six RPG Character Card exports now use expanded Creator's Notes. User-only player grants remain in separately named user-sided masters and are not deployed to bots. Static-only checks performed; live imports and runtime playtests are excluded."
+    "notes": "Marvel adds 77 factual Universal entries and 148 RPG System entries. Story embeds the Universal book; RPG embeds a 225-entry portability snapshot while Studio attaches the two source books separately. Static-only source checks; no live imports/runtime playtests."
   },
   "repository_sync_status": {
     "status": "Active source files synchronized; superseded scratch archives, redundant ZIP packages, obsolete Studio copy packs and temporary renders excluded.",
@@ -1842,11 +1937,14 @@
     "bot_side_deployment_prompts": {
       "where_winds_meet": "Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt"
     },
-    "separation_rule": "User-sided master prompts are private player-side operating context. Their player-only starting grants must never be copied into deployed bot System Prompts, Creator's Notes, Character Cards, NPC sheets or deployment Lorebooks."
+    "separation_rule": "User-sided master prompts are private player-side operating context. Their player-only starting grants must never be copied into deployed bot System Prompts, Creator's Notes, Character Cards, NPC sheets or deployment Lorebooks.",
+    "marvel_story": "Bots/Marvel/Behavior Prompts/Marvel.Story Full Behavior Prompt.txt",
+    "marvel_rpg": "Bots/Marvel/Behavior Prompts/Marvel.RPG Full Behavior Prompt.txt",
+    "marvel_user_sided_master": "Bots/Marvel/Behavior Prompts/Marvel.User-Sided RPG Master Behavior Prompt.txt"
   },
   "creator_notes_expansion": {
     "reference": "User-provided Lyozes RPG visual screenshot; visual hierarchy and guide depth used as a model, not copied text.",
-    "note": "The seven RPG Creator's Notes provide detailed, styled setting/mechanics guides with clear hierarchy, dividers, structured sections and callouts. Private user-only high-power starting grants are absent from every Creator's Note and deployed bot field.",
+    "note": "All eight RPG Character Card exports use expanded Creator's Notes, with eight exact HTML/card source pairs. Marvel Story keeps its styled notes embedded directly in the V2 export; seven previous Story cards are unchanged.",
     "cards": {
       "genshin_impact": {
         "path": "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
@@ -1883,15 +1981,21 @@
         "path": "Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json",
         "words": 953,
         "characters": 8618
+      },
+      "Marvel": {
+        "path": "Bots/Marvel/Full bot .json exports/Marvel — RPG.json",
+        "standalone_html_path": "Bot Setup/Creator Notes/Marvel RPG.html",
+        "html_characters": 8347,
+        "embedded_card_html_exact_match": true
       }
     },
     "standalone_html_directory": "Bot Setup/Creator Notes/",
     "qa_record": "Bot Setup/Creator Notes/Creator_Notes_QA.json",
     "source_card_parity": {
-      "checked": 7,
-      "exact_matches": 7,
+      "checked": 8,
+      "exact_matches": 8,
       "failed": 0,
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-02",
       "qa_record": "Bot Setup/Creator Notes/Creator_Notes_QA.json"
     }
   },
@@ -1910,9 +2014,14 @@
       "jujutsu_kaisen": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.User-Sided RPG Master Behavior Prompt.txt",
       "my_hero_academia": "Bots/My Hero Academia/Behavior Prompts/MHA.User-Sided RPG Master Behavior Prompt.txt",
       "where_winds_meet": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt"
+    },
+    "Marvel": {
+      "path": "Bots/Marvel/Behavior Prompts/Marvel.User-Sided RPG Master Behavior Prompt.txt",
+      "scope": "One-time Total Level 20 Reference Ability/Mastery package for the human Player Character only; no items or equipment, and never applies to NPCs or canon characters.",
+      "status": "separate user-sided master, absent from public deployment files"
     }
   },
-  "files_integrity_note": "GitHub Git blob SHA-1 and byte lengths reflect the current main-branch tree at release time. The manifest and its detached checksum are self-excluded from this inventory to avoid recursive self-reference.",
+  "files_integrity_note": "GitHub Git blob SHA-1 and byte lengths reflect the current repository tree at release time. The manifest and its detached checksum are self-excluded from this inventory to avoid recursive self-reference.",
   "main_repository_character_card_entry_counts": {
     "genshin_impact_rpg": 423,
     "harry_potter_1991_rpg": 629,
@@ -1920,7 +2029,10 @@
     "hogwarts_legacy_1890_rpg": 789,
     "jujutsu_kaisen_rpg": 352,
     "my_hero_academia_rpg": 484,
-    "where_winds_meet_rpg": 435
+    "where_winds_meet_rpg": 435,
+    "marvel_story": 77,
+    "marvel_rpg": 225,
+    "marvel_universal_lorebook": 77
   },
   "local_audited_import_card_entry_counts": {
     "genshin_impact_rpg": 435,
@@ -1938,16 +2050,16 @@
       "Bot Setup/RPG Project Release Notes.docx.txt"
     ],
     "binary_docx_files_updated": false,
-    "note": "As of 1 December 2026, the four .docx.txt companions, release notes, Creator's Notes QA record, Static_QA snapshot and QA README are synchronized. Five shared dark/light franchise CSS themes are mirrored in the main catalogue and Echo theme repository, all thirteen Studio packs point to the correct shared theme, no unverified background-image binaries are packaged, and WWM's four source files match across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build is recorded as unclassified. The HP non-hybrid 1991 configuration has a ten-file zero-reference isolation record covering Ancient Magic, Ancient Mana, Hogwarts Legacy and Hybrid Timeline. The only manifest-listed documentation sync item still outstanding is the four older binary DOCX files.",
-    "remaining": "The four older binary DOCX copies remain behind their current .docx.txt companions. These text companions are the source-of-truth until freshly rendered editable DOCX replacements are committed.",
-    "last_verified": "2026-12-01"
+    "note": "As of 2 December 2026, the four .docx.txt companions, release notes, Creator's Notes QA record, Static_QA snapshot and QA README are synchronized for the 15-card catalogue. Six shared dark/light franchise CSS themes are mirrored in the main catalogue and Echo theme repository; all fifteen Studio packs point to the correct shared theme; eight RPG Creator's Notes HTML/card pairs are exact matches. WWM's four source files remain synchronized across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build remains unclassified. The HP non-hybrid 1991 configuration retains its ten-file zero-reference isolation record. Four older binary DOCX copies remain behind current .docx.txt companions.",
+    "remaining": "The four older binary DOCX copies remain behind their current .docx.txt companions. Text companions remain source-of-truth until freshly rendered editable DOCX replacements are committed.",
+    "last_verified": "2026-12-02"
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 94,
-  "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
+  "files_inventory_count": 105,
+  "static_qa_reference": "QA Tools/Static_QA.json; source-level audit only, with live imports, Studio configuration and runtime-model tests excluded.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
     "main_repository_prefix": "Bots/Where Winds Meet/",
@@ -1966,7 +2078,7 @@
     "dedicated_repository_latest_commit": "981d9d14bcd6983305c12f287c67f29f45da7342",
     "last_verified": "2026-12-01"
   },
-  "release_updated_at": "2026-12-01",
+  "release_updated_at": "2026-12-02",
   "hp_rpg_card_review": {
     "completed": "2026-11-30",
     "cards": {
@@ -2063,10 +2175,10 @@
     "deployment_effect": "GI.261 and GI.262 plus the GI.174 firearm detail were synchronized to both Story and RPG Character Cards; both Studio setup packs and manifest counts were updated. The separate 164-entry RPG System Lorebook and Story/RPG attachment boundaries are unchanged."
   },
   "player_profile_static_qa": {
-    "completed": "2026-11-30",
-    "profile_count": 6,
+    "completed": "2026-12-02",
+    "profile_count": 7,
     "deployment_leakage_check": {
-      "character_card_exports_checked": 12,
+      "character_card_exports_checked": 15,
       "private_profile_blocks_found": 0
     },
     "profiles": [
@@ -2105,6 +2217,12 @@
         "path": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt",
         "status": "pass",
         "summary": "Added missing private high-power start using separate Character Level/Solo Mode Level, Martial Arts, Mystic Skills, Inner Ways, high-end gear and native Gear Attuning; no invented Total Level 20 track."
+      },
+      {
+        "setting": "Marvel",
+        "path": "Bots/Marvel/Behavior Prompts/Marvel.User-Sided RPG Master Behavior Prompt.txt",
+        "status": "pass",
+        "summary": "Human Player Character only; one-time Total Level 20 Reference Ability/Mastery; no gear; source-specific resource rules; no NPC or canon-character grant."
       }
     ],
     "validation_scope": "Static source review and scan of all twelve deployed Character Card V2 exports; no live GoonPAI or runtime-model tests."
@@ -2206,8 +2324,32 @@
         "characters": 49223,
         "storage_fit": true,
         "status": "within reported storage limit; do not infer unverified effective-reading behaviour"
+      },
+      {
+        "setting": "Marvel",
+        "path": "Bots/Marvel/Behavior Prompts/Marvel.User-Sided RPG Master Behavior Prompt.txt",
+        "characters": 23600,
+        "storage_fit": true,
+        "effective_window_verified": false
       }
     ],
-    "note": "The complete user-sided masters are preserved as reference/source files. Only a separate deployment-ready derivative at or below 120,000 characters may be treated as paste-ready for the external-API user-side field."
+    "note": "Marvel's separate user-sided master is within the reported 120,000-character storage limit; effective reading window remains unverified. Larger master files for other settings still require a paste-ready derivative before they can be treated as deployment-ready."
+  },
+  "marvel_setting_lorebooks": {
+    "universal": {
+      "path": "Bots/Marvel/Deployment Lorebooks/MAR.Universal Lorebook.json",
+      "entries": 77,
+      "book_marker": "MAR.Universal Lorebook"
+    },
+    "rpg_system": {
+      "path": "Bots/Marvel/Deployment Lorebooks/MAR.RPG System Lorebook.json",
+      "entries": 148,
+      "book_marker": "MAR.RPG System Lorebook"
+    },
+    "card_snapshots": {
+      "story_entries": 77,
+      "rpg_portability_entries": 225
+    },
+    "mana_policy": "Inherited Mana mechanics apply only to a compatible finite reserve explicitly established by the character's source; otherwise Power Resource is Not Applicable."
   }
 }
