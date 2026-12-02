@@ -1,3 +1,31 @@
+# 2 December 2026 — Dragon Ball Story and RPG franchise foundation
+
+Dragon Ball has been added as the next franchise pair after Marvel on the `work/dragon-ball-catalogue` branch. The default reference continuity is Akira Toriyama's original manga. The original Z/Kai anime, Dragon Ball Super anime and manga, DAIMA, GT, films and games remain distinct. The official franchise chronology lists the major manga/anime milestones, and Dragon Ball Super: Beerus enhanced edition premiered in Japan on 11 October 2026; the Galactic Patrol anime was announced as in production on 25 January 2026 without a release date in that announcement.
+
+Created the factual `DB.Universal Lorebook` with 101 entries and the mechanics-focused `DB.RPG System Lorebook` with 148 entries. The Universal book covers continuity boundaries, chronology, species, characters, factions, planets, locations, techniques, transformations, Dragon Ball sets, wishes, fusion and divine/mystic systems. The RPG System adapts the shared engine to Ki Control, source-specific energy, techniques, transformations, combat, fusion, wishes, equipment and campaign state. A global override makes Ki distinct from Mana: there is no universal spendable Ki pool, and Power Resource is Not Applicable unless a character's established abilities and rules define a finite reserve.
+
+Added fixed-mode Story and always-on RPG behavior prompts, plus a separate private Dragon Ball user-sided master. The private start is restricted to the human Player Character and does not grant NPCs or canon characters an ability package. Species-locked forms remain source-gated; the profile does not grant Dragon Balls or equipment.
+
+Added the Dragon Ball Story/RPG V2 card exports and two manual Studio setup packs. Story embeds the 101-entry factual book only; RPG uses a 249-entry portability snapshot (101 Universal + 148 System) while Studio attaches the two source books separately. Each card has nine long-form alternate greetings, expanded character fields and Creator's Notes. The RPG primary opening and alternate greetings use the required four-part status footer. Manual tags, tagline, summary, Look, trackers, model recommendations, SoundCloud-only blank theme-song field, reader API permission and avatar policy remain in the setup packs.
+
+Added one shared dark/light `DB.Chat Theme.css` to the main catalogue and the Echo theme repository. Registered the `DB.` file and Lorebook prefixes, both setup packs, the theme and Dragon Ball checks in the static QA script.
+
+This is source-only work on a dedicated branch. No live GoonPAI import, Studio configuration, account-permission check or runtime-model playtest has been run. The older binary DOCX authoring masters remain behind their current .docx.txt companions.
+
+## Dragon Ball release inventory
+- Universal factual Lorebook: 101 entries.
+- RPG System Lorebook: 148 entries.
+- Story card: factual Universal snapshot only.
+- RPG card: 249-entry portability snapshot (101 Universal + 148 System).
+- Bot behavior prompts: fixed Story and always-on RPG.
+- User-side master: separate private Player Character configuration.
+- Studio setup packs: two.
+- Shared chat theme: one stylesheet with dark and light palettes.
+- Alternate greetings: nine per card.
+- Static-only acceptance boundary; no live platform tests.
+
+
+
 # 2 December 2026 — Marvel Story and RPG franchise foundation
 
 Added Marvel as the sixth shared franchise theme and the next Story/RPG pair in the catalogue's planned sequence. The new release is developed on the `work/marvel-catalogue` branch pending final static package validation and review; no changes have been applied to GoonPAI Studio or to live bot configurations.
