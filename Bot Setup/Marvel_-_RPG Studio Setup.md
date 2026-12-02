@@ -133,7 +133,7 @@ These are runtime recommendations, not authoring tools or a claim of runtime tes
 
 ## Theme song
 
-**Theme song (`char_song`; SoundCloud only):** leave blank until a suitable SoundCloud track has been verified. Do not substitute YouTube, Spotify or an unverified URL.
+**Theme song (`char_song`; SoundCloud only):** leave blank until a suitable SoundCloud track has been verified. Do not substitute YouTube, Spotify or an unverified URL. Do not substitute Spotify, Apple Music, YouTube.
 
 ## Reader-supplied API-key permission
 

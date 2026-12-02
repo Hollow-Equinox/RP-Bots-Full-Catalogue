@@ -19,7 +19,7 @@ The static checks also enforce MHA-specific consistency: Quirk-only setting boun
 The package checks also validate the full MHA Story and RPG `chara_card_v2` exports, their nine alternate greetings, Lorebook attachment split, trackers, tag policy, and intentionally unassigned card images.
 
 
-The 30 November catalogue contains thirteen Character Card V2 exports and thirteen bot-specific Studio setup packs. WWM RPG receives a dedicated portability/source-split check: 435 embedded entries are marked as 209 Universal plus 226 System entries, while the two source Lorebooks remain separate Studio attachments. Its card prompt is checked against the 28,000-character effective reading window. Static checks do not verify the live Studio attachment state.
+The 2 December catalogue working release contains fifteen Character Card V2 exports and fifteen bot-specific Studio setup packs across six shared franchise chat themes. Marvel Story embeds the 77-entry factual book; Marvel RPG carries a 225-entry portability snapshot (77 Universal + 148 System), while Studio attaches the two source books separately. WWM RPG receives a dedicated portability/source-split check: 435 embedded entries are marked as 209 Universal plus 226 System entries, while the two source Lorebooks remain separate Studio attachments. Its card prompt is checked against the 28,000-character effective reading window. Static checks do not verify the live Studio attachment state.
 
 ## Nested Lorebook metadata and prompt boundaries
 

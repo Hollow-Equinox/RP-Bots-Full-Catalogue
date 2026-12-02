@@ -311,7 +311,7 @@ if mha_setting_rel and (ROOT/mha_setting_rel).exists():
     check('Skill Challenge' not in setting_content and 'Character Level' not in setting_content and 'RPG System' not in setting_content, 'MHA Universal Lorebook remains factual, not an RPG mechanics file')
 
 
-# All thirteen bots have independent, manually applied Studio setup packs.
+# All fifteen bots have independent, manually applied Studio setup packs.
 setup_packs=manifest_data.get('studio_setup_packs',{})
 expected_setup_bots=[
     ('Genshin_Story','Genshin Impact — Story',False),
@@ -327,8 +327,10 @@ expected_setup_bots=[
     ('MHA_Story','My Hero Academia — Story',False),
     ('MHA_RPG','My Hero Academia — RPG',True),
     ('WWM_RPG','Where Winds Meet — RPG',True),
+    ('Marvel_Story','Marvel — Story',False),
+    ('Marvel_RPG','Marvel — RPG',True),
 ]
-check(len(setup_packs)==13, 'Manifest lists all thirteen bot-specific Studio setup packs', str(len(setup_packs)))
+check(len(setup_packs)==15, 'Manifest lists all fifteen bot-specific Studio setup packs', str(len(setup_packs)))
 index_rel=manifest_data.get('studio_setup_pack_index','Bot Setup/GoonPAI Studio Setup Packs - Index.md')
 index_path=ROOT/index_rel
 check(index_path.exists(), 'Studio setup pack index exists')
@@ -377,8 +379,8 @@ for key, expected_name, is_rpg in expected_setup_bots:
     check('Georgia, serif' in pack and '**Name font**' in pack and 'Serif' in pack, f'{expected_name} preserves Creator Notes and Serif Look guidance')
     check('Private' in pack and 'OFF' in pack and 'Show Lorebook entries publicly' in pack, f'{expected_name} records privacy controls')
     check('fta/kimi/k3' in pack and 'fta/zai/glm-5.3' in pack, f'{expected_name} includes both runtime model identifiers')
-    if key=='WWM_RPG':
-        check(bool(re.search(r'\*\*Theme song\*\*.*?SoundCloud only',pack,re.S)) and 'unassigned until a real SoundCloud track is confirmed' in pack, f'{expected_name} keeps an unverified SoundCloud theme unassigned')
+    if key in {'WWM_RPG','Marvel_Story','Marvel_RPG'}:
+        check(bool(re.search(r'\*\*Theme song\*\*.*?SoundCloud only',pack,re.S)) and ('leave blank until a suitable SoundCloud track has been verified' in pack or 'unassigned until a real SoundCloud track is confirmed' in pack), f'{expected_name} keeps an unverified SoundCloud theme unassigned')
         check('Do not substitute Spotify, Apple Music, YouTube' in pack, f'{expected_name} does not substitute non-SoundCloud music services')
     else:
         check(bool(re.search(r'https?://(?:m\.)?soundcloud\.com/',pack)), f'{expected_name} uses a SoundCloud theme song link')
@@ -406,7 +408,7 @@ check(theme_meta.get('background_images_packaged')==[], 'MHA theme manifest does
 
 # Enforce the deployment prompt limit across every exported bot card, not only named projects.
 card_paths=sorted(ROOT.glob('Bots/**/Full bot .json exports/*.json'))
-check(len(card_paths)==13, 'Expected thirteen deployed bot card exports', f'{len(card_paths)} found')
+check(len(card_paths)==15, 'Expected fifteen deployed bot card exports', f'{len(card_paths)} found')
 for card_path in card_paths:
     try:
         card=json.loads(card_path.read_text(encoding='utf-8-sig'))
@@ -429,6 +431,8 @@ for card_path in card_paths:
             'My Hero Academia — RPG':'Bots/My Hero Academia/Behavior Prompts/MHA.RPG Full Behavior Prompt.txt',
             'My Hero Academia — Story':'Bots/My Hero Academia/Behavior Prompts/MHA.Story Full Behavior Prompt.txt',
             'Where Winds Meet — RPG':'Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt',
+            'Marvel — Story':'Bots/Marvel/Behavior Prompts/Marvel.Story Full Behavior Prompt.txt',
+            'Marvel — RPG':'Bots/Marvel/Behavior Prompts/Marvel.RPG Full Behavior Prompt.txt',
         }
         source_rel=prompt_sources.get(card_name,'')
         check(bool(source_rel), f'Deployment prompt source is mapped: {card_name or card_path.name}')
@@ -501,6 +505,109 @@ if wwm_system_path.exists() and wwm_universal_path.exists():
 else:
     check(False, 'Both WWM source Lorebooks exist')
 
+# Marvel Story/RPG release architecture: factual and executable Lorebooks stay separate.
+marvel_universal_rel='Bots/Marvel/Deployment Lorebooks/MAR.Universal Lorebook.json'
+marvel_system_rel='Bots/Marvel/Deployment Lorebooks/MAR.RPG System Lorebook.json'
+marvel_universal_path=ROOT/marvel_universal_rel
+marvel_system_path=ROOT/marvel_system_rel
+if marvel_universal_path.exists() and marvel_system_path.exists():
+    try:
+        marvel_universal=json.loads(marvel_universal_path.read_text(encoding='utf-8-sig'))
+        marvel_system=json.loads(marvel_system_path.read_text(encoding='utf-8-sig'))
+        mu_entries=marvel_universal.get('entries',[])
+        ms_entries=marvel_system if isinstance(marvel_system,list) else marvel_system.get('entries',[])
+        check(len(mu_entries)==77, 'Marvel Universal Lorebook has 77 factual entries', str(len(mu_entries)))
+        check(len(ms_entries)==148, 'Marvel RPG System Lorebook has 148 executable entries', str(len(ms_entries)))
+        check(len({x.get('id') for x in mu_entries})==len(mu_entries), 'Marvel Universal entry IDs are unique')
+        check(len({x.get('name') for x in mu_entries})==len(mu_entries), 'Marvel Universal entry names are unique')
+        check(all(x.get('name','').startswith('MAR.') and x.get('extensions',{}).get('goonpai_book')=='MAR.Universal Lorebook' for x in mu_entries), 'Marvel Universal entries carry MAR prefix and correct source-book marker')
+        check(len({x.get('id') for x in ms_entries})==len(ms_entries), 'Marvel RPG System entry IDs are unique')
+        check(len({x.get('name') for x in ms_entries})==len(ms_entries), 'Marvel RPG System entry names are unique')
+        check(all(x.get('name','').startswith('MAR.') and x.get('extensions',{}).get('goonpai_book')=='MAR.RPG System Lorebook' for x in ms_entries), 'Marvel RPG System entries carry MAR prefix and correct source-book marker')
+        check(all(isinstance(x.get('key'),list) and x.get('key') and isinstance(x.get('tags'),list) and x.get('tags') for x in ms_entries), 'Marvel RPG System entries contain actual primary triggers and tags')
+        trigger_text=json.dumps([(x.get('key'),x.get('keysecondary'),x.get('tags')) for x in ms_entries],ensure_ascii=False)
+        check(not re.search(r'Generic RPG|setting-independent',trigger_text,re.I), 'Marvel RPG System trigger metadata contains no generic/setting-independent residue')
+        check('MARVEL GLOBAL OVERRIDE' in next(x.get('content','') for x in ms_entries if x.get('name','').startswith('MAR.001')), 'Marvel RPG System applies the global source-specific Mana/resource override')
+        check('characters without such a reserve have no Mana pool' in next(x.get('content','') for x in ms_entries if x.get('name','').startswith('MAR.001')), 'Marvel global resource override prevents universal Mana pools')
+        check(not re.search(r'PLAYER-ONLY HIGH-POWER START|PRIVATE USER-SIDE PROFILE',json.dumps(marvel_system,ensure_ascii=False),re.I), 'Marvel public RPG System contains no private player starting package')
+        marvel_prompt_paths={
+            'Marvel — Story':'Bots/Marvel/Behavior Prompts/Marvel.Story Full Behavior Prompt.txt',
+            'Marvel — RPG':'Bots/Marvel/Behavior Prompts/Marvel.RPG Full Behavior Prompt.txt',
+        }
+        for marvel_name, prompt_rel in marvel_prompt_paths.items():
+            card_rel=f'Bots/Marvel/Full bot .json exports/{marvel_name}.json'
+            card_path=ROOT/card_rel
+            check(card_path.exists(), f'{marvel_name} Character Card V2 export exists')
+            if not card_path.exists():
+                continue
+            card=json.loads(card_path.read_text(encoding='utf-8-sig'))
+            data=card.get('data',{})
+            check(card.get('spec')=='chara_card_v2' and card.get('spec_version')=='2.0', f'{marvel_name} uses Character Card V2')
+            check(data.get('name')==marvel_name, f'{marvel_name} card name matches')
+            check(len(data.get('alternate_greetings',[]))==9, f'{marvel_name} has exactly nine alternate greetings')
+            check(all(len(str(g))>=1700 for g in data.get('alternate_greetings',[])), f'{marvel_name} alternate greetings meet the 1,700-character baseline')
+            check(all('{{char}}' not in str(g) for g in data.get('alternate_greetings',[])) and '{{char}}' not in data.get('mes_example',''), f'{marvel_name} does not use char placeholders in greetings or examples')
+            check(not any(k.lower() in {'avatar','image','image_url','portrait'} for k in data), f'{marvel_name} avatar remains unassigned in the import')
+            check('tags' not in data and 'description' not in data.get('character_book',{}) and 'goonpai' not in data.get('extensions',{}), f'{marvel_name} omits Studio-only payload fields')
+            check(len(data.get('description',''))>=6000 and len(data.get('personality',''))>=600 and len(data.get('scenario',''))>=700 and len(data.get('first_mes',''))>=1800 and len(data.get('mes_example',''))>=1400, f'{marvel_name} core V2 character fields meet catalogue length baselines')
+            notes=data.get('creator_notes','')
+            check(len(notes)>=7000 and all(x in notes for x in ('Kimi K3','GLM 5.3','SoundCloud','Georgia')), f'{marvel_name} Creator Notes are full-length and include runtime/presentation guidance')
+            prompt=data.get('system_prompt','')
+            check(len(prompt)<=28000, f'{marvel_name} deployment prompt fits the 28,000-character window')
+            prompt_path=ROOT/prompt_rel
+            check(prompt_path.exists(), f'{marvel_name} behaviour prompt source exists')
+            if prompt_path.exists():
+                prompt_source=prompt_path.read_text(encoding='utf-8-sig')
+                check(prompt.startswith(prompt_source), f'{marvel_name} card embeds its complete behaviour prompt')
+            card_text=json.dumps(card,ensure_ascii=False)
+            check(not re.search(r'PLAYER-ONLY HIGH-POWER START|PRIVATE USER-SIDE PROFILE',card_text,re.I), f'{marvel_name} card contains no private player-side profile')
+            entries=data.get('character_book',{}).get('entries',[])
+            if marvel_name=='Marvel — Story':
+                check(len(entries)==77, 'Marvel Story embeds only the 77-entry factual Universal Lorebook', str(len(entries)))
+                check(all(x.get('extensions',{}).get('goonpai_book')=='MAR.Universal Lorebook' for x in entries), 'Marvel Story embedded entries are factual-source only')
+                check('MAR.RPG System Lorebook' not in prompt, 'Marvel Story prompt excludes RPG mechanics')
+                check(data.get('first_mes','').rstrip().endswith('?') and data.get('mes_example','').rstrip().endswith('?'), 'Marvel Story first message and example end with answerable prompts')
+            else:
+                check(len(entries)==225, 'Marvel RPG embeds 225 portability entries', str(len(entries)))
+                check(len({x.get('id') for x in entries})==225, 'Marvel RPG portability snapshot entry IDs are unique')
+                book_counts={name:sum(1 for x in entries if x.get('extensions',{}).get('goonpai_book')==name) for name in ('MAR.Universal Lorebook','MAR.RPG System Lorebook')}
+                check(book_counts=={'MAR.Universal Lorebook':77,'MAR.RPG System Lorebook':148}, 'Marvel RPG portability snapshot retains 77 Universal + 148 System entries', str(book_counts))
+                check('MAR.RPG System Lorebook' in prompt and 'MAR.Universal Lorebook' in prompt, 'Marvel RPG prompt declares both separate source Lorebooks')
+                check('no universal Marvel Mana pool' in prompt.lower(), 'Marvel RPG prompt prevents a universal Mana assumption')
+                check('Power Resource: Not Applicable' in prompt, 'Marvel RPG prompt defines non-Mana resource handling')
+                check(data.get('first_mes','').find('[STATUS — STANDARD MODE]')>=0, 'Marvel RPG opening includes mandatory status footer')
+            # Exact source/card entry parity uses the source-book marker and source entry name.
+            universal_embedded=[x for x in entries if x.get('extensions',{}).get('goonpai_book')=='MAR.Universal Lorebook']
+            system_embedded=[x for x in entries if x.get('extensions',{}).get('goonpai_book')=='MAR.RPG System Lorebook']
+            source_u={x.get('name'):x for x in mu_entries}
+            source_s={x.get('name'):x for x in ms_entries}
+            card_u={x.get('name'):x for x in universal_embedded}
+            card_s={x.get('name'):x for x in system_embedded}
+            check(set(card_u)==set(source_u), f'{marvel_name} embedded Universal entry names match source')
+            check(set(card_s)==(set(source_s) if marvel_name=='Marvel — RPG' else set()), f'{marvel_name} embedded System entry names match source architecture')
+            for n, source_entry in source_u.items():
+                target=card_u.get(n)
+                if target:
+                    check(target.get('content')==source_entry.get('content') and target.get('keys')==source_entry.get('keys'), f'{marvel_name} Universal source parity: {n}')
+            for n, source_entry in source_s.items():
+                target=card_s.get(n)
+                if target:
+                    check(target.get('content')==source_entry.get('content') and target.get('key')==source_entry.get('key') and target.get('tags')==source_entry.get('tags'), f'{marvel_name} RPG System source parity: {n}')
+        user_master_path=ROOT/'Bots/Marvel/Behavior Prompts/Marvel.User-Sided RPG Master Behavior Prompt.txt'
+        check(user_master_path.exists(), 'Marvel private player-side master prompt exists')
+        if user_master_path.exists():
+            user_master_text=user_master_path.read_text(encoding='utf-8-sig')
+            check(len(user_master_text)<=120000, 'Marvel user-sided master is within the reported 120,000-character storage limit', str(len(user_master_text)))
+            check('PLAYER-ONLY HIGH-POWER START' in user_master_text and 'Total Level 20' in user_master_text, 'Marvel private user-side profile remains in its separate master only')
+        notes_path=ROOT/'Bot Setup/Creator Notes/Marvel RPG.html'
+        notes_text=notes_path.read_text(encoding='utf-8-sig') if notes_path.exists() else ''
+        rpg_card=json.loads((ROOT/'Bots/Marvel/Full bot .json exports/Marvel — RPG.json').read_text(encoding='utf-8-sig')) if (ROOT/'Bots/Marvel/Full bot .json exports/Marvel — RPG.json').exists() else {}
+        check(bool(notes_text) and notes_text==rpg_card.get('data',{}).get('creator_notes',''), 'Marvel RPG Creator Notes standalone HTML exactly matches its card field')
+    except Exception as ex:
+        check(False, 'Marvel Story/RPG static validation', str(ex))
+else:
+    check(False, 'Both Marvel source Lorebooks exist')
+
 # Where Winds Meet shared chat theme — standalone presentation asset.
 wwm_theme_rel=manifest_data.get('chat_themes',{}).get('themes',{}).get('where_winds_meet',{}).get('css_path','')
 if wwm_theme_rel:
@@ -560,6 +667,7 @@ theme_specs=[
     ('jujutsu_kaisen','Bots/Jujutsu Kaisen/Chat Theme/JJK.Chat Theme.css',['JJK_Story','JJK_RPG']),
     ('my_hero_academia','Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css',['MHA_Story','MHA_RPG']),
     ('where_winds_meet','Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css',['WWM_RPG']),
+    ('marvel','Bots/Marvel/Chat Theme/MAR.Chat Theme.css',['Marvel_Story','Marvel_RPG']),
 ]
 theme_variable_names={
     '--color-page','--color-surface','--color-raised','--color-line','--color-ink','--color-muted',
