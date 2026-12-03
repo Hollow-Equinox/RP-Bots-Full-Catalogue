@@ -512,8 +512,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 90539,
-      "git_blob_sha": "d426b74fa61f8196a9962183d0cd849f1758c87a"
+      "size_bytes": 93852,
+      "git_blob_sha": "61d020328bfc62ab01dd57c5a403933e079b8dd4"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -557,18 +557,18 @@
     },
     {
       "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json",
-      "size_bytes": 129380,
-      "git_blob_sha": "200064735e66f7d04c50e94b0afe88e3c7a30124"
+      "size_bytes": 142211,
+      "git_blob_sha": "71fa8aedb674af4ac24cfbccdc64c276c37ea25b"
     },
     {
       "path": "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — RPG.json",
-      "size_bytes": 916888,
-      "git_blob_sha": "f37cce612890b1b554bc76c3473320bf2d2ef74c"
+      "size_bytes": 930597,
+      "git_blob_sha": "3e172395b7209868641bcdcc00f4ce23678dda45"
     },
     {
       "path": "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — Story.json",
-      "size_bytes": 196696,
-      "git_blob_sha": "579bd677dda0b42ae1265c5286836918a34418e2"
+      "size_bytes": 210395,
+      "git_blob_sha": "b68c431410723d19c1a19f7196ae762a8156a7ee"
     },
     {
       "path": "Bots/File Prefix Key.txt",
@@ -817,18 +817,18 @@
     },
     {
       "path": "Bots/Marvel/Deployment Lorebooks/MAR.Universal Lorebook.json",
-      "size_bytes": 116265,
-      "git_blob_sha": "97aa058e2bbd6a338c41fe551ca22cf93b17a356"
+      "size_bytes": 129143,
+      "git_blob_sha": "e3ddf1e7540f7d70ad4937a1816c923a12e960c8"
     },
     {
       "path": "Bots/Marvel/Full bot .json exports/Marvel — RPG.json",
-      "size_bytes": 898587,
-      "git_blob_sha": "9b2b4d901c95e84ef70afe6f4ccf6ef0c3a6d7be"
+      "size_bytes": 912345,
+      "git_blob_sha": "5b17d7ffa5d4269099f4bcec2f428a5b58884df2"
     },
     {
       "path": "Bots/Marvel/Full bot .json exports/Marvel — Story.json",
-      "size_bytes": 178681,
-      "git_blob_sha": "d7c45d26f4ad5567bfb2a5a55de624bbbdac0289"
+      "size_bytes": 192419,
+      "git_blob_sha": "d6f7a12cde60332b1772dfd3f93601c69e47be63"
     },
     {
       "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Full Behavior Prompt.txt",
@@ -912,8 +912,8 @@
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 15656,
-      "git_blob_sha": "2893335b3d4f5a979d274f0e084f69f06fde8472"
+      "size_bytes": 16095,
+      "git_blob_sha": "c904f4b8fd457c8241702527e1ce45814ba14f22"
     }
   ],
   "qa_policy": {
@@ -1923,16 +1923,16 @@
     "rpg_character_card_entries": 425
   },
   "latest_universal_lorebook_expansion": {
-    "date": "2026-12-02",
-    "scope": "Dragon Ball foundation release, following Marvel Story/RPG work; existing WWM source sync and prior franchise work retained.",
+    "date": "2026-12-03",
+    "scope": "Second coverage expansion for Marvel and Dragon Ball after the 10-entry character additions in each universe; earlier franchise sources retained.",
     "universal_entry_counts": {
       "MHA": 319,
       "JJK": 187,
       "Genshin": 261,
       "Where_Winds_Meet": 209,
       "Dandys_World": 157,
-      "Marvel": 77,
-      "Dragon Ball": 101
+      "Marvel": 97,
+      "Dragon Ball": 121
     },
     "character_card_entry_counts": {
       "MHA": {
@@ -1948,17 +1948,17 @@
         "rpg": 425
       },
       "Marvel": {
-        "story": 77,
-        "rpg": 225
+        "story": 97,
+        "rpg": 245
       },
       "Dragon Ball": {
-        "story": 101,
-        "rpg": 249
+        "story": 121,
+        "rpg": 269
       }
     },
     "hp_lorebooks_unchanged": "Harry Potter factual setting-reference sources remain separately maintained; the 1991 non-hybrid RPG card's embedded configuration is explicitly Ancient-Magic-free.",
     "where_winds_meet_system_entries": 226,
-    "notes": "Dragon Ball adds 101 factual Universal entries and 148 RPG System entries. Ki is distinct from Mana; finite Ki is tracked only where the character's established abilities and rules define a spendable reserve."
+    "notes": "Marvel adds 10 core X-Men and Spider-Man figures; Dragon Ball adds 10 major Z, Super and classic-era characters. Both RPG System Lorebooks remain 148 entries. No chat-theme mirroring or live GoonPAI operation is included."
   },
   "repository_sync_status": {
     "status": "Active source files synchronized; superseded scratch archives, redundant ZIP packages, obsolete Studio copy packs and temporary renders excluded.",
@@ -2125,11 +2125,11 @@
     "jujutsu_kaisen_rpg": 352,
     "my_hero_academia_rpg": 484,
     "where_winds_meet_rpg": 435,
-    "marvel_story": 87,
-    "marvel_rpg": 235,
-    "marvel_universal_lorebook": 87,
-    "dragon_ball_story": 111,
-    "dragon_ball_rpg": 259
+    "marvel_story": 97,
+    "marvel_rpg": 245,
+    "marvel_universal_lorebook": 97,
+    "dragon_ball_story": 121,
+    "dragon_ball_rpg": 269
   },
   "local_audited_import_card_entry_counts": {
     "genshin_impact_rpg": 435,
@@ -2435,7 +2435,7 @@
   "marvel_setting_lorebooks": {
     "universal": {
       "path": "Bots/Marvel/Deployment Lorebooks/MAR.Universal Lorebook.json",
-      "entries": 87,
+      "entries": 97,
       "book_marker": "MAR.Universal Lorebook"
     },
     "rpg_system": {
@@ -2444,28 +2444,28 @@
       "book_marker": "MAR.RPG System Lorebook"
     },
     "card_snapshots": {
-      "story_entries": 87,
-      "rpg_portability_entries": 235
+      "story_entries": 97,
+      "rpg_portability_entries": 245
     },
     "mana_policy": "Inherited Mana mechanics apply only to a compatible finite reserve explicitly established by the character's source; otherwise Power Resource is Not Applicable.",
     "coverage_expansion": {
       "date": "2026-12-03",
       "added_entries": [
-        "MAR.078–MAR.087"
+        "MAR.088–MAR.097"
       ],
       "topics": [
-        "Black Widow",
-        "Hawkeye and Kate Bishop",
-        "Vision",
-        "Ant-Man mantle holders",
-        "Wasp mantle holders",
-        "Guardians of the Galaxy",
-        "Thanos",
-        "Loki",
-        "Deadpool",
-        "Punisher"
+        "Cyclops",
+        "Jean Grey/Phoenix",
+        "Storm",
+        "Professor X",
+        "Nightcrawler",
+        "Rogue",
+        "Gambit",
+        "Green Goblin",
+        "Doctor Octopus",
+        "Kingpin"
       ],
-      "continuity_rule": "Earth-616 remains the default; mantle holders, alternate media and timeline variants remain distinct."
+      "continuity_rule": "Earth-616 remains the default; character timelines, mantle holders, Phoenix Force manifestations and alternate media versions remain distinct."
     },
     "research_sources": [
       "https://www.marvel.com/teams-and-groups/avengers/in-comics",
@@ -2477,41 +2477,88 @@
       "https://share.marvel.com/comics/discover/194/vision",
       "https://www.marvel.com/comics/guides/995/marvel-s-ant-man-and-the-wasp",
       "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_PUNISHER.pdf",
-      "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_CharacterProfiles_20240717.pdf"
+      "https://cdn.marvel.com/u/prod/marvel/i/pdf/MMRPG_CharacterProfiles_20240717.pdf",
+      "https://www.marvel.com/teams-and-groups/x-men/in-comics",
+      "https://www.marvel.com/characters/cyclops-scott-summers",
+      "https://www.marvel.com/characters/phoenix-jean-grey",
+      "https://www.marvel.com/characters/storm/in-comics",
+      "https://www.marvel.com/characters/rogue/in-comics",
+      "https://www.marvel.com/characters/gambit",
+      "https://www.marvel.com/comics/discover/984/green-goblin",
+      "https://www.marvel.com/characters/doctor-octopus-otto-octavius/in-comics",
+      "https://www.marvel.com/characters/kingpin/"
+    ],
+    "coverage_expansion_history": [
+      {
+        "date": "2026-12-03",
+        "added_entries": [
+          "MAR.078–MAR.087"
+        ],
+        "topics": [
+          "Black Widow",
+          "Hawkeye and Kate Bishop",
+          "Vision",
+          "Ant-Man mantle holders",
+          "Wasp mantle holders",
+          "Guardians of the Galaxy",
+          "Thanos",
+          "Loki",
+          "Deadpool",
+          "Punisher"
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "added_entries": [
+          "MAR.088–MAR.097"
+        ],
+        "topics": [
+          "Cyclops",
+          "Jean Grey/Phoenix",
+          "Storm",
+          "Professor X",
+          "Nightcrawler",
+          "Rogue",
+          "Gambit",
+          "Green Goblin",
+          "Doctor Octopus",
+          "Kingpin"
+        ]
+      }
     ]
   },
   "dragon_ball_setting_lorebooks": {
     "universal": {
       "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json",
-      "entries": 111
+      "entries": 121
     },
     "rpg_system": {
       "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.RPG System Lorebook.json",
       "entries": 148
     },
     "card_snapshots": {
-      "story_entries": 111,
-      "rpg_portability_entries": 259
+      "story_entries": 121,
+      "rpg_portability_entries": 269
     },
     "ki_policy": "Ki is distinct from Mana. A finite Ki Resource is tracked only where character abilities and campaign rules explicitly establish one.",
     "coverage_expansion": {
       "date": "2026-12-03",
       "added_entries": [
-        "DB.102–DB.111"
+        "DB.112–DB.121"
       ],
       "topics": [
-        "Android 17",
-        "Android 18",
-        "Jiren",
-        "Hit",
-        "Toppo and the Pride Troopers",
-        "Cabba",
-        "Caulifla",
-        "Kale",
-        "Bardock",
-        "Broly"
+        "Raditz",
+        "Frieza",
+        "Cell",
+        "Android 16",
+        "Great Demon King Piccolo",
+        "Goku Black",
+        "Zamasu",
+        "Gotenks",
+        "Kefla",
+        "Champa"
       ],
-      "continuity_rule": "Manga, television anime, films and games remain distinct; Z-film Broly and Dragon Ball Super Broly are separate versions."
+      "continuity_rule": "Original manga, television anime, films and games remain distinct; timeline variants, Android designs, fusion methods and separate bio-android projects are not conflated."
     },
     "research_sources": [
       "https://en.dragon-ball-official.com/news/01_838.html",
@@ -2524,7 +2571,57 @@
       "https://en.dragon-ball-official.com/news/01_3505.html",
       "https://en.dragon-ball-official.com/news/01_4377.html",
       "https://en.dragon-ball-official.com/news/01_260.html",
-      "https://en.dragon-ball-official.com/news/01_941.html"
+      "https://en.dragon-ball-official.com/news/01_941.html",
+      "https://en.dragon-ball-official.com/news/01_504.html",
+      "https://en.dragon-ball-official.com/news/01_576.html",
+      "https://en.dragon-ball-official.com/news/01_3615.html",
+      "https://en.dragon-ball-official.com/news/01_531.html",
+      "https://en.dragon-ball-official.com/news/01_158.html",
+      "https://en.dragon-ball-official.com/news/01_1258.html",
+      "https://en.dragon-ball-official.com/news/01_4584.html",
+      "https://en.dragon-ball-official.com/news/01_4410.html",
+      "https://en.dragon-ball-official.com/news/01_4339.html",
+      "https://en.dragon-ball-official.com/news/01_4354.html",
+      "https://en.dragon-ball-official.com/news/01_4331.html",
+      "https://en.dragon-ball-official.com/news/01_900.html"
+    ],
+    "coverage_expansion_history": [
+      {
+        "date": "2026-12-03",
+        "added_entries": [
+          "DB.102–DB.111"
+        ],
+        "topics": [
+          "Android 17",
+          "Android 18",
+          "Jiren",
+          "Hit",
+          "Toppo and the Pride Troopers",
+          "Cabba",
+          "Caulifla",
+          "Kale",
+          "Bardock",
+          "Broly"
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "added_entries": [
+          "DB.112–DB.121"
+        ],
+        "topics": [
+          "Raditz",
+          "Frieza",
+          "Cell",
+          "Android 16",
+          "Great Demon King Piccolo",
+          "Goku Black",
+          "Zamasu",
+          "Gotenks",
+          "Kefla",
+          "Champa"
+        ]
+      }
     ]
   }
 }
