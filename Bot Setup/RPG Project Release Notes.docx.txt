@@ -1,3 +1,91 @@
+# 2 December 2026 — Attack on Titan Story and RPG franchise foundation
+
+Attack on Titan has been added as the final franchise pair in the planned catalogue order, on the `work/attack-on-titan-catalogue` branch. The default reference continuity is Hajime Isayama's completed manga; the television anime remains a separate adaptation choice. The campaign date and spoiler boundary govern which revelations, Titan holders, technologies and political events are available.
+
+Created the factual `AOT.Universal Lorebook` with its setting and character reference, covering the walls, Paradis, Marley, Eldia, Subjects of Ymir, Paths, the Nine Titans, Titan biology, inheritance and the Curse of Ymir, royal blood, Ackerman lineage, military branches, ODM gear, organisations, characters, locations and international politics. The completed manga is the default, with anime, game and alternate continuities kept distinct.
+
+Created the 148-entry `AOT.RPG System Lorebook` by adapting the shared RPG framework. It includes Titan-shifter and inheritance governance, human combat and fieldcraft indexes, ODM and supply mechanics, Titan encounter rules, military authority, Paths/royal-blood conditions and war/civilian consequence handling. The setting has no universal Mana or Ki. Power Resource is Not Applicable by default. Titan powers are inherited canon systems, not ordinary selectable abilities; royal blood, Ackerman traits, Subjects of Ymir status and Paths access require their own source. ODM gas, blades, ammunition, rations, medicine and equipment condition are inventory supplies.
+
+Added fixed-mode Story and always-on RPG behavior prompts, plus a separate private AOT user-sided master. The private Level 20 profile grants only broadly trainable human reference abilities/masteries to the human Player Character. It explicitly excludes Titan powers, Pure Titan transformation, royal blood, Ackerman traits, Paths access, military rank, equipment and supplies. It does not apply to NPCs or canon characters and is not included in public bot files.
+
+Added `Attack on Titan — Story` and `Attack on Titan — RPG` Character Card V2 exports and two manual Studio setup packs. Story embeds the factual Universal Lorebook only. RPG contains the merged portability snapshot, while Studio attaches the two source books separately. Each card has nine long-form alternate greetings, expanded character fields and styled Creator's Notes. The RPG opening and all alternate greetings include the mandatory four-part status footer. Manual tags, tagline, summary, Look, trackers, model recommendations, SoundCloud-only blank theme-song field, reader API permission and avatar policy remain in the setup packs.
+
+Added one shared dark/light `AOT.Chat Theme.css` to the main catalogue and Echo theme repository. Registered the `AOT.` file and Lorebook prefixes, the two Studio setup packs, theme and local static QA checks.
+
+This is source-only work on a dedicated branch. No live GoonPAI import, Studio configuration, account-permission check or runtime-model playtest has been run. The older binary DOCX authoring masters remain behind their current .docx.txt companions.
+
+## Attack on Titan release inventory
+- Universal factual Lorebook: source entry count recorded in the branch manifest.
+- RPG System Lorebook: 148 entries.
+- Story card: factual Universal snapshot only.
+- RPG card: combined Universal + 148 System portability snapshot.
+- Bot behaviour prompts: fixed Story and always-on RPG.
+- User-side master: separate private human Player Character configuration; no Titan powers/ancestry granted.
+- Studio setup packs: two.
+- Shared chat theme: one stylesheet with dark and light palettes.
+- Alternate greetings: nine per card.
+- Static-only acceptance boundary; no live platform tests.
+
+
+
+# 2 December 2026 — Dragon Ball Story and RPG franchise foundation
+
+Dragon Ball has been added as the next franchise pair after Marvel on the `work/dragon-ball-catalogue` branch. The default reference continuity is Akira Toriyama's original manga. The original Z/Kai anime, Dragon Ball Super anime and manga, DAIMA, GT, films and games remain distinct. The official franchise chronology lists the major manga/anime milestones, and Dragon Ball Super: Beerus enhanced edition premiered in Japan on 11 October 2026; the Galactic Patrol anime was announced as in production on 25 January 2026 without a release date in that announcement.
+
+Created the factual `DB.Universal Lorebook` with 101 entries and the mechanics-focused `DB.RPG System Lorebook` with 148 entries. The Universal book covers continuity boundaries, chronology, species, characters, factions, planets, locations, techniques, transformations, Dragon Ball sets, wishes, fusion and divine/mystic systems. The RPG System adapts the shared engine to Ki Control, source-specific energy, techniques, transformations, combat, fusion, wishes, equipment and campaign state. A global override makes Ki distinct from Mana: there is no universal spendable Ki pool, and Power Resource is Not Applicable unless a character's established abilities and rules define a finite reserve.
+
+Added fixed-mode Story and always-on RPG behavior prompts, plus a separate private Dragon Ball user-sided master. The private start is restricted to the human Player Character and does not grant NPCs or canon characters an ability package. Species-locked forms remain source-gated; the profile does not grant Dragon Balls or equipment.
+
+Added the Dragon Ball Story/RPG V2 card exports and two manual Studio setup packs. Story embeds the 101-entry factual book only; RPG uses a 249-entry portability snapshot (101 Universal + 148 System) while Studio attaches the two source books separately. Each card has nine long-form alternate greetings, expanded character fields and Creator's Notes. The RPG primary opening and alternate greetings use the required four-part status footer. Manual tags, tagline, summary, Look, trackers, model recommendations, SoundCloud-only blank theme-song field, reader API permission and avatar policy remain in the setup packs.
+
+Added one shared dark/light `DB.Chat Theme.css` to the main catalogue and the Echo theme repository. Registered the `DB.` file and Lorebook prefixes, both setup packs, the theme and Dragon Ball checks in the static QA script.
+
+This is source-only work on a dedicated branch. No live GoonPAI import, Studio configuration, account-permission check or runtime-model playtest has been run. The older binary DOCX authoring masters remain behind their current .docx.txt companions.
+
+## Dragon Ball release inventory
+- Universal factual Lorebook: 101 entries.
+- RPG System Lorebook: 148 entries.
+- Story card: factual Universal snapshot only.
+- RPG card: 249-entry portability snapshot (101 Universal + 148 System).
+- Bot behavior prompts: fixed Story and always-on RPG.
+- User-side master: separate private Player Character configuration.
+- Studio setup packs: two.
+- Shared chat theme: one stylesheet with dark and light palettes.
+- Alternate greetings: nine per card.
+- Static-only acceptance boundary; no live platform tests.
+
+
+
+# 2 December 2026 — Marvel Story and RPG franchise foundation
+
+Added Marvel as the sixth shared franchise theme and the next Story/RPG pair in the catalogue's planned sequence. The new release is developed on the `work/marvel-catalogue` branch pending final static package validation and review; no changes have been applied to GoonPAI Studio or to live bot configurations.
+
+Created the factual `MAR.Universal Lorebook` with 77 entries, using Earth-616 as the default comics reference while keeping the MCU, alternate numbered Earths, games, animation and deliberate crossovers distinct. Coverage includes continuity/date and spoiler boundaries, character knowledge, mutant/X-gene and Inhuman distinctions, gamma and enhancement origins, technology, mysticism, cosmic sources, alien civilizations, symbiotes, teams, institutions, characters, locations and public consequences. Lorebook reference knowledge does not automatically grant abilities, equipment, identity, status or NPC knowledge.
+
+Created the 148-entry `MAR.RPG System Lorebook` by adapting the shared RPG engine to Marvel's distinct power and technology families. Its 148 entries have unique IDs/names, MAR-prefixed names and actual `key` trigger arrays, tags and source markers. Added Marvel-specific ability, mastery and equipment indexes plus source-specific power acquisition, continuity initialization, rescue/collateral, identity/organization, technology and mystic/cosmic modules. A priority global override now makes inherited Mana, attunement and Mana-linked stats conditional on an explicitly established compatible reserve. Characters without such a reserve do not receive fictional Max Mana, Mana regeneration, Mana costs or a universal energy pool; their Power Resource is Not Applicable unless a different defined reserve exists.
+
+Created `Marvel — Story` and `Marvel — RPG` Character Card V2 exports. Story embeds only the 77-entry factual Universal Lorebook. RPG carries a 225-entry portability snapshot composed of the 77 Universal and 148 RPG System entries; the manual Studio setup pack instructs attaching the two source Lorebooks separately without also loading a third duplicate snapshot. Both cards contain nine long-form alternate greetings, expanded descriptions/personality/scenarios/examples and styled Creator's Notes, with no `{{char}}` placeholders, no avatar binary, no Studio-only tags/summary/GoonPAI extension fields, and no player-private high-power profile. The RPG opening and all nine alternate greetings finish with the mandatory four-part status footer, using unknown/uninitialised values rather than inventing a sheet.
+
+Added fixed-mode Story and always-on RPG deployment prompts, plus a separate private user-sided Marvel RPG master prompt. The private master holds the one-time Total Level 20 player-only Reference Ability/Mastery starting profile. It is not present in the public card, bot-side prompt, Creator's Notes, deployed Lorebooks or NPC defaults. It is limited to the human user's own Player Character and is not an entitlement for canon characters or NPCs.
+
+Added two manual Studio setup packs with tag order, short tagline, privacy/visibility, Look controls, <=600-character Lorebook summaries, tracker states, model recommendations, SoundCloud-only blank-song policy, avatar policy and intended reader-supplied API-key permission. Added the shared `MAR.Chat Theme.css` to both the main catalogue and Echo theme repository, with dark/light palettes. Direct contrast calculations confirm that normal text meets 4.5:1 and large headings meet 3:1. Registered MAR prefix keys, added both packs to the setup index and extended static release QA to 15 cards, 15 packs and six franchise themes.
+
+The Marvel Story/RPG assets are source-file additions only. Static read-back/metadata QA is being completed on this branch. No live GoonPAI import, Studio configuration, account permission or runtime-model playtest has been run. The older binary DOCX authoring masters remain behind their current `.docx.txt` companions and are not represented as synchronized.
+
+## New Marvel release inventory
+
+- Universal factual Lorebook: 77 entries.
+- RPG System Lorebook: 148 entries.
+- Story card: 77 embedded factual entries.
+- RPG card: 225 embedded portability entries (77 Universal + 148 System).
+- Bot behavior prompts: fixed Story and always-on RPG.
+- User-side master prompt: separate private Player Character configuration.
+- GoonPAI Studio packs: two (Story and RPG).
+- Shared dark/light franchise CSS theme: one, mirrored between the two project repositories.
+- Alternate greetings: nine per card.
+- Static-only acceptance boundary: no live platform or runtime tests.
+
+
 # 1 December 2026 — Genshin Impact Version 7.2 factual reference completion
 
 Rechecked the official Version 7.2 "Hour of Ruin" update details against the current GI Universal Lorebook. Existing coverage for Wavebinder, Chimeric Skorp/Crocohoof, Icebound Reflection, the three new Local Legends, Mitya/Valeriy and the new Snezhnayan areas was retained. Added GI.261 for Starsealed Edict with its Event Wish classification and published effect interactions, and GI.262 for the exact World Quest/Meeting Point unlock gates. Updated GI.174 to name Sosruko's Flame and Apsat's Mountain Hunt as the two new Third-Person Shooter shotguns, preserving their separate mode/inventory boundary.

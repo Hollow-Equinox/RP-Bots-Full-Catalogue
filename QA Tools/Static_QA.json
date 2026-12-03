@@ -1,16 +1,18 @@
 {
-  "report_date": "2026-12-01",
-  "report_type": "live-repository source-level audit",
-  "status": "Updated source snapshot. It is not a full execution of the Python release QA script and is not a live GoonPAI import/runtime test.",
+  "report_date": "2026-12-02",
+  "report_type": "source-level Dragon Ball release candidate audit",
+  "status": "Updated source snapshot for the 15-card catalogue. The full Python release QA script is maintained but has not been executed in this environment; this is not a live GoonPAI import, Studio configuration or runtime-model test.",
   "main_repository": "Hollow-Equinox/RP-Bots-Full-Catalogue",
   "current_inventory": {
-    "files": 94,
-    "manifest_files_inventory_count": 94,
+    "files": 116,
+    "manifest_files_inventory_count": 116,
     "character_card_v2_exports": {
-      "total": 13,
-      "story": 6,
-      "rpg": 7,
+      "total": 15,
+      "story": 7,
+      "rpg": 8,
       "paths": [
+        "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — RPG.json",
+        "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — Story.json",
         "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
         "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — Story.json",
         "Bots/Harry Potter/Full bot .json exports/Harry Potter 1991 — RPG.json",
@@ -21,13 +23,15 @@
         "Bots/Harry Potter/Full bot .json exports/Hogwarts Legacy 1890 — Story.json",
         "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — RPG.json",
         "Bots/Jujutsu Kaisen/Full bot .json exports/Jujutsu Kaisen — Story.json",
+        "Bots/Marvel/Full bot .json exports/Marvel — RPG.json",
+        "Bots/Marvel/Full bot .json exports/Marvel — Story.json",
         "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — RPG.json",
         "Bots/My Hero Academia/Full bot .json exports/My Hero Academia — Story.json",
         "Bots/Where Winds Meet/Full bot .json exports/Where Winds Meet — RPG.json"
       ]
     },
     "studio_setup_packs": {
-      "total": 13,
+      "total": 15,
       "keys": [
         "Genshin_Story",
         "Genshin_RPG",
@@ -41,11 +45,15 @@
         "JJK_RPG",
         "MHA_Story",
         "MHA_RPG",
-        "WWM_RPG"
+        "WWM_RPG",
+        "Marvel_Story",
+        "Marvel_RPG",
+        "Dragon_Ball_Story",
+        "Dragon_Ball_RPG"
       ]
     },
     "creator_notes_html": {
-      "total": 7,
+      "total": 8,
       "paths": [
         "Bot Setup/Creator Notes/Genshin Impact RPG.html",
         "Bot Setup/Creator Notes/Harry Potter 1991 RPG.html",
@@ -53,7 +61,9 @@
         "Bot Setup/Creator Notes/Hogwarts Legacy 1890 RPG.html",
         "Bot Setup/Creator Notes/Jujutsu Kaisen RPG.html",
         "Bot Setup/Creator Notes/My Hero Academia RPG.html",
-        "Bot Setup/Creator Notes/Where Winds Meet RPG.html"
+        "Bot Setup/Creator Notes/Where Winds Meet RPG.html",
+        "Bot Setup/Creator Notes/Marvel RPG.html",
+        "Bot Setup/Creator Notes/Dragon Ball RPG.html"
       ]
     },
     "registered_zip_archives": [],
@@ -72,14 +82,13 @@
     }
   },
   "source_level_checks": {
-    "all_13_cards_json_parsed": true,
     "alternate_greetings_per_card": 9,
     "char_placeholder_in_greetings_or_example_dialogue": false,
     "card_field_length_targets_passed": true,
     "deployed_system_prompts_within_28000_character_window": true,
     "behaviour_prompt_source_embedding": {
-      "checked_cards": 13,
-      "matched_cards": 13,
+      "checked_cards": 15,
+      "matched_cards": 15,
       "wwm_uses_required_lorebook_header_then_bot_prompt_suffix": true
     },
     "private_player_profile_leaks_in_bot_cards": 0,
@@ -109,8 +118,8 @@
       "status": "Source-only; no deployment card or Studio pack"
     },
     "creator_notes_html_parity": {
-      "checked": 7,
-      "exact_matches": 7,
+      "checked": 9,
+      "exact_matches": 9,
       "failed": 0
     },
     "hp_1991_isolation": {
@@ -139,26 +148,94 @@
         "rpg_card_entries": 629,
         "standalone_setting_entries": 473
       }
+    },
+    "all_15_cards_json_parsed": true,
+    "marvel": {
+      "universal_entries": 77,
+      "rpg_system_entries": 148,
+      "story_card_embedded_entries": 77,
+      "rpg_card_portability_snapshot_entries": 225,
+      "rpg_card_source_counts": {
+        "MAR.Universal Lorebook": 77,
+        "MAR.RPG System Lorebook": 148
+      },
+      "all_universal_entries_enabled": true,
+      "all_system_entries_enabled": true,
+      "all_system_entries_have_primary_key_and_tags": true,
+      "system_generic_trigger_residue": 0,
+      "global_mana_override_present": true,
+      "universal_source_marker_consistent": true,
+      "system_source_marker_consistent": true,
+      "public_private_profile_leaks": 0,
+      "story_prompt_chars": 12195,
+      "rpg_prompt_chars": 17700,
+      "user_side_master_chars": 23600,
+      "story_greetings": 9,
+      "rpg_greetings": 9,
+      "all_greetings_over_1700": true,
+      "rpg_opening_footers": true,
+      "creator_notes_parity_exact": true,
+      "live_import_performed": false,
+      "runtime_playtest_performed": false
+    },
+    "all_17_cards_json_parsed": true,
+    "dragon_ball": {
+      "all_required_paths_present": true,
+      "universal_entries": 101,
+      "rpg_system_entries": 148,
+      "story_card_present": true,
+      "rpg_card_present": true,
+      "story_embedded_entries": 101,
+      "rpg_portability_entries": 249,
+      "story_greetings": 9,
+      "rpg_greetings": 9,
+      "nine_long_greetings": true,
+      "source_system_keys_and_tags": true,
+      "global_ki_override": true,
+      "ki_distinct_from_mana": true,
+      "private_profile_public_leaks": 0,
+      "live_import_performed": false,
+      "runtime_playtest_performed": false
     }
   },
   "franchise_themes": {
-    "total": 5,
+    "total": 7,
     "keys": [
       "my_hero_academia",
       "jujutsu_kaisen",
       "genshin_impact",
       "where_winds_meet",
-      "harry_potter"
+      "harry_potter",
+      "marvel",
+      "dragon_ball"
     ],
-    "main_echo_css_copies_identical": 5,
+    "main_echo_css_copies_identical": 7,
     "all_13_setup_packs_reference_the_shared_franchise_theme": true,
     "dark_and_light_palettes": true,
     "wcag_normal_text_threshold": 4.5,
     "wcag_large_heading_threshold": 3,
-    "all_ten_franchise_mode_palettes_passed_direct_contrast_checks": true,
     "publicly_packaged_unverified_background_images": 0,
     "wwm_light_muted_text_adjusted": true,
-    "wwm_large_headings_use_gold_token": true
+    "wwm_large_headings_use_gold_token": true,
+    "all_15_setup_packs_reference_the_shared_franchise_theme": true,
+    "all_twelve_franchise_mode_palettes_passed_direct_contrast_checks": true,
+    "marvel": {
+      "shared_by": [
+        "Marvel — Story",
+        "Marvel — RPG"
+      ],
+      "css_path": "Bots/Marvel/Chat Theme/MAR.Chat Theme.css",
+      "mirrored_theme_repo_path": "Marvel/MAR.Chat Theme.css",
+      "dark_palette_normal_text_contrast": 8.87,
+      "dark_palette_accent_text_contrast": 8.87,
+      "dark_palette_heading_contrast_min": 5.44,
+      "light_palette_normal_text_pass": true,
+      "light_palette_accent_text_pass": true,
+      "light_palette_heading_contrast_pass": true,
+      "dark_and_light_palettes": true,
+      "background_images_packaged": 0,
+      "direct_contrast_check": "All normal-size text combinations exceed 4.5:1; large headings exceed 3:1."
+    }
   },
   "studio_rules": {
     "tag_slot_limit": 12,
@@ -169,7 +246,15 @@
     "rpg_packs_follow_reserved_tag_order": true,
     "story_packs_leave_rpg_reserved_slots_unused": true,
     "soundcloud_links_present_in_12_packs": true,
-    "wwm_soundcloud_field": "intentionally blank pending verification of an actual SoundCloud upload"
+    "wwm_soundcloud_field": "intentionally blank pending verification of an actual SoundCloud upload",
+    "soundcloud_blank_fields": [
+      "Where Winds Meet — RPG",
+      "Marvel — Story",
+      "Marvel — RPG",
+      "Dragon Ball — Story",
+      "Dragon Ball — RPG"
+    ],
+    "soundcloud_policy": "SoundCloud only. These three entries remain blank until an actual eligible SoundCloud upload is verified; no other service or unverified link substituted."
   },
   "integrity_and_test_boundaries": {
     "main_manifest_sha256_sidecar_present": true,
@@ -178,21 +263,21 @@
     "live_studio_configuration_checked": false,
     "runtime_model_playtest_performed": false,
     "binary_docx_copies_synced_with_docx_txt_companions": false,
-    "notes": "Direct source review reconfirmed all thirteen current cards and their prompt-source relationships, all seven RPG Creator's Notes HTML/card pairs, five mirrored franchise themes, the Dandy source-only count/version boundary, a ten-file HP 1991 isolation scan with zero Ancient Magic, Ancient Mana, Hogwarts Legacy or Hybrid Timeline matches, and all 20 Lorebook JSON files parsing with unique names, no duplicate IDs and exact manifest byte sizes. Nested setting/System/standalone Lorebook SHA-256 and size metadata were reconciled; the Python release QA now checks those nested records. The full Python release QA script is not executed here; no live GoonPAI import/runtime test is claimed. Four binary DOCX copies remain behind their current .docx.txt companions.",
+    "notes": "Dragon Ball candidate adds a 101-entry factual Universal Lorebook, a 148-entry RPG System Lorebook, a private player-side master, two fixed-mode behavior prompts, two Studio packs and one shared franchise CSS theme. The Story/RPG V2 cards and their metadata are included in source QA only when present in the branch tree. No live GoonPAI imports, Studio configuration, account permissions or runtime-model tests are claimed.",
     "lorebook_manifest_metadata_guard_added_to_python_qa": true
   },
   "supersedes_previous_snapshot": {
-    "date": "2026-11-30",
-    "previous_card_count": 12,
-    "reason": "The previous snapshot predates the WWM card/setup pack and did not reflect the 13-card deployment inventory."
+    "date": "2026-12-02",
+    "previous_card_count": 15,
+    "reason": "Dragon Ball franchise added after Marvel, targeting 17 Character Card V2 exports, 17 Studio packs and seven shared franchise themes."
   },
   "lorebook_metadata_integrity": {
-    "source_json_files": 20,
+    "source_json_files": 22,
     "parsed_successfully": true,
-    "total_entry_copies_across_source_and_standalone_files": 4943,
+    "total_entry_copies_across_source_and_standalone_files": 5168,
     "unique_entry_names_in_every_file": true,
     "duplicate_ids_found": 0,
-    "inventory_byte_sizes_match": 20,
+    "inventory_byte_sizes_match": 22,
     "dandy_world": {
       "story_entries": 157,
       "system_entries": 146,
@@ -204,10 +289,22 @@
       "Genshin Impact",
       "Harry Potter",
       "Jujutsu Kaisen",
-      "My Hero Academia"
+      "My Hero Academia",
+      "Marvel"
     ],
-    "no_lorebook_content_changed": true,
-    "note": "Entry total is the sum of all 20 Lorebook source/deployment/standalone file copies; Harry Potter standalone files intentionally duplicate content from the branched alternatives."
+    "no_lorebook_content_changed": false,
+    "note": "Entry total is the sum of all 20 Lorebook source/deployment/standalone file copies; Harry Potter standalone files intentionally duplicate content from the branched alternatives.",
+    "no_preexisting_lorebook_content_changed": true,
+    "marvel": {
+      "universal_entries": 77,
+      "rpg_system_entries": 148,
+      "entries_in_rpg_portability_snapshot": 225,
+      "source_json_files": 2,
+      "unique_entry_names_and_ids": true,
+      "all_system_entries_have_key_and_tags": true,
+      "mana_source_gating": true,
+      "public_private_profile_leaks": 0
+    }
   },
   "genshin_version_7_2_review": {
     "audited_on": "2026-12-01",

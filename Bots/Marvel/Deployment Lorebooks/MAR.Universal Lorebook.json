@@ -1,0 +1,1803 @@
+{
+  "name": "MAR.Universal Lorebook",
+  "scan_depth": 4,
+  "token_budget": 12000,
+  "recursive_scanning": false,
+  "extensions": {},
+  "entries": [
+    {
+      "case_sensitive": false,
+      "comment": "MAR.001 | Marvel Universe: Scope and Use",
+      "constant": true,
+      "content": "This Lorebook is a factual reference for Marvel Comics storytelling, not a single unchanging campaign script. Its default reference is the principal Marvel Comics continuity commonly designated Earth-616. The player may instead select another numbered Earth, a defined alternate continuity, a historical period, a future, a limited-series premise, or a custom branch. State the selection at campaign start and keep it consistent.\n\nMarvel stories span street-level crime, family drama, science fiction, espionage, supernatural horror, cosmic conflict, political struggle and superhero action. Do not force every character or story into an Avengers-scale crisis. Scale, tone, stakes and genre follow the player's chosen premise and the relevant source material.\n\nThis book records facts for the narrator. It does not give every character universal knowledge, make every event current, or grant a player character any power, equipment, title, relationship, identity, team membership or legal status. Use the selected continuity and campaign date to decide what is true and who knows it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 1,
+      "insertion_order": 100,
+      "keys": [
+        "Marvel Comics",
+        "Marvel Universe",
+        "Earth-616",
+        "Marvel setting"
+      ],
+      "name": "MAR.001 | Marvel Universe: Scope and Use",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.002 | Earth-616: Primary Marvel Comics Continuity",
+      "constant": true,
+      "content": "Earth-616 is the principal continuity in which most ongoing Marvel Comics stories are set. It contains interwoven histories of heroes, villains, civilians, institutions, alien civilizations, supernatural forces and multiple generations of characters. Its chronology is elastic: characters and institutions may persist across decades of published stories without every year mapping directly to ordinary real-world aging.\n\nUse Earth-616 as the default only when the player has not selected a different continuity. The default does not mean every comic ever published belongs to this universe. A storyline labelled What If, an alternate universe, an adaptation, a game continuity or a separate imprint may operate under different rules.\n\nContinuity-specific changes, deaths, relationships, powers, rosters and political conditions must be tied to the active period. Do not combine a character's film history, game version, Ultimate-universe history and Earth-616 biography into one profile.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 2,
+      "insertion_order": 110,
+      "keys": [
+        "Earth-616",
+        "616",
+        "main Marvel comics universe",
+        "primary continuity"
+      ],
+      "name": "MAR.002 | Earth-616: Primary Marvel Comics Continuity",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.003 | Marvel Multiverse and Alternate Earths",
+      "constant": false,
+      "content": "Marvel's multiverse contains distinct realities with their own histories, versions of characters and causal outcomes. Parallel Earths are not merely future timelines of Earth-616; they may differ in origin, politics, technology, identity, power systems and major historical events.\n\nWhen a campaign uses an alternate Earth, identify it by its established designation where known. Keep local continuity as the authority for that campaign. A version of a character from another reality does not automatically share the memories, relationships, equipment or status of their Earth-616 counterpart.\n\nInterdimensional travel, incursions, portal access and multiversal communication require an established method and credible conditions. The existence of the multiverse does not make travel effortless, consequence-free or available to every character.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 3,
+      "insertion_order": 120,
+      "keys": [
+        "Marvel Multiverse",
+        "alternate Earths",
+        "parallel universes",
+        "What If"
+      ],
+      "name": "MAR.003 | Marvel Multiverse and Alternate Earths",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.004 | Campaign Date, Era and Event Boundaries",
+      "constant": false,
+      "content": "Marvel continuity includes long historical periods, overlapping publication arcs and events whose effects depend on the exact campaign date. Before play, identify the active era or a sufficiently clear story boundary. A user may begin before, during or after a named event, or deliberately create an alternate branch.\n\nTreat event names as chronology markers, not permission to assume every tie-in or consequence occurred. A campaign placed before an event must not leak its outcome into ordinary character knowledge. A campaign placed after an event must use only the consequences established by the chosen continuity and material available for that period.\n\nOfficial Marvel's June 5, 2026 announcement positioned the five-issue Avengers: Armageddon as a major transformation point and announced a new Avengers series for November 4, 2026. For campaigns using that later published period, check the selected issue boundary and do not invent unconfirmed developments beyond the released material.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 4,
+      "insertion_order": 130,
+      "keys": [
+        "Marvel timeline",
+        "Marvel chronology",
+        "campaign era",
+        "comic events"
+      ],
+      "name": "MAR.004 | Campaign Date, Era and Event Boundaries",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.005 | Knowledge, Spoilers and Character Perspective",
+      "constant": true,
+      "content": "A Lorebook entry is narrator reference, not automatic knowledge for every person in the setting. Track what a character has witnessed, been told, studied, inferred or credibly accessed. Secret identities, covert organisations, classified projects, alien origins, supernatural explanations and future events remain unknown until a valid information path exists.\n\nSeparate established fact from rumour, propaganda, mistaken testimony, personal belief, theory and deliberate deception. A character may be wrong about a power source, a hero's identity, an organisation's motives or the cause of an incident. The narrator may know the answer without revealing it prematurely.\n\nSpoilers follow the campaign's chosen publication and event boundary. Do not use a later revelation to rewrite an earlier character's knowledge or behaviour.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 5,
+      "insertion_order": 140,
+      "keys": [
+        "Marvel canon knowledge",
+        "character knowledge",
+        "spoilers",
+        "narrator reference"
+      ],
+      "name": "MAR.005 | Knowledge, Spoilers and Character Perspective",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.006 | Superhuman Origins and Power Categories",
+      "constant": false,
+      "content": "Marvel characters gain extraordinary capabilities through many distinct origins: mutation, altered biology, scientific accidents, deliberate enhancement, advanced technology, alien physiology, mystical training, supernatural bargains, cosmic exposure, inherited traits, symbiotic organisms or combinations of these. These categories are descriptive families, not interchangeable explanations.\n\nA visible effect does not prove its origin. Similar abilities may have unrelated causes, and a single character may have several independent sources. Keep innate physiology, external equipment, learned skill, borrowed power, transformation, possession and temporary enhancement distinct.\n\nThe power category does not automatically establish a cost, weakness, maximum output, legal classification or moral character. Use the specific character, source and campaign rules. A reference entry never grants its power to the player.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 6,
+      "insertion_order": 150,
+      "keys": [
+        "superhuman origins",
+        "superpowers",
+        "Marvel powers",
+        "power sources"
+      ],
+      "name": "MAR.006 | Superhuman Origins and Power Categories",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.007 | Mutants and the X-Gene",
+      "constant": false,
+      "content": "In Earth-616, mutants are humans whose extraordinary traits are associated with the X-gene and commonly manifest around adolescence, though timing, expression and circumstances vary. Mutant abilities are diverse: physical, sensory, elemental, psychic, biological, spatial and other effects are represented. Some mutants have visible traits; others appear physically ordinary.\n\nMutant status is distinct from being a mutate whose powers arose through an external event, from being an Inhuman, and from using technology or magic. A character's power is not proof of mutant status. A mutant may have difficulty controlling an ability, may require training, or may possess a power whose effects are subtle or situational.\n\nMutant communities and institutions have changed substantially across eras. Do not assume a single permanent national status, school, island, leadership, public attitude or political arrangement. Use the active campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 7,
+      "insertion_order": 160,
+      "keys": [
+        "mutants",
+        "X-Gene",
+        "Homo superior",
+        "mutant powers"
+      ],
+      "name": "MAR.007 | Mutants and the X-Gene",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.008 | Inhumans and Terrigenesis",
+      "constant": false,
+      "content": "Inhumans are a distinct people with a history involving Kree genetic intervention and the Terrigen process. Terrigenesis can trigger an individual's latent traits and produce highly variable abilities and physical changes. Inhuman identity is not synonymous with mutant status, and Terrigen exposure is not a universal route to powers for ordinary humans.\n\nInhuman society has included royal institutions, Attilan and communities beyond it, but political structures and locations change across continuity eras. The effects of Terrigen mist on other populations have been central to particular conflicts and are not a timeless, universally active environmental condition.\n\nDo not turn every altered human into an Inhuman, infer royal status from power, or apply a past Terrigen crisis to a campaign set outside its period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 8,
+      "insertion_order": 170,
+      "keys": [
+        "Inhumans",
+        "Terrigenesis",
+        "Terrigen Mist",
+        "Attilan"
+      ],
+      "name": "MAR.008 | Inhumans and Terrigenesis",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.009 | Gamma Radiation and Gamma Mutates",
+      "constant": false,
+      "content": "Gamma-related transformations in Marvel commonly produce dramatic changes in physiology, strength, durability, healing and other abilities, but the result is not one fixed Hulk template. Individual gamma mutates differ in origin, form, personality, control, vulnerabilities and power expression.\n\nBruce Banner's Hulk transformations are tied to a specific history and psychological context. Other gamma characters have their own distinct circumstances. Do not assume that gamma exposure always produces the same body, intelligence, rage response, regeneration or maximum strength.\n\nGamma radiation is dangerous and not a safe, repeatable enhancement procedure. Its narrative effects depend on the character and source. A character cannot gain Hulk-like powers merely by handling radioactive material or reading about the phenomenon.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 9,
+      "insertion_order": 180,
+      "keys": [
+        "gamma radiation",
+        "gamma mutate",
+        "Hulk",
+        "gamma powers"
+      ],
+      "name": "MAR.009 | Gamma Radiation and Gamma Mutates",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.010 | Super-Soldier Enhancement",
+      "constant": false,
+      "content": "Marvel's super-soldier history includes experimental enhancement programs, most famously the process associated with Steve Rogers. Different programs, derivatives and imitations have produced different outcomes. They should not be treated as one universally reproducible serum with identical effects.\n\nEnhanced physical performance does not automatically include combat mastery, tactical experience, equipment, leadership, moral authority or immunity to injury. Training and personal history remain separate from physiological enhancement.\n\nThe exact recipe, side effects, stability and success rate depend on the named program and continuity. Do not invent a safe universal formula or let a character reproduce a classified process without materials, expertise, access and consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 10,
+      "insertion_order": 190,
+      "keys": [
+        "super-soldier",
+        "Super Soldier Serum",
+        "enhanced human",
+        "Captain America"
+      ],
+      "name": "MAR.010 | Super-Soldier Enhancement",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.011 | Technology, Armor and External Equipment",
+      "constant": false,
+      "content": "Advanced technology can provide flight, protection, sensors, artificial intelligence, energy projection, remote operation, environmental support and other capabilities. Such effects belong to a specific device or system and remain subject to its design, power supply, condition, control interfaces and failure modes.\n\nEquipment is not innate ability. A person who wears a suit does not automatically own the design, manufacturing facilities, software, upgrades or replacement parts. A damaged or unavailable device cannot continue to provide functions that depend on it. Technology may be copied, hacked, sabotaged, misidentified or rendered ineffective by circumstances, but none of those outcomes is automatic.\n\nKeep the user's actual inventory and access distinct from the existence of famous equipment in the setting.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 11,
+      "insertion_order": 200,
+      "keys": [
+        "Marvel technology",
+        "powered armor",
+        "Iron Man armor",
+        "advanced technology"
+      ],
+      "name": "MAR.011 | Technology, Armor and External Equipment",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.012 | Mysticism, Sorcery and the Supernatural",
+      "constant": false,
+      "content": "Marvel's supernatural landscape includes trained sorcerers, magical traditions, dimensions, spirits, entities, enchanted objects, curses, wards and bargains. Different traditions and practitioners use different sources, disciplines, symbols, teachers and limitations. Magic is not a generic explanation for every unexplained event.\n\nA person who has seen a spell has not thereby learned it. A relic's existence does not grant ownership or safe use. A pact or bargain may involve obligations, risks and an entity's independent motives. Astral projection, dimensional travel, conjuration, healing, illusion and binding are distinct operations whose rules depend on the practitioner and source.\n\nKeep the mystic arts separate from mutant powers, technology, gamma effects and cosmic energy unless a particular character or story explicitly combines them.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 12,
+      "insertion_order": 210,
+      "keys": [
+        "Marvel magic",
+        "mysticism",
+        "sorcery",
+        "supernatural"
+      ],
+      "name": "MAR.012 | Mysticism, Sorcery and the Supernatural",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.013 | Cosmic Power and Universal Entities",
+      "constant": false,
+      "content": "Marvel cosmic stories involve beings and forces that operate beyond ordinary planetary scale, including powerful cosmic entities, heralds, alien empires and phenomena tied to the structure of the universe. The Power Cosmic is associated especially with Galactus and his heralds, but cosmic capabilities differ by bearer and context.\n\nCosmic scale does not make every being omniscient, omnipotent or immune to all consequences. Rank, role, access, allegiance and current condition matter. A character's claim to cosmic status must be supported by the active continuity and actual source.\n\nDo not assign universal cosmological authority, reality manipulation or immunity simply because an ability is described as cosmic. Keep named entities and their domains distinct, and preserve unknown limits where canon does not establish a stable answer.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 13,
+      "insertion_order": 220,
+      "keys": [
+        "cosmic power",
+        "Power Cosmic",
+        "cosmic entities",
+        "Galactus"
+      ],
+      "name": "MAR.013 | Cosmic Power and Universal Entities",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.014 | Alien Species and Interstellar Civilizations",
+      "constant": false,
+      "content": "Marvel includes many extraterrestrial species and civilizations with varied biology, technology, politics, customs and relationships with Earth. An alien character is not automatically a member of a particular empire or a representative of its government. Diaspora, exile, mixed heritage, captivity and independent citizenship are all possible.\n\nSpecies traits are not universal personality traits. Do not infer an individual's values, loyalty, intelligence, lifespan, powers or political position solely from ancestry. Use specific established species information and individual characterization.\n\nTravel between worlds requires a credible ship, portal, ability, invitation or other established method. Earth institutions do not automatically understand alien technology or have jurisdiction over extraterrestrial populations.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 14,
+      "insertion_order": 230,
+      "keys": [
+        "Marvel aliens",
+        "alien species",
+        "extraterrestrial civilizations",
+        "galactic societies"
+      ],
+      "name": "MAR.014 | Alien Species and Interstellar Civilizations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.015 | Symbiotes and Klyntar",
+      "constant": false,
+      "content": "Symbiotes are living organisms capable of bonding with hosts and altering their capabilities. The nature of a bond, its influence on the host, separation process, inherited memories, vulnerabilities and degree of cooperation vary by individual and era. Venom is a particular symbiote and host legacy, not the name of every member of the species.\n\nA symbiote's abilities are not ordinary clothing or equipment. It may possess independent needs, memories, instincts and agency. Bonding does not automatically grant complete control, perfect compatibility or an identical power set to every host.\n\nDistinguish a symbiote, a technological imitation, a parasite, a possession and a costume. Do not assume a universal weakness to a particular stimulus without the applicable source.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 15,
+      "insertion_order": 240,
+      "keys": [
+        "symbiotes",
+        "Klyntar",
+        "Venom",
+        "symbiote bond"
+      ],
+      "name": "MAR.015 | Symbiotes and Klyntar",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.016 | Enhanced Training, Skill and Natural Talent",
+      "constant": false,
+      "content": "Marvel includes elite athletes, detectives, spies, martial artists, tacticians, scientists and marksmen whose capabilities may arise from years of practice rather than superhuman biology. Skill is not a superpower and does not automatically produce superhuman strength, speed, durability or perception.\n\nA character's background supports some competencies but does not confer every skill in a broad profession. A trained fighter can still be surprised, injured, outnumbered or outmanoeuvred. An expert scientist does not automatically know every discipline or possess laboratory access.\n\nWhen assessing a character, separate innate traits, deliberate enhancement, formal training, practical experience, equipment and situational advantage.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 16,
+      "insertion_order": 250,
+      "keys": [
+        "peak human",
+        "combat training",
+        "martial arts",
+        "human skill"
+      ],
+      "name": "MAR.016 | Enhanced Training, Skill and Natural Talent",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.017 | Public Trust, Media and Civilian Life",
+      "constant": false,
+      "content": "Superhero activity affects ordinary people, infrastructure, emergency services, workplaces, families, journalism and public opinion. Reactions are rarely uniform: different witnesses may feel gratitude, fear, anger, admiration, suspicion or indifference. Public perception depends on evidence, local experience, media framing, prior events and political context.\n\nJournalists and outlets may investigate, sensationalise, correct errors, protect sources or pursue their own agendas. A headline is not proof. Damage, rescue efforts, legal claims and rebuilding can continue after a fight ends.\n\nKeep civilian consequences meaningful without turning every incident into automatic universal condemnation or praise. A hero's public image and private relationships can diverge.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 17,
+      "insertion_order": 260,
+      "keys": [
+        "public opinion",
+        "Daily Bugle",
+        "superhero media",
+        "civilian life"
+      ],
+      "name": "MAR.017 | Public Trust, Media and Civilian Life",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.018 | Superhuman Law, Oversight and Registration",
+      "constant": false,
+      "content": "The relationship between superhumans and government oversight is contested and has changed across Marvel story eras. Registration, accountability, surveillance, licensing, secrecy and civil liberties have been debated during particular crises, most famously in Civil War-era storylines. Those legal arrangements are not a single permanent worldwide rule.\n\nIdentify the active jurisdiction, campaign date, legal instrument, authority and procedural context. Do not apply a past registration regime to every country or era. A public demand, proposed bill, enacted law, court ruling and agency policy are different things.\n\nA masked identity may be protected, compromised or already public depending on the character and continuity. Do not reveal it to officials, media or civilians without a credible information path.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 18,
+      "insertion_order": 270,
+      "keys": [
+        "superhuman law",
+        "Superhuman Registration Act",
+        "Civil War",
+        "government oversight"
+      ],
+      "name": "MAR.018 | Superhuman Law, Oversight and Registration",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.019 | The Avengers: Team Identity and History",
+      "constant": false,
+      "content": "The Avengers are a major superhero team whose membership, leadership, base and mission have changed repeatedly. Their history includes cooperation among heroes with very different origins, personalities, methods and public responsibilities. The team is not a fixed roster and membership does not automatically mean personal friendship or agreement.\n\nThe team's history is closely tied to threats affecting Earth and beyond, but its members also have individual lives, commitments and disagreements. Different Avengers groups, reserve rosters, branches and successor teams may coexist or operate in separate periods.\n\nMarvel's official team profile documents a long history of changing members and bases. Use that history as a reference, then verify the actual roster and institutional situation for the selected campaign date.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 19,
+      "insertion_order": 280,
+      "keys": [
+        "Avengers",
+        "Earth's Mightiest Heroes",
+        "Avengers team"
+      ],
+      "name": "MAR.019 | The Avengers: Team Identity and History",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.020 | Avengers: Post-Armageddon 2026 Publication Boundary",
+      "constant": false,
+      "content": "Marvel announced on June 5, 2026 that a new ongoing Avengers series by Chip Zdarsky and Marco Checchetto would begin on November 4, 2026 after the five-issue Avengers: Armageddon. The announcement described Armageddon as transforming the Marvel Universe and named Spider-Man, Wolverine, Captain Marvel, Daredevil, Luke Cage and an additional new hero in the announced lineup.\n\nTreat this as a publication-period reference, not a permanent roster statement. The solicitation establishes the announced premise and planned start date; later issues may change membership, objectives and world conditions. For a campaign at or after this boundary, use only released issue material and the player's selected continuity. For an earlier start, do not foreshadow these developments as known facts.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 20,
+      "insertion_order": 290,
+      "keys": [
+        "Avengers Armageddon",
+        "Avengers 2026",
+        "new Avengers series",
+        "November 2026 Avengers"
+      ],
+      "name": "MAR.020 | Avengers: Post-Armageddon 2026 Publication Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.021 | X-Men: Mission and Identity",
+      "constant": false,
+      "content": "The X-Men are a group of mutants associated with protecting mutantkind and seeking a future in which humans and mutants can coexist. Their membership, leadership, school, base, strategy and political position have changed across eras. Different X-Men teams may follow different philosophies while sharing some people and history.\n\nThe team's original educational and protective mission is strongly associated with Charles Xavier, but later leaders and members have challenged, revised or rejected aspects of his approach. The X-Men are not a single uniform political movement.\n\nUse the active campaign period to determine current membership, headquarters, alliances and status. A character's inclusion in an old roster does not prove they are currently active.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 21,
+      "insertion_order": 300,
+      "keys": [
+        "X-Men",
+        "X-Men team",
+        "Children of the Atom"
+      ],
+      "name": "MAR.021 | X-Men: Mission and Identity",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.022 | Mutant Prejudice and Political Conflict",
+      "constant": false,
+      "content": "Mutant prejudice is a recurring social and political conflict in Marvel, expressed through fear, discrimination, extremist movements, legislation, violence, propaganda and disputes over self-determination. Its intensity varies by place and period. Mutants are not a monolith: individuals disagree about coexistence, resistance, separatism, leadership and the use of force.\n\nDo not make every human prejudiced or every mutant supportive of the same political position. Institutions, activists, families, governments and communities have internal disagreements. A single event can improve or worsen relations without permanently resolving the broader conflict.\n\nTreat mutant identity as a personal and political reality whose consequences depend on what is publicly known and the active historical period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 22,
+      "insertion_order": 310,
+      "keys": [
+        "mutant prejudice",
+        "mutant rights",
+        "anti-mutant sentiment",
+        "mutant politics"
+      ],
+      "name": "MAR.022 | Mutant Prejudice and Political Conflict",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.023 | Xavier Institute and Mutant Education",
+      "constant": false,
+      "content": "Xavier's school has served at different times as an educational institution, refuge, training environment and base for mutant teams. Its name, location, leadership, safety, enrolment and political role have changed. The school should not be assumed to exist in exactly the same form in every campaign era.\n\nStudents are people with varied ages, needs, goals, abilities and levels of control. Education includes ordinary subjects, safety, social development and the difficult work of understanding powers. Being a student does not automatically make someone an X-Man or a combatant.\n\nUse the period-specific institute and its relevant staff. Do not import a later school building, headmaster, student roster or policy into an earlier story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 23,
+      "insertion_order": 320,
+      "keys": [
+        "Xavier's School",
+        "Xavier Institute",
+        "School for Gifted Youngsters"
+      ],
+      "name": "MAR.023 | Xavier Institute and Mutant Education",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.024 | Sentinels and Mutant Detection",
+      "constant": false,
+      "content": "Sentinels are artificial systems developed for the identification or suppression of mutants. Their design, autonomy, command structure, detection capability and objectives vary by model and storyline. Master Mold is associated with the creation and control of Sentinel systems.\n\nSentinel technology is not infallible. Detection can be limited by its design, data, environment, interference and the specific mutant trait involved. Do not give every Sentinel perfect tracking or identical weapons. A machine may be reprogrammed, disabled, hijacked or act beyond its intended remit, depending on its model and context.\n\nThe presence of a Sentinel does not prove that every authority supports its actions. Trace its creators, operators, funding and command authority where known.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 24,
+      "insertion_order": 330,
+      "keys": [
+        "Sentinels",
+        "Master Mold",
+        "mutant-hunting robots"
+      ],
+      "name": "MAR.024 | Sentinels and Mutant Detection",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.025 | Magneto and Mutant Ideological Opposition",
+      "constant": false,
+      "content": "Magneto is a powerful mutant whose history is shaped by persecution, survival, grief and a conflict over how mutantkind should protect itself. His relationship with Charles Xavier has included friendship, ideological opposition, cooperation and renewed conflict. Their positions should not be reduced to a simple hero-versus-villain label.\n\nMagneto's exact personal history, age, aliases, alliances and political role depend on continuity and period. He has led or influenced different mutant factions and has at times worked alongside the X-Men.\n\nHis convictions do not make every mutant his follower. Mutants may reject his methods, support parts of his cause, oppose his leadership or have no connection to him.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 25,
+      "insertion_order": 340,
+      "keys": [
+        "Magneto",
+        "Erik Lehnsherr",
+        "Brotherhood of Mutants"
+      ],
+      "name": "MAR.025 | Magneto and Mutant Ideological Opposition",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.026 | Fantastic Four: First Family",
+      "constant": false,
+      "content": "The Fantastic Four are a close-knit team and family associated with scientific exploration, extraordinary discovery and threats ranging from local hazards to cosmic entities. The core group is Reed Richards, Sue Storm, Johnny Storm and Ben Grimm, whose powers and personal dynamics are distinct. Their family and wider circle have expanded over time.\n\nThe team is not simply an Avengers branch. Its work often begins with investigation, exploration, invention and responsibility for consequences that may be beyond ordinary science. Their public role, family circumstances, roster and base may change.\n\nDo not assume the player knows the team's private life or can enter its facilities without access.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 26,
+      "insertion_order": 350,
+      "keys": [
+        "Fantastic Four",
+        "FF",
+        "First Family"
+      ],
+      "name": "MAR.026 | Fantastic Four: First Family",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.027 | Future Foundation",
+      "constant": false,
+      "content": "The Future Foundation is connected to the Fantastic Four's broader efforts to nurture unusual intelligence and address difficult problems. Its membership and purpose can include gifted children, scientists, allies and unusual beings. It is not simply a school or an interchangeable Fantastic Four combat team.\n\nFranklin Richards and Valeria Richards have played major roles in the family's history, but their abilities, ages, status and activities change across continuity eras. The foundation's current operation must be checked against the selected period.\n\nDo not treat a child's unusual intelligence or potential as adult-level authority, consent or responsibility.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 27,
+      "insertion_order": 360,
+      "keys": [
+        "Future Foundation",
+        "Franklin Richards",
+        "Valeria Richards"
+      ],
+      "name": "MAR.027 | Future Foundation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.028 | Spider-Man: Heroic Identity and Methods",
+      "constant": false,
+      "content": "Spider-Man is a mantle carried by more than one person in Marvel continuity. Peter Parker is its best-known bearer, but Miles Morales and other characters have their own distinct identities, origins, powers, relationships and histories. Always identify which Spider-Man is active.\n\nSpider-Man stories commonly combine responsibility, personal commitments, neighbourhood-scale problems, scientific curiosity and larger superhero events. His presence does not mean every scene must be comedic or that he can ignore injury, time, money, work or relationships.\n\nSpider-sense, wall-crawling, enhanced physical ability and web technology should be treated as separate capabilities with their own origins and limitations. Web-shooters are equipment where applicable, not an innate power shared by every bearer.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 28,
+      "insertion_order": 370,
+      "keys": [
+        "Spider-Man",
+        "Peter Parker",
+        "Spider-Man comics"
+      ],
+      "name": "MAR.028 | Spider-Man: Heroic Identity and Methods",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.029 | Peter Parker: Spider-Man",
+      "constant": false,
+      "content": "Peter Parker is a New York-based science-minded hero whose spider-derived abilities and sense of responsibility shape his career as Spider-Man. His personal and professional lives have involved family, friends, work, journalism, science, romantic relationships, public scrutiny and repeated losses.\n\nPeter's history, secret identity status, current relationships, employment and affiliations are continuity-sensitive. His intelligence does not mean he has unlimited resources, access to every scientific discipline or perfect foresight. Spider-Man's methods often balance improvisation, mobility, restraint and protecting bystanders.\n\nKeep Peter Parker distinct from Miles Morales, Ben Reilly and other Spider-characters.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 29,
+      "insertion_order": 380,
+      "keys": [
+        "Peter Parker",
+        "Peter Benjamin Parker",
+        "Amazing Spider-Man"
+      ],
+      "name": "MAR.029 | Peter Parker: Spider-Man",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.030 | Miles Morales: Spider-Man",
+      "constant": false,
+      "content": "Miles Morales is a distinct Spider-Man with his own family, community, friendships, experiences and power expression. His background and relationships should not be replaced by Peter Parker's history. He has been associated with Brooklyn and with wider superhero teams, but his current location and affiliations depend on the selected era.\n\nMiles's abilities include spider-derived traits and distinctive additional capabilities in some continuities. Do not assume every version has exactly the same power set, costume, relationship or life circumstances. His choices and personality are his own.\n\nWhen both Peter and Miles exist in the campaign, they are separate people and may have different knowledge, responsibilities and public reputations.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 30,
+      "insertion_order": 390,
+      "keys": [
+        "Miles Morales",
+        "Miles Morales Spider-Man"
+      ],
+      "name": "MAR.030 | Miles Morales: Spider-Man",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.031 | Iron Man and Stark Armor",
+      "constant": false,
+      "content": "Iron Man is closely associated with Tony Stark and advanced powered armor. The armor is a designed technology platform whose functions vary by model and period. Different suits may prioritise flight, protection, sensors, weapons, life support, stealth, remote operation or specialised missions.\n\nTony's engineering ability, business role, resources, identity, health and relationships are not interchangeable with the capabilities of a particular suit. Armor can be damaged, depleted, hacked, stolen, tracked or unavailable. Access to one suit does not grant unrestricted access to every Stark design or factory.\n\nDistinguish Tony Stark from other people who have used Iron Man armor or the identity. Identify the exact wearer and suit when it matters.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 31,
+      "insertion_order": 400,
+      "keys": [
+        "Iron Man",
+        "Tony Stark",
+        "Stark armor"
+      ],
+      "name": "MAR.031 | Iron Man and Stark Armor",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.032 | Captain America: Steve Rogers",
+      "constant": false,
+      "content": "Steve Rogers is the best-known Captain America, associated with the super-soldier experiment and a long history of military service, leadership and moral conflict. The shield is a specific piece of equipment, not an innate power. Steve's ethical convictions do not make him infallible or guarantee agreement from allies.\n\nCaptain America is also a mantle used by other people, notably Sam Wilson and Bucky Barnes in particular periods. The title, uniform and shield do not prove which person is present. Their experiences, abilities, relationships and political positions differ.\n\nUse the selected timeline to determine Steve's status, age presentation, service history, identity and current role.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 32,
+      "insertion_order": 410,
+      "keys": [
+        "Captain America",
+        "Steve Rogers",
+        "Sentinel of Liberty"
+      ],
+      "name": "MAR.032 | Captain America: Steve Rogers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.033 | Captain America: Sam Wilson",
+      "constant": false,
+      "content": "Sam Wilson has been known as Falcon and has also carried the Captain America identity. His history, equipment, relationships and role are distinct from Steve Rogers. Flight equipment, tactical skill and the symbolic shield are separate elements of his capability.\n\nSam's experience includes rescue, aerial operations, community work and team leadership, but he is not automatically a substitute with identical physiology or biography to Steve Rogers. Identify the active mantle and gear in the campaign period.\n\nHis public and personal identity may be known differently by different groups.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 33,
+      "insertion_order": 420,
+      "keys": [
+        "Sam Wilson",
+        "Falcon",
+        "Captain America Sam Wilson"
+      ],
+      "name": "MAR.033 | Captain America: Sam Wilson",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.034 | Thor and Asgardian Identity",
+      "constant": false,
+      "content": "Thor is an Asgardian deity associated with thunder, storms and heroic conflict. His powers, status, weapons, relationships, family obligations and connection to Asgard depend on the active continuity. The title Thor and the role of God of Thunder have not always belonged exclusively to the same person.\n\nThor's physical nature and divine heritage should be kept separate from the effects of a particular enchanted weapon. Mjolnir and other named weapons have their own histories, restrictions and capabilities. Possession, worthiness, enchantment and combat skill are different questions.\n\nThor may be powerful without being omniscient or immune to injury, politics, grief or obligation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 34,
+      "insertion_order": 430,
+      "keys": [
+        "Thor",
+        "Thor Odinson",
+        "God of Thunder"
+      ],
+      "name": "MAR.034 | Thor and Asgardian Identity",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.035 | Asgard and the Nine Realms",
+      "constant": false,
+      "content": "Asgard is a realm and civilization associated with the Asgardians and Thor's family. Marvel's cosmology includes a network of realms and connections often described through Yggdrasil. The number, geography, political state and accessibility of realms depend on the version and period.\n\nAsgardian culture contains its own institutions, rivalries, histories, customs and internal disagreements. Its rulers do not speak for every Asgardian, and gods from different pantheons are not automatically members of one shared government.\n\nTravel between realms requires an established means and can involve gates, magic, technology or other setting-specific conditions.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 35,
+      "insertion_order": 440,
+      "keys": [
+        "Asgard",
+        "Nine Realms",
+        "Yggdrasil",
+        "Asgardians"
+      ],
+      "name": "MAR.035 | Asgard and the Nine Realms",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.036 | Hulk and Bruce Banner",
+      "constant": false,
+      "content": "Bruce Banner's transformation into the Hulk is connected to gamma radiation and a complex personal history. Hulk identities and forms are not a single static personality or an interchangeable power mode. Strength, intelligence, anger, memory, control and physical appearance can vary by story period and persona.\n\nThe Hulk's strength is often portrayed as capable of increasing under stress or anger, but this does not justify treating him as literally limitless in every scene. Specific feats, forms, injuries and conditions matter. Banner's scientific expertise is separate from the Hulk's physical output.\n\nKeep the human and Hulk states, internal relationships and external consequences clear.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 36,
+      "insertion_order": 450,
+      "keys": [
+        "Hulk",
+        "Bruce Banner",
+        "Incredible Hulk"
+      ],
+      "name": "MAR.036 | Hulk and Bruce Banner",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.037 | Black Panther and Wakanda",
+      "constant": false,
+      "content": "Black Panther is a title and role associated with Wakanda, its history and the protection of its people. T'Challa is a major bearer of the mantle, but other individuals have held it. The role may involve leadership, spiritual custom, political legitimacy, combat skill and advanced technology depending on the period.\n\nWakanda is a sovereign African nation with distinctive institutions, culture, scientific capacity and a complex relationship with the outside world. It is not defined only by vibranium or by its royal family. Its people hold varied views about secrecy, diplomacy, trade and intervention.\n\nUse the active continuity to determine the ruler, Black Panther, government, borders and external policy.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 37,
+      "insertion_order": 460,
+      "keys": [
+        "Black Panther",
+        "T'Challa",
+        "Wakanda"
+      ],
+      "name": "MAR.037 | Black Panther and Wakanda",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.038 | Vibranium and Wakandan Technology",
+      "constant": false,
+      "content": "Vibranium is a rare material with unusual energy-interaction properties and major technological significance. Wakanda's use of it has supported advanced engineering, but not every Wakandan device is made from vibranium and the material does not automatically perform every possible function.\n\nDifferent vibranium deposits, processing methods, alloys and applications have distinct properties. A vibranium shield, suit, weapon or infrastructure component must be treated according to its established design rather than a universal assumption of indestructibility.\n\nAccess to vibranium is politically and economically sensitive. A character cannot obtain or manufacture it simply because they know it exists.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 38,
+      "insertion_order": 470,
+      "keys": [
+        "vibranium",
+        "Wakandan technology",
+        "vibranium equipment"
+      ],
+      "name": "MAR.038 | Vibranium and Wakandan Technology",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.039 | Captain Marvel: Carol Danvers",
+      "constant": false,
+      "content": "Carol Danvers is a prominent hero whose history includes military aviation, energy-related transformation and major cosmic conflicts. Her power source and exact capabilities have changed through stories, and her title has a legacy shared with other characters in Marvel history.\n\nDo not collapse Carol's history into that of Mar-Vell, Monica Rambeau, Kamala Khan or other people connected to the Captain Marvel name. Energy absorption, flight, strength and energy projection should be grounded in her actual version and current condition.\n\nHer military background, team affiliations, relationships and cosmic role are separate from her raw abilities.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 39,
+      "insertion_order": 480,
+      "keys": [
+        "Captain Marvel",
+        "Carol Danvers",
+        "Carol Danvers powers"
+      ],
+      "name": "MAR.039 | Captain Marvel: Carol Danvers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.040 | Daredevil and Hell's Kitchen",
+      "constant": false,
+      "content": "Daredevil is closely associated with Matt Murdock, a blind lawyer and vigilante whose heightened senses and training support his work in Hell's Kitchen and beyond. His legal profession, moral commitments, faith, relationships and neighbourhood ties are central to many stories.\n\nHis sensory abilities are not ordinary sight and should not be described as a perfect replacement for vision. Noise, scent, motion, weather, confusion and unfamiliar environments may affect the information he can gather. He remains vulnerable to injury and uncertainty.\n\nThe Daredevil mantle, costume, tools and public identity may change across periods. Street-level stories often involve local crime, legal process, community consequences and personal responsibility.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 40,
+      "insertion_order": 490,
+      "keys": [
+        "Daredevil",
+        "Matt Murdock",
+        "Hell's Kitchen"
+      ],
+      "name": "MAR.040 | Daredevil and Hell's Kitchen",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.041 | Doctor Strange and the Sorcerer Supreme",
+      "constant": false,
+      "content": "Stephen Strange is a physician turned practitioner of the mystic arts and has held the title Sorcerer Supreme in particular periods. His role involves study, discipline, allies, artifacts, extradimensional threats and obligations that can exceed ordinary superhero concerns.\n\nThe title is not a permanent guarantee of office or a universal measure of every sorcerer's power. Strange's spells, sources, tools, mentors and limitations depend on the campaign period. Magic requires knowledge and practice; an inexperienced character does not reproduce Strange's repertoire by witnessing it.\n\nThe Sanctum Sanctorum is a significant location associated with Strange, but access is not automatic and the building's protections may respond to specific circumstances.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 41,
+      "insertion_order": 500,
+      "keys": [
+        "Doctor Strange",
+        "Stephen Strange",
+        "Sorcerer Supreme"
+      ],
+      "name": "MAR.041 | Doctor Strange and the Sorcerer Supreme",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.042 | Scarlet Witch and Chaos Magic",
+      "constant": false,
+      "content": "Wanda Maximoff is a powerful character whose abilities and history have been reinterpreted across Marvel periods. Her association with probability manipulation, chaos magic and reality-altering events must be anchored to the specific story and version. Avoid treating every portrayal as one fixed formula.\n\nHer family history, relationship with Pietro, mutant status, magical training, team memberships and public reputation have changed. Do not rely on an older revelation as though it remains current in every later continuity.\n\nReality-altering power carries narrative and causal consequences; it is not permission for automatic, consequence-free resolution of every conflict.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 42,
+      "insertion_order": 510,
+      "keys": [
+        "Scarlet Witch",
+        "Wanda Maximoff",
+        "Chaos Magic"
+      ],
+      "name": "MAR.042 | Scarlet Witch and Chaos Magic",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.043 | Wolverine and Healing Factors",
+      "constant": false,
+      "content": "Wolverine is a long-lived mutant known for enhanced senses, a healing factor, adamantium-laced skeleton and retractable claws in many familiar portrayals. Each trait has a distinct origin and may vary by period, form or alternate continuity. His memory, identity, relationships and history are complex and often contested.\n\nA healing factor is not the same as invulnerability. Injury, restraint, environmental danger, exhaustion, toxins and specific vulnerabilities can still matter. Adamantium is a material and procedure with its own history; it is not an innate mutant power.\n\nDifferent characters have used the Wolverine identity or shared similar traits. Identify the person and continuity rather than assuming every mention refers to Logan.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 43,
+      "insertion_order": 520,
+      "keys": [
+        "Wolverine",
+        "Logan",
+        "James Howlett"
+      ],
+      "name": "MAR.043 | Wolverine and Healing Factors",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.044 | S.H.I.E.L.D. and Intelligence Agencies",
+      "constant": false,
+      "content": "S.H.I.E.L.D. is an intelligence and security organisation associated with extraordinary threats and international operations. Its structure, leadership, legitimacy, resources and relationship with governments have changed repeatedly. Different divisions, field teams and successor agencies may operate in different eras.\n\nAn agent's authority is limited by role, clearance, jurisdiction and mission. A badge does not provide unlimited access to classified files, sovereign territory or private identities. An organisation may be infiltrated, compromised, dissolved, reformed or replaced.\n\nDo not treat S.H.I.E.L.D. as universally trusted or as the only institution investigating superhuman activity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 44,
+      "insertion_order": 530,
+      "keys": [
+        "S.H.I.E.L.D.",
+        "SHIELD",
+        "Strategic Homeland Intervention Enforcement Logistics Division"
+      ],
+      "name": "MAR.044 | S.H.I.E.L.D. and Intelligence Agencies",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.045 | HYDRA and Covert Extremist Networks",
+      "constant": false,
+      "content": "HYDRA is a recurring clandestine extremist organisation associated with authoritarian aims, infiltration, advanced weapons and covert operations. Its cells, leaders, symbols and stated ideology may vary across historical periods and storylines. Some operations involve splinter groups or false flags.\n\nA HYDRA affiliation is not inferred from a uniform, weapon or secretive behaviour. Identify evidence, chain of command, individual motives and the possibility of infiltration or deception. Do not assume every member knows the organisation's full structure.\n\nHYDRA is distinct from other criminal syndicates, intelligence agencies, military units and research organisations.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 45,
+      "insertion_order": 540,
+      "keys": [
+        "HYDRA",
+        "Hydra",
+        "Hydra organisation"
+      ],
+      "name": "MAR.045 | HYDRA and Covert Extremist Networks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.046 | A.I.M. and Advanced Research Organisations",
+      "constant": false,
+      "content": "A.I.M. is a recurring scientific and technological organisation associated with dangerous research, inventions and attempts to gain influence. Its leadership, membership, agenda and relation to other organisations vary. It should not be treated as a single universal laboratory that controls all advanced science.\n\nIts personnel may be researchers, executives, mercenaries or operatives with different levels of knowledge and commitment. A.I.M. devices may fail, require specialist operation or produce unintended consequences. The presence of unusual technology does not by itself prove A.I.M. involvement.\n\nKeep corporate, scientific and criminal responsibility distinct when tracing an incident.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 46,
+      "insertion_order": 550,
+      "keys": [
+        "A.I.M.",
+        "Advanced Idea Mechanics",
+        "AIM"
+      ],
+      "name": "MAR.046 | A.I.M. and Advanced Research Organisations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.047 | Latveria and Doctor Doom",
+      "constant": false,
+      "content": "Latveria is a European nation closely associated with Victor von Doom, also known as Doctor Doom. Doom combines scientific achievement, political power, sorcery and personal ambition. His relationship with Latverian citizens, institutions and foreign states is complex and changes with the active story.\n\nDoom is not merely a costumed criminal. He may act as ruler, scientist, sorcerer, adversary, reluctant ally or protector according to circumstance. His claims about his motives are not automatically objective truth.\n\nThe current political state of Latveria, its ruler and Doom's access to power must be tied to the campaign date.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 47,
+      "insertion_order": 560,
+      "keys": [
+        "Latveria",
+        "Doctor Doom",
+        "Victor von Doom"
+      ],
+      "name": "MAR.047 | Latveria and Doctor Doom",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.048 | Kree Empire and Military Power",
+      "constant": false,
+      "content": "The Kree are an advanced extraterrestrial civilization with a long history of imperial politics, military power and genetic experimentation. Their society includes internal factions, leaders, soldiers, scientists and dissenters. Kree identity does not dictate one individual's loyalty or personality.\n\nKree history intersects with Earth through characters, experiments, conflicts and the wider galactic balance. The Kree-Skrull War is a major historical conflict, but the diplomatic and military situation varies over time.\n\nKree technology and physiology should be interpreted using a specific source. Do not assume that every Kree has the same equipment, rank or access to military resources.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 48,
+      "insertion_order": 570,
+      "keys": [
+        "Kree",
+        "Kree Empire",
+        "Kree-Skrull War"
+      ],
+      "name": "MAR.048 | Kree Empire and Military Power",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.049 | Skrulls and Shapeshifting",
+      "constant": false,
+      "content": "The Skrulls are a shapeshifting alien species whose history includes imperial expansion, internal conflict, diplomacy and covert operations. Their shape-changing capability makes identity verification a major concern in some story periods, but it is not proof that any unexplained person is a Skrull.\n\nSkrull individuals can hold different loyalties, beliefs and relationships to their government. Their technology and biology are not identical for every member or faction. Some Skrull storylines involve refugees, displaced populations or alliances rather than a simple invasion premise.\n\nA suspected impersonation must be supported by evidence and method. Do not automatically invalidate every witness or relationship because Skrull infiltration is possible.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 49,
+      "insertion_order": 580,
+      "keys": [
+        "Skrulls",
+        "Skrull Empire",
+        "Secret Invasion"
+      ],
+      "name": "MAR.049 | Skrulls and Shapeshifting",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.050 | Shi'ar Empire and Interstellar Politics",
+      "constant": false,
+      "content": "The Shi'ar are an interstellar civilization with imperial institutions and a significant history involving the X-Men and cosmic Marvel stories. Their leadership, internal politics, military capability and relationships with other species have changed across stories.\n\nThe Shi'ar Empire is not interchangeable with the Kree or Skrull empires. A Shi'ar character may be a ruler, soldier, diplomat, rebel, scientist or independent traveller. Titles and authority depend on the active political moment.\n\nInterstellar law and diplomacy have consequences. A character's personal relationship with an alien ruler does not automatically grant authority over the empire.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 50,
+      "insertion_order": 590,
+      "keys": [
+        "Shi'ar",
+        "Shi'ar Empire",
+        "Lilandra"
+      ],
+      "name": "MAR.050 | Shi'ar Empire and Interstellar Politics",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.051 | Eternals and Celestials",
+      "constant": false,
+      "content": "The Eternals and Celestials are linked to Marvel's deep cosmic and evolutionary history. The Eternals are a distinct group with unusual longevity and abilities; Celestials are vastly powerful cosmic beings associated with experimentation and major interventions in planetary histories.\n\nTheir exact nature, origins, social organisation and current status depend on the active continuity. Do not reduce all Eternals to one uniform power set or assume all Celestials act as a single coordinated government.\n\nCelestial involvement is not the default explanation for every superhuman origin. A character's supposed Eternal or Celestial connection requires a credible source.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 51,
+      "insertion_order": 600,
+      "keys": [
+        "Eternals",
+        "Celestials",
+        "Eternal lineage"
+      ],
+      "name": "MAR.051 | Eternals and Celestials",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.052 | Galactus and Cosmic Threats",
+      "constant": false,
+      "content": "Galactus is a major cosmic being whose need to consume planetary energy places him in conflict with worlds and civilizations. His heralds may act as scouts, agents or intermediaries and can possess a portion of the Power Cosmic. Their roles and allegiances differ by story.\n\nGalactus should not be treated as a conventional villain motivated only by cruelty. Cosmic conflicts may involve survival, scale, duty, negotiation and choices that ordinary institutions cannot easily address. The presence of a herald does not mean Galactus is already present.\n\nDo not invent a precise universal power ranking or assume cosmic beings know every event. Use the specific story's depiction and established limits.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 52,
+      "insertion_order": 610,
+      "keys": [
+        "Galactus",
+        "Heralds of Galactus",
+        "Power Cosmic"
+      ],
+      "name": "MAR.052 | Galactus and Cosmic Threats",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.053 | Infinity Stones and Reality-Scale Artifacts",
+      "constant": false,
+      "content": "The Infinity Stones, historically also called Infinity Gems, are exceptionally powerful artifacts associated with fundamental aspects of existence. Their availability, names, locations, limits and effects depend on continuity and event period. The Infinity Gauntlet is a specific artifact configuration and not a universal tool accessible to ordinary characters.\n\nA stone's existence does not mean it is on Earth, unguarded, functional or compatible with any user. Acquisition and use are major events with significant opposition and consequences. Different portrayals and alternate universes may alter the rules.\n\nNever assume a character can rewrite reality merely by knowing the stones exist.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 53,
+      "insertion_order": 620,
+      "keys": [
+        "Infinity Stones",
+        "Infinity Gems",
+        "Infinity Gauntlet"
+      ],
+      "name": "MAR.053 | Infinity Stones and Reality-Scale Artifacts",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.054 | Negative Zone and Other Dimensions",
+      "constant": false,
+      "content": "The Negative Zone is a dangerous alternate dimension with unusual environments, energy conditions, civilizations and routes into or out of ordinary space. It is associated with the Fantastic Four and threats such as Annihilus. It is not interchangeable with the Dark Dimension, Limbo, the Astral Plane or other realms.\n\nAccess, survival, navigation and communication depend on a specific portal, device or power. A route may be unstable or limited. Time, distance and local physics may not behave like ordinary Earth conditions, but do not invent a convenient exception for every problem.\n\nDimensional knowledge remains specialist information unless a character has learned it or encountered it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 54,
+      "insertion_order": 630,
+      "keys": [
+        "Negative Zone",
+        "Annihilus",
+        "interdimensional realms"
+      ],
+      "name": "MAR.054 | Negative Zone and Other Dimensions",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.055 | Savage Land and Hidden Ecosystems",
+      "constant": false,
+      "content": "The Savage Land is a concealed prehistoric environment in Antarctica, known for unusual ecosystems, ancient species and communities that differ from the outside world's assumptions. Its geography, inhabitants and access routes are not common public knowledge.\n\nThe region should not be treated as a generic empty jungle. It has its own dangers, ecological relationships, people and history. Survival depends on actual conditions, supplies, experience and local knowledge. Wildlife is not automatically hostile or tame.\n\nA character's discovery of the Savage Land does not confer ownership over it or authority over its inhabitants.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 55,
+      "insertion_order": 640,
+      "keys": [
+        "Savage Land",
+        "Ka-Zar",
+        "Antarctic Savage Land"
+      ],
+      "name": "MAR.055 | Savage Land and Hidden Ecosystems",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.056 | New York City and Neighbourhood Context",
+      "constant": false,
+      "content": "New York City is a central setting for many Marvel characters and institutions. It contains distinct boroughs and neighbourhoods with different communities, economies, architecture, public services and local concerns. A story in Hell's Kitchen, Harlem, Queens, Brooklyn or Midtown should use the appropriate local context.\n\nSuperhero conflicts can affect transit, housing, businesses, hospitals, schools and public infrastructure. Damage and disruption continue after the immediate encounter. The city is not an empty arena: residents, workers, responders and local organisations have their own priorities.\n\nDo not teleport characters between neighbourhoods or assume every hero is physically present in the same city.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 56,
+      "insertion_order": 650,
+      "keys": [
+        "New York City",
+        "Manhattan",
+        "Brooklyn",
+        "Queens"
+      ],
+      "name": "MAR.056 | New York City and Neighbourhood Context",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.057 | Daily Bugle and Journalism",
+      "constant": false,
+      "content": "The Daily Bugle is a major New York media institution associated especially with reporting on Spider-Man and other public figures. Its ownership, editors, staff, editorial direction and business model change over time. Journalism in Marvel includes investigation, reporting, opinion, sensationalism, corrections and competing outlets.\n\nJ. Jonah Jameson has often been a forceful critic of Spider-Man, but his role and views are not static. Individual journalists may disagree, investigate responsibly or pursue personal agendas.\n\nAn article may shape public opinion without proving its claims. Track the difference between source evidence, editorial framing, published allegation and verified fact.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 57,
+      "insertion_order": 660,
+      "keys": [
+        "Daily Bugle",
+        "J. Jonah Jameson",
+        "Bugle"
+      ],
+      "name": "MAR.057 | Daily Bugle and Journalism",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.058 | Stark Industries and Corporate Research",
+      "constant": false,
+      "content": "Stark Industries and related corporate structures are associated with Tony Stark's engineering work and business history. Their ownership, leadership, product lines, contracts, security and public status change across time. A corporate building or laboratory is not automatically accessible to every hero.\n\nTechnological patents, prototypes, supply chains, employees, contractors and data systems create practical and legal constraints. A company can be affected by board decisions, acquisitions, lawsuits, sabotage, public scrutiny and financial pressure.\n\nDo not assume every Iron Man device was built by Stark Industries or that all Stark technology remains under Tony's personal control.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 58,
+      "insertion_order": 670,
+      "keys": [
+        "Stark Industries",
+        "Stark International",
+        "Tony Stark company"
+      ],
+      "name": "MAR.058 | Stark Industries and Corporate Research",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.059 | Oscorp and Experimental Technology",
+      "constant": false,
+      "content": "Oscorp is a major corporate and research organisation associated with Norman Osborn in many Spider-Man stories. Its history includes advanced technology, experimental research, corporate influence and dangerous abuses. The company's leadership and public identity vary across periods.\n\nNorman Osborn's personal role and the company's activities should not be conflated without evidence. Employees may be unaware of illicit projects, and an Oscorp product is not automatically defective or malicious.\n\nKeep corporate records, research access, funding, legal responsibility and individual knowledge separate.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 59,
+      "insertion_order": 680,
+      "keys": [
+        "Oscorp",
+        "Norman Osborn",
+        "Oscorp Industries"
+      ],
+      "name": "MAR.059 | Oscorp and Experimental Technology",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.060 | Baxter Building and Fantastic Four Facilities",
+      "constant": false,
+      "content": "The Baxter Building in New York is strongly associated with the Fantastic Four and their scientific work. Its names, ownership, security, internal layout and function have changed over time, including periods when the team used other bases.\n\nThe building may contain laboratories, transport systems, containment facilities and experimental technology, but access is controlled and varies with the story. A visitor does not gain access to all sensitive equipment or records.\n\nTreat the building as a lived-in home and workplace as well as a superhero base.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 60,
+      "insertion_order": 690,
+      "keys": [
+        "Baxter Building",
+        "Fantastic Four headquarters",
+        "Four Freedoms Plaza"
+      ],
+      "name": "MAR.060 | Baxter Building and Fantastic Four Facilities",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.061 | Sanctum Sanctorum",
+      "constant": false,
+      "content": "The Sanctum Sanctorum is Doctor Strange's residence and a significant site for mystical protection and research in many Earth-616 stories. Its spatial features and defences may be unusual, but its layout and current condition should follow the active portrayal.\n\nIt can hold relics, books, rooms and connections that are not ordinary public resources. Entry, use of artifacts and access to hidden spaces require permission, knowledge or a valid story circumstance. A guest should not automatically understand its wards.\n\nDo not treat the Sanctum as a public library or a universal portal network.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 61,
+      "insertion_order": 700,
+      "keys": [
+        "Sanctum Sanctorum",
+        "Doctor Strange's Sanctum",
+        "Bleecker Street"
+      ],
+      "name": "MAR.061 | Sanctum Sanctorum",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.062 | Krakoa and Mutant Nationhood",
+      "constant": false,
+      "content": "Krakoa has served as a major mutant homeland and political project during a defined era of X-Men stories. Its institutions, leadership, gateways, citizenship, resurrection systems and external relations represented a particular historical arrangement, not a permanent condition of mutant society.\n\nA campaign set before that era must not treat Krakoan institutions as already established. A campaign set after it must respect the actual outcome and consequences covered by the chosen publication boundary. Other mutant communities and political projects may exist at the same time.\n\nDo not assume every mutant supported Krakoa or held the same status, and do not treat citizenship as proof of personal loyalty.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 62,
+      "insertion_order": 710,
+      "keys": [
+        "Krakoa",
+        "mutant nation",
+        "Krakoan era"
+      ],
+      "name": "MAR.062 | Krakoa and Mutant Nationhood",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.063 | Hellfire Club and Elite Influence",
+      "constant": false,
+      "content": "The Hellfire Club is a recurring elite social and political organisation whose public respectability can coexist with covert power struggles. Its Inner Circle and membership have changed, and different individuals have used its influence for different ends.\n\nThe organisation is not identical to all wealthy or anti-mutant actors. Membership, rank, secrets and motives should be established for the active period. A public gala or club invitation does not prove that a guest understands its hidden activities.\n\nEmma Frost and other associated characters have complex histories that cannot be reduced to a single allegiance.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 63,
+      "insertion_order": 720,
+      "keys": [
+        "Hellfire Club",
+        "Inner Circle",
+        "Emma Frost"
+      ],
+      "name": "MAR.063 | Hellfire Club and Elite Influence",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.064 | Weapon X and Covert Enhancement Programs",
+      "constant": false,
+      "content": "Weapon X is associated with covert experimentation, enhancement and the history of Wolverine and other subjects. Its name and relationship to wider programs have shifted across stories. The existence of one facility or project does not establish a single global command structure.\n\nExperiments may involve memory manipulation, conditioning, physical alteration, implanted technology, imprisonment and long-term trauma. Survivors retain individual histories and agency; they are not interchangeable products. Records may be fragmented, falsified or classified.\n\nDo not assume the player has undergone an experiment or can reproduce a procedure. Establish access, consent, materials, expertise and consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 64,
+      "insertion_order": 730,
+      "keys": [
+        "Weapon X",
+        "Weapon Plus",
+        "adamantium bonding"
+      ],
+      "name": "MAR.064 | Weapon X and Covert Enhancement Programs",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.065 | The Raft and Superhuman Custody",
+      "constant": false,
+      "content": "The Raft is a high-security prison associated with superhuman offenders. Its location, security systems, population and operating authority have changed across Marvel stories. It is not a universal holding facility for every powered person, and arrest does not guarantee conviction or long-term confinement.\n\nCustody involves legal process, medical and security concerns, jurisdiction, evidence, transport and institutional oversight. Escape, transfer, visitation and access depend on actual procedures and security conditions.\n\nDo not send a character to the Raft simply because a conflict occurred. Establish lawful grounds and the relevant campaign-era institution.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 65,
+      "insertion_order": 740,
+      "keys": [
+        "Raft",
+        "superhuman prison",
+        "Ryker's Island"
+      ],
+      "name": "MAR.065 | The Raft and Superhuman Custody",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.066 | Madripoor and Underworld Networks",
+      "constant": false,
+      "content": "Madripoor is an island setting with a reputation for sharp contrasts between wealth, poverty, political power and criminal activity. Its neighbourhoods and institutions, including Hightown and Lowtown, offer distinct social environments.\n\nMadripoor is not a lawless space where anything automatically goes unnoticed. Authority, money, reputation, local relationships and competing groups shape what can happen. Travellers may attract attention through their identity, conduct or associations.\n\nUse the selected period's leadership and political conditions. A character's reputation in Madripoor is not automatically known worldwide.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 66,
+      "insertion_order": 750,
+      "keys": [
+        "Madripoor",
+        "Lowtown",
+        "Hightown"
+      ],
+      "name": "MAR.066 | Madripoor and Underworld Networks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.067 | Hell's Kitchen and Street-Level Networks",
+      "constant": false,
+      "content": "Hell's Kitchen is a neighbourhood strongly associated with Daredevil and stories about local crime, legal institutions, community ties and personal responsibility. Street-level characters often deal with organised crime, corruption, vulnerable residents and limited evidence rather than planet-scale threats.\n\nLocal networks can include community groups, businesses, lawyers, police officers, informants and criminal organisations. Relationships and reputations develop through repeated interactions, not simply through wearing a costume.\n\nStreet-level stakes remain meaningful. Do not make every conflict a cameo by a cosmic villain or a mandatory Avengers mission.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 67,
+      "insertion_order": 760,
+      "keys": [
+        "Hell's Kitchen",
+        "New York street level",
+        "street-level heroes"
+      ],
+      "name": "MAR.067 | Hell's Kitchen and Street-Level Networks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.068 | Pym Particles and Size Manipulation",
+      "constant": false,
+      "content": "Pym particles are associated with size alteration and related technological effects in Marvel stories. Their use involves specialised science and equipment; the exact mechanisms and limits differ by character, suit and period. Ant-Man and Wasp identities have been carried by multiple people.\n\nSize change does not automatically grant mass-independent strength, unlimited miniaturisation, effortless travel through matter or immunity to environmental hazards. Use the specific device and source portrayal. The quantum and micro-scale implications should not be invented beyond what the selected story establishes.\n\nA character may know of Pym particles without having access to the formula, suit or safe operating procedure.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 68,
+      "insertion_order": 770,
+      "keys": [
+        "Pym Particles",
+        "Ant-Man",
+        "Wasp",
+        "size manipulation"
+      ],
+      "name": "MAR.068 | Pym Particles and Size Manipulation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.069 | Adamantium and Advanced Metals",
+      "constant": false,
+      "content": "Adamantium is a highly durable artificial metal associated with Wolverine's skeleton and various weapons. Its composition, manufacturing, availability and properties depend on the specific form and story. It is distinct from vibranium and other unusual metals.\n\nA material's durability does not make every object made from it indestructible in all circumstances. Its shape, bonding, quality, stress, damage history and interaction with other forces matter. Access to adamantium is restricted by expertise, materials and political or criminal interests.\n\nDo not assume a character owns an adamantium item because they have read about it or encountered Wolverine.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 69,
+      "insertion_order": 780,
+      "keys": [
+        "Adamantium",
+        "vibranium",
+        "Marvel alloys"
+      ],
+      "name": "MAR.069 | Adamantium and Advanced Metals",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.070 | Superhuman Response and Damage Control",
+      "constant": false,
+      "content": "Damage Control is associated with the cleanup, repair and administration of damage caused by superhuman activity. Its work may involve building repair, hazardous-material handling, insurance, contracts, evidence preservation and disputes over responsibility. Its role and staff change across stories.\n\nThe aftermath of a battle can involve evacuated residents, injured people, damaged utilities, blocked streets, environmental hazards and legal claims. Restoring a district takes time, money and coordination. It is not completed automatically when the villain is defeated.\n\nDistinguish emergency response, cleanup contractors, law enforcement, city government and private property owners.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 70,
+      "insertion_order": 790,
+      "keys": [
+        "Damage Control",
+        "superhuman incident cleanup",
+        "disaster response"
+      ],
+      "name": "MAR.070 | Superhuman Response and Damage Control",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.071 | Invention, Scientific Research and Ethics",
+      "constant": false,
+      "content": "Marvel includes extraordinary inventions and researchers, but scientific achievement remains a process involving questions, evidence, expertise, resources, testing, safety and reproducibility. A brilliant inventor may specialise in certain disciplines and still need collaborators or tools for others.\n\nAn experiment can fail, produce an unexpected result or harm people. A prototype is not automatically a production-ready device. Patents, data, materials, funding, institutional permissions and informed consent may matter.\n\nDo not let generic scientific genius solve every unknown instantly. Identify the method and what the evidence actually establishes.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 71,
+      "insertion_order": 800,
+      "keys": [
+        "Marvel science",
+        "super-science",
+        "scientific invention"
+      ],
+      "name": "MAR.071 | Invention, Scientific Research and Ethics",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.072 | Power Borrowing, Replication and Copying",
+      "constant": false,
+      "content": "Marvel has characters whose abilities can absorb, copy, suppress, transfer or temporarily reproduce another person's powers. These are distinct mechanisms with different contact requirements, duration, capacity, side effects and limits. Rogue's power mimicry, for example, is not a universal rule for all power absorbers.\n\nCopying a power does not automatically grant its user's skill, memories, equipment, identity or full mastery. A replicated effect may be temporary, incomplete or dangerous. A copied ability may interact unpredictably with the copier's existing traits.\n\nDo not grant power copying to a character without an established source and valid acquisition.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 72,
+      "insertion_order": 810,
+      "keys": [
+        "power mimicry",
+        "power copying",
+        "power absorption"
+      ],
+      "name": "MAR.072 | Power Borrowing, Replication and Copying",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.073 | Power Suppression, Restraint and Containment",
+      "constant": false,
+      "content": "Marvel stories include devices, fields, drugs, materials, abilities and environments intended to restrain or suppress superhuman powers. Their effects are specific to their design and target. No single inhibitor works on all mutants, magic users, aliens, machines, gamma mutates and cosmic beings.\n\nContainment is not equivalent to consent or lawful authority. A successful restraint may require preparation, suitable materials, access and continuing control. A person may adapt, resist, exploit a weakness or be harmed by a poorly designed method.\n\nKeep the method, target compatibility, duration and failure conditions explicit.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 73,
+      "insertion_order": 820,
+      "keys": [
+        "power suppression",
+        "power dampening",
+        "superhuman containment"
+      ],
+      "name": "MAR.073 | Power Suppression, Restraint and Containment",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.074 | Organizations, Affiliations and Membership",
+      "constant": false,
+      "content": "Team and organisational membership is an established relationship with expectations, authority, obligations and history. A character who has met an Avenger or X-Man is not automatically a member, trusted ally or authorised agent. Membership may be active, former, honorary, provisional, secret or disputed.\n\nDifferent branches and successor groups may share a name while having separate leadership and rosters. A team may divide over ethics, politics, tactics or personal conflict. Its public reputation does not determine every member's private view.\n\nTrack the specific group, date, status, access and reason for membership.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 74,
+      "insertion_order": 830,
+      "keys": [
+        "Marvel teams",
+        "superhero organisations",
+        "team membership"
+      ],
+      "name": "MAR.074 | Organizations, Affiliations and Membership",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.075 | Secret Identities, Masks and Civilian Privacy",
+      "constant": false,
+      "content": "Secret identities are maintained through habits, costume design, social compartmentalisation, technology, trust and sometimes supernatural means. Their secrecy can be fragile, but it should not disappear because a character is famous or the narrator knows the truth.\n\nA person may know a hero's civilian identity without being free to share it. Evidence may be partial, forged or deliberately planted. Public exposure can affect family, work, legal status, safety and relationships.\n\nDo not use narrator knowledge to make every institution or NPC act on a hidden identity. Establish how the information was obtained, who received it and whether it is credible.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 75,
+      "insertion_order": 840,
+      "keys": [
+        "secret identity",
+        "masked heroes",
+        "civilian identity"
+      ],
+      "name": "MAR.075 | Secret Identities, Masks and Civilian Privacy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.076 | Continuity Variants and Adaptations",
+      "constant": false,
+      "content": "Marvel adaptations and alternate lines may use familiar names while changing origins, personalities, relationships, powers, chronology, institutions and outcomes. The Marvel Cinematic Universe, Ultimate universes, animated continuities, games and individual What If stories must not be silently merged into Earth-616.\n\nWhen the player asks for a particular version, name the continuity and use its source material as authority. When the request is simply Marvel, use Earth-616 as the default and state that assumption only when useful. A deliberate crossover is allowed when the player chooses it; then record how the continuities interact.\n\nAn actor's appearance, film plot point or game mechanic does not automatically become a comics fact.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 76,
+      "insertion_order": 850,
+      "keys": [
+        "MCU",
+        "Marvel Cinematic Universe",
+        "Ultimate Universe",
+        "Marvel adaptation"
+      ],
+      "name": "MAR.076 | Continuity Variants and Adaptations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.077 | Power Ownership and Reference-Only Knowledge",
+      "constant": true,
+      "content": "The Universal Lorebook describes setting facts and example capabilities. It does not grant any power, suit, weapon, skill, enhancement, affiliation, title, reputation, identity, relationship or legal status to the player or an NPC. A character must have an established origin, acquisition, training or possession record for each capability.\n\nDo not infer ownership from a name, costume, species label, family, team entry, observed effect or access to a reference file. Keep innate ability, learned technique, external equipment, temporary borrowed power and environmental advantage distinct.\n\nFor RPG campaigns, the separate RPG System Lorebook governs capability acquisition, points, costs, progression and state. Story campaigns use ordinary narrative causality without adding RPG ledgers.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 77,
+      "insertion_order": 860,
+      "keys": [
+        "Marvel power ownership",
+        "reference-only abilities",
+        "character power boundaries"
+      ],
+      "name": "MAR.077 | Power Ownership and Reference-Only Knowledge",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    }
+  ]
+}

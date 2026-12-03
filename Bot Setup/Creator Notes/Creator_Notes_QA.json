@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01",
-  "modified_card_count": 7,
-  "unchanged_story_cards": 6,
+  "updated_at": "2026-12-02",
+  "modified_card_count": 10,
+  "unchanged_story_cards": 7,
   "creator_notes": {
     "Genshin Impact": {
       "html_characters": 33196,
@@ -65,13 +65,39 @@
       "images": 0,
       "dividers": 0,
       "internal_revision_labels": 0
+    },
+    "Marvel": {
+      "html_characters": 8347,
+      "plain_characters": 5757,
+      "approximate_words": 810,
+      "section_headings": 11,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0
+    },
+    "Dragon Ball": {
+      "html_characters": 10893,
+      "plain_characters": 7898,
+      "approximate_words": 1124,
+      "section_headings": 13,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0,
+      "embedded_card_html_exact_match": true
     }
   },
-  "source": "Verified directly from the seven RPG Character Card V2 exports and seven standalone HTML sources on 1 December 2026. All seven pairs match exactly, including the WWM card and its standalone HTML.",
+  "source": "Static source read-back on 2 December 2026. Dragon Ball RPG Creator's Notes HTML is checked against the RPG card where that export exists. No live GoonPAI import/runtime test was performed.",
   "card_html_parity": {
-    "checked": 7,
-    "exact_matches": 7,
+    "checked": 9,
+    "exact_matches": 9,
     "failed": 0,
-    "checked_at": "2026-12-01"
+    "checked_at": "2026-12-02"
+  },
+  "story_creator_notes_embedded": {
+    "card_path": "Bots/Marvel/Full bot .json exports/Marvel — Story.json",
+    "html_characters": 8892,
+    "plain_characters": 6359,
+    "section_headings": 10,
+    "storage": "Embedded directly in the Story Character Card V2; no duplicate standalone HTML file."
   }
 }

@@ -17,10 +17,12 @@ Each deployed Character Card V2 bot has one independent, field-by-field manual S
 | My Hero Academia — Story | [My_Hero_Academia_-_Story Studio Setup.md](<My_Hero_Academia_-_Story Studio Setup.md>) |
 | My Hero Academia — RPG | [My_Hero_Academia_-_RPG Studio Setup.md](<My_Hero_Academia_-_RPG Studio Setup.md>) |
 | Where Winds Meet — RPG | [Where_Winds_Meet_-_RPG Studio Setup.md](<Where_Winds_Meet_-_RPG Studio Setup.md>) |
+| Marvel — Story | [Marvel_-_Story Studio Setup.md](<Marvel_-_Story Studio Setup.md>) |
+| Marvel — RPG | [Marvel_-_RPG Studio Setup.md](<Marvel_-_RPG Studio Setup.md>) |
 
 ## Shared configuration rules
 
-- All thirteen bots use Private visibility. Remixing, full-definition display and public Lorebook-entry visibility are OFF.
+- All fifteen bots use Private visibility. Remixing, full-definition display and public Lorebook-entry visibility are OFF.
 - Rating is Safe except Jujutsu Kaisen Story/RPG, which use Mature.
 - All bots use Serif name typography; Creator's Notes retain their existing Georgia/serif HTML.
 - Story bots: Character Sheet OFF; Bonds, Scene/World, People/Cast and Choices ON.
@@ -44,9 +46,30 @@ One CSS theme is shared by every Story and RPG bot within the same franchise. Do
 | Jujutsu Kaisen | `Bots/Jujutsu Kaisen/Chat Theme/JJK.Chat Theme.css` |
 | My Hero Academia | `Bots/My Hero Academia/Chat Theme/MHA.Chat Theme.css` |
 | Where Winds Meet | `Bots/Where Winds Meet/Chat Theme/WWM.Chat Theme.css` |
+| Marvel | `Bots/Marvel/Chat Theme/MAR.Chat Theme.css` |
 
 No third-party background-image binaries are currently packaged in the public theme repositories because redistribution permission was not established. Source-only artwork candidates and credits remain in the master Project Manifest; select visual assets manually only when the source and licence permit.
 
 Generic RPG is a system module rather than a deployed franchise bot. Dandy's World remains a source-only setting and has no Character Card V2 bot or franchise CSS theme in the current deployment set.
 
 These are intended manual setup values. Static repository checks do not verify live GoonPAI Studio state, account permissions or runtime model behaviour.
+
+
+## Dragon Ball
+
+| Bot | Studio setup pack |
+|---|---|
+| Dragon Ball — Story | [Dragon_Ball_-_Story Studio Setup.md](<Dragon_Ball_-_Story Studio Setup.md>) |
+| Dragon Ball — RPG | [Dragon_Ball_-_RPG Studio Setup.md](<Dragon_Ball_-_RPG Studio Setup.md>) |
+
+Shared theme: `Bots/Dragon Ball/Chat Theme/DB.Chat Theme.css`.
+
+
+## Attack on Titan
+
+| Bot | Studio setup pack |
+|---|---|
+| Attack on Titan — Story | [Attack_on_Titan_-_Story Studio Setup.md](<Attack_on_Titan_-_Story Studio Setup.md>) |
+| Attack on Titan — RPG | [Attack_on_Titan_-_RPG Studio Setup.md](<Attack_on_Titan_-_RPG Studio Setup.md>) |
+
+Shared theme: `Bots/Attack on Titan/Chat Theme/AOT.Chat Theme.css`.

@@ -19,10 +19,16 @@ The static checks also enforce MHA-specific consistency: Quirk-only setting boun
 The package checks also validate the full MHA Story and RPG `chara_card_v2` exports, their nine alternate greetings, Lorebook attachment split, trackers, tag policy, and intentionally unassigned card images.
 
 
-The 30 November catalogue contains thirteen Character Card V2 exports and thirteen bot-specific Studio setup packs. WWM RPG receives a dedicated portability/source-split check: 435 embedded entries are marked as 209 Universal plus 226 System entries, while the two source Lorebooks remain separate Studio attachments. Its card prompt is checked against the 28,000-character effective reading window. Static checks do not verify the live Studio attachment state.
+The 2 December catalogue working release contains fifteen Character Card V2 exports (seven Story and eight RPG), fifteen bot-specific Studio setup packs and eight shared franchise chat themes. Marvel Story embeds the 77-entry factual book; Marvel RPG carries a 225-entry portability snapshot (77 Universal + 148 System), while Studio attaches the two source books separately. Eight RPG Creator's Notes HTML/card pairs are synchronized. The full Python release QA script is maintained for local execution; this working-source audit does not claim that it has been run here. WWM RPG receives a dedicated portability/source-split check: 435 embedded entries are marked as 209 Universal plus 226 System entries, while the two source Lorebooks remain separate Studio attachments. Its card prompt is checked against the 28,000-character effective reading window. Static checks do not verify the live Studio attachment state.
 
 ## Nested Lorebook metadata and prompt boundaries
 
 The release QA cross-checks the nested setting/System/standalone Lorebook metadata in `Project Manifest.json` against the source files: paths, entry counts, byte sizes and recorded raw SHA-256 values. It includes the Harry Potter `file_sha256` map and the separate Dandy's World factual Story and RPG System books. Do not combine source Lorebooks or alter their attachment boundaries when repairing metadata.
 
 The reported external-API user-side custom-prompt storage limit is 120,000 characters. The 28,000-character effective reading-window rule applies only to GoonPAI bot-side `data.system_prompt` fields. The effective reading behaviour of the user-side field has not been independently verified. Full user-sided master files are preserved as reference sources; any master exceeding 120,000 characters needs a separate deployment-ready derivative before direct field use.
+
+
+Dragon Ball source candidate adds 101 factual Universal entries and 148 RPG System entries. Ki is distinct from Mana; finite Ki is tracked only where a character's established abilities and rules define a spendable reserve. The Story card should attach only the Universal source, and RPG attaches both separate sources with a 249-entry card portability snapshot. No live imports or runtime tests are claimed.
+
+
+Attack on Titan source candidate adds a factual Universal Lorebook, a 148-entry RPG System, fixed-mode Story/RPG prompts and separate Studio setup packs. Titan inheritance, royal blood, Ackerman traits, Paths access, ODM supplies and military authority remain source-gated; the setting has no universal Mana or Ki. The full Python release QA script is maintained for local execution and not claimed as run here.
