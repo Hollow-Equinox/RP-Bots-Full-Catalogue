@@ -546,6 +546,15 @@ if db_universal_path.exists() and db_system_path.exists():
             check(data.get('name')==db_name, f'{db_name} card name matches')
             check(len(data.get('alternate_greetings',[]))==9 and all(len(str(g))>=1700 for g in data.get('alternate_greetings',[])), f'{db_name} has nine long-form alternate greetings')
             check(all('{{char}}' not in str(g) for g in data.get('alternate_greetings',[])) and '{{char}}' not in data.get('mes_example',''), f'{db_name} has no char placeholders in greetings/examples')
+            db_openings=[data.get('first_mes',''), *data.get('alternate_greetings',[])]
+            check(all(str(g).split('[STATUS',1)[0].rstrip().endswith('?') for g in db_openings), f'{db_name} primary and nine alternate openings end with player-facing questions')
+            check(data.get('mes_example','').rstrip().endswith('?'), f'{db_name} example dialogue ends with a player-facing question')
+            if db_name == 'Dragon Ball — Story':
+                closing_marker='The people nearby have their own reasons for being present'
+                check(data.get('alternate_greetings',[])[0] != data.get('first_mes',''), 'Dragon Ball Story first alternate greeting is distinct from its primary opening')
+            else:
+                closing_marker='The system will track only confirmed identity'
+            check(all(str(g).count(closing_marker)<=1 for g in [*db_openings,data.get('mes_example','')]), f'{db_name} has no duplicated universal closing boilerplate')
             check('tags' not in data and 'description' not in data.get('character_book',{}) and 'goonpai' not in data.get('extensions',{}), f'{db_name} omits Studio-only card fields')
             check(len(data.get('description',''))>=6000 and len(data.get('personality',''))>=600 and len(data.get('scenario',''))>=700 and len(data.get('first_mes',''))>=1800 and len(data.get('mes_example',''))>=1400, f'{db_name} card fields meet length baselines')
             check(len(data.get('creator_notes',''))>=7000 and all(x in data.get('creator_notes','') for x in ('Kimi K3','GLM 5.3','SoundCloud','Georgia')), f'{db_name} Creator Notes are full-length and contain runtime guidance')
@@ -622,6 +631,9 @@ if marvel_universal_path.exists() and marvel_system_path.exists():
             check(len(data.get('alternate_greetings',[]))==9, f'{marvel_name} has exactly nine alternate greetings')
             check(all(len(str(g))>=1700 for g in data.get('alternate_greetings',[])), f'{marvel_name} alternate greetings meet the 1,700-character baseline')
             check(all('{{char}}' not in str(g) for g in data.get('alternate_greetings',[])) and '{{char}}' not in data.get('mes_example',''), f'{marvel_name} does not use char placeholders in greetings or examples')
+            marvel_openings=[data.get('first_mes',''), *data.get('alternate_greetings',[])]
+            check(all(str(g).split('[STATUS',1)[0].rstrip().endswith('?') for g in marvel_openings), f'{marvel_name} primary and nine alternate openings end with player-facing questions')
+            check(data.get('mes_example','').rstrip().endswith('?'), f'{marvel_name} example dialogue ends with a player-facing question')
             check(not any(k.lower() in {'avatar','image','image_url','portrait'} for k in data), f'{marvel_name} avatar remains unassigned in the import')
             check('tags' not in data and 'description' not in data.get('character_book',{}) and 'goonpai' not in data.get('extensions',{}), f'{marvel_name} omits Studio-only payload fields')
             check(len(data.get('description',''))>=6000 and len(data.get('personality',''))>=600 and len(data.get('scenario',''))>=700 and len(data.get('first_mes',''))>=1800 and len(data.get('mes_example',''))>=1400, f'{marvel_name} core V2 character fields meet catalogue length baselines')
