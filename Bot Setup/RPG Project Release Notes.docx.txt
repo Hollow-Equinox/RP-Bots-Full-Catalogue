@@ -1,3 +1,23 @@
+# 3 December 2026 — Attack on Titan source/card integration on the current catalogue candidate
+
+Created a current-baseline AOT work branch from `work/dragon-ball-catalogue` rather than merging the older draft branch with its stale 15-card baseline. Ported the existing AOT Story and RPG behaviour prompts, private user-sided master prompt, 88-entry Universal Lorebook and 148-entry RPG System Lorebook. The Story Character Card V2 export was registered on the current candidate and its duplicated closing boilerplate was removed from the primary greeting.
+
+Created the missing `Attack on Titan — RPG` Character Card V2 export as an always-on RPG, distinct from conventional Story Mode. Its embedded 236-entry Character Book is a portability snapshot of 88 Universal + 148 RPG System entries; Studio attaches the two source books separately. The card embeds the full 8,009-character RPG behaviour prompt, has a full-length description, scenario and Creator's Notes, and includes a four-part Section 20 status footer in its primary and nine alternate openings. Each RPG opening carries the required `[STATUS — STANDARD MODE]` marker and ends its narrative portion with a player-facing question before the footer.
+
+Expanded the AOT Story primary greeting to the full-length opening standard without repeating the previous boilerplate. All nine Story alternate greetings remain distinct and question-led. The Story card embeds only the 88 factual Universal entries and its prompt excludes RPG mechanics.
+
+Created the two manual Studio setup packs:
+- `Bot Setup/Attack_on_Titan_-_Story Studio Setup.md`
+- `Bot Setup/Attack_on_Titan_-_RPG Studio Setup.md`
+
+Created `Bot Setup/Creator Notes/Attack on Titan RPG.html`; it exactly matches the RPG card's styled Creator's Notes field and includes Kimi K3 / GLM 5.3 runtime recommendations, SoundCloud-only theme-song guidance and Georgia serif presentation. Both setup packs record manual settings and separate attachments; static source work does not claim the platform has applied them.
+
+The AOT user-sided RPG master remains private and separate from the bot-side prompt/card. The public RPG card and Lorebooks contain no player-only starting grant. The AOT RPG System preserves the setting boundary: standard AOT has no universal Mana or Ki; Titan powers, ancestry, rank, equipment and authority are source-gated rather than generic progression rewards.
+
+AOT is added to the deployed candidate inventory as card 19 (nine Story, ten RPG), setup pack 19, but no AOT chat theme is created. The candidate still has seven shared franchise themes; all chat-theme work remains deferred until the final theme phase. This work is on `work/attack-on-titan-catalogue-v2`, based on the latest 17-card Marvel/Dragon Ball candidate; it is not merged into `main`. No live import, Studio configuration test, API-key permission test or runtime-model playtest was performed.
+
+---
+
 # 3 December 2026 — Marvel and Dragon Ball character coverage expansion (round 2)
 
 Expanded the Marvel factual Universal Lorebook from 87 to 97 entries. Added dedicated entries for Cyclops, Jean Grey/Phoenix, Storm, Professor X, Nightcrawler, Rogue, Gambit, Green Goblin, Doctor Octopus and Kingpin. These entries distinguish Jean Grey from the Phoenix Force, preserve the period-specific status of X-Men leaders and relationships, distinguish mantle holders, and keep technological equipment separate from innate powers.
