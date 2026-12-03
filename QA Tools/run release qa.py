@@ -42,7 +42,7 @@ for p in sorted(ROOT.rglob('*.json')):
     check(len(set(ids))==len(ids), f'Unique IDs: {p.name}')
     check(len(names)==len(data) and all(names), f'Names present: {p.name}')
     check(len(set(names))==len(names), f'Unique names: {p.name}')
-    name_pattern=re.compile(r'^(?:Ge|GI|HP|HBR|DW|MHA|JJK|MAR|DB)\.\d{3} \| .+$')
+    name_pattern=re.compile(r'^(?:Ge|GI|HP|HBR|DW|MHA|JJK|MAR|DB|AOT)\.\d{3} \| .+$')
     check(all(name_pattern.match(name or '') for name in names), f'Prefix.### entry naming: {p.name}')
     for x in data:
         if not isinstance(x,dict): continue
