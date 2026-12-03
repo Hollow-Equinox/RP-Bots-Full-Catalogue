@@ -214,7 +214,6 @@
       "story_rpg_universal_parity": true,
       "rpg_system_unchanged": true
     },
-    "all_17_cards_json_parsed": true,
     "dragon_ball": {
       "all_required_paths_present": true,
       "universal_entries": 121,
@@ -307,7 +306,8 @@
       "rpg_description_chars": 8813,
       "rpg_scenario_chars": 933,
       "rpg_creator_notes_chars": 12526
-    }
+    },
+    "all_19_cards_json_parsed": true
   },
   "franchise_themes": {
     "total": 7,
@@ -390,12 +390,12 @@
     "reason": "Dragon Ball franchise added after Marvel, targeting 17 Character Card V2 exports, 17 Studio packs and seven shared franchise themes."
   },
   "lorebook_metadata_integrity": {
-    "source_json_files": 22,
+    "source_json_files": 24,
     "parsed_successfully": true,
-    "total_entry_copies_across_source_and_standalone_files": 5208,
+    "total_entry_copies_across_source_and_standalone_files": 5444,
     "unique_entry_names_in_every_file": true,
     "duplicate_ids_found": 0,
-    "inventory_byte_sizes_match": 22,
+    "inventory_byte_sizes_match": 24,
     "dandy_world": {
       "story_entries": 157,
       "system_entries": 146,
@@ -431,6 +431,17 @@
       "unique_entry_names_and_ids": true,
       "continuity_boundaries_preserved": true,
       "public_private_profile_leaks": 0
+    },
+    "attack_on_titan": {
+      "universal_entries": 88,
+      "rpg_system_entries": 148,
+      "story_card_snapshot": 88,
+      "rpg_card_snapshot": 236,
+      "unique_entry_names_and_ids": true,
+      "all_enabled": true,
+      "source_markers_preserved": true,
+      "private_user_side_prompt_separate": true,
+      "no_universal_mana_or_ki": true
     }
   },
   "genshin_version_7_2_review": {
