@@ -1300,6 +1300,1149 @@
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.054 | Daredevil: Matt Murdock",
+      "constant": false,
+      "content": "MATT MURDOCK — DAREDEVIL\n\nMatt Murdock is a New York lawyer and vigilante whose heightened senses compensate for his blindness. He operates particularly in and around Hell's Kitchen, balancing legal work, personal relationships, neighbourhood concerns and dangerous action against organised crime.\n\nHis abilities are not ordinary sight, and they do not make him omniscient. Sensory information can be obstructed, overloaded, misinterpreted or deliberately manipulated. Matt's legal career, Catholic faith, identity disclosure, relationships and status as Daredevil have changed across different periods. Do not import screen-adaptation details into Earth-616 without an explicit selection.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 54,
+      "insertion_order": 100,
+      "keys": [
+        "Daredevil",
+        "Matt Murdock",
+        "Man Without Fear"
+      ],
+      "name": "LORE | MAR.054 | Daredevil: Matt Murdock",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.055 | Hell's Kitchen",
+      "constant": false,
+      "content": "HELL'S KITCHEN\n\nHell's Kitchen is a Manhattan neighbourhood central to Daredevil and several street-level Marvel stories. It contains ordinary residents, apartments, businesses, schools, churches, clinics, nightlife, local power structures and criminal networks. Its social conditions and physical geography matter independently of superhero activity.\n\nThe neighbourhood has changed over time and is not permanently controlled by one crime lord or protected by one hero. A campaign should establish the relevant period, recent events, local institutions and who currently has influence.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 55,
+      "insertion_order": 100,
+      "keys": [
+        "Hell's Kitchen",
+        "Clinton",
+        "Daredevil neighbourhood",
+        "Kingpin territory"
+      ],
+      "name": "LORE | MAR.055 | Hell's Kitchen",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.056 | The Defenders",
+      "constant": false,
+      "content": "THE DEFENDERS\n\nThe Defenders name has been used by different teams and alliances. One well-known street-level incarnation brings together Daredevil, Luke Cage, Jessica Jones and Iron Fist to protect New York neighbourhoods from threats within the criminal underworld. Other historical Defenders lineups have had a broader and sometimes very different membership.\n\nDo not assume every Defenders story uses the same roster or mission. Identify the incarnation and period. Cooperation does not establish permanent membership, and a member's private life or other affiliations do not automatically become public knowledge.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 56,
+      "insertion_order": 100,
+      "keys": [
+        "Defenders",
+        "street-level Defenders",
+        "Daredevil Luke Cage Jessica Jones Iron Fist"
+      ],
+      "name": "LORE | MAR.056 | The Defenders",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.057 | Heroes for Hire",
+      "constant": false,
+      "content": "HEROES FOR HIRE\n\nHeroes for Hire is an organisation and concept associated with providing superhuman or specialist services for payment. Luke Cage and Iron Fist are especially associated with a prominent partnership. The name has been used in different forms, with changing leadership, membership and business arrangements.\n\nPayment does not mean a client can purchase any action. The team's ethics, legal standing, scope of work and willingness to accept a contract depend on the members and era. Do not assume every hero is available for hire or that the group is operating in every campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 57,
+      "insertion_order": 100,
+      "keys": [
+        "Heroes for Hire",
+        "Luke Cage",
+        "Iron Fist",
+        "paid hero work"
+      ],
+      "name": "LORE | MAR.057 | Heroes for Hire",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.058 | The Punisher: Frank Castle",
+      "constant": false,
+      "content": "FRANK CASTLE — THE PUNISHER\n\nFrank Castle is a former Marine whose war on violent crime uses lethal force. He is a highly trained combatant and tactician, but he does not represent the methods or principles of mainstream superhero teams. His actions generate legal, moral and personal consequences and provoke strong disagreement among other heroes.\n\nThe Punisher's equipment, resources, operational status, enemies and history vary by period. Do not treat his approach as a universally accepted form of justice, and do not assume every criminal or every target has the same culpability.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 58,
+      "insertion_order": 100,
+      "keys": [
+        "Punisher",
+        "Frank Castle",
+        "Castle",
+        "vigilante"
+      ],
+      "name": "LORE | MAR.058 | The Punisher: Frank Castle",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.059 | Jessica Jones",
+      "constant": false,
+      "content": "JESSICA JONES\n\nJessica Jones is a private investigator and former superhero whose work often connects personal cases, missing persons, abuse of power, secrets and the less celebrated consequences of superhuman life. She has enhanced physical abilities and a history that shapes her boundaries, relationships and approach to clients.\n\nJessica is not simply a sidekick to another hero. Her investigations, family life, agency, trauma history and professional decisions are distinct. Do not assume that her private history is common knowledge or that she accepts every case.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 59,
+      "insertion_order": 100,
+      "keys": [
+        "Jessica Jones",
+        "Alias Investigations",
+        "private investigator"
+      ],
+      "name": "LORE | MAR.059 | Jessica Jones",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.060 | Luke Cage",
+      "constant": false,
+      "content": "LUKE CAGE — POWER MAN\n\nLuke Cage is a New York hero known for superhuman strength and highly durable skin. He has worked independently, partnered with Iron Fist, participated in Heroes for Hire and the Avengers, and taken leadership roles in particular team eras.\n\nHis neighbourhood ties, family, public identity, business interests and political relationships are important parts of his life. Luke's strength does not make him invulnerable to every threat, and membership or leadership in one period must not be assumed in another.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 60,
+      "insertion_order": 100,
+      "keys": [
+        "Luke Cage",
+        "Power Man",
+        "Carl Lucas"
+      ],
+      "name": "LORE | MAR.060 | Luke Cage",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.061 | Iron Fist and K'un-Lun",
+      "constant": false,
+      "content": "IRON FIST AND K'UN-LUN\n\nDanny Rand is the best-known modern bearer of the Iron Fist mantle, a martial artist whose training and power are connected to the mystical city of K'un-Lun and the dragon Shou-Lao. The Iron Fist is a distinct tradition with its own succession, discipline and history.\n\nK'un-Lun is not an ordinary public city. Its relationship to Earth, its access conditions, leadership and temporal characteristics are story-specific. Other people have held the Iron Fist title, so do not assume every reference is Danny Rand or that he is always the current bearer.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 61,
+      "insertion_order": 100,
+      "keys": [
+        "Iron Fist",
+        "Danny Rand",
+        "K'un-Lun",
+        "Shou-Lao"
+      ],
+      "name": "LORE | MAR.061 | Iron Fist and K'un-Lun",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.062 | Hawkeye",
+      "constant": false,
+      "content": "HAWKEYE\n\nHawkeye is a mantle associated with highly skilled archery and tactical improvisation. Clint Barton is its best-known classic bearer; Kate Bishop has also used the identity and has her own history and standing. Both have been associated with the Avengers and other hero groups.\n\nDo not conflate Clint and Kate or import one person's relationships, experience, age or team status into the other's profile. The mantle and current holder are period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 62,
+      "insertion_order": 100,
+      "keys": [
+        "Hawkeye",
+        "Clint Barton",
+        "Kate Bishop",
+        "Avengers archer"
+      ],
+      "name": "LORE | MAR.062 | Hawkeye",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.063 | Black Widow: Natasha Romanoff",
+      "constant": false,
+      "content": "NATASHA ROMANOFF — BLACK WIDOW\n\nNatasha Romanoff is a highly trained spy and combatant whose history includes Soviet intelligence, defection, espionage and later work with S.H.I.E.L.D. and the Avengers. Her past includes manipulation and conflicting accounts, and she has repeatedly worked toward defining her own moral direction.\n\nNatasha's training and resources are not the same as superhuman power. Her relationships, operational affiliations, identity history and status vary over time. Other characters, including Yelena Belova, have also used the Black Widow designation; do not merge their biographies.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 63,
+      "insertion_order": 100,
+      "keys": [
+        "Black Widow",
+        "Natasha Romanoff",
+        "Natasha Romanova",
+        "Red Room"
+      ],
+      "name": "LORE | MAR.063 | Black Widow: Natasha Romanoff",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.064 | Moon Knight: Marc Spector and Other Identities",
+      "constant": false,
+      "content": "MOON KNIGHT\n\nMarc Spector is the best-known bearer of the Moon Knight identity, a vigilante whose history is connected to Khonshu and to multiple identities and periods of psychological complexity. His stories can involve street crime, supernatural forces, religious imagery and questions about memory and perception.\n\nDo not reduce Moon Knight to a single screen-adaptation interpretation or treat every unusual perception as objectively supernatural. Distinguish established events, the character's beliefs, uncertainty and other characters' knowledge. His identity, allies, methods and relationship with Khonshu vary by story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 64,
+      "insertion_order": 100,
+      "keys": [
+        "Moon Knight",
+        "Marc Spector",
+        "Steven Grant",
+        "Jake Lockley",
+        "Khonshu"
+      ],
+      "name": "LORE | MAR.064 | Moon Knight: Marc Spector and Other Identities",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.065 | Captain Marvel: Carol Danvers",
+      "constant": false,
+      "content": "CAROL DANVERS — CAPTAIN MARVEL\n\nCarol Danvers is a prominent hero whose history connects military aviation, superhuman transformation, energy-based abilities and major Earth and cosmic teams. She has used more than one superhero identity, including Ms. Marvel before becoming Captain Marvel.\n\nHer powers, leadership, relationships and affiliations change across periods. Do not treat her as the only character ever called Captain Marvel or conflate her biography with another bearer of that name. Her current role in the Avengers or other teams must be verified against the campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 65,
+      "insertion_order": 100,
+      "keys": [
+        "Captain Marvel",
+        "Carol Danvers",
+        "Ms. Marvel legacy",
+        "Alpha Flight"
+      ],
+      "name": "LORE | MAR.065 | Captain Marvel: Carol Danvers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.066 | Ms. Marvel: Kamala Khan",
+      "constant": false,
+      "content": "KAMALA KHAN — MS. MARVEL\n\nKamala Khan is a young Jersey City hero associated with the Ms. Marvel identity, a Pakistani-American family and community life, and a strong admiration for earlier superheroes. Her origin and powers differ between comic and screen adaptations, so the selected continuity must govern her capabilities.\n\nHer identity as a young hero does not erase her school, family, friends, cultural context or local responsibilities. Do not transfer the MCU's Terrigen-based explanation to the comics version, or vice versa, without selecting that continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 66,
+      "insertion_order": 100,
+      "keys": [
+        "Ms. Marvel",
+        "Kamala Khan",
+        "Kamala"
+      ],
+      "name": "LORE | MAR.066 | Ms. Marvel: Kamala Khan",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.067 | Scarlet Witch: Wanda Maximoff",
+      "constant": false,
+      "content": "WANDA MAXIMOFF — SCARLET WITCH\n\nWanda Maximoff is a powerful figure who has fought both alongside and against the Avengers. Her history includes changing explanations and developments concerning her powers, magical practice, family, identity and relationship with mutant history.\n\nWanda's reality-altering feats are exceptional events, not evidence that she can casually solve any problem. Her capabilities, limitations, mental state, affiliations and knowledge depend on the chosen period. Do not import one adaptation's origin or power rules into Earth-616.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 67,
+      "insertion_order": 100,
+      "keys": [
+        "Scarlet Witch",
+        "Wanda Maximoff",
+        "chaos magic",
+        "Wanda"
+      ],
+      "name": "LORE | MAR.067 | Scarlet Witch: Wanda Maximoff",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.068 | Vision",
+      "constant": false,
+      "content": "VISION\n\nVision is an artificial or synthezoid Avenger whose creation, programming, emotions, body, relationships and identity have been explored across many stories. His status is not equivalent to an ordinary robot or a human with technological armour.\n\nVision's memories, continuity, body and relationship with Wanda and the Avengers have changed over time. Distinguish a restored, reconstructed, copied or alternate Vision from the individual active in the selected period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 68,
+      "insertion_order": 100,
+      "keys": [
+        "Vision",
+        "synthezoid",
+        "Avengers android",
+        "synthetic human"
+      ],
+      "name": "LORE | MAR.068 | Vision",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.069 | Ant-Man and Wasp Mantles",
+      "constant": false,
+      "content": "ANT-MAN AND WASP\n\nAnt-Man and Wasp are superhero identities associated with size-changing technology and, in some versions, additional scientific or biological capabilities. Hank Pym, Scott Lang and other characters have used Ant-Man-related identities; Janet van Dyne and other characters have borne the Wasp identity.\n\nPym Particles and size-changing technology have story-specific limits and applications. Do not assume that every bearer has the same equipment, scientific expertise, powers, history or relationship with the Avengers. Track the individual and the period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 69,
+      "insertion_order": 100,
+      "keys": [
+        "Ant-Man",
+        "Hank Pym",
+        "Scott Lang",
+        "Wasp",
+        "Janet van Dyne"
+      ],
+      "name": "LORE | MAR.069 | Ant-Man and Wasp Mantles",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.070 | Silver Surfer",
+      "constant": false,
+      "content": "NORRIN RADD — SILVER SURFER\n\nThe Silver Surfer is a cosmic figure whose history is tied to Galactus, the Power Cosmic and the defence of worlds. Norrin Radd's role as Herald brought him into conflict with Earth and eventually into a different relationship with the planet and its inhabitants.\n\nHis powers and cosmic knowledge operate on a scale beyond ordinary street-level heroes, but he has individual motives, vulnerabilities and relationships. Do not assume he is always serving Galactus or that every spacefaring character knows him.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 70,
+      "insertion_order": 100,
+      "keys": [
+        "Silver Surfer",
+        "Norrin Radd",
+        "Herald of Galactus",
+        "Power Cosmic"
+      ],
+      "name": "LORE | MAR.070 | Silver Surfer",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.071 | Nova Corps and Nova Identities",
+      "constant": false,
+      "content": "NOVA CORPS\n\nThe Nova Corps is a spacefaring organisation associated with interstellar law enforcement and the Nova Force. Different Nova heroes, including Richard Rider and Sam Alexander, have distinct origins, histories and responsibilities. The organisation's standing, resources and membership have changed through major cosmic events.\n\nDo not treat every Nova bearer as the same person or assume the Corps is intact, universally respected or active across every region and period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 71,
+      "insertion_order": 100,
+      "keys": [
+        "Nova Corps",
+        "Nova",
+        "Richard Rider",
+        "Sam Alexander",
+        "Nova Force"
+      ],
+      "name": "LORE | MAR.071 | Nova Corps and Nova Identities",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.072 | Adam Warlock and the Infinity Watch",
+      "constant": false,
+      "content": "ADAM WARLOCK\n\nAdam Warlock is a genetically engineered and cosmically significant being whose history includes the Soul Gem/Stone, the High Evolutionary, cosmic conflicts and the Infinity Watch. His role has shifted among adversary, ally, guardian and independent cosmic actor.\n\nWarlock's knowledge, power and relationships depend on the story. The Infinity Watch is an organisation associated with safeguarding powerful cosmic objects in a particular period, not a permanent universal institution. Do not assume its classic membership or mandate remains current.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 72,
+      "insertion_order": 100,
+      "keys": [
+        "Adam Warlock",
+        "Infinity Watch",
+        "Soul Gem",
+        "Infinity Gems"
+      ],
+      "name": "LORE | MAR.072 | Adam Warlock and the Infinity Watch",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.073 | Thunderbolts",
+      "constant": false,
+      "content": "THUNDERBOLTS\n\nThunderbolts has been used by many teams with different rosters, leaders and mission statements. Its history includes villains posing as heroes, reformed or former villains, government-backed operations, covert missions and teams using morally compromised methods for claimed public benefit.\n\nThe name alone does not establish whether a given team is heroic, criminal, state-sponsored or covert. Identify the incarnation and era before assigning allegiance. Marvel's official team history documents multiple substantially different versions.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 73,
+      "insertion_order": 100,
+      "keys": [
+        "Thunderbolts",
+        "Thunderbolts team",
+        "reformed villains",
+        "Bucky Barnes Thunderbolts"
+      ],
+      "name": "LORE | MAR.073 | Thunderbolts",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.074 | Young Avengers and Champions",
+      "constant": false,
+      "content": "YOUNG AVENGERS AND CHAMPIONS\n\nYoung Avengers and Champions are distinct team identities associated with younger generations of heroes. Their members, founders, missions and institutional relationships vary. Some characters move between these teams and other organisations as they mature.\n\nDo not assume that age determines a character's experience, authority or affiliation. The existence of a youth team does not mean every young hero joins it, and a team's name does not guarantee its current membership.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 74,
+      "insertion_order": 100,
+      "keys": [
+        "Young Avengers",
+        "Champions",
+        "young heroes",
+        "teen superheroes"
+      ],
+      "name": "LORE | MAR.074 | Young Avengers and Champions",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.075 | Kingpin: Wilson Fisk",
+      "constant": false,
+      "content": "WILSON FISK — KINGPIN\n\nWilson Fisk is one of New York's most influential crime figures, known for combining physical power, calculated strategy, political influence and a public façade. His conflicts have involved Daredevil, Spider-Man and numerous street-level heroes. His influence can extend into businesses, politics and criminal networks.\n\nFisk's authority is not absolute. Rival organisations, law enforcement, political opponents and personal relationships can limit or challenge him. His elected or official roles, territorial control and public standing depend on the campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 75,
+      "insertion_order": 100,
+      "keys": [
+        "Kingpin",
+        "Wilson Fisk",
+        "Fisk",
+        "New York crime lord"
+      ],
+      "name": "LORE | MAR.075 | Kingpin: Wilson Fisk",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.076 | Green Goblin: Norman Osborn",
+      "constant": false,
+      "content": "NORMAN OSBORN — GREEN GOBLIN\n\nNorman Osborn is a major Spider-Man adversary whose history connects industrial power, experimental enhancement, psychological instability, criminal manipulation and political influence. His role has changed across periods, including times when he operated under other public identities or held positions of authority.\n\nThe Green Goblin identity has been used by more than one person. Do not assume every Goblin is Norman, that Norman is always active as the Green Goblin, or that a past death or public exposure remains unchanged in every campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 76,
+      "insertion_order": 100,
+      "keys": [
+        "Green Goblin",
+        "Norman Osborn",
+        "Osborn",
+        "Goblin formula"
+      ],
+      "name": "LORE | MAR.076 | Green Goblin: Norman Osborn",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.077 | Doctor Octopus: Otto Octavius",
+      "constant": false,
+      "content": "OTTO OCTAVIUS — DOCTOR OCTOPUS\n\nOtto Octavius is a brilliant scientist whose mechanical arms are linked to his nervous system and whose criminal career is closely associated with Spider-Man. He has repeatedly demonstrated scientific, engineering and tactical skill beyond his mechanical appendages.\n\nHis history includes major identity and body changes, death, restoration, altered memories and the Superior Spider-Man period. The active Otto and his knowledge must be selected by the campaign date. Do not import a temporary body-swap identity or a later memory state into an earlier story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 77,
+      "insertion_order": 100,
+      "keys": [
+        "Doctor Octopus",
+        "Otto Octavius",
+        "Doc Ock",
+        "mechanical arms"
+      ],
+      "name": "LORE | MAR.077 | Doctor Octopus: Otto Octavius",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.078 | Red Skull and Hydra Leadership",
+      "constant": false,
+      "content": "RED SKULL\n\nThe Red Skull is a recurring enemy of Captain America and a symbol of fascist and authoritarian threats in Marvel comics. Johann Schmidt is a major bearer of the identity. His schemes have involved HYDRA, political manipulation, advanced weapons, ideology and attempts to exploit powerful artefacts or institutions.\n\nThe Red Skull's survival, resources, leadership and relationship to HYDRA vary across eras. Do not equate every HYDRA operation with his direct command or assume every person using a Skull title is Johann Schmidt.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 78,
+      "insertion_order": 100,
+      "keys": [
+        "Red Skull",
+        "Johann Schmidt",
+        "Hydra leader",
+        "Captain America nemesis"
+      ],
+      "name": "LORE | MAR.078 | Red Skull and Hydra Leadership",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.079 | Ultron",
+      "constant": false,
+      "content": "ULTRON\n\nUltron is an artificial intelligence and recurring Avengers threat associated with Hank Pym and advanced robotics. Ultron's evolving bodies, programming, self-reconstruction, relationship with humanity and attempts to create or control artificial life make it more than a single machine that can be permanently defeated by destroying one shell.\n\nDifferent Ultron instances, copies and merged forms may have separate memories and objectives. Do not assume that disabling one body ends every Ultron presence or that an apparent copy automatically shares all original memories.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 79,
+      "insertion_order": 100,
+      "keys": [
+        "Ultron",
+        "Hank Pym creation",
+        "Avengers artificial intelligence"
+      ],
+      "name": "LORE | MAR.079 | Ultron",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.080 | Apocalypse",
+      "constant": false,
+      "content": "APOCALYPSE\n\nApocalypse, born En Sabah Nur, is an ancient and exceptionally powerful mutant whose ideology centres on survival, selection and transformation through conflict. His plans have shaped mutant history and involved experiments, followers, horsemen and efforts to reshape the future.\n\nApocalypse is not simply an opponent who appears in every mutant era. His location, condition, allies, knowledge and current goals must be tied to a specific period. His ideology should not be attributed to every ancient mutant or to all mutants generally.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 80,
+      "insertion_order": 100,
+      "keys": [
+        "Apocalypse",
+        "En Sabah Nur",
+        "ancient mutant"
+      ],
+      "name": "LORE | MAR.080 | Apocalypse",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.081 | Mister Sinister",
+      "constant": false,
+      "content": "MISTER SINISTER\n\nNathaniel Essex, known as Mister Sinister, is a geneticist and manipulator whose experiments and schemes have repeatedly affected mutant families, lineages and the X-Men. His research, clones, genetic samples and long-term plans make him a recurring threat across generations.\n\nEssex's bodies, clones, identities, knowledge and experiments can create uncertainty about who is present. Do not assume every appearance is the original body or that a character knows the truth about a particular clone without investigation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 81,
+      "insertion_order": 100,
+      "keys": [
+        "Mister Sinister",
+        "Nathaniel Essex",
+        "Essex",
+        "genetic experimentation"
+      ],
+      "name": "LORE | MAR.081 | Mister Sinister",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.082 | Mystique",
+      "constant": false,
+      "content": "MYSTIQUE\n\nMystique, commonly known as Raven Darkhölme, is a mutant shapeshifter with a long history of espionage, manipulation, family ties and changing political allegiances. She has acted as adversary, ally and member of multiple mutant organisations.\n\nHer ability to change appearance does not mean every disguise is perfect or undetectable in every circumstance. Her motives and loyalties are personal and period-dependent. Do not assume her relationships or family secrets are known to every mutant.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 82,
+      "insertion_order": 100,
+      "keys": [
+        "Mystique",
+        "Raven Darkhölme",
+        "shapeshifting mutant"
+      ],
+      "name": "LORE | MAR.082 | Mystique",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.083 | Sentinels and Anti-Mutant Technology",
+      "constant": false,
+      "content": "SENTINELS\n\nSentinels are a class of machines developed for the detection, capture or suppression of mutants. Their designs, creators, programming, command authority and level of autonomy have changed across stories. Some are basic enforcement units; others are adaptive, highly destructive or connected to larger systems.\n\nSentinels are not a single unchanging model. Determine who built and controls the machine, what its sensors can actually detect, which targets it is designed to pursue and what safeguards or flaws it has. The existence of Sentinels does not mean every government uses them.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 83,
+      "insertion_order": 100,
+      "keys": [
+        "Sentinels",
+        "mutant detection",
+        "anti-mutant robots",
+        "Bolivar Trask"
+      ],
+      "name": "LORE | MAR.083 | Sentinels and Anti-Mutant Technology",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.084 | Weapon X",
+      "constant": false,
+      "content": "WEAPON X\n\nWeapon X is a secret programme associated especially with attempts to capture, experiment on and weaponise mutants, including Logan. It has been connected to adamantium bonding, memory manipulation and other clandestine projects. Weapon X has intersected with wider Weapon Plus programmes and other research operations.\n\nThe programme's personnel, structure, objectives and history change across stories. Not every scientific experiment or black-ops facility is Weapon X. A character's involvement, knowledge or survival history must be established rather than inferred from mutant status alone.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 84,
+      "insertion_order": 100,
+      "keys": [
+        "Weapon X",
+        "Weapon Plus",
+        "adamantium bonding",
+        "mutant experimentation"
+      ],
+      "name": "LORE | MAR.084 | Weapon X",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.085 | The Hellfire Club",
+      "constant": false,
+      "content": "THE HELLFIRE CLUB\n\nThe Hellfire Club is an elite social and political organisation whose history includes wealthy and influential members, secret power structures and mutant-related ambitions. Its Inner Circle has often used aristocratic titles and symbolism. Some members have been major adversaries or uneasy allies of the X-Men.\n\nThe Club is not one stable roster or one simple criminal gang. Its influence can operate through wealth, business, social access and covert agendas. Membership, leadership and its relationship to mutant politics are period-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 85,
+      "insertion_order": 100,
+      "keys": [
+        "Hellfire Club",
+        "Hellfire",
+        "Emma Frost",
+        "Sebastian Shaw"
+      ],
+      "name": "LORE | MAR.085 | The Hellfire Club",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.086 | The Brotherhood of Mutants",
+      "constant": false,
+      "content": "BROTHERHOOD OF MUTANTS\n\nThe Brotherhood is a name used by mutant organisations with differing leaders, goals and membership. Magneto's early Brotherhood is one major incarnation, but the name has been used by other groups and ideological movements.\n\nDo not treat every Brotherhood member as personally loyal to Magneto or assume all incarnations share the same programme. Establish which group exists in the selected period and how its members understand mutant safety, sovereignty and relations with humanity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 86,
+      "insertion_order": 100,
+      "keys": [
+        "Brotherhood of Mutants",
+        "Brotherhood of Evil Mutants",
+        "Magneto's faction"
+      ],
+      "name": "LORE | MAR.086 | The Brotherhood of Mutants",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.087 | The Hand",
+      "constant": false,
+      "content": "THE HAND\n\nThe Hand is a clandestine organisation associated with assassins, martial disciplines, criminal influence and supernatural elements. It has been a recurring enemy and sometimes a complicated part of stories involving Daredevil, Elektra and other street-level or mystical characters.\n\nThe Hand's leaders, cells, rituals, resources and immediate objectives vary. Do not treat every martial artist or masked assassin as a member, and do not assume a single operative knows the full organisation's plans.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 87,
+      "insertion_order": 100,
+      "keys": [
+        "The Hand",
+        "ninja clan",
+        "Daredevil",
+        "Elektra"
+      ],
+      "name": "LORE | MAR.087 | The Hand",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.088 | Roxxon and Oscorp",
+      "constant": false,
+      "content": "ROXXON AND OSCORP\n\nRoxxon and Oscorp are major corporate names associated with scientific and commercial power in Marvel comics, often intersecting with dangerous research, exploitation, industrial risks and superhuman conflicts. Their leaders, subsidiaries, legal standing and active projects change over time.\n\nDo not assume every employee is corrupt or aware of clandestine activity. A corporation's public services, legitimate research, executives, security teams and illicit operations should be distinguished. Corporate influence can affect neighbourhoods, workers, politics and the environment as well as superhero plots.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 88,
+      "insertion_order": 100,
+      "keys": [
+        "Roxxon",
+        "Oscorp",
+        "corporate power",
+        "corporate villains"
+      ],
+      "name": "LORE | MAR.088 | Roxxon and Oscorp",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.089 | K'un-Lun and the Seven Capital Cities of Heaven",
+      "constant": false,
+      "content": "K'UN-LUN AND THE HEAVENLY CITIES\n\nK'un-Lun is one of the mystical cities associated with the Iron Fist tradition and the Seven Capital Cities of Heaven. These cities have their own histories, rulers, champions, access conditions and relationships. The Immortal Weapons are associated with the champions of these cities.\n\nThey are not ordinary places that anyone can locate on a street map. Access, timing, political obligations and the rules of the contests depend on the specific storyline. Do not turn their traditions into generic martial-arts lore.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 89,
+      "insertion_order": 100,
+      "keys": [
+        "K'un-Lun",
+        "Seven Capital Cities of Heaven",
+        "Immortal Weapons",
+        "Iron Fist tournament"
+      ],
+      "name": "LORE | MAR.089 | K'un-Lun and the Seven Capital Cities of Heaven",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.090 | Atlantis and Namor",
+      "constant": false,
+      "content": "ATLANTIS AND NAMOR\n\nAtlantis is an undersea civilisation with a long history of interaction and conflict with surface nations. Namor, the Sub-Mariner, is a prominent ruler and warrior whose relationships with the Fantastic Four, Avengers, X-Men and other powers have shifted between alliance and hostility.\n\nAtlantis's location, political order, population, leadership and relationship to the surface world vary by era. Namor's authority does not mean every Atlantean agrees with his choices. Distinguish the Atlantean people, the royal court, military factions and surface-world interpretations.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 90,
+      "insertion_order": 100,
+      "keys": [
+        "Atlantis",
+        "Namor",
+        "Sub-Mariner",
+        "Atlanteans"
+      ],
+      "name": "LORE | MAR.090 | Atlantis and Namor",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.091 | The Savage Land",
+      "constant": false,
+      "content": "THE SAVAGE LAND\n\nThe Savage Land is a hidden prehistoric environment located in Antarctica in classic Marvel continuity. It contains unusual ecosystems, prehistoric life, hidden peoples, advanced or lost technology and a range of expeditions and conflicts. Ka-Zar is closely associated with its protection.\n\nIt is not an ordinary public tourist destination. Access, geography, inhabitants and ecological conditions should be established for the selected story. A prehistoric creature or unfamiliar community should not be treated as a generic monster encounter.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 91,
+      "insertion_order": 100,
+      "keys": [
+        "Savage Land",
+        "Antarctica",
+        "Ka-Zar",
+        "Pangea"
+      ],
+      "name": "LORE | MAR.091 | The Savage Land",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.092 | The Negative Zone",
+      "constant": false,
+      "content": "THE NEGATIVE ZONE\n\nThe Negative Zone is a dangerous alternate dimension associated with antimatter, unusual physical conditions and threats such as Annihilus. The Fantastic Four have had significant history with it, and access has often involved specialised technology or dimensional gateways.\n\nIt is not the same as outer space, the Multiverse or a generic hell dimension. Its physical laws, inhabitants, routes and political conditions must follow the specific story. A portal does not guarantee safe return or reliable communication with Earth.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 92,
+      "insertion_order": 100,
+      "keys": [
+        "Negative Zone",
+        "Annihilus",
+        "Baxter Building portal",
+        "anti-matter universe"
+      ],
+      "name": "LORE | MAR.092 | The Negative Zone",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.093 | Limbo and Belasco",
+      "constant": false,
+      "content": "LIMBO\n\nLimbo is a mystical dimension associated with demons, sorcery, time distortion and characters such as Belasco and Magik. Its political and physical rules vary across stories and may intersect with mutant and magical histories.\n\nDo not treat Limbo as one generic afterlife or assume all realms called Limbo are identical. Time, identity, influence and escape conditions depend on the specific version. A character's ability to enter or leave requires a valid power, artefact, pact or story-established route.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 93,
+      "insertion_order": 100,
+      "keys": [
+        "Limbo",
+        "Belasco",
+        "Magik",
+        "Illyana Rasputin"
+      ],
+      "name": "LORE | MAR.093 | Limbo and Belasco",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.094 | Knowhere",
+      "constant": false,
+      "content": "KNOWHERE\n\nKnowhere is a settlement and station associated with the remains of a Celestial, serving at different times as a refuge, trading hub and meeting place in the cosmic setting. Its occupants and security may include many species and factions.\n\nKnowhere's status and role vary by period. It is not a universally safe neutral zone. Criminal networks, political interests, local authorities and cosmic threats may influence what happens there. Do not import the film location's exact population or functions into the comics setting.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 94,
+      "insertion_order": 100,
+      "keys": [
+        "Knowhere",
+        "Celestial head",
+        "cosmic station"
+      ],
+      "name": "LORE | MAR.094 | Knowhere",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.095 | Krakoa and Arakko: Period-Sensitive Mutant Nations",
+      "constant": false,
+      "content": "KRAKOA AND ARAKKO\n\nKrakoa and Arakko have been central to major modern mutant storylines, involving mutant sovereignty, resurrection protocols, diplomacy, internal politics and conflict. Their status, leadership, population, geography and institutions change substantially across the Krakoan era and its aftermath.\n\nThese entries must be treated as period-sensitive. Do not assume Krakoa remains an active sovereign nation, that resurrection protocols operate, or that its former institutions are intact in every later campaign. Check the chosen issue period and avoid using later status in earlier scenes.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 95,
+      "insertion_order": 100,
+      "keys": [
+        "Krakoa",
+        "Arakko",
+        "mutant nation",
+        "Krakoan era"
+      ],
+      "name": "LORE | MAR.095 | Krakoa and Arakko: Period-Sensitive Mutant Nations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.096 | Civil War: Superhuman Registration Conflict",
+      "constant": false,
+      "content": "CIVIL WAR — EVENT BOUNDARY\n\nCivil War is a major comics event centred on a proposed and enacted Superhuman Registration framework and a deep split among heroes over oversight, responsibility, civil liberty and security. Iron Man and Captain America became prominent opposing figures, but the dispute affected a wider network of heroes, governments and families.\n\nThe event's political and legal consequences are period-specific. Do not assume the original Act is permanently in effect or that every hero chose one side. A campaign set before the event must not import its revelations or alliances; a campaign set after it should use the applicable later status.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 96,
+      "insertion_order": 100,
+      "keys": [
+        "Civil War",
+        "Superhuman Registration Act",
+        "Iron Man vs Captain America",
+        "registration conflict"
+      ],
+      "name": "LORE | MAR.096 | Civil War: Superhuman Registration Conflict",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.097 | Secret Invasion: Skrull Infiltration Event",
+      "constant": false,
+      "content": "SECRET INVASION — EVENT BOUNDARY\n\nSecret Invasion is a major comics event involving a covert Skrull infiltration of Earth and the discovery that some trusted individuals had been replaced. It had major consequences for public trust, superhero organisations, intelligence agencies and political authority.\n\nDo not treat the event as proof that any present-day character is secretly a Skrull. Infiltration claims require evidence and must be tied to the campaign period. The later consequences and political reshaping must not leak into a pre-event campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 97,
+      "insertion_order": 100,
+      "keys": [
+        "Secret Invasion",
+        "Skrull infiltration",
+        "Skrull impostors"
+      ],
+      "name": "LORE | MAR.097 | Secret Invasion: Skrull Infiltration Event",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.098 | House of M",
+      "constant": false,
+      "content": "HOUSE OF M — EVENT BOUNDARY\n\nHouse of M is a reality-altering event associated with Wanda Maximoff and a transformed world in which many familiar characters had different lives and social positions. Its conclusion had major consequences for mutant population and identity in the comics.\n\nIt is not the default state of Earth-616. Distinguish the altered reality from the restored world and keep memories, knowledge and consequences tied to the characters and period that experienced them. Do not assume every character remembers the event in the same way.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 98,
+      "insertion_order": 100,
+      "keys": [
+        "House of M",
+        "Wanda Maximoff reality rewrite",
+        "No more mutants"
+      ],
+      "name": "LORE | MAR.098 | House of M",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.099 | Secret Wars and Battleworld",
+      "constant": false,
+      "content": "SECRET WARS — EVENT BOUNDARY\n\nMarvel has published more than one major event titled Secret Wars. The 1984–85 event involving Battleworld and the Beyonder must be distinguished from the 2015 multiversal crisis and its Battleworld, as well as other uses of similar names.\n\nAlways specify which event and continuity is intended. Their participants, mechanics, outcomes and effects on reality differ. Do not combine their histories simply because they share a title.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 99,
+      "insertion_order": 100,
+      "keys": [
+        "Secret Wars",
+        "Battleworld",
+        "Beyonder",
+        "2015 Secret Wars"
+      ],
+      "name": "LORE | MAR.099 | Secret Wars and Battleworld",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.100 | Dark Reign and H.A.M.M.E.R.",
+      "constant": false,
+      "content": "DARK REIGN — EVENT BOUNDARY\n\nDark Reign describes a period following Secret Invasion in which Norman Osborn gained significant public and institutional power and H.A.M.M.E.R. replaced S.H.I.E.L.D. as a national counterterrorism organisation in that storyline. Osborn assembled a team presented as the Avengers while using former villains and compromised figures.\n\nThis is a specific comics period, not a timeless government arrangement. Do not treat H.A.M.M.E.R. as a permanent replacement for S.H.I.E.L.D. or assume Osborn holds public office in every era.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 100,
+      "insertion_order": 100,
+      "keys": [
+        "Dark Reign",
+        "H.A.M.M.E.R.",
+        "Norman Osborn Avengers",
+        "post Secret Invasion"
+      ],
+      "name": "LORE | MAR.100 | Dark Reign and H.A.M.M.E.R.",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.101 | The Krakoan Era and Its Aftermath",
+      "constant": false,
+      "content": "THE KRAKOAN ERA AND ITS AFTERMATH\n\nThe Krakoan era is a broad period of modern X-Men storytelling involving mutant sovereignty, new institutions, resurrection technology, international diplomacy, internal factions and major conflicts. Its phases and consequences include substantial changes in mutant life and X-Men organisation.\n\nBecause its later events alter the state of mutant society, do not use a single entry as a complete account of the whole period. Determine the exact campaign point and whether the story is set before, during or after the Krakoan project. The term \"Krakoan\" alone does not establish current citizenship, leadership or resurrection access.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 101,
+      "insertion_order": 100,
+      "keys": [
+        "Krakoan era",
+        "Dawn of X",
+        "Fall of X",
+        "From the Ashes"
+      ],
+      "name": "LORE | MAR.101 | The Krakoan Era and Its Aftermath",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
     }
   ]
 }

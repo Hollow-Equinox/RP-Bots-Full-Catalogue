@@ -1,3 +1,11 @@
+# 2026-12-03 — Marvel Universal Lorebook expansion
+
+Expanded the Marvel comics-first Universal Lorebook foundation with additional street-level heroes, teams, organisations, technology, locations, villains and major event boundaries. The book remains in progress and is not yet a final deployment attachment. Earth-616 remains the default only when no other campaign continuity is selected; screen and alternate-universe facts stay isolated.
+
+Static content checks confirm unique sequential entry IDs and names, non-empty trigger keys and valid entry structure. Source references in the manifest now include Marvel's official team histories and character profiles. No Story/RPG bot cards or RPG mechanics have been added yet; those depend on the completion and audit of the factual reference layer.
+
+Static-only scope remains controlling. No live imports, Studio UI checks, permission checks or runtime playtests are part of standard project completion.
+
 # 2026-12-03 — Marvel source foundation initiated
 
 Started Marvel directly inside the main RP-Bots-Full-Catalogue repository. Added a 53-entry Marvel Universal Lorebook source foundation and registered the `MAR.` lorebook prefix. It is explicitly marked in progress and is not yet a deployable Story/RPG attachment.

@@ -466,8 +466,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 79499,
-      "git_blob_sha": "c4665bc6c410afae61206d2fab172a91613d33ef"
+      "size_bytes": 80456,
+      "git_blob_sha": "33716d8cdd1988395e0b2a7ad05895b71360ab90"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -791,8 +791,8 @@
     },
     {
       "path": "Bots/Marvel/Deployment Lorebooks/Marvel.Universal Lorebook.json",
-      "size_bytes": 70730,
-      "git_blob_sha": "2009c696c9804feb42f31f5dd9a2944f0ace8cac"
+      "size_bytes": 127846,
+      "git_blob_sha": "24f68cb66ffc4b948db8f48b42539990ff8e2492"
     }
   ],
   "qa_policy": {
@@ -2221,9 +2221,9 @@
     "continuity_policy": "Comics-first. Default to mainstream Earth-616 only when the user has not selected another continuity. Keep Ultimate, MCU, animation, game and other alternate continuities separate.",
     "universal_lorebook": {
       "path": "Bots/Marvel/Deployment Lorebooks/Marvel.Universal Lorebook.json",
-      "entries": 53,
-      "status": "Model 1 foundation; expand and independently source-audit before card deployment",
-      "size_bytes": 70730
+      "entries": 101,
+      "status": "Model 1 expanded foundation; further source audit and expansion required before final card deployment",
+      "size_bytes": 127846
     },
     "source_references": [
       {
@@ -2273,10 +2273,38 @@
       {
         "title": "Marvel — Official comic series catalogue",
         "url": "https://www.marvel.com/comics/series"
+      },
+      {
+        "title": "Marvel — Every Thunderbolts Team",
+        "url": "https://share.marvel.com/comics/discover/2491/every-thunderbolts-team"
+      },
+      {
+        "title": "Marvel — Defenders reading guide",
+        "url": "https://share.marvel.com/comics/discover/796/defenders"
+      },
+      {
+        "title": "Marvel — Doctor Octopus in Comics",
+        "url": "https://www.marvel.com/characters/doctor-octopus-otto-octavius/in-comics"
+      },
+      {
+        "title": "Marvel — Kingpin",
+        "url": "https://www.marvel.com/characters/kingpin/"
+      },
+      {
+        "title": "Marvel — Black Widow in Comics",
+        "url": "https://www.marvel.com/characters/black-widow-natasha-romanova/in-comics"
+      },
+      {
+        "title": "Marvel — Scarlet Witch",
+        "url": "https://www.marvel.com/characters/scarlet-witch-wanda-maximoff/"
+      },
+      {
+        "title": "Marvel — Moon Knight profile",
+        "url": "https://www.marvel.com/characters/moon-knight-marc-spector/"
       }
     ],
     "pending": [
-      "Expand the Universal Lorebook with individually scoped character, team, location, institution, species, historical event and knowledge-boundary entries.",
+      "Continue expanding the Universal Lorebook to full coverage across major characters, teams, locations, institutions, species, events, technology and knowledge boundaries; then perform the final source audit.",
       "Complete a deeper source audit for the selected Marvel continuity and explicitly classify comics, screen, game and alternate-universe material.",
       "Create an independent, self-contained Marvel RPG System Lorebook derived from approved project mechanics without placing setting facts in the mechanics book.",
       "Create separate bot-sided Story and always-on RPG behaviour prompts.",
@@ -2284,7 +2312,7 @@
       "Create one shared Marvel franchise CSS theme and mirror it in Echo-s-GoonPAI-Chat-Themes.",
       "Update static QA, manifests, checksums and release notes when the complete source/card set is ready."
     ],
-    "static_validation": "Initial JSON shape, 53 entries, unique IDs/names, non-empty trigger keys and per-entry content were checked during authoring. Not yet included in the release QA suite."
+    "static_validation": "Initial and expansion JSON checks passed: 101 entries, unique sequential IDs, unique names, non-empty keys, valid per-entry structure. Not yet included in release QA suite."
   },
   "new_franchise_queue": [
     "Marvel",
