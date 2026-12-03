@@ -417,8 +417,8 @@
     },
     {
       "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
-      "size_bytes": 5213,
-      "git_blob_sha": "8a11784d9b06e8e6c7ef8c73c8054ee06f9a95fa"
+      "size_bytes": 5215,
+      "git_blob_sha": "62c1eedac083609ecbe272ab2629b5395e6bca73"
     },
     {
       "path": "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
@@ -902,18 +902,18 @@
     },
     {
       "path": "QA Tools/README.md",
-      "size_bytes": 4268,
-      "git_blob_sha": "3bc91be64a8156a8b09f22b63afc272d63870fbd"
+      "size_bytes": 4270,
+      "git_blob_sha": "194c1902b4fc01fe7699d54a9c67e6fa67ce3706"
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 88495,
-      "git_blob_sha": "6f74427e479a6c39dc918c8e47251ff8a2090e15"
+      "size_bytes": 88652,
+      "git_blob_sha": "a69a567d8b6f1ef81f797cdcb7de3772f3ec09f8"
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 13120,
-      "git_blob_sha": "39ea9a0d6bc0d19184bcf8abe147be14cbb5c115"
+      "size_bytes": 13786,
+      "git_blob_sha": "e60542486633a9f2a84c8ebb9c0d17b77274c882"
     }
   ],
   "qa_policy": {
