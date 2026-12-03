@@ -22,7 +22,7 @@ Each deployed Character Card V2 bot has one independent, field-by-field manual S
 
 ## Shared configuration rules
 
-- All seventeen bots use Private visibility. Remixing, full-definition display and public Lorebook-entry visibility are OFF.
+- All nineteen bots use Private visibility. Remixing, full-definition display and public Lorebook-entry visibility are OFF.
 - Rating is Safe except Jujutsu Kaisen Story/RPG, which use Mature.
 - All bots use Serif name typography; Creator's Notes retain their existing Georgia/serif HTML.
 - Story bots: Character Sheet OFF; Bonds, Scene/World, People/Cast and Choices ON.
@@ -63,3 +63,13 @@ These are intended manual setup values. Static repository checks do not verify l
 | Dragon Ball — RPG | [Dragon_Ball_-_RPG Studio Setup.md](<Dragon_Ball_-_RPG Studio Setup.md>) |
 
 Shared theme: `Bots/Dragon Ball/Chat Theme/DB.Chat Theme.css`.
+
+
+## Attack on Titan
+
+| Bot | Studio setup pack |
+|---|---|
+| Attack on Titan — Story | [Attack_on_Titan_-_Story Studio Setup.md](<Attack_on_Titan_-_Story Studio Setup.md>) |
+| Attack on Titan — RPG | [Attack_on_Titan_-_RPG Studio Setup.md](<Attack_on_Titan_-_RPG Studio Setup.md>) |
+
+The AOT stylesheet is intentionally deferred until the final chat-theme phase. Do not create or mirror an AOT theme during source/card completion.
