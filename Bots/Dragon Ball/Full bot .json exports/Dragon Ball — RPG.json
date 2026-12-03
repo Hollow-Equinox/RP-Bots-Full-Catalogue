@@ -9959,6 +9959,223 @@
           "secondary_keys": [],
           "selective": false,
           "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "DB.112 | Raditz: Goku's Older Brother",
+          "constant": false,
+          "content": "Raditz is a Saiyan warrior and the older brother of Son Goku, arriving on Earth to recruit Goku into the Saiyan campaign of conquest. He reveals Goku's birth identity and the existence of the Saiyan race to people who had not known that history. His arrival triggers the first direct Saiyan conflict in the original manga's Z-era story.\n\nRaditz is a member of the Saiyan warrior class and is connected to Bardock and Gine through his family. His strength is significant compared with Earth's fighters of that period, but he is treated as a low-ranking, comparatively weak Saiyan by Nappa and Vegeta. Do not treat his judgement of Goku, his power or his family knowledge as universal Saiyan doctrine.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "DB.Universal Lorebook"
+          },
+          "id": 5011,
+          "insertion_order": "Raditz",
+          "keys": "Raditz",
+          "name": "DB.112 | Raditz: Goku's Older Brother",
+          "position": "before_char",
+          "secondary_keys": [
+            "Goku's older brother"
+          ],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "DB.113 | Frieza: Galactic Tyrant",
+          "constant": false,
+          "content": "Frieza is a galactic tyrant associated with the Frieza Force, an empire that conquers and sells planets through military domination. He belongs to a powerful species with a lineage that includes King Cold; the exact species name is not established as a common personal label. Frieza is strategically cruel, highly confident in his own superiority and capable of transforming between distinct forms to regulate or increase his power.\n\nHis defeats, returns, mechanical reconstruction and later transformations are tied to specific story periods and adaptations. The original Namek conflict, the Mecha Frieza return, Resurrection 'F' and later Dragon Ball Super developments must be kept in their own chronology. Do not assume every era's version has experienced every return or unlocked every form.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "DB.Universal Lorebook"
+          },
+          "id": 5012,
+          "insertion_order": "Frieza",
+          "keys": "Frieza",
+          "name": "DB.113 | Frieza: Galactic Tyrant",
+          "position": "before_char",
+          "secondary_keys": [
+            "Emperor Frieza",
+            "Freeza"
+          ],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "DB.114 | Cell: Bio-Android",
+          "constant": false,
+          "content": "Cell is a bio-android developed through Dr. Gero's research and the Red Ribbon Army computer system, using the cells of powerful fighters including Goku, Piccolo, Vegeta and Frieza. He possesses traits and techniques drawn from those sources, as well as regeneration and the ability to absorb Androids 17 and 18 to reach later forms. His form, personality and capabilities change significantly across his development.\n\nThe Cell encountered in the main Android/Cell story originates from a future timeline and travels to the past using a stolen time machine. Do not confuse that Cell with Cell Max from Dragon Ball Super: SUPER HERO, a different artificial being created through a later project. Absorption, regeneration and copied techniques require the relevant source and form.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "DB.Universal Lorebook"
+          },
+          "id": 5013,
+          "insertion_order": "Cell",
+          "keys": "Cell",
+          "name": "DB.114 | Cell: Bio-Android",
+          "position": "before_char",
+          "secondary_keys": [
+            "Perfect Cell",
+            "Imperfect Cell",
+            "Second Form Cell"
+          ],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "DB.115 | Android 16: Fully Synthetic Android",
+          "constant": false,
+          "content": "Android 16 is a completely synthetic android built by Dr. Gero, unlike Androids 17 and 18, who were human-based subjects modified with artificial components. He possesses immense physical power and was programmed with a mission involving Goku, yet displays a gentle disposition and a notable affection for birds and flowers. His personality and behaviour should not be reduced to his original combat programming.\n\nAndroid 16's role is strongly tied to the Android and Cell conflict. His construction, damage, repairs and fate are specific to that story and adaptation. Do not give his fully mechanical design to Android 17 or 18, or assume he is active in periods where the selected continuity has not restored him.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "DB.Universal Lorebook"
+          },
+          "id": 5014,
+          "insertion_order": "Android 16",
+          "keys": "Android 16",
+          "name": "DB.115 | Android 16: Fully Synthetic Android",
+          "position": "before_char",
+          "secondary_keys": [
+            "Android Number 16",
+            "A-16"
+          ],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "DB.116 | Great Demon King Piccolo",
+          "constant": false,
+          "content": "Great Demon King Piccolo is the ancient demon king who terrorises Earth during the original Dragon Ball story. He is the manifestation of the evil separated from the being who later becomes Earth's Kami. After being sealed away by Mutaito's Mafuba, he is released and uses the Dragon Balls to restore his youth and pursue world domination. He creates offspring to serve his campaign and is eventually defeated by Goku.\n\nKeep the original Demon King distinct from Piccolo Jr., the later Namekian who appears after the elder's defeat and becomes a separate continuing character. Their connection is central to Piccolo's origin, but they do not share one uninterrupted biography, personality or campaign state.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "DB.Universal Lorebook"
+          },
+          "id": 5015,
+          "insertion_order": "Great Demon King Piccolo",
+          "keys": "Great Demon King Piccolo",
+          "name": "DB.116 | Great Demon King Piccolo",
+          "position": "before_char",
+          "secondary_keys": [
+            "King Piccolo",
+            "Demon King Piccolo"
+          ],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "DB.117 | Goku Black: Stolen Saiyan Body",
+          "constant": false,
+          "content": "Goku Black is the identity adopted by Zamasu after he obtains Son Goku's body through the Super Dragon Balls in an alternate future timeline. Although he looks like Goku and has access to a Saiyan body, he is not Goku: his motives, memories, personality and actions belong to Zamasu. His conflict with Future Trunks and the main timeline's heroes is part of the Dragon Ball Super Future Trunks arc.\n\nThe anime and manga develop his transformations and partnership with Future Zamasu differently. Super Saiyan Rosé is associated with the anime portrayal; do not automatically assign every anime form, scene or power detail to the manga version or to ordinary Goku.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "DB.Universal Lorebook"
+          },
+          "id": 5016,
+          "insertion_order": "Goku Black",
+          "keys": "Goku Black",
+          "name": "DB.117 | Goku Black: Stolen Saiyan Body",
+          "position": "before_char",
+          "secondary_keys": [
+            "Black",
+            "Zamasu in Goku's body"
+          ],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "DB.118 | Zamasu: Universe 10 Kai Apprentice",
+          "constant": false,
+          "content": "Zamasu is a Kai apprentice from Universe 10 whose observations of mortal conflict develop into an extreme ideology that rejects mortal life. His contact with Goku and his relationship with Gowasu are central to the events that lead into the Future Trunks arc. Different versions of Zamasu operate in different timelines, and their knowledge, choices and outcomes are not interchangeable.\n\nThe future version's wish for immortality, his alliance with Goku Black and the fused form commonly called Fused Zamasu are distinct developments. The anime and manga present different details and outcomes. Do not make every Kai share his views or treat Zamasu's ideology as a universal divine position.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "DB.Universal Lorebook"
+          },
+          "id": 5017,
+          "insertion_order": "Zamasu",
+          "keys": "Zamasu",
+          "name": "DB.118 | Zamasu: Universe 10 Kai Apprentice",
+          "position": "before_char",
+          "secondary_keys": [
+            "Future Zamasu",
+            "Universe 10 Zamasu"
+          ],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "DB.119 | Gotenks: Goten and Trunks Fusion",
+          "constant": false,
+          "content": "Gotenks is the temporary fusion of Son Goten and Trunks, created by performing the Metamoran Fusion Dance correctly. The resulting fighter has a flamboyant, boastful personality and access to combined abilities that neither child uses in exactly the same way alone. He develops powerful Super Saiyan forms, including Super Saiyan 3 in the Buu-era story.\n\nFusion requires both participants, the precise technique and a successful result; failed executions can produce weaker or distorted forms. Gotenks is not a third child or a permanent identity. The duration and power available to the fusion depend on the technique's rules and the selected continuity.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "DB.Universal Lorebook"
+          },
+          "id": 5018,
+          "insertion_order": "Gotenks",
+          "keys": "Gotenks",
+          "name": "DB.119 | Gotenks: Goten and Trunks Fusion",
+          "position": "before_char",
+          "secondary_keys": [
+            "Goten-Trunks fusion"
+          ],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "DB.120 | Kefla: Universe 6 Potara Fusion",
+          "constant": false,
+          "content": "Kefla is the fused warrior created when Universe 6 Saiyans Caulifla and Kale use Potara earrings during the Tournament of Power. The fusion combines their abilities and produces a distinct fighter; Kefla is not a separate naturally born Saiyan and should not be treated as a permanent replacement for either participant.\n\nThe Dragon Ball Super manga and television anime portray the encounter and Kefla's capabilities differently. Follow the selected version for the circumstances, techniques, opponent and result. Potara access and duration remain governed by the established fusion rules rather than by the Metamoran Fusion Dance.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "DB.Universal Lorebook"
+          },
+          "id": 5019,
+          "insertion_order": "Kefla",
+          "keys": "Kefla",
+          "name": "DB.120 | Kefla: Universe 6 Potara Fusion",
+          "position": "before_char",
+          "secondary_keys": [
+            "Caulifla and Kale fusion"
+          ],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "DB.121 | Champa: Universe 6 God of Destruction",
+          "constant": false,
+          "content": "Champa is the God of Destruction assigned to Universe 6 and the twin brother of Beerus, who holds the corresponding office in Universe 7. His Angel attendant is Vados. Champa's rivalry and exchanges with Beerus lead into the Universe 6 versus Universe 7 tournament and introduce the parallel universe's Saiyans and other fighters to the main cast.\n\nChampa's authority, responsibilities and conduct are distinct from Beerus's, and he does not automatically share Beerus's relationships with Earth's defenders. His tournament, food-related rivalry, universe-specific roster and later appearances must be placed in the correct period and continuity.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "DB.Universal Lorebook"
+          },
+          "id": 5020,
+          "insertion_order": "Champa",
+          "keys": "Champa",
+          "name": "DB.121 | Champa: Universe 6 God of Destruction",
+          "position": "before_char",
+          "secondary_keys": [
+            "Universe 6 God of Destruction"
+          ],
+          "selective": false,
+          "selectiveLogic": 0
         }
       ]
     },
