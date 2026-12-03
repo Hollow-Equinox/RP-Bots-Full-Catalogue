@@ -268,14 +268,14 @@
       "rpg_system_unchanged": true
     },
     "attack_on_titan": {
-      "universal_entries": 108,
+      "universal_entries": 119,
       "rpg_system_entries": 148,
       "story_card_present": true,
       "rpg_card_present": true,
-      "story_embedded_entries": 108,
-      "rpg_portability_snapshot_entries": 256,
+      "story_embedded_entries": 119,
+      "rpg_portability_snapshot_entries": 267,
       "rpg_snapshot_source_counts": {
-        "AOT.Universal Lorebook": 108,
+        "AOT.Universal Lorebook": 119,
         "AOT.RPG System Lorebook": 148
       },
       "story_prompt_chars": 6716,
@@ -328,7 +328,18 @@
         "Niccolo",
         "Colt Grice",
         "Marcel Galliard",
-        "Lara Tybur"
+        "Lara Tybur",
+        "Grisha Yeager",
+        "Carla Yeager",
+        "Dina Fritz",
+        "Faye Yeager",
+        "Eren Kruger",
+        "Frieda Reiss",
+        "Rod Reiss",
+        "Uri Reiss",
+        "Willy Tybur",
+        "Theo Magath",
+        "Tom Ksaver"
       ],
       "new_entries_enabled": true,
       "new_entries_unique_ids": true
@@ -418,7 +429,7 @@
   "lorebook_metadata_integrity": {
     "source_json_files": 24,
     "parsed_successfully": true,
-    "total_entry_copies_across_source_and_standalone_files": 5474,
+    "total_entry_copies_across_source_and_standalone_files": 5507,
     "unique_entry_names_in_every_file": true,
     "duplicate_ids_found": 0,
     "inventory_byte_sizes_match": 24,
@@ -459,10 +470,10 @@
       "public_private_profile_leaks": 0
     },
     "attack_on_titan": {
-      "universal_entries": 108,
+      "universal_entries": 119,
       "rpg_system_entries": 148,
-      "story_card_snapshot": 108,
-      "rpg_card_snapshot": 256,
+      "story_card_snapshot": 119,
+      "rpg_card_snapshot": 267,
       "unique_entry_names_and_ids": true,
       "all_enabled": true,
       "source_markers_preserved": true,
