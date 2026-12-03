@@ -268,14 +268,14 @@
       "rpg_system_unchanged": true
     },
     "attack_on_titan": {
-      "universal_entries": 88,
+      "universal_entries": 98,
       "rpg_system_entries": 148,
       "story_card_present": true,
       "rpg_card_present": true,
-      "story_embedded_entries": 88,
-      "rpg_portability_snapshot_entries": 236,
+      "story_embedded_entries": 98,
+      "rpg_portability_snapshot_entries": 246,
       "rpg_snapshot_source_counts": {
-        "AOT.Universal Lorebook": 88,
+        "AOT.Universal Lorebook": 98,
         "AOT.RPG System Lorebook": 148
       },
       "story_prompt_chars": 6716,
@@ -307,7 +307,19 @@
       "rpg_scenario_chars": 933,
       "rpg_creator_notes_chars": 12526,
       "rpg_system_core_label": true,
-      "core_resource_boundary_terms": true
+      "core_resource_boundary_terms": true,
+      "expanded_character_coverage": [
+        "Hange Zoë",
+        "Jean Kirstein",
+        "Sasha Blouse",
+        "Connie Springer",
+        "Dot Pixis",
+        "Keith Shadis",
+        "Kenny Ackerman",
+        "Floch Forster",
+        "Yelena",
+        "Onyankopon"
+      ]
     },
     "all_19_cards_json_parsed": true
   },
@@ -435,10 +447,10 @@
       "public_private_profile_leaks": 0
     },
     "attack_on_titan": {
-      "universal_entries": 88,
+      "universal_entries": 98,
       "rpg_system_entries": 148,
-      "story_card_snapshot": 88,
-      "rpg_card_snapshot": 236,
+      "story_card_snapshot": 98,
+      "rpg_card_snapshot": 246,
       "unique_entry_names_and_ids": true,
       "all_enabled": true,
       "source_markers_preserved": true,
