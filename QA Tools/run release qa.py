@@ -42,7 +42,7 @@ for p in sorted(ROOT.rglob('*.json')):
     check(len(set(ids))==len(ids), f'Unique IDs: {p.name}')
     check(len(names)==len(data) and all(names), f'Names present: {p.name}')
     check(len(set(names))==len(names), f'Unique names: {p.name}')
-    name_pattern=re.compile(r'^(?:Ge|HP|HBR|DW|MHA)\.\d{3} \| .+$')
+    name_pattern=re.compile(r'^(?:Ge|GI|HP|HBR|DW|MHA|JJK|MAR|DB)\.\d{3} \| .+$')
     check(all(name_pattern.match(name or '') for name in names), f'Prefix.### entry naming: {p.name}')
     for x in data:
         if not isinstance(x,dict): continue
@@ -381,7 +381,7 @@ for key, expected_name, is_rpg in expected_setup_bots:
     check('Georgia, serif' in pack and '**Name font**' in pack and 'Serif' in pack, f'{expected_name} preserves Creator Notes and Serif Look guidance')
     check('Private' in pack and 'OFF' in pack and 'Show Lorebook entries publicly' in pack, f'{expected_name} records privacy controls')
     check('fta/kimi/k3' in pack and 'fta/zai/glm-5.3' in pack, f'{expected_name} includes both runtime model identifiers')
-    if key in {'WWM_RPG','Marvel_Story','Marvel_RPG'}:
+    if key in {'WWM_RPG','Marvel_Story','Marvel_RPG','Dragon_Ball_Story','Dragon_Ball_RPG'}:
         check(bool(re.search(r'\*\*Theme song\*\*.*?SoundCloud only',pack,re.S)) and ('leave blank until a suitable SoundCloud track has been verified' in pack or 'unassigned until a real SoundCloud track is confirmed' in pack), f'{expected_name} keeps an unverified SoundCloud theme unassigned')
         check('Do not substitute Spotify, Apple Music, YouTube' in pack, f'{expected_name} does not substitute non-SoundCloud music services')
     else:
