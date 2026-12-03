@@ -512,8 +512,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 90636,
-      "git_blob_sha": "67799ad8e8a1bd22bd0c1970028bee0ab2bd8400"
+      "size_bytes": 90539,
+      "git_blob_sha": "d426b74fa61f8196a9962183d0cd849f1758c87a"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -2473,7 +2473,6 @@
       "https://www.marvel.com/teams-and-groups/guardians-of-the-galaxy/",
       "https://www.marvel.com/characters/Thanos",
       "https://www.marvel.com/characters/loki/in-comics",
-      "https://www.marvel.com/characters/moon-knight-marc-spector/",
       "https://www.marvel.com/comics/guides/1828/hawkeye-my-life-as-a-weapon",
       "https://share.marvel.com/comics/discover/194/vision",
       "https://www.marvel.com/comics/guides/995/marvel-s-ant-man-and-the-wasp",
@@ -2524,7 +2523,8 @@
       "https://en.dragon-ball-official.com/news/01_1457.html",
       "https://en.dragon-ball-official.com/news/01_3505.html",
       "https://en.dragon-ball-official.com/news/01_4377.html",
-      "https://en.dragon-ball-official.com/news/01_260.html"
+      "https://en.dragon-ball-official.com/news/01_260.html",
+      "https://en.dragon-ball-official.com/news/01_941.html"
     ]
   }
 }
