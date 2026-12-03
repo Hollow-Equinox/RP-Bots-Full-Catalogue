@@ -69,7 +69,7 @@ Model 2: Kimi K3 / K3 (Moonshot) — `fta/kimi/k3`
 Recommendations only; no runtime test is claimed.
 
 ## Theme song
-SoundCloud only. Leave blank until a suitable SoundCloud track has been verified and its actual page can be linked. Do not substitute Spotify, Apple Music, YouTube or another service.
+SoundCloud only. leave blank until a suitable SoundCloud track has been verified and its actual page can be linked. Do not substitute Spotify, Apple Music, YouTube or another service.
 
 ## Reader-supplied API-key permission
 Allow readers to use their own API key: ON. This is a Studio/account permission, not a V2 field. Never store API keys in the repository.
