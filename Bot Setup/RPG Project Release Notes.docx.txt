@@ -1,3 +1,13 @@
+# 2026-12-03 — Marvel source foundation initiated
+
+Started Marvel directly inside the main RP-Bots-Full-Catalogue repository. Added a 53-entry Marvel Universal Lorebook source foundation and registered the `MAR.` lorebook prefix. It is explicitly marked in progress and is not yet a deployable Story/RPG attachment.
+
+Continuity policy: comics-first, with mainstream Earth-616 as the default only when no campaign continuity is selected. MCU, animation, games, Ultimate and other alternate universes remain separate unless an explicit premise authorises a crossover. The 2026 Avengers: Armageddon / new Avengers publication status is recorded only as a dated snapshot and must not leak into earlier campaign periods.
+
+Next stages: expand and source-audit the Universal Lorebook; create the independent Marvel RPG System Lorebook; create separate Story and always-on RPG prompts and Character Card V2 exports; prepare two manual Studio copy packs; add one shared Marvel theme; then synchronize static QA, manifests and checksums. Dragon Ball and Attack on Titan remain in the active new-franchise queue.
+
+Static-only scope remains controlling. No live imports, Studio UI checks, permission checks or runtime playtests are part of standard project completion.
+
 # 1 December 2026 — Genshin Impact Version 7.2 factual reference completion
 
 Rechecked the official Version 7.2 "Hour of Ruin" update details against the current GI Universal Lorebook. Existing coverage for Wavebinder, Chimeric Skorp/Crocohoof, Icebound Reflection, the three new Local Legends, Mitya/Valeriy and the new Snezhnayan areas was retained. Added GI.261 for Starsealed Edict with its Event Wish classification and published effect interactions, and GI.262 for the exact World Quest/Meeting Point unlock gates. Updated GI.174 to name Sosruko's Flame and Apsat's Mountain Hunt as the two new Third-Person Shooter shotguns, preserving their separate mode/inventory boundary.

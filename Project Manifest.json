@@ -466,8 +466,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 78239,
-      "git_blob_sha": "30ff987bada84f8dfa30df6aecde524403771267"
+      "size_bytes": 79499,
+      "git_blob_sha": "c4665bc6c410afae61206d2fab172a91613d33ef"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -486,8 +486,8 @@
     },
     {
       "path": "Bots/File Prefix Key.txt",
-      "size_bytes": 161,
-      "git_blob_sha": "e856f05ccd2bd72fc003a1beb57dfc5aef3bdf96"
+      "size_bytes": 199,
+      "git_blob_sha": "184058a0f165b04f8cc9c9fd5f93c7154239f77b"
     },
     {
       "path": "Bots/Generic/Behavior Prompts/Ge.User-Sided RPG Master Behavior Prompt.txt",
@@ -701,8 +701,8 @@
     },
     {
       "path": "Bots/Lorebook Entry Prefix Key.txt",
-      "size_bytes": 225,
-      "git_blob_sha": "01a723787c682868f24c156c5a063af48213bc7a"
+      "size_bytes": 256,
+      "git_blob_sha": "369777d6ee9c9adeb9aeee6b58fed6fc4a63e754"
     },
     {
       "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Full Behavior Prompt.txt",
@@ -788,6 +788,11 @@
       "path": "QA Tools/Static_QA.json",
       "size_bytes": 10205,
       "git_blob_sha": "90137f9e785ae563ce5098fb2707ca0190628373"
+    },
+    {
+      "path": "Bots/Marvel/Deployment Lorebooks/Marvel.Universal Lorebook.json",
+      "size_bytes": 70730,
+      "git_blob_sha": "2009c696c9804feb42f31f5dd9a2944f0ace8cac"
     }
   ],
   "qa_policy": {
@@ -1946,7 +1951,7 @@
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 94,
+  "files_inventory_count": 95,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
@@ -1966,7 +1971,7 @@
     "dedicated_repository_latest_commit": "981d9d14bcd6983305c12f287c67f29f45da7342",
     "last_verified": "2026-12-01"
   },
-  "release_updated_at": "2026-12-01",
+  "release_updated_at": "2026-12-03",
   "hp_rpg_card_review": {
     "completed": "2026-11-30",
     "cards": {
@@ -2209,5 +2214,81 @@
       }
     ],
     "note": "The complete user-sided masters are preserved as reference/source files. Only a separate deployment-ready derivative at or below 120,000 characters may be treated as paste-ready for the external-API user-side field."
-  }
+  },
+  "marvel_work": {
+    "status": "in_progress — factual source foundation only; not yet a deployable bot",
+    "initiated_on": "2026-12-03",
+    "continuity_policy": "Comics-first. Default to mainstream Earth-616 only when the user has not selected another continuity. Keep Ultimate, MCU, animation, game and other alternate continuities separate.",
+    "universal_lorebook": {
+      "path": "Bots/Marvel/Deployment Lorebooks/Marvel.Universal Lorebook.json",
+      "entries": 53,
+      "status": "Model 1 foundation; expand and independently source-audit before card deployment",
+      "size_bytes": 70730
+    },
+    "source_references": [
+      {
+        "title": "Marvel — Earth-616 explained in an official Marvel podcast transcript",
+        "url": "https://www.marvel.com/articles/podcasts/complete-ghost-spider-gwen-stacy-episode-transcript-women-of-marvel-podcast"
+      },
+      {
+        "title": "Marvel — Avengers in Comics",
+        "url": "https://www.marvel.com/teams-and-groups/avengers/in-comics"
+      },
+      {
+        "title": "Marvel — Fantastic Four in Comics",
+        "url": "https://www.marvel.com/teams-and-groups/fantastic-four/in-comics"
+      },
+      {
+        "title": "Marvel — X-Men in Comics",
+        "url": "https://www.marvel.com/teams-and-groups/x-men/in-comics"
+      },
+      {
+        "title": "Marvel — Guardians of the Galaxy",
+        "url": "https://www.marvel.com/teams-and-groups/guardians-of-the-galaxy/"
+      },
+      {
+        "title": "Marvel — S.H.I.E.L.D. reading guide",
+        "url": "https://www.marvel.com/comics/guides/315/s-h-i-e-l-d"
+      },
+      {
+        "title": "Marvel — Spider-Man (Peter Parker)",
+        "url": "https://www.marvel.com/characters/spider-man-peter-parker/"
+      },
+      {
+        "title": "Marvel — Cyclops (Scott Summers)",
+        "url": "https://www.marvel.com/characters/cyclops-scott-summers"
+      },
+      {
+        "title": "Marvel — Storm in Comics",
+        "url": "https://www.marvel.com/characters/storm/in-comics"
+      },
+      {
+        "title": "Marvel — Kang the Conqueror in Comics",
+        "url": "https://www.marvel.com/characters/kang/in-comics"
+      },
+      {
+        "title": "Marvel — Avengers #1 announcement after Armageddon",
+        "url": "https://www.marvel.com/articles/comics/avengers-1-assembles-earths-mightiest-survivors-november-2026"
+      },
+      {
+        "title": "Marvel — Official comic series catalogue",
+        "url": "https://www.marvel.com/comics/series"
+      }
+    ],
+    "pending": [
+      "Expand the Universal Lorebook with individually scoped character, team, location, institution, species, historical event and knowledge-boundary entries.",
+      "Complete a deeper source audit for the selected Marvel continuity and explicitly classify comics, screen, game and alternate-universe material.",
+      "Create an independent, self-contained Marvel RPG System Lorebook derived from approved project mechanics without placing setting facts in the mechanics book.",
+      "Create separate bot-sided Story and always-on RPG behaviour prompts.",
+      "Create Marvel Story and RPG Character Card V2 exports, nine greetings each, Creator's Notes and manual Studio copy packs.",
+      "Create one shared Marvel franchise CSS theme and mirror it in Echo-s-GoonPAI-Chat-Themes.",
+      "Update static QA, manifests, checksums and release notes when the complete source/card set is ready."
+    ],
+    "static_validation": "Initial JSON shape, 53 entries, unique IDs/names, non-empty trigger keys and per-entry content were checked during authoring. Not yet included in the release QA suite."
+  },
+  "new_franchise_queue": [
+    "Marvel",
+    "Dragon Ball",
+    "Attack on Titan"
+  ]
 }

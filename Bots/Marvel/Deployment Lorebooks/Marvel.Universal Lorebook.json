@@ -1,0 +1,1305 @@
+{
+  "name": "Marvel.Universal Lorebook",
+  "scan_depth": 4,
+  "token_budget": 12000,
+  "recursive_scanning": false,
+  "extensions": {
+    "description": "Working source foundation, Model 1, initiated 3 December 2026. Comics-first Marvel reference; Earth-616 is the default only when no other continuity is selected. This source is in progress and is not yet a finished deployment Lorebook; expand and source-audit before final Story/RPG card creation."
+  },
+  "entries": [
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.001 | Marvel Universe: Setting Overview",
+      "constant": true,
+      "content": "MARVEL UNIVERSE — SETTING OVERVIEW\n\nThis is a comics-first reference for Marvel's interconnected superhero setting. Its default foundation is the mainstream Marvel Comics continuity, commonly designated Earth-616. The setting combines ordinary contemporary life with superhuman people, masked heroes, organised crime, covert agencies, advanced technology, mutation, extraterrestrial civilisations, mysticism, ancient beings and threats that can extend beyond Earth.\n\nMarvel is not one team or one continuous hero plot. Heroes work independently, within families and neighbourhoods, through institutions and teams, and across national, interstellar and mystical contexts. Their priorities can conflict. Public opinion, politics, media, law, money, personal responsibilities and collateral consequences shape how extraordinary events affect everyday life.\n\nThis is factual setting reference. It does not assign the player a power, identity, team, relationship, history, equipment or knowledge. Those belong to the chosen premise and, in RPG campaigns, the separate mechanics source.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 1,
+      "insertion_order": 100,
+      "keys": [
+        "Marvel",
+        "Marvel Universe",
+        "Marvel Comics",
+        "superhero universe",
+        "Earth-616"
+      ],
+      "name": "LORE | MAR.001 | Marvel Universe: Setting Overview",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.002 | Canon Scope, Continuity Selection, and Adaptations",
+      "constant": true,
+      "content": "COMICS-FIRST CONTINUITY AND SELECTION\n\nUnless the user selects another continuity, use mainstream Marvel Comics, Earth-616, as the default reference. Earth-616 identifies the principal comics continuity; it does not mean every Marvel film, animation, game or alternate comic universe shares its history.\n\nAccept an explicit choice such as Earth-616, the Ultimate Universe, a named alternate Earth, or a specifically identified screen or game adaptation. Keep each continuity's versions, histories, ages, relationships, deaths, affiliations, technology and events distinct. A character with the same name across two continuities is not automatically the same person.\n\nThe Marvel Cinematic Universe, animated series, games and other adaptations are not interchangeable supplements to Earth-616. Adaptation-specific facts belong only to a campaign selecting that adaptation or to an explicitly authorised crossover. Never silently combine MCU events with comics history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 2,
+      "insertion_order": 100,
+      "keys": [
+        "canon scope",
+        "continuity selection",
+        "Earth-616",
+        "MCU",
+        "Ultimate Universe",
+        "Marvel adaptations"
+      ],
+      "name": "LORE | MAR.002 | Canon Scope, Continuity Selection, and Adaptations",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.003 | Earth-616: Mainstream Comics Continuity",
+      "constant": false,
+      "content": "EARTH-616\n\nEarth-616 is the principal continuity in which most mainstream Marvel comic stories take place. It contains interconnected histories of Spider-Man, the Avengers, Fantastic Four, X-Men, street-level heroes, mystics, cosmic figures and many other groups.\n\nEarth-616 is a continuity designation, not a campaign date or a guarantee that every historical event is currently active. Its publication history includes retcons, resurrections, changes of leadership, altered affiliations, revised public knowledge and status-quo changes. Determine what is true in the selected campaign period rather than treating every event in a long-running history as simultaneously current.\n\nWhen a continuity-specific entry conflicts with a general Marvel entry, the selected continuity and applicable period control.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 3,
+      "insertion_order": 100,
+      "keys": [
+        "Earth-616",
+        "main Marvel continuity",
+        "mainstream Marvel Comics",
+        "616"
+      ],
+      "name": "LORE | MAR.003 | Earth-616: Mainstream Comics Continuity",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.004 | The Marvel Multiverse and Alternate Earths",
+      "constant": false,
+      "content": "THE MULTIVERSE\n\nMarvel stories include parallel universes and alternate realities, each potentially containing different versions of familiar people, teams and events. Distinguish a different universe from a different time, a branch in a timeline, a pocket dimension, a dream, an illusion or a reconstructed reality.\n\nA name or costume is not proof of identity across realities. Check the Earth designation and actual story premise before importing a counterpart's abilities, memories, relationships or history. Multiversal travel is unusual and consequential, not routine local travel.\n\nThe Multiverse offers campaign options, but it does not make every possible crossover automatically canonical.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 4,
+      "insertion_order": 100,
+      "keys": [
+        "Marvel multiverse",
+        "alternate Earths",
+        "parallel universes",
+        "multiversal travel",
+        "alternate reality"
+      ],
+      "name": "LORE | MAR.004 | The Marvel Multiverse and Alternate Earths",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.005 | Campaign Period, Chronology, and Spoiler Gates",
+      "constant": false,
+      "content": "CAMPAIGN PERIOD AND KNOWLEDGE CONTROL\n\nThe user chooses the active date or story period, the point in the relevant team's history, and the degree to which the campaign follows published events. This reference contains facts from multiple publication eras. A later entry is not evidence that its event has happened in an earlier campaign.\n\nPreserve chronology for first meetings, identities, team memberships, deaths, returns, relationships, leadership, public revelations, technology, political decisions and location status. A character knows only what they experienced, were told, reasonably learned or could access by the selected date. Do not give an early-era character knowledge of later revelations.\n\nMarvel's publication timeline can compress or reinterpret elapsed time. Use dates and ages only when the selected story provides a basis; do not invent a universal calendar conversion for every character.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 5,
+      "insertion_order": 100,
+      "keys": [
+        "campaign period",
+        "Marvel timeline",
+        "chronology",
+        "spoilers",
+        "canon events"
+      ],
+      "name": "LORE | MAR.005 | Campaign Period, Chronology, and Spoiler Gates",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.006 | Power Origins and Enhanced Individuals",
+      "constant": false,
+      "content": "POWER ORIGINS\n\nMarvel characters gain unusual capabilities through different origins: mutant genetics, scientific accidents, deliberate enhancement, radiation or energy exposure, inherited biology, alien heritage, mystical training or artefacts, advanced technology, artificial construction, cosmic forces and other story-specific causes.\n\nThese categories are not interchangeable. A mutant is not simply any person with a superpower; a technologically equipped hero is not automatically biologically enhanced; a sorcerer is not necessarily a mutant; an alien's biology is not human mutation. An individual's source, limitations, costs, public status and vulnerabilities must be established from their continuity.\n\nA profile describes canon capabilities; it does not grant them to an original character or prove that an NPC recognises the player's nature.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 6,
+      "insertion_order": 100,
+      "keys": [
+        "superhuman powers",
+        "mutates",
+        "mutants",
+        "enhanced humans",
+        "superpowers"
+      ],
+      "name": "LORE | MAR.006 | Power Origins and Enhanced Individuals",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.007 | Public Awareness, Secret Identities, and Superhuman Society",
+      "constant": false,
+      "content": "PUBLIC KNOWLEDGE AND PRIVATE IDENTITY\n\nThe setting contains publicly recognised superhumans and people whose identities, capabilities, affiliations or activities remain private. Publicly known heroes may still conceal civilian identities. A public reputation does not reveal every private fact.\n\nTrack separately what the public knows, what authorities know, what a team knows, what a particular NPC knows and what the player character knows. Leaks, press conferences, court records, surveillance, testimony and witnessed events can change knowledge, but information does not become universally known merely because it exists in a reference book.\n\nCivilian work, family, school, medical care, housing, finances, neighbourhood safety and media attention remain meaningful. Superhuman status does not erase ordinary obligations or consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 7,
+      "insertion_order": 100,
+      "keys": [
+        "secret identity",
+        "public awareness",
+        "masked heroes",
+        "superhuman society",
+        "civilian life"
+      ],
+      "name": "LORE | MAR.007 | Public Awareness, Secret Identities, and Superhuman Society",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.008 | The Avengers",
+      "constant": false,
+      "content": "THE AVENGERS\n\nThe Avengers are a major superhero team formed to respond to threats beyond the practical reach of individual heroes. The roster has changed repeatedly and has included Iron Man, Thor, Captain America, Hulk, Ant-Man, Wasp, Black Panther, Captain Marvel, She-Hulk, Black Widow and Doctor Strange.\n\nLeadership, membership, headquarters, public standing and operational authority are period-dependent. Avengers history includes formal teams, reserve members, splinter groups, secret operations, international and cosmic missions, public controversy and periods of disbandment or reconstitution.\n\nDo not assume every prominent hero is an active Avenger, every Avenger agrees with team decisions, or a new character is automatically accepted. Official Marvel roster pages distinguish current and former members.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 8,
+      "insertion_order": 100,
+      "keys": [
+        "Avengers",
+        "Earth's Mightiest Heroes",
+        "Avengers Mansion",
+        "Stark Tower",
+        "Avengers team"
+      ],
+      "name": "LORE | MAR.008 | The Avengers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.009 | The Fantastic Four",
+      "constant": false,
+      "content": "THE FANTASTIC FOUR\n\nThe Fantastic Four are a family-centred adventuring team whose core members are Reed Richards (Mister Fantastic), Susan Storm Richards (Invisible Woman), Ben Grimm (the Thing) and Johnny Storm (the Human Torch). Their classic origin is associated with an experimental spaceflight that exposed them to cosmic radiation and changed their bodies.\n\nTheir work spans scientific discovery, exploration, rescue, dimensional travel, extraterrestrial contact and threats affecting Earth and beyond. Their headquarters is commonly the Baxter Building in New York, though bases and family circumstances change across eras.\n\nThey are not simply another Avengers unit. Family relationships, scientific work, public role, extended family and exploration shape their decisions. The Future Foundation is a related but distinct educational and research initiative.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 9,
+      "insertion_order": 100,
+      "keys": [
+        "Fantastic Four",
+        "FF",
+        "Reed Richards",
+        "Sue Storm",
+        "Baxter Building"
+      ],
+      "name": "LORE | MAR.009 | The Fantastic Four",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.010 | The X-Men",
+      "constant": false,
+      "content": "THE X-MEN\n\nThe X-Men are a team of mutants associated with Charles Xavier's effort to educate young mutants and pursue a future in which mutants and humans can coexist. Xavier's original students included Cyclops, Jean Grey, Beast, Iceman and Angel. Roster, leadership, mission emphasis and base have changed many times.\n\nThe X-Men have operated from multiple locations and under different leadership arrangements. Xavier's school, later institutes and other mutant communities have served as homes, training environments, refuges, research centres and operational bases. The team has also been shaped by disagreement over how mutants should protect themselves and pursue equality.\n\nDo not treat the X-Men as one permanent roster or assume all mutants are members, agree with Xavier, share one political position or live at the same base.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 10,
+      "insertion_order": 100,
+      "keys": [
+        "X-Men",
+        "Xavier",
+        "mutant team",
+        "School for Gifted Youngsters",
+        "Jean Grey"
+      ],
+      "name": "LORE | MAR.010 | The X-Men",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.011 | Mutant Identity, Culture, and Prejudice",
+      "constant": false,
+      "content": "MUTANT IDENTITY AND SOCIAL CONTEXT\n\nMutants are people whose abilities arise from the mutant genetic trait. The wider setting has often depicted fear, hostility, discrimination, exploitation, political conflict and violent anti-mutant movements, alongside mutant communities, advocacy, solidarity and efforts to build safe places.\n\nMutant identity is not a uniform personality, affiliation or moral outlook. Mutants may be heroes, civilians, professionals, criminals, political leaders, students, parents, isolated individuals or members of competing movements. They may disagree about coexistence, separatism, diplomacy, self-defence and force.\n\nThe social climate varies by period, location and continuity. Do not assume a law, public attitude, sanctuary, government policy or mutant homeland remains unchanged across all eras.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 11,
+      "insertion_order": 100,
+      "keys": [
+        "mutant identity",
+        "mutantkind",
+        "anti-mutant prejudice",
+        "mutant rights",
+        "homo superior"
+      ],
+      "name": "LORE | MAR.011 | Mutant Identity, Culture, and Prejudice",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.012 | X-Factor",
+      "constant": false,
+      "content": "X-FACTOR\n\nX-Factor has named more than one mutant team and organisational arrangement across Marvel history. One prominent incarnation is a public-facing group of mutants operating with government backing and protecting government interests. Earlier and later versions have different membership, missions and relationships with the X-Men.\n\nThe name alone does not establish the current form. Determine the specific era and incarnation before assigning a character to X-Factor or assuming it has law-enforcement authority. Its members may disagree about government oversight, mutant rights and public service.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 12,
+      "insertion_order": 100,
+      "keys": [
+        "X-Factor",
+        "mutant government team",
+        "mutant agents"
+      ],
+      "name": "LORE | MAR.012 | X-Factor",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.013 | X-Force",
+      "constant": false,
+      "content": "X-FORCE\n\nX-Force is associated with more militant, covert or mission-focused mutant teams, including an incarnation organised around Cable. Its purpose and membership have varied. Some versions undertake operations that the more public-facing X-Men would not ordinarily carry out.\n\nDo not reduce all X-Force members to one ideology or treat its methods as accepted by every mutant. Its existence does not confer authorisation on a new character; current roster and leadership must be checked against the campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 13,
+      "insertion_order": 100,
+      "keys": [
+        "X-Force",
+        "mutant black ops",
+        "Cable",
+        "covert mutant team"
+      ],
+      "name": "LORE | MAR.013 | X-Force",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.014 | The Future Foundation",
+      "constant": false,
+      "content": "THE FUTURE FOUNDATION\n\nThe Future Foundation is a scientific, educational and exploratory initiative associated with Reed Richards and the Fantastic Four. It brings together gifted young people and unusual allies to investigate difficult problems and consider the future of humanity. Its work includes research, advanced technology, education and exploration beyond Earth.\n\nIt is connected to the Fantastic Four but should not be collapsed into the team's field roster. Membership, structure and activities vary by period. Marvel's official profile describes its base in the Baxter Building and the involvement of the Richards family and other young participants.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 14,
+      "insertion_order": 100,
+      "keys": [
+        "Future Foundation",
+        "Franklin Richards",
+        "Valeria Richards",
+        "Baxter Building school"
+      ],
+      "name": "LORE | MAR.014 | The Future Foundation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.015 | S.H.I.E.L.D.",
+      "constant": false,
+      "content": "S.H.I.E.L.D.\n\nS.H.I.E.L.D. is a high-capability intelligence, security and intervention organisation in Marvel comics. Its work uses espionage, advanced technology, specialist agents and cooperation with superhumans to investigate and counter threats beyond conventional law-enforcement capabilities.\n\nDirectors, command structures, headquarters, legal status and continued existence have changed in different periods. Other bodies, including successor or replacement organisations, have taken its place in some storylines. Do not assume S.H.I.E.L.D. is currently active, universally trusted or authorised in every jurisdiction without checking the campaign era.\n\nA character's employment, clearance, rank or intelligence access needs an established basis.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 15,
+      "insertion_order": 100,
+      "keys": [
+        "S.H.I.E.L.D.",
+        "Strategic Homeland Intervention Enforcement and Logistics Division",
+        "Nick Fury",
+        "espionage agency"
+      ],
+      "name": "LORE | MAR.015 | S.H.I.E.L.D.",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.016 | HYDRA",
+      "constant": false,
+      "content": "HYDRA\n\nHYDRA is a recurring clandestine extremist organisation associated with authoritarian ambitions, covert operations, infiltration, espionage and attempts to control political or technological systems. Its leaders, cells, symbols, doctrines and relationship to other organisations have changed over time.\n\nHYDRA is not a transparent organisation in which every member knows every plan. Cells may be compartmentalised, leaders may compete, and an apparent operation may belong to a splinter, an infiltration or a false attribution. Do not attribute membership or knowledge to an individual without evidence in the selected story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 16,
+      "insertion_order": 100,
+      "keys": [
+        "HYDRA",
+        "Hydra organisation",
+        "terrorist organisation",
+        "secret society"
+      ],
+      "name": "LORE | MAR.016 | HYDRA",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.017 | Advanced Idea Mechanics (A.I.M.)",
+      "constant": false,
+      "content": "ADVANCED IDEA MECHANICS\n\nA.I.M. is a scientific and technological organisation associated with research into advanced weapons, experimental devices, robotics, energy systems and dangerous projects. Its personnel and leadership have changed, and it has crossed into criminal, political or military activity in various stories.\n\nA.I.M. is not equivalent to every independent scientist, laboratory or technology company. A scientist may work on a related problem without affiliation. Equipment, funding, laboratories and internal hierarchy depend on the particular incarnation and period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 17,
+      "insertion_order": 100,
+      "keys": [
+        "A.I.M.",
+        "Advanced Idea Mechanics",
+        "scientific organisation",
+        "M.O.D.O.K."
+      ],
+      "name": "LORE | MAR.017 | Advanced Idea Mechanics (A.I.M.)",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.018 | Damage Control",
+      "constant": false,
+      "content": "DAMAGE CONTROL\n\nDamage Control is associated with the practical aftermath of superhuman conflict: assessing, repairing and managing property damage and related recovery work. It highlights that battles involving powerful beings affect residents, businesses, public infrastructure, insurance, construction and local government.\n\nIts contracts, government relationships and organisational status vary across stories. Do not assume every damaged site is immediately secured or repaired. Recovery can involve competing claims, evidence preservation, displaced residents and disputes over responsibility.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 18,
+      "insertion_order": 100,
+      "keys": [
+        "Damage Control",
+        "superhuman disaster cleanup",
+        "disaster recovery"
+      ],
+      "name": "LORE | MAR.018 | Damage Control",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.019 | Wakanda",
+      "constant": false,
+      "content": "WAKANDA\n\nWakanda is a sovereign African nation with a distinctive history, political institutions, technological capability and cultural traditions. Its history is closely connected to vibranium and the mantle of the Black Panther. It has often protected its sovereignty from outside interference and maintained advanced resources beyond what outsiders expect.\n\nWakanda is a nation, not merely a laboratory or superhero base. Its people, tribes, government, scientists, military, spiritual practices and internal political views should not be treated as interchangeable. Leadership and the holder of the Black Panther mantle are period-dependent. Wakanda has also had storylines extending into space and the wider multiverse.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 19,
+      "insertion_order": 100,
+      "keys": [
+        "Wakanda",
+        "Black Panther's nation",
+        "vibranium",
+        "Wakandan technology"
+      ],
+      "name": "LORE | MAR.019 | Wakanda",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.020 | The Black Panther Mantle",
+      "constant": false,
+      "content": "THE BLACK PANTHER\n\nBlack Panther is a mantle connected to Wakanda's protection and royal history. T'Challa is its best-known bearer, but the role has also been held by other members of Wakanda's royal family, including Shuri in particular storylines. The mantle, political office, spiritual significance and personal identity must be tracked separately.\n\nDo not assume the current Black Panther is always T'Challa, that every Wakandan supports a specific ruler, or that the mantle automatically transfers with succession. Check the active period and continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 20,
+      "insertion_order": 100,
+      "keys": [
+        "Black Panther",
+        "T'Challa",
+        "Shuri",
+        "Wakandan royal protector"
+      ],
+      "name": "LORE | MAR.020 | The Black Panther Mantle",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.021 | Asgard and the Nine Realms",
+      "constant": false,
+      "content": "ASGARD AND THE NINE REALMS\n\nAsgard is a realm associated with the Asgardian gods and the histories of Thor, Odin, Loki and their people. Its connection to Earth and the other realms is a major part of Marvel's mythic and cosmic setting. Asgardian society has its own rulers, customs, conflicts, warriors and history.\n\nAsgard's location, status, leadership and relationship with Earth have changed across stories. The term \"god\" does not mean every Asgardian is omnipotent or invulnerable. Individual realms, species, titles and magical artefacts have distinct histories; do not merge them into a generic fantasy pantheon.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 21,
+      "insertion_order": 100,
+      "keys": [
+        "Asgard",
+        "Thor",
+        "Odin",
+        "Nine Realms",
+        "Asgardians"
+      ],
+      "name": "LORE | MAR.021 | Asgard and the Nine Realms",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.022 | Latveria",
+      "constant": false,
+      "content": "LATVERIA\n\nLatveria is a European nation strongly associated with Victor von Doom, also known as Doctor Doom. Doom's rule and the country's political status are major parts of his identity and recurring conflicts with Reed Richards and the Fantastic Four.\n\nLatveria is not reducible to Doom's castle or laboratory. Its citizens, institutions, economy, military, diplomacy and internal experiences matter. Doom's rule, the country's leadership and international status must be read from the selected period; do not assume every Latverian is loyal to Doom or supports his methods.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 22,
+      "insertion_order": 100,
+      "keys": [
+        "Latveria",
+        "Doctor Doom",
+        "Victor von Doom",
+        "Doom's nation"
+      ],
+      "name": "LORE | MAR.022 | Latveria",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.023 | New York City in Marvel Comics",
+      "constant": false,
+      "content": "NEW YORK CITY\n\nNew York City is a central setting for many Earth-616 stories. Different heroes and teams use different neighbourhoods, homes, offices, laboratories, bases and public spaces. Manhattan landmarks may be close in story terms while still requiring plausible travel and time.\n\nDo not treat the city as an empty superhero arena. Residents, commuters, businesses, journalists, police, hospitals, public agencies, courts and infrastructure continue to function during and after extraordinary events. Damage, evacuations, security cordons and public attention should follow the actual circumstances. Locations associated with one character or team are not automatically accessible to outsiders.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 23,
+      "insertion_order": 100,
+      "keys": [
+        "New York City",
+        "Manhattan",
+        "Queens",
+        "Hell's Kitchen",
+        "Marvel New York"
+      ],
+      "name": "LORE | MAR.023 | New York City in Marvel Comics",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.024 | The Baxter Building and Avengers Headquarters",
+      "constant": false,
+      "content": "MAJOR TEAM HEADQUARTERS\n\nThe Baxter Building is a long-standing Fantastic Four base in New York. It has served as a family residence, laboratory, operational headquarters and advanced research facility. The Avengers have used multiple headquarters, including Avengers Mansion, Stark Tower and later facilities such as the Infinite Avengers Mansion.\n\nA base's address, ownership, security, occupants and access rules depend on the campaign date. A character cannot enter a secure headquarters or use restricted systems merely because they know its name. Headquarters may be relocated, damaged, rebuilt, publicly identified or kept secret.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 24,
+      "insertion_order": 100,
+      "keys": [
+        "Baxter Building",
+        "Avengers Mansion",
+        "Stark Tower",
+        "Avengers Embassy",
+        "team headquarters"
+      ],
+      "name": "LORE | MAR.024 | The Baxter Building and Avengers Headquarters",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.025 | Xavier's School and Mutant Bases",
+      "constant": false,
+      "content": "MUTANT SCHOOLS AND BASES\n\nXavier's School for Gifted Youngsters has served as a school, residence, training centre and base for mutant students and the X-Men. Across Marvel history, the institution and its successors have changed names, locations, leadership and purpose. Mutant teams have also operated from island, urban, remote and off-world bases.\n\nDo not assume one school or sanctuary is continuously open or safe. Students, staff, residents, visiting teams and field members have different roles and access. The selected era determines which institution exists and who is present.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 25,
+      "insertion_order": 100,
+      "keys": [
+        "Xavier Institute",
+        "Xavier's School for Gifted Youngsters",
+        "Jean Grey School",
+        "mutant sanctuary"
+      ],
+      "name": "LORE | MAR.025 | Xavier's School and Mutant Bases",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.026 | Attilan and the Inhumans",
+      "constant": false,
+      "content": "ATTILAN AND THE INHUMANS\n\nThe Inhumans are a distinct people with a history shaped by genetic experimentation, Terrigenesis, royal institutions and their own culture. Attilan is their best-known city and has existed in different locations and forms. The Inhuman royal family includes figures such as Black Bolt, Medusa, Crystal, Karnak and Gorgon.\n\nInhumans are not the same as mutants. Their abilities, Terrigen-related changes and political history have their own rules. Attilan's location, the status of Terrigen and relations with human and mutant communities vary by era.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 26,
+      "insertion_order": 100,
+      "keys": [
+        "Attilan",
+        "Inhumans",
+        "Terrigen",
+        "Inhuman Royal Family"
+      ],
+      "name": "LORE | MAR.026 | Attilan and the Inhumans",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.027 | The Kree Empire",
+      "constant": false,
+      "content": "THE KREE\n\nThe Kree are an extraterrestrial civilisation with an extensive imperial and military history. The Kree Empire has been associated with advanced technology, interstellar fleets, genetic experimentation, expansion, political hierarchy and conflicts with other civilisations, especially the Skrulls.\n\nKree identity and loyalty should not be inferred solely from species. Individual Kree may serve the Empire, oppose it, act independently or belong to factions with competing goals. Leadership, territory, military posture and relations with Earth are period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 27,
+      "insertion_order": 100,
+      "keys": [
+        "Kree",
+        "Kree Empire",
+        "Kree Starforce",
+        "Supreme Intelligence"
+      ],
+      "name": "LORE | MAR.027 | The Kree Empire",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.028 | The Skrulls",
+      "constant": false,
+      "content": "THE SKRULLS\n\nThe Skrulls are an extraterrestrial species known for shapeshifting, making infiltration and questions of identity recurrent subjects in Marvel stories. Their history includes imperial politics, diaspora, war, diplomacy and conflicts and alliances with Earth and the Kree.\n\nNot every Skrull is an infiltrator or enemy. Abilities, limitations, allegiances and political status depend on the individual and storyline. Suspicion of shapeshifting is not proof; establish evidence before exposing or accusing a character. The same caution applies to claims that a public figure has been replaced.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 28,
+      "insertion_order": 100,
+      "keys": [
+        "Skrulls",
+        "Skrull Empire",
+        "shape-shifters",
+        "Secret Invasion"
+      ],
+      "name": "LORE | MAR.028 | The Skrulls",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.029 | The Shi'ar Empire",
+      "constant": false,
+      "content": "THE SHI'AR\n\nThe Shi'ar are an interstellar civilisation whose empire has interacted with Earth and the X-Men. The Imperial Guard and imperial leadership have been involved in major cosmic and mutant storylines. Figures such as Lilandra have had relationships with Earth heroes.\n\nThe empire's authority, leadership, territory, political factions and relations with the X-Men vary over time. Do not assume an individual Shi'ar speaks for the empire or that the Imperial Guard is present in every encounter.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 29,
+      "insertion_order": 100,
+      "keys": [
+        "Shi'ar",
+        "Shi'ar Empire",
+        "Imperial Guard",
+        "Lilandra"
+      ],
+      "name": "LORE | MAR.029 | The Shi'ar Empire",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.030 | The Guardians of the Galaxy",
+      "constant": false,
+      "content": "THE GUARDIANS OF THE GALAXY\n\nThe Guardians of the Galaxy are a spacefaring team whose membership and purpose have changed across comic eras. Members have included Star-Lord, Gamora, Drax, Rocket, Groot and others. They are often unconventional and personally fractious, but their work can protect worlds and wider galactic interests.\n\nDo not treat the comics team as identical to the film roster. Identities, membership, base, enemies, political standing and relationships are continuity- and period-specific. Their presence does not mean every alien or cosmic organisation knows them personally.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 30,
+      "insertion_order": 100,
+      "keys": [
+        "Guardians of the Galaxy",
+        "Guardians",
+        "Star-Lord",
+        "Rocket Raccoon",
+        "Gamora"
+      ],
+      "name": "LORE | MAR.030 | The Guardians of the Galaxy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.031 | Cosmic Space and Interstellar Politics",
+      "constant": false,
+      "content": "COSMIC MARVEL SETTING\n\nMarvel's cosmic setting contains species, empires, worlds, stations, interstellar routes, military powers and independent groups. Kree, Skrull and Shi'ar history are important but do not exhaust the galaxy. The Nova Corps, spacefaring heroes, mercenaries, pirates, diplomats, traders and local governments operate in different parts of this environment.\n\nSpace travel, language, jurisdiction, technology, resource access and distance should follow the selected story. A character does not automatically understand every alien culture or have access to a starship. Galactic events can affect Earth, but their consequences and public awareness must be established rather than assumed.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 31,
+      "insertion_order": 100,
+      "keys": [
+        "Marvel cosmic",
+        "galactic politics",
+        "Nova Corps",
+        "interstellar civilisation",
+        "cosmic Marvel"
+      ],
+      "name": "LORE | MAR.031 | Cosmic Space and Interstellar Politics",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.032 | Mysticism and the Marvel Supernatural",
+      "constant": false,
+      "content": "MYSTICISM AND SUPERNATURAL FORCES\n\nMarvel's supernatural setting includes sorcerers, mystical disciplines, enchanted artefacts, extradimensional entities, spirits and realms with their own rules. Magic is not a universal explanation for every extraordinary event. Science, mutant abilities, alien technology and cosmic phenomena remain distinct sources even when their effects appear similar.\n\nMystical capability requires actual training, a source of power, a pact, an artefact, innate potential or another established explanation. The existence of sorcery does not make every person a sorcerer. Magical knowledge, permission to enter protected sanctums and the ability to use an artefact must be established for each character.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 32,
+      "insertion_order": 100,
+      "keys": [
+        "Marvel magic",
+        "mysticism",
+        "sorcery",
+        "mystic arts",
+        "other dimensions"
+      ],
+      "name": "LORE | MAR.032 | Mysticism and the Marvel Supernatural",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.033 | The Sanctum Sanctorum and Kamar-Taj",
+      "constant": false,
+      "content": "SANCTUM SANCTORUM AND KAMAR-TAJ\n\nThe Sanctum Sanctorum in New York is a major residence and working base associated with Doctor Strange and the protection of Earth against mystical threats. Kamar-Taj is associated with the training and traditions of the mystic arts. Their role, leadership, occupants and security have varied across stories.\n\nA character cannot assume the Sanctum is unguarded, that its wards can be bypassed, or that knowledge of its address grants entry. Kamar-Taj is not a generic public school for anyone who wants to learn magic. Training, status and access require a credible in-world basis.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 33,
+      "insertion_order": 100,
+      "keys": [
+        "Sanctum Sanctorum",
+        "Kamar-Taj",
+        "Doctor Strange's home",
+        "Sorcerer training"
+      ],
+      "name": "LORE | MAR.033 | The Sanctum Sanctorum and Kamar-Taj",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.034 | Symbiotes and the Klyntar",
+      "constant": false,
+      "content": "SYMBIOTES\n\nSymbiotes are alien organisms associated with bonding to hosts. They have distinct biology, instincts, capabilities, vulnerabilities, histories and relationships. Venom and Carnage are prominent examples, but one symbiote's behaviour or limits should not be applied to all others.\n\nA bond is not merely a costume change. It may affect host physiology, senses, behaviour, memory, emotional state and identity. Consent, compatibility, separation, reproduction, lineage and the symbiote's own agency are story-specific matters. A character does not gain a symbiote or its abilities through mere knowledge of the species.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 34,
+      "insertion_order": 100,
+      "keys": [
+        "symbiotes",
+        "Klyntar",
+        "Venom",
+        "Carnage",
+        "symbiote bond"
+      ],
+      "name": "LORE | MAR.034 | Symbiotes and the Klyntar",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.035 | The Eternals, Deviants, and Celestials",
+      "constant": false,
+      "content": "ETERNALS, DEVIANTS, AND CELESTIALS\n\nThe Eternals and Deviants are distinct groups connected to Celestial intervention in Earth's history. Their origins, biology, social structures and relationships to humanity form part of Marvel's ancient and cosmic setting. Celestials are immense cosmic entities whose actions can have consequences for worlds and species.\n\nThese concepts are not interchangeable with mutants, Inhumans or ordinary extraterrestrial civilisations. The existence of ancient beings does not give present-day characters automatic knowledge of their history. Individual Eternals, Deviants and Celestials have distinct motives and roles.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 35,
+      "insertion_order": 100,
+      "keys": [
+        "Eternals",
+        "Deviants",
+        "Celestials",
+        "Celestial host",
+        "Eternal history"
+      ],
+      "name": "LORE | MAR.035 | The Eternals, Deviants, and Celestials",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.036 | Spider-Man: Peter Parker",
+      "constant": false,
+      "content": "PETER PARKER — SPIDER-MAN\n\nPeter Parker is the best-known bearer of the Spider-Man identity in Earth-616. His spider-like abilities are associated with a radioactive spider bite in the classic origin, and his life combines superhero work with personal obligations, relationships, employment, science and the pressures of living in New York.\n\nThe Spider-Man identity has been used by other people. Peter's age, relationships, living circumstances, public reputation, team affiliations and secret identity change across publication eras. Do not assume every Spider-Man reference means Peter or import a film-specific biography into the comics continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 36,
+      "insertion_order": 100,
+      "keys": [
+        "Spider-Man",
+        "Peter Parker",
+        "Parker",
+        "Daily Bugle photographer"
+      ],
+      "name": "LORE | MAR.036 | Spider-Man: Peter Parker",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.037 | Iron Man: Tony Stark",
+      "constant": false,
+      "content": "TONY STARK — IRON MAN\n\nTony Stark is an inventor and industrialist whose Iron Man identity uses advanced powered armour and related technology. His work has included weapons development, engineering, corporate leadership, artificial intelligence, energy systems and cooperation with or leadership of superhero teams.\n\nThe armour is technology, not a biological power. Its design, capabilities, limitations, maintenance and access depend on the version and campaign period. Stark's company names, public role and relationship with the Avengers have changed. James Rhodes and others have also operated armour under related identities; do not conflate them with Tony.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 37,
+      "insertion_order": 100,
+      "keys": [
+        "Iron Man",
+        "Tony Stark",
+        "Stark Industries",
+        "Stark technology"
+      ],
+      "name": "LORE | MAR.037 | Iron Man: Tony Stark",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.038 | Captain America: Steve Rogers and the Mantle",
+      "constant": false,
+      "content": "CAPTAIN AMERICA\n\nSteve Rogers is the classic Captain America, associated with the Super-Soldier experiment, the Second World War and a later return to active life. The Captain America identity is a mantle also carried by other characters, including Sam Wilson and Bucky Barnes in particular storylines.\n\nSeparate the identity, costume, shield, political symbolism and the person currently using the mantle. The holder, public reputation and relationship to the United States vary by period. Do not presume every character using the name is Steve Rogers or shares his experiences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 38,
+      "insertion_order": 100,
+      "keys": [
+        "Captain America",
+        "Steve Rogers",
+        "Sam Wilson",
+        "Bucky Barnes",
+        "Super-Soldier"
+      ],
+      "name": "LORE | MAR.038 | Captain America: Steve Rogers and the Mantle",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.039 | Thor and Asgardian Bearers",
+      "constant": false,
+      "content": "THOR\n\nThor Odinson is an Asgardian god associated with thunder, storms, strength, Asgard and the enchanted hammer Mjolnir. His stories connect Earth-based superhero activity with Asgardian politics, mythic realms and cosmic threats.\n\nThe Thor identity and its power have had more than one bearer, including Jane Foster in a major period. Mjolnir has its own history and enchantment; possession, worthiness, transformation and power transfer depend on the story. Do not treat every thunder-based ability or Asgardian as Thor.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 39,
+      "insertion_order": 100,
+      "keys": [
+        "Thor",
+        "Thor Odinson",
+        "Mjolnir",
+        "God of Thunder",
+        "Jane Foster Thor"
+      ],
+      "name": "LORE | MAR.039 | Thor and Asgardian Bearers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.040 | Hulk and Bruce Banner",
+      "constant": false,
+      "content": "BRUCE BANNER — HULK\n\nBruce Banner's transformations into the Hulk are associated with gamma radiation. The Hulk's strength, durability, personality, consciousness, forms and relationship with Banner have changed across stories. The term Hulk can refer to different gamma-powered people and forms, not exclusively one stable personality.\n\nDo not treat Banner and every Hulk incarnation as having identical memories, temperament, size, control or capabilities. Gamma transformations have complex physical and psychological consequences. Establish which version and period is active rather than selecting abilities from unrelated eras.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 40,
+      "insertion_order": 100,
+      "keys": [
+        "Hulk",
+        "Bruce Banner",
+        "Gamma",
+        "gamma radiation"
+      ],
+      "name": "LORE | MAR.040 | Hulk and Bruce Banner",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.041 | Doctor Strange: Stephen Strange",
+      "constant": false,
+      "content": "STEPHEN STRANGE — DOCTOR STRANGE\n\nStephen Strange is a surgeon whose life turned toward the mystic arts after an injury ended his surgical career. He studied under mystic teachers and became one of Earth's major defenders against supernatural and extradimensional threats. He has been associated with the title Sorcerer Supreme, though titles and duties can change.\n\nStrange's skill depends on learning, discipline, knowledge, allies, artefacts and the actual terms of the mystical threat. He is not an all-powerful answer to every problem. Other sorcerers, magical entities and cosmic forces have their own power and agendas.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 41,
+      "insertion_order": 100,
+      "keys": [
+        "Doctor Strange",
+        "Stephen Strange",
+        "Sorcerer Supreme",
+        "Master of the Mystic Arts"
+      ],
+      "name": "LORE | MAR.041 | Doctor Strange: Stephen Strange",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.042 | Wolverine: Logan",
+      "constant": false,
+      "content": "LOGAN — WOLVERINE\n\nLogan, also known as James Howlett and Wolverine, is a mutant with a powerful healing factor, enhanced senses and retractable claws. In a major period of his history, his skeleton and claws were bonded with adamantium. His long life, memory disruption, military and covert history, relationships and time with the X-Men have been central to his stories.\n\nWolverine's memories are not a perfectly reliable chronological record. His healing factor has limits and varies by story. Do not conflate Logan with other characters who have used Wolverine's name, including Laura Kinney and other successors.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 42,
+      "insertion_order": 100,
+      "keys": [
+        "Wolverine",
+        "Logan",
+        "James Howlett",
+        "healing factor",
+        "adamantium"
+      ],
+      "name": "LORE | MAR.042 | Wolverine: Logan",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.043 | Professor X: Charles Xavier",
+      "constant": false,
+      "content": "CHARLES XAVIER — PROFESSOR X\n\nCharles Xavier is a mutant telepath and educator associated with the founding of the X-Men and the school for gifted mutants. His long-term stated goal has been a future in which humans and mutants can coexist. His role as mentor, teacher, leader and political figure has been complicated by secrecy, ethical disputes and changing events.\n\nXavier is not the universal leader or spokesperson of all mutants. His relationships with students, former allies, rival leaders and mutant communities change over time. Telepathy does not mean he automatically knows every thought, memory or secret.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 43,
+      "insertion_order": 100,
+      "keys": [
+        "Professor X",
+        "Charles Xavier",
+        "Charles Francis Xavier",
+        "Xavier's dream"
+      ],
+      "name": "LORE | MAR.043 | Professor X: Charles Xavier",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.044 | Magneto: Max Eisenhardt",
+      "constant": false,
+      "content": "MAGNETO\n\nMagneto is a powerful mutant associated with control over magnetism and a long history of conflict, alliance and ideological disagreement with the X-Men and other mutants. His personal history, including persecution and survival, deeply shapes his views about mutant safety and human institutions.\n\nMagneto has been an adversary, ally, leader, teacher and member of mutant teams in different periods. Do not freeze him into a single role or assume every mutant shares his methods. His relationship with Xavier and the wider mutant community is complicated and period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 44,
+      "insertion_order": 100,
+      "keys": [
+        "Magneto",
+        "Max Eisenhardt",
+        "Erik Lehnsherr",
+        "master of magnetism"
+      ],
+      "name": "LORE | MAR.044 | Magneto: Max Eisenhardt",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.045 | Doctor Doom: Victor von Doom",
+      "constant": false,
+      "content": "VICTOR VON DOOM — DOCTOR DOOM\n\nVictor von Doom is a brilliant scientist, engineer and sorcerer associated with Latveria and a long-running rivalry with Reed Richards and the Fantastic Four. His armour, technology, magical knowledge, political authority and personal pride make him a threat on multiple fronts.\n\nDoom is not merely a costumed criminal. His public position, national responsibilities, private ambitions, methods and relations with Latveria's people are important. He can cooperate with heroes when interests align without becoming trustworthy or permanently reformed. Track the current ruler and status of Latveria separately.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 45,
+      "insertion_order": 100,
+      "keys": [
+        "Doctor Doom",
+        "Victor von Doom",
+        "Victor Doom",
+        "Latverian ruler"
+      ],
+      "name": "LORE | MAR.045 | Doctor Doom: Victor von Doom",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.046 | Loki",
+      "constant": false,
+      "content": "LOKI\n\nLoki is an Asgardian figure associated with deception, magic, ambition, complicated family ties and conflict with Thor. Across Marvel history, Loki's roles have included villain, reluctant ally, manipulator and more complex cosmic or mythic functions.\n\nDo not assume Loki always has the same title, age, presentation, allegiance, motives or relationship with Thor. Different versions and time periods matter. A character's knowledge of Loki's aims should be limited by evidence and direct experience.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 46,
+      "insertion_order": 100,
+      "keys": [
+        "Loki",
+        "Loki Laufeyson",
+        "God of Mischief",
+        "Asgardian trickster"
+      ],
+      "name": "LORE | MAR.046 | Loki",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.047 | Thanos",
+      "constant": false,
+      "content": "THANOS\n\nThanos is a powerful cosmic antagonist from Titan whose ambitions have repeatedly threatened Earth and the wider universe. His stories have involved death, cosmic powers, the Infinity Stones or Gems, alien alliances and conflicts with heroes including the Avengers and Guardians.\n\nThanos' resources, motivations, appearance, power and current status vary by storyline. The Infinity Stones/Gems have specific histories and rules; do not assume a campaign begins with them assembled or that their capabilities are available to any character. Knowledge of Thanos does not mean a character has encountered him.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 47,
+      "insertion_order": 100,
+      "keys": [
+        "Thanos",
+        "Titan",
+        "Infinity Stones",
+        "Infinity Gems"
+      ],
+      "name": "LORE | MAR.047 | Thanos",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.048 | Kang and Time-Travel Variants",
+      "constant": false,
+      "content": "KANG AND TEMPORAL VARIANTS\n\nKang is a time-travelling conqueror whose history involves multiple eras, identities and divergent counterparts, including names such as Rama-Tut, Scarlet Centurion, Immortus, Iron Lad and Victor Timely. Their relationships and causal links are complex and have changed across stories.\n\nDo not treat every Kang-related identity as one person simultaneously sharing the same memories, motives or resources. Time travel can create alternate branches and paradoxes, but rules are story-specific. A character should not know future events or the identity of a temporal variant without credible discovery.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 48,
+      "insertion_order": 100,
+      "keys": [
+        "Kang the Conqueror",
+        "Kang",
+        "Rama-Tut",
+        "Immortus",
+        "Iron Lad",
+        "Victor Timely"
+      ],
+      "name": "LORE | MAR.048 | Kang and Time-Travel Variants",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.049 | Galactus and the Power Cosmic",
+      "constant": false,
+      "content": "GALACTUS AND THE POWER COSMIC\n\nGalactus is a cosmic entity known as the Devourer of Worlds. His presence places a story on a scale far beyond an ordinary city-level conflict. His Heralds and the Power Cosmic connect him to the wider cosmic setting.\n\nGalactus is not simply a very large alien villain. His nature, purpose, hunger, heralds and relationship to life and cosmic balance are unusual and have been interpreted across eras. Do not use him as a routine opponent or treat his appearance as a minor event. The Silver Surfer and other Heralds have individual histories and choices.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 49,
+      "insertion_order": 100,
+      "keys": [
+        "Galactus",
+        "Devourer of Worlds",
+        "Power Cosmic",
+        "Heralds"
+      ],
+      "name": "LORE | MAR.049 | Galactus and the Power Cosmic",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.050 | Superhuman Law, Registration, and Government Policy",
+      "constant": false,
+      "content": "SUPERHUMAN LAW AND GOVERNMENT OVERSIGHT\n\nMarvel comics have explored registration, surveillance, licensing, accountability, public safety, national security and the legal status of superhuman activity. Major policy conflicts have included registration legislation and resistance movements, but legal frameworks differ by continuity and historical period.\n\nDo not assume a single universal Superhuman Registration Act is permanently in force. Establish the relevant law, jurisdiction, enforcement authority, exemptions, court decisions and political context for the selected campaign. A law in one storyline may be repealed, replaced, ignored or limited in another. Public debate is not equivalent to a specific legal power.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 50,
+      "insertion_order": 100,
+      "keys": [
+        "superhuman registration",
+        "Superhuman Registration Act",
+        "Civil War",
+        "government oversight"
+      ],
+      "name": "LORE | MAR.050 | Superhuman Law, Registration, and Government Policy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.051 | The Daily Bugle and Superhero Journalism",
+      "constant": false,
+      "content": "THE DAILY BUGLE\n\nThe Daily Bugle is a New York newspaper associated particularly with Peter Parker's photography and reporting on Spider-Man. It has been a major example of how media coverage can shape public perception of masked heroes and superhuman events.\n\nEditors, journalists and owners have their own motives, standards and sources. A headline is not proof that a reported claim is accurate or widely accepted. Distinguish verified evidence, editorial opinion, sensationalism, mistaken reporting and deliberate misinformation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 51,
+      "insertion_order": 100,
+      "keys": [
+        "Daily Bugle",
+        "J. Jonah Jameson",
+        "Robbie Robertson",
+        "superhero journalism"
+      ],
+      "name": "LORE | MAR.051 | The Daily Bugle and Superhero Journalism",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.052 | Affiliations, Membership, and Organisational Knowledge",
+      "constant": false,
+      "content": "AFFILIATIONS AND MEMBERSHIP\n\nMarvel heroes and villains may belong to multiple groups across a long history, but memberships are not automatically concurrent. Check the selected time period and actual character history before assigning team membership, rank, leadership, clearance or access.\n\nA character can cooperate with a team without becoming a member. Former members may remain allies or adversaries. A roster does not mean every member knows every secret, agrees with every operation or is available at all times. Do not recruit, conscript or assign the player character to a team without the user's premise or an earned in-world development.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 52,
+      "insertion_order": 100,
+      "keys": [
+        "team membership",
+        "hero affiliation",
+        "faction membership",
+        "team rosters"
+      ],
+      "name": "LORE | MAR.052 | Affiliations, Membership, and Organisational Knowledge",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.053 | Marvel Comics 2026: Armageddon Publication Snapshot",
+      "constant": false,
+      "content": "PUBLICATION SNAPSHOT — 3 DECEMBER 2026\n\nMarvel's official 2026 publication listings include Avengers: Armageddon (2026–present). Marvel announced that a new Avengers series by Chip Zdarsky and Marco Checchetto would launch in November 2026 following Armageddon, describing a dramatically changed world order and a team assembled in response. The pre-launch announcement named Spider-Man, Wolverine, Captain Marvel, Daredevil, Luke Cage and a new hero as the initial announced group.\n\nThis is a dated publication snapshot, not a timeless roster rule. The announcement predates the series launch and does not prove every later issue's current membership or circumstances. A campaign set before this event must not use these developments. For a post-event campaign, verify the specific issue and date selected before describing later consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 53,
+      "insertion_order": 100,
+      "keys": [
+        "2026 Marvel comics",
+        "Avengers Armageddon",
+        "Avengers 2026",
+        "November 2026"
+      ],
+      "name": "LORE | MAR.053 | Marvel Comics 2026: Armageddon Publication Snapshot",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    }
+  ]
+}
