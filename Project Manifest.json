@@ -81,8 +81,8 @@
     "attack_on_titan": {
       "path": "Bots/Attack on Titan/Deployment Lorebooks/AOT.RPG System Lorebook.json",
       "entries": 148,
-      "size_bytes": 664233,
-      "git_blob_sha": "fa05659767fe433daae68d0800a99a0aa30768b8",
+      "size_bytes": 664268,
+      "git_blob_sha": "d8dea3794f669eeb8f7db6ddcd64e998fbde37c7",
       "universal_path": "Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json",
       "universal_entries": 88,
       "universal_size_bytes": 89297,
@@ -572,8 +572,8 @@
     },
     {
       "path": "Bots/Attack on Titan/Deployment Lorebooks/AOT.RPG System Lorebook.json",
-      "size_bytes": 664233,
-      "git_blob_sha": "fa05659767fe433daae68d0800a99a0aa30768b8"
+      "size_bytes": 664268,
+      "git_blob_sha": "d8dea3794f669eeb8f7db6ddcd64e998fbde37c7"
     },
     {
       "path": "Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json",
@@ -582,8 +582,8 @@
     },
     {
       "path": "Bots/Attack on Titan/Full bot .json exports/Attack on Titan — RPG.json",
-      "size_bytes": 823509,
-      "git_blob_sha": "398b96538af7c91f3899a345ff5ab5eb5ad332c8"
+      "size_bytes": 823544,
+      "git_blob_sha": "af5b903af4f5411a34aab77e1806103aed2b839b"
     },
     {
       "path": "Bots/Attack on Titan/Full bot .json exports/Attack on Titan — Story.json",
@@ -977,8 +977,8 @@
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 18611,
-      "git_blob_sha": "f5f69a12211bd4fca4097ab99621673361431a68"
+      "size_bytes": 18692,
+      "git_blob_sha": "b9a679bdba5ac0334e2c19ea032fb2e6fa863c9f"
     },
     {
       "path": "QA Tools/run release qa.py",
