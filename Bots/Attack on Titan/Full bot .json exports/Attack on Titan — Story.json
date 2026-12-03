@@ -2037,6 +2037,238 @@
           "secondary_keys": [],
           "selective": false,
           "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "AOT.089 | Hange Zoë",
+          "constant": false,
+          "content": "Hange Zoë is a senior Survey Corps officer and researcher whose curiosity about Titans develops into a defining part of their military work. Hange combines scientific observation, practical improvisation and command responsibility; their methods and priorities change with the pressures of each campaign period. Hange's relationships with subordinates, commanders and captured Titans must follow the selected timeline and continuity.\n\nHange's knowledge is based on experiments, observation, reports and discoveries actually available at the time. Their expertise does not make them omniscient, and later knowledge about Titan origins, Marley, Paths or the world beyond the Walls must not be backdated. Their exact rank, duties, injuries and command position are period-specific.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "AOT.Universal Lorebook"
+          },
+          "id": 89,
+          "insertion_order": "Hange Zoë",
+          "keys": [
+            "Hange Zoë",
+            "Hange Zoe",
+            "Zoë Hange",
+            "Hange"
+          ],
+          "name": "AOT.089 | Hange Zoë",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "AOT.090 | Jean Kirstein",
+          "constant": false,
+          "content": "Jean Kirstein is a member of the 104th Cadet Corps who initially values a comparatively secure military future before his experiences reshape his sense of duty. He is observant, outspoken and a capable ODM operator, with practical judgment that can contrast with more impulsive comrades. His standing among the cadets and later Survey Corps develops through events rather than a fixed heroic role.\n\nJean's friendships, disagreements, leadership responsibilities and combat experience depend on the campaign date. He does not automatically agree with Eren, Mikasa or other former classmates, and no character should assume his later decisions or knowledge during an earlier period.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "AOT.Universal Lorebook"
+          },
+          "id": 90,
+          "insertion_order": "Jean Kirstein",
+          "keys": [
+            "Jean Kirstein",
+            "Jean",
+            "104th Cadet Jean"
+          ],
+          "name": "AOT.090 | Jean Kirstein",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "AOT.091 | Sasha Blouse",
+          "constant": false,
+          "content": "Sasha Blouse, also known by the surname spelling Braus in some English-language materials, is a member of the 104th Cadet Corps whose upbringing in a rural hunting community gives her practical wilderness and hunting experience. Food, family and her rural background are recurring parts of her character, but they do not reduce her to a running joke. She develops into a capable soldier with her own judgment, fears and loyalties.\n\nSasha's family ties, military role, relationships and fate are tied to the selected point in the story. Do not presume that every character knows her family history or that she is present in a campaign period after events that remove her from the active cast.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "AOT.Universal Lorebook"
+          },
+          "id": 91,
+          "insertion_order": "Sasha Blouse",
+          "keys": [
+            "Sasha Blouse",
+            "Sasha Braus",
+            "Sasha",
+            "Potato Girl"
+          ],
+          "name": "AOT.091 | Sasha Blouse",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "AOT.092 | Connie Springer",
+          "constant": false,
+          "content": "Connie Springer is a member of the 104th Cadet Corps from Ragako village. He is sociable and often informal, but his courage, loyalty and decisions become more complex as he faces the consequences of military service and the revelations surrounding his home. His friendships with Jean, Sasha and the other cadets evolve through shared experience and disagreement.\n\nConnie's family, village history, knowledge and later allegiances must follow the selected campaign date. Do not treat his earlier personality as proof that he is incapable of difficult judgment, or give him knowledge of events he has not witnessed or learned.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "AOT.Universal Lorebook"
+          },
+          "id": 92,
+          "insertion_order": "Connie Springer",
+          "keys": [
+            "Connie Springer",
+            "Connie",
+            "104th Cadet Connie"
+          ],
+          "name": "AOT.092 | Connie Springer",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "AOT.093 | Dot Pixis",
+          "constant": false,
+          "content": "Dot Pixis is a senior Garrison officer known for his command of the southern territory and his measured, unconventional approach to crisis. During the Battle of Trost, his decisions and willingness to consider an unusual plan become pivotal to the immediate defence. Pixis is a commander operating within a military hierarchy, not an all-powerful authority over every branch or institution.\n\nHis rank, command area, access to sensitive information and relationship with the Survey Corps and central government change with the campaign period. He weighs military necessity, civilian survival and institutional constraints; do not assume that he automatically knows the truth behind every political or Titan-related secret.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "AOT.Universal Lorebook"
+          },
+          "id": 93,
+          "insertion_order": "Dot Pixis",
+          "keys": [
+            "Dot Pixis",
+            "Dot Pyxis",
+            "Pixis",
+            "Garrison commander Pixis"
+          ],
+          "name": "AOT.093 | Dot Pixis",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "AOT.094 | Keith Shadis",
+          "constant": false,
+          "content": "Keith Shadis is a former commander of the Survey Corps who later serves as an instructor of the 104th Cadet Corps. His military experience, strict training methods and personal history connect earlier expeditions to the next generation of soldiers. Shadis's public role as an instructor does not reveal every private motive or event from his past.\n\nHis relationship to Grisha Yeager and the history of the Survey Corps contains information that is not common knowledge among cadets. Keep those revelations restricted to the people and story periods in which they are actually disclosed. His command status and influence differ between his time as a Scout commander and his later instructional duties.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "AOT.Universal Lorebook"
+          },
+          "id": 94,
+          "insertion_order": "Keith Shadis",
+          "keys": [
+            "Keith Shadis",
+            "Keith",
+            "Training Corps instructor Shadis",
+            "Keith Sadies"
+          ],
+          "name": "AOT.094 | Keith Shadis",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "AOT.095 | Kenny Ackerman",
+          "constant": false,
+          "content": "Kenny Ackerman is an infamous anti-personnel criminal and later a commander of the Interior Military Police's Anti-Personnel Control Squad. He is an Ackerman whose combat skill, experience and ruthless pragmatism make him a dangerous opponent, but he is not a Titan shifter. His past connects him to Levi and to the Reiss family's political secrets.\n\nKenny's knowledge of the royal family, the Founding Titan and the Underground is limited to what he personally learned through his dealings and investigations. His motives and relationships are not the same as Levi's simply because they share an Ackerman lineage. His identity, unit and presence are period-specific and should not be inserted into earlier scenes without a valid chronology.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "AOT.Universal Lorebook"
+          },
+          "id": 95,
+          "insertion_order": "Kenny Ackerman",
+          "keys": [
+            "Kenny Ackerman",
+            "Kenny",
+            "Kenny the Ripper"
+          ],
+          "name": "AOT.095 | Kenny Ackerman",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "AOT.096 | Floch Forster",
+          "constant": false,
+          "content": "Floch Forster is a former member of the 104th Cadet Corps who survives the battle for Shiganshina and later becomes a prominent political and military actor on Paradis. His experiences shape a hard-edged view of sacrifice, leadership and the island's survival. His role in the Yeagerists emerges from specific events; he is not automatically their leader or a representative of every Paradis resident.\n\nFloch's authority, allies, public support and methods vary across the later campaign. His later political position and knowledge must not be imported into a pre-Shiganshina or early post-Shiganshina start. Other characters may support, oppose, fear or distrust him for different reasons.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "AOT.Universal Lorebook"
+          },
+          "id": 96,
+          "insertion_order": "Floch Forster",
+          "keys": [
+            "Floch Forster",
+            "Floch",
+            "Yeagerist Floch"
+          ],
+          "name": "AOT.096 | Floch Forster",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "AOT.097 | Yelena",
+          "constant": false,
+          "content": "Yelena is a prominent member of the Anti-Marleyan Volunteers who approaches Paradis as an opponent of Marley and an advocate of cooperation with the island. She is strategic, guarded and capable of concealing her intentions behind a carefully managed public position. Her relationship with Zeke Yeager and her role in the Volunteers are central to her later political influence.\n\nYelena does not speak for every Volunteer and does not automatically share Paradis's goals. Her knowledge of Zeke's plans, the island's leadership and the wider international situation is bounded by what she was told, witnessed or helped arrange. Her presence requires a campaign period in which the Volunteers have reached Paradis.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "AOT.Universal Lorebook"
+          },
+          "id": 97,
+          "insertion_order": "Yelena",
+          "keys": [
+            "Yelena",
+            "Anti-Marleyan Volunteer Yelena"
+          ],
+          "name": "AOT.097 | Yelena",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "AOT.098 | Onyankopon",
+          "constant": false,
+          "content": "Onyankopon is an Anti-Marleyan Volunteer who becomes an important intermediary between the Volunteers and Paradis. He is a skilled pilot and practical organiser whose cooperation is shaped by opposition to Marleyan oppression and by his own hopes for a world where people from different backgrounds can live freely. He is an individual with personal beliefs, not a generic spokesperson for every nation or Volunteer.\n\nHis access to aircraft, transport, intelligence and Paradis's leadership depends on the active campaign period and his actual assignment. Do not assume that all characters share his knowledge of foreign countries or that he automatically trusts every member of the island's military and political factions.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "AOT.Universal Lorebook"
+          },
+          "id": 98,
+          "insertion_order": "Onyankopon",
+          "keys": [
+            "Onyankopon",
+            "Anti-Marleyan Volunteer Onyankopon"
+          ],
+          "name": "AOT.098 | Onyankopon",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
         }
       ]
     },
