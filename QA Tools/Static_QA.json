@@ -209,7 +209,7 @@
       "marvel",
       "dragon_ball"
     ],
-    "main_echo_css_copies_identical": 7,
+    "main_echo_css_copies_identical": 5,
     "dark_and_light_palettes": true,
     "wcag_normal_text_threshold": 4.5,
     "wcag_large_heading_threshold": 3,
@@ -234,7 +234,11 @@
       "direct_contrast_check": "All normal-size text combinations exceed 4.5:1; large headings exceed 3:1."
     },
     "all_17_setup_packs_reference_the_shared_franchise_theme": true,
-    "all_fourteen_franchise_mode_palettes_passed_direct_contrast_checks": true
+    "all_fourteen_franchise_mode_palettes_passed_direct_contrast_checks": true,
+    "pending_echo_theme_mirrors": [
+      "Marvel",
+      "Dragon Ball"
+    ]
   },
   "studio_rules": {
     "tag_slot_limit": 12,
