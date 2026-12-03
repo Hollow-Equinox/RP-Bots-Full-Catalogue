@@ -902,8 +902,8 @@
     },
     {
       "path": "QA Tools/README.md",
-      "size_bytes": 4752,
-      "git_blob_sha": "c2c62605a8c8380a368a20ecf564f38f23bbc2fc"
+      "size_bytes": 4768,
+      "git_blob_sha": "08370d9a4c18b3d789672ba80194f1f68badc299"
     },
     {
       "path": "QA Tools/run release qa.py",
