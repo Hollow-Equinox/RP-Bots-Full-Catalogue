@@ -305,7 +305,9 @@
       "story_first_message_chars": 1999,
       "rpg_description_chars": 8813,
       "rpg_scenario_chars": 933,
-      "rpg_creator_notes_chars": 12526
+      "rpg_creator_notes_chars": 12526,
+      "rpg_system_core_label": true,
+      "core_resource_boundary_terms": true
     },
     "all_19_cards_json_parsed": true
   },
