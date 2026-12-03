@@ -84,9 +84,9 @@
       "size_bytes": 664268,
       "git_blob_sha": "d8dea3794f669eeb8f7db6ddcd64e998fbde37c7",
       "universal_path": "Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json",
-      "universal_entries": 88,
-      "universal_size_bytes": 89297,
-      "universal_git_blob_sha": "6cb6fcb9b8f1ee8a39e0149634657e33bc610590",
+      "universal_entries": 98,
+      "universal_size_bytes": 102138,
+      "universal_git_blob_sha": "03cd19197e1b77b0f65d3d1a677787d0aa80ec41",
       "attachment_rule": "Story attaches only the 88-entry AOT Universal Lorebook. RPG attaches this 148-entry AOT RPG System Lorebook plus the Universal source; the RPG card's 236-entry embedded Character Book is a portability snapshot, not a third attachment."
     }
   },
@@ -358,12 +358,12 @@
     {
       "path": "Bot Setup/Attack_on_Titan_-_RPG Studio Setup.md",
       "size_bytes": 3250,
-      "git_blob_sha": "a9cd5292e960df7fd91114df35591235af216532"
+      "git_blob_sha": "b9fdabd0fa68445b194d86303b6f1cd7f8e2d383"
     },
     {
       "path": "Bot Setup/Attack_on_Titan_-_Story Studio Setup.md",
       "size_bytes": 3127,
-      "git_blob_sha": "570462d4091f71b644c462d9b946905708f9377f"
+      "git_blob_sha": "ebafce9bce6002cd4cb4800cc4773cc576f6d603"
     },
     {
       "path": "Bot Setup/Creator Notes/Attack on Titan RPG.html",
@@ -547,8 +547,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 96765,
-      "git_blob_sha": "5cece59c15e769634f35471c84d8a25c749cbd98"
+      "size_bytes": 98147,
+      "git_blob_sha": "cb46a2d3f39d1ae8c57318a6f6fd23b0e13b8d8b"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -577,18 +577,18 @@
     },
     {
       "path": "Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json",
-      "size_bytes": 89297,
-      "git_blob_sha": "6cb6fcb9b8f1ee8a39e0149634657e33bc610590"
+      "size_bytes": 102138,
+      "git_blob_sha": "03cd19197e1b77b0f65d3d1a677787d0aa80ec41"
     },
     {
       "path": "Bots/Attack on Titan/Full bot .json exports/Attack on Titan — RPG.json",
-      "size_bytes": 823544,
-      "git_blob_sha": "af5b903af4f5411a34aab77e1806103aed2b839b"
+      "size_bytes": 837312,
+      "git_blob_sha": "d0768f94d4fdb00d278265e17b64e24a8f1799b3"
     },
     {
       "path": "Bots/Attack on Titan/Full bot .json exports/Attack on Titan — Story.json",
-      "size_bytes": 151481,
-      "git_blob_sha": "820d83c61dd6d337d3675435399891dd01158101"
+      "size_bytes": 165249,
+      "git_blob_sha": "350b18b5b45fb72aa006ebad44b9a20795bd75fb"
     },
     {
       "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
@@ -972,13 +972,13 @@
     },
     {
       "path": "QA Tools/README.md",
-      "size_bytes": 5639,
-      "git_blob_sha": "0958b1151b0951b85746498c5e37fd06892676a1"
+      "size_bytes": 5645,
+      "git_blob_sha": "dd72df19c3a6e46d7e01b4614466c4f6a178263e"
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 18692,
-      "git_blob_sha": "b9a679bdba5ac0334e2c19ea032fb2e6fa863c9f"
+      "size_bytes": 18973,
+      "git_blob_sha": "fda5f3951c33ad39a5ca1b56018792765167a958"
     },
     {
       "path": "QA Tools/run release qa.py",
@@ -2003,7 +2003,7 @@
       "Dandys_World": 157,
       "Marvel": 97,
       "Dragon Ball": 121,
-      "Attack_on_Titan": 88
+      "Attack_on_Titan": 98
     },
     "character_card_entry_counts": {
       "MHA": {
@@ -2027,13 +2027,13 @@
         "rpg": 269
       },
       "Attack_on_Titan": {
-        "story": 88,
-        "rpg": 236
+        "story": 98,
+        "rpg": 246
       }
     },
     "hp_lorebooks_unchanged": "Harry Potter factual setting-reference sources remain separately maintained; the 1991 non-hybrid RPG card's embedded configuration is explicitly Ancient-Magic-free.",
     "where_winds_meet_system_entries": 226,
-    "notes": "Marvel adds 10 core X-Men and Spider-Man figures; Dragon Ball adds 10 major Z, Super and classic-era characters. Both RPG System Lorebooks remain 148 entries. No chat-theme mirroring or live GoonPAI operation is included. Attack on Titan is now registered on the current candidate with an 88-entry Universal source and a 148-entry RPG System source; its Story/RPG cards embed 88/236 entries respectively. Its theme remains deferred until the final theme phase."
+    "notes": "Marvel adds 10 core X-Men and Spider-Man figures; Dragon Ball adds 10 major Z, Super and classic-era characters. Both RPG System Lorebooks remain 148 entries. No chat-theme mirroring or live GoonPAI operation is included. Attack on Titan is now registered on the current candidate with an 88-entry Universal source and a 148-entry RPG System source; its Story/RPG cards embed 88/236 entries respectively. Its theme remains deferred until the final theme phase. AOT's first character-coverage pass now adds Hange Zoë, Jean Kirstein, Sasha Blouse, Connie Springer, Dot Pixis, Keith Shadis, Kenny Ackerman, Floch Forster, Yelena and Onyankopon; AOT Universal=98, Story=98, RPG=246 (98+148)."
   },
   "repository_sync_status": {
     "status": "Active source files synchronized; superseded scratch archives, redundant ZIP packages, obsolete Studio copy packs and temporary renders excluded.",
@@ -2208,9 +2208,9 @@
     "marvel_universal_lorebook": 97,
     "dragon_ball_story": 121,
     "dragon_ball_rpg": 269,
-    "attack_on_titan_story": 88,
-    "attack_on_titan_rpg": 236,
-    "attack_on_titan_universal_lorebook": 88
+    "attack_on_titan_story": 98,
+    "attack_on_titan_rpg": 246,
+    "attack_on_titan_universal_lorebook": 98
   },
   "local_audited_import_card_entry_counts": {
     "genshin_impact_rpg": 435,
@@ -2228,7 +2228,7 @@
       "Bot Setup/RPG Project Release Notes.docx.txt"
     ],
     "binary_docx_files_updated": false,
-    "note": "As of 3 December 2026, the current candidate branch contains 19 Character Card V2 exports (nine Story, ten RPG), 19 manual Studio setup packs, ten RPG Creator's Notes HTML/card pairs and seven shared franchise themes. Marvel Universal/RPG/Story counts are 97/148/97 with a 245-entry RPG portability snapshot; Dragon Ball counts are 121/148/121 with a 269-entry RPG snapshot; AOT adds an 88-entry Universal source and 148-entry RPG System with Story/RPG snapshots of 88/236. AOT Story/RPG setup packs and the RPG Creator's Notes HTML/card companion are registered. AOT's shared theme remains deferred to the final chat-theme phase; its files are not mirrored. WWM's four source files remain synchronized across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build remains unclassified. Marvel/DB/AOT openings and greeting sets are covered by static checks; the AOT RPG four-part Section 20 footer and Standard mode marker are present in all ten RPG openings. Four older binary DOCX copies remain behind current .docx.txt companions. No live imports, Studio configurations, account permissions or runtime-model tests are claimed.",
+    "note": "As of 3 December 2026, the current candidate branch contains 19 Character Card V2 exports (nine Story, ten RPG), 19 manual Studio setup packs, ten RPG Creator's Notes HTML/card pairs and seven shared franchise themes. Marvel Universal/RPG/Story counts are 97/148/97 with a 245-entry RPG portability snapshot; Dragon Ball counts are 121/148/121 with a 269-entry RPG snapshot; AOT adds an 98-entry Universal source and 148-entry RPG System with Story/RPG snapshots of 98/246. AOT Story/RPG setup packs and the RPG Creator's Notes HTML/card companion are registered. AOT's shared theme remains deferred to the final chat-theme phase; its files are not mirrored. WWM's four source files remain synchronized across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build remains unclassified. Marvel/DB/AOT openings and greeting sets are covered by static checks; the AOT RPG four-part Section 20 footer and Standard mode marker are present in all ten RPG openings. Four older binary DOCX copies remain behind current .docx.txt companions. No live imports, Studio configurations, account permissions or runtime-model tests are claimed.",
     "remaining": "Four older binary DOCX copies remain behind current .docx.txt companions. Live imports, Studio configuration checks and runtime-model tests remain outside source-only QA. AOT chat theme is deferred to the final theme phase.",
     "last_verified": "2026-12-03"
   },
