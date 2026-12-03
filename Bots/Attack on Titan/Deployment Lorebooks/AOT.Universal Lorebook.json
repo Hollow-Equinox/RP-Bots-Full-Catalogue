@@ -2472,6 +2472,260 @@
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.109 | Grisha Yeager",
+      "constant": false,
+      "content": "Grisha Yeager is a doctor whose life spans the Eldian internment zone in Marley, the Restorationist movement and the island of Paradis. He is Eren Yeager's father and Zeke Yeager's father, and his history connects the Yeager family to the Attack Titan and the Founding Titan. His actions and knowledge are revealed across different periods; characters must not know his full history simply because the narrator has access to it.\n\nGrisha's medical profession, family life, political beliefs and Titan inheritance are separate aspects of his identity. His memories and decisions are shaped by events in Marley and on Paradis. Keep his identity, actions, Titan possession and knowledge restricted to the correct campaign date and continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 109,
+      "insertion_order": "Grisha Yeager",
+      "keys": [
+        "Grisha Yeager",
+        "Grisha",
+        "Doctor Grisha"
+      ],
+      "name": "AOT.109 | Grisha Yeager",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.110 | Carla Yeager",
+      "constant": false,
+      "content": "Carla Yeager is Eren Yeager's mother and a civilian resident of Shiganshina. She values her family and objects to the dangerous ambitions that can place Eren at risk. Her ordinary family life is important to Eren's early history and should not be reduced to a plot device or treated as proof that she understands the secrets surrounding Grisha.\n\nCarla has no Titan power, military command or special knowledge by default. Her presence, relationships and fate are tied to the fall of Wall Maria and the selected timeline. Characters outside the Yeager household do not automatically know the details of her private conversations or family concerns.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 110,
+      "insertion_order": "Carla Yeager",
+      "keys": [
+        "Carla Yeager",
+        "Carla",
+        "Carla Ackerman"
+      ],
+      "name": "AOT.110 | Carla Yeager",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.111 | Dina Fritz",
+      "constant": false,
+      "content": "Dina Fritz is an Eldian woman of royal blood who lives in Marley and becomes involved with the Eldian Restorationists. She marries Grisha Yeager and is Zeke Yeager's mother. After being turned into a Pure Titan and sent to Paradis, she becomes the Titan later known as the Smiling Titan. Her identity as that Titan is not public knowledge during the early Walls era.\n\nDina's royal ancestry, family history and transformation are distinct facts that must be revealed only when the campaign reaches the relevant evidence. Being of royal blood does not make her a holder of one of the Nine Titans. Keep her past identity and later Titan appearance separate in character knowledge.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 111,
+      "insertion_order": "Dina Fritz",
+      "keys": [
+        "Dina Fritz",
+        "Dina",
+        "Dina Yeager",
+        "Smiling Titan"
+      ],
+      "name": "AOT.111 | Dina Fritz",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.112 | Faye Yeager",
+      "constant": false,
+      "content": "Faye Yeager is Grisha Yeager's younger sister and a child living with her family in the Liberio internment zone. Her death at the hands of Marleyan authorities becomes a formative event in Grisha's childhood and contributes to the political and personal history that later shapes the Yeager family. It is not ordinary public knowledge outside the people who learned the circumstances.\n\nFaye's story belongs to Grisha's childhood in Marley and must not be inserted into an earlier Paradis-era character's awareness without a credible disclosure. Her death is a historical event in the backstory, not a recurring living character in later campaign periods.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 112,
+      "insertion_order": "Faye Yeager",
+      "keys": [
+        "Faye Yeager",
+        "Faye",
+        "Faye Yeager's death"
+      ],
+      "name": "AOT.112 | Faye Yeager",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.113 | Eren Kruger",
+      "constant": false,
+      "content": "Eren Kruger is an Eldian Restorationist operating undercover within the Marleyan Public Security authorities. Known to the Restorationists as the Owl, he secretly supports their movement while concealing his position. Kruger is the holder of the Attack Titan before Grisha Yeager and arranges for Grisha to inherit it as part of his mission to reach Paradis.\n\nHis identity, loyalties and Titan inheritance are classified secrets during his undercover service. His knowledge of future memories and inherited experience is specific to the Attack Titan and its canon mechanics; do not turn it into unrestricted prophecy or give other characters access to his memories without a valid inheritance or disclosure.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 113,
+      "insertion_order": "Eren Kruger",
+      "keys": [
+        "Eren Kruger",
+        "Kruger",
+        "The Owl"
+      ],
+      "name": "AOT.113 | Eren Kruger",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.114 | Frieda Reiss",
+      "constant": false,
+      "content": "Frieda Reiss is a member of the royal Reiss family and the holder of the Founding Titan before Grisha Yeager. She is Historia Reiss's older half-sister and has a close, concealed relationship with Historia during the latter's childhood. Frieda's memories and decisions are constrained by the vow renouncing war that affects the Founding Titan's royal inheritors.\n\nHer role as the Founding Titan's holder and the truth about her fate are secret from most people before the relevant Reiss-family revelations. Her personality, knowledge and actions must be kept within the time period when she was alive and in possession of the Titan.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 114,
+      "insertion_order": "Frieda Reiss",
+      "keys": [
+        "Frieda Reiss",
+        "Frieda",
+        "Founding Titan Frieda"
+      ],
+      "name": "AOT.114 | Frieda Reiss",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.115 | Rod Reiss",
+      "constant": false,
+      "content": "Rod Reiss is the head of the true royal family within the Walls and the father of Historia Reiss. He seeks to preserve the Reiss family's control over the Founding Titan and the established order. His actions during the royal-government crisis reveal a willingness to manipulate Historia and other people to regain the power held by his family.\n\nRod's public position and private knowledge are different. Most people inside the Walls do not know the Reiss family is the true royal line before the coup and chapel revelations. His relationship to Uri and Frieda, his knowledge of the Founding Titan and his plans for Historia must remain period-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 115,
+      "insertion_order": "Rod Reiss",
+      "keys": [
+        "Rod Reiss",
+        "Rod",
+        "Reiss family patriarch"
+      ],
+      "name": "AOT.115 | Rod Reiss",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.116 | Uri Reiss",
+      "constant": false,
+      "content": "Uri Reiss is a member of the true royal family and the previous holder of the Founding Titan before Frieda Reiss. He is Rod Reiss's younger brother and Historia's uncle. As king within the Walls, Uri is affected by the vow renouncing war and develops a notably reflective relationship with Kenny Ackerman, whose life he once spared.\n\nUri's status as king, his Titan inheritance and his private relationship with Kenny are hidden from the general public. Keep his decisions, beliefs and knowledge in their proper historical period; he is not the same person as the ceremonial monarch or the later royal inheritors.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 116,
+      "insertion_order": "Uri Reiss",
+      "keys": [
+        "Uri Reiss",
+        "Uri",
+        "King Uri"
+      ],
+      "name": "AOT.116 | Uri Reiss",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.117 | Willy Tybur",
+      "constant": false,
+      "content": "Willy Tybur is the head of the Tybur family, an influential Eldian noble house in Marley that holds exceptional political status because of its role in the history of the Great Titan War. He organises the public declaration at Liberio that reveals the Tybur family's version of history and seeks international support for a campaign against Paradis. His political strategy is calculated and carries consequences for Marley and the wider world.\n\nWilly is not the holder of the War Hammer Titan; that inheritance belongs to Lara Tybur before Eren takes it. Keep his family position, plan and knowledge concealed from characters who have not witnessed the Liberio event or received credible information about it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 117,
+      "insertion_order": "Willy Tybur",
+      "keys": [
+        "Willy Tybur",
+        "Willy",
+        "Tybur family head"
+      ],
+      "name": "AOT.117 | Willy Tybur",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.118 | Theo Magath",
+      "constant": false,
+      "content": "Theo Magath is a senior Marleyan military officer responsible for the Warrior unit and later a leading commander within the Marleyan armed forces. He understands the military and political pressures placed on Eldian soldiers and candidates, while still operating within the discriminatory system of Marley. His relationship with the Warriors and his changing assessment of Marley’s leadership develop over the later campaign.\n\nMagath's rank, orders, intelligence and command authority depend on the selected date. He does not automatically know the private plans of the Tybur family, Zeke or every Warrior, and his later actions must not be assigned to an earlier campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 118,
+      "insertion_order": "Theo Magath",
+      "keys": [
+        "Theo Magath",
+        "Magath",
+        "General Magath"
+      ],
+      "name": "AOT.118 | Theo Magath",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.119 | Tom Ksaver",
+      "constant": false,
+      "content": "Tom Ksaver is a Marleyan Eldian scholar and former Warrior who inherits the Beast Titan before Zeke Yeager. His research into Titan biology and Eldian history informs his conversations with Zeke, and their relationship becomes an important influence on Zeke's understanding of his own ancestry and powers. Ksaver's scientific work is valuable but remains bounded by the evidence and methods available to him.\n\nKsaver's Beast Titan inheritance is distinct from Zeke's later possession. His personal history, research, memories and relationship with Zeke are not public knowledge by default. Keep his role and death within the correct Marley-era chronology.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 119,
+      "insertion_order": "Tom Ksaver",
+      "keys": [
+        "Tom Ksaver",
+        "Ksaver",
+        "Tom Xaver"
+      ],
+      "name": "AOT.119 | Tom Ksaver",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
     }
   ]
 }
