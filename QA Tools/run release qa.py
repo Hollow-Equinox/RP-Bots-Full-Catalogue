@@ -311,7 +311,7 @@ if mha_setting_rel and (ROOT/mha_setting_rel).exists():
     check('Skill Challenge' not in setting_content and 'Character Level' not in setting_content and 'RPG System' not in setting_content, 'MHA Universal Lorebook remains factual, not an RPG mechanics file')
 
 
-# All seventeen bots have independent, manually applied Studio setup packs.
+# All nineteen bots have independent, manually applied Studio setup packs.
 setup_packs=manifest_data.get('studio_setup_packs',{})
 expected_setup_bots=[
     ('Genshin_Story','Genshin Impact — Story',False),
@@ -332,7 +332,7 @@ expected_setup_bots=[
     ('Dragon_Ball_Story','Dragon Ball — Story',False),
     ('Dragon_Ball_RPG','Dragon Ball — RPG',True),
 ]
-check(len(setup_packs)==17, 'Manifest lists all seventeen bot-specific Studio setup packs', str(len(setup_packs)))
+check(len(setup_packs)==19, 'Manifest lists all nineteen bot-specific Studio setup packs', str(len(setup_packs)))
 index_rel=manifest_data.get('studio_setup_pack_index','Bot Setup/GoonPAI Studio Setup Packs - Index.md')
 index_path=ROOT/index_rel
 check(index_path.exists(), 'Studio setup pack index exists')
@@ -410,7 +410,7 @@ check(theme_meta.get('background_images_packaged')==[], 'MHA theme manifest does
 
 # Enforce the deployment prompt limit across every exported bot card, not only named projects.
 card_paths=sorted(ROOT.glob('Bots/**/Full bot .json exports/*.json'))
-check(len(card_paths)==17, 'Expected seventeen deployed bot card exports', f'{len(card_paths)} found')
+check(len(card_paths)==19, 'Expected nineteen deployed bot card exports', f'{len(card_paths)} found')
 for card_path in card_paths:
     try:
         card=json.loads(card_path.read_text(encoding='utf-8-sig'))
@@ -509,6 +509,76 @@ if wwm_system_path.exists() and wwm_universal_path.exists():
 else:
     check(False, 'Both WWM source Lorebooks exist')
 
+# Attack on Titan Story/RPG release architecture and Titan inheritance checks.
+aot_universal_rel='Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json'
+aot_system_rel='Bots/Attack on Titan/Deployment Lorebooks/AOT.RPG System Lorebook.json'
+aot_universal_path=ROOT/aot_universal_rel
+aot_system_path=ROOT/aot_system_rel
+if aot_universal_path.exists() and aot_system_path.exists():
+    try:
+        aot_universal=json.loads(aot_universal_path.read_text(encoding='utf-8-sig'))
+        aot_system=json.loads(aot_system_path.read_text(encoding='utf-8-sig'))
+        au_entries=aot_universal.get('entries',[])
+        as_entries=aot_system if isinstance(aot_system,list) else aot_system.get('entries',[])
+        check(len(au_entries)>=80, 'Attack on Titan Universal Lorebook has substantial factual coverage', str(len(au_entries)))
+        check(len(as_entries)==148, 'Attack on Titan RPG System Lorebook has 148 mechanics entries', str(len(as_entries)))
+        check(len({x.get('id') for x in au_entries})==len(au_entries), 'AOT Universal entry IDs are unique')
+        check(len({x.get('name') for x in au_entries})==len(au_entries), 'AOT Universal entry names are unique')
+        check(all(x.get('enabled') is True and x.get('name','').startswith('AOT.') and x.get('extensions',{}).get('goonpai_book')=='AOT.Universal Lorebook' for x in au_entries), 'AOT Universal entries are enabled and correctly source-marked')
+        check(len({x.get('id') for x in as_entries})==len(as_entries), 'AOT RPG System entry IDs are unique')
+        check(len({x.get('name') for x in as_entries})==len(as_entries), 'AOT RPG System entry names are unique')
+        check(all(x.get('enabled') is True and x.get('name','').startswith('AOT.') and x.get('extensions',{}).get('goonpai_book')=='AOT.RPG System Lorebook' for x in as_entries), 'AOT RPG System entries are enabled and correctly source-marked')
+        check(all(isinstance(x.get('key'),list) and x.get('key') and isinstance(x.get('tags'),list) and x.get('tags') for x in as_entries), 'AOT RPG System entries have actual trigger arrays and tags')
+        triggers=json.dumps([(x.get('key'),x.get('keysecondary'),x.get('tags')) for x in as_entries],ensure_ascii=False)
+        check(not re.search(r'Generic RPG|setting-independent',triggers,re.I), 'AOT RPG triggers contain no generic or setting-independent residue')
+        core=next(x.get('content','') for x in as_entries if x.get('name','').startswith('AOT.001'))
+        check('ATTACK ON TITAN RPG SYSTEM CORE' in core and 'No universal Mana' in core, 'AOT core defines setting-specific resource rules')
+        check('Titan power' in core and 'inherited' in core, 'AOT core keeps Titan powers source/inheritance gated')
+        check(not re.search(r'PLAYER-ONLY HIGH-POWER START|PRIVATE USER-SIDE PROFILE',json.dumps(as_entries,ensure_ascii=False),re.I), 'AOT public RPG System contains no private player package')
+        aot_prompts={'Attack on Titan — Story':'Bots/Attack on Titan/Behavior Prompts/AOT.Story Full Behavior Prompt.txt','Attack on Titan — RPG':'Bots/Attack on Titan/Behavior Prompts/AOT.RPG Full Behavior Prompt.txt'}
+        for aot_name,prompt_rel in aot_prompts.items():
+            card_rel=f'Bots/Attack on Titan/Full bot .json exports/{aot_name}.json'
+            cp=ROOT/card_rel
+            check(cp.exists(), f'{aot_name} Character Card V2 export exists')
+            if not cp.exists(): continue
+            card=json.loads(cp.read_text(encoding='utf-8-sig'))
+            data=card.get('data',{})
+            check(card.get('spec')=='chara_card_v2' and card.get('spec_version')=='2.0', f'{aot_name} is Character Card V2')
+            check(data.get('name')==aot_name, f'{aot_name} card name matches')
+            check(len(data.get('alternate_greetings',[]))==9 and all(len(str(g))>=1700 for g in data.get('alternate_greetings',[])), f'{aot_name} has nine long-form alternate greetings')
+            check(all('{{char}}' not in str(g) for g in data.get('alternate_greetings',[])) and '{{char}}' not in data.get('mes_example',''), f'{aot_name} has no char placeholders in greetings/examples')
+            check('tags' not in data and 'description' not in data.get('character_book',{}) and 'goonpai' not in data.get('extensions',{}), f'{aot_name} omits Studio-only card fields')
+            check(len(data.get('description',''))>=6000 and len(data.get('personality',''))>=600 and len(data.get('scenario',''))>=700 and len(data.get('first_mes',''))>=1800 and len(data.get('mes_example',''))>=1400, f'{aot_name} card fields meet length baselines')
+            check(len(data.get('creator_notes',''))>=7000 and all(x in data.get('creator_notes','') for x in ('Kimi K3','GLM 5.3','SoundCloud','Georgia')), f'{aot_name} Creator Notes are full-length and contain runtime guidance')
+            prompt_path=ROOT/prompt_rel
+            check(prompt_path.exists(), f'{aot_name} behaviour prompt source exists')
+            if prompt_path.exists():
+                source_prompt=prompt_path.read_text(encoding='utf-8-sig')
+                check(data.get('system_prompt','').startswith(source_prompt), f'{aot_name} card embeds its full behaviour prompt')
+            card_text=json.dumps(card,ensure_ascii=False)
+            check(not re.search(r'PLAYER-ONLY HIGH-POWER START|PRIVATE USER-SIDED PROFILE',card_text,re.I), f'{aot_name} has no private player-profile leakage')
+            entries=data.get('character_book',{}).get('entries',[])
+            if aot_name=='Attack on Titan — Story':
+                check(len(entries)==len(au_entries), 'AOT Story embeds only factual Universal entries', str(len(entries)))
+                check(all(x.get('extensions',{}).get('goonpai_book')=='AOT.Universal Lorebook' for x in entries), 'AOT Story embeds only Universal source entries')
+                check('Apply AOT.RPG System Lorebook' not in data.get('system_prompt',''), 'AOT Story prompt excludes RPG mechanics')
+            else:
+                check(len(entries)==len(au_entries)+len(as_entries), 'AOT RPG embeds a merged portability snapshot', str(len(entries)))
+                counts={name:sum(1 for x in entries if x.get('extensions',{}).get('goonpai_book')==name) for name in ('AOT.Universal Lorebook','AOT.RPG System Lorebook')}
+                check(counts=={'AOT.Universal Lorebook':len(au_entries),'AOT.RPG System Lorebook':len(as_entries)}, 'AOT RPG snapshot preserves both source books', str(counts))
+                check('AOT.RPG System Lorebook' in data.get('system_prompt','') and 'AOT.Universal Lorebook' in data.get('system_prompt',''), 'AOT RPG prompt declares both Lorebooks')
+                check('Power Resource is Not Applicable' in data.get('system_prompt',''), 'AOT RPG prompt prevents default Mana/ki reserve')
+                check('[STATUS — STANDARD MODE]' in data.get('first_mes','') and all('[STATUS — STANDARD MODE]' in str(g) for g in data.get('alternate_greetings',[])), 'AOT RPG openings all include mandatory footer')
+        user_master=ROOT/'Bots/Attack on Titan/Behavior Prompts/AOT.User-Sided RPG Master Behavior Prompt.txt'
+        check(user_master.exists(), 'AOT private user-side master prompt exists')
+        if user_master.exists():
+            ut=user_master.read_text(encoding='utf-8-sig')
+            check(len(ut)<=120000 and 'PLAYER-ONLY REFERENCE ABILITY AND MASTERY START' in ut, 'AOT private profile remains separate and within storage limit')
+    except Exception as ex:
+        check(False, 'Attack on Titan Story/RPG static validation', str(ex))
+else:
+    check(False, 'Both AOT source Lorebooks exist')
+
 # Dragon Ball Story/RPG release architecture and Ki applicability checks.
 db_universal_rel='Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json'
 db_system_rel='Bots/Dragon Ball/Deployment Lorebooks/DB.RPG System Lorebook.json'
@@ -520,7 +590,7 @@ if db_universal_path.exists() and db_system_path.exists():
         db_system=json.loads(db_system_path.read_text(encoding='utf-8-sig'))
         du_entries=db_universal.get('entries',[])
         ds_entries=db_system if isinstance(db_system,list) else db_system.get('entries',[])
-        check(len(du_entries)==101, 'Dragon Ball Universal Lorebook has 101 factual entries', str(len(du_entries)))
+        check(len(du_entries)==121, 'Dragon Ball Universal Lorebook has 121 factual entries', str(len(du_entries)))
         check(len(ds_entries)==148, 'Dragon Ball RPG System Lorebook has 148 mechanics entries', str(len(ds_entries)))
         check(len({x.get('id') for x in du_entries})==len(du_entries), 'Dragon Ball Universal entry IDs are unique')
         check(len({x.get('name') for x in du_entries})==len(du_entries), 'Dragon Ball Universal entry names are unique')
@@ -567,13 +637,13 @@ if db_universal_path.exists() and db_system_path.exists():
             check(not re.search(r'PLAYER-ONLY HIGH-POWER START|PRIVATE USER-SIDED PROFILE',card_text,re.I), f'{db_name} has no private player-profile leakage')
             entries=data.get('character_book',{}).get('entries',[])
             if db_name=='Dragon Ball — Story':
-                check(len(entries)==101, 'Dragon Ball Story card embeds the 101-entry Universal Lorebook')
+                check(len(entries)==121, 'Dragon Ball Story card embeds the 121-entry Universal Lorebook')
                 check(all(x.get('extensions',{}).get('goonpai_book')=='DB.Universal Lorebook' for x in entries), 'Dragon Ball Story embeds only factual Universal entries')
                 check('Apply DB.RPG System Lorebook' not in data.get('system_prompt','') and 'always-on RPG' not in data.get('system_prompt','').lower(), 'Dragon Ball Story prompt excludes RPG mechanics')
             else:
-                check(len(entries)==249, 'Dragon Ball RPG card embeds 249 portability entries', str(len(entries)))
+                check(len(entries)==269, 'Dragon Ball RPG card embeds 269 portability entries', str(len(entries)))
                 counts={name:sum(1 for x in entries if x.get('extensions',{}).get('goonpai_book')==name) for name in ('DB.Universal Lorebook','DB.RPG System Lorebook')}
-                check(counts=={'DB.Universal Lorebook':101,'DB.RPG System Lorebook':148}, 'Dragon Ball RPG snapshot contains 101 Universal + 148 System entries', str(counts))
+                check(counts=={'DB.Universal Lorebook':121,'DB.RPG System Lorebook':148}, 'Dragon Ball RPG snapshot contains 121 Universal + 148 System entries', str(counts))
                 check('DB.RPG System Lorebook' in data.get('system_prompt','') and 'DB.Universal Lorebook' in data.get('system_prompt',''), 'Dragon Ball RPG prompt declares both source books')
                 check('Power Resource is Not Applicable' in data.get('system_prompt',''), 'Dragon Ball RPG prompt defines non-Ki resource handling')
                 check('[STATUS — STANDARD MODE]' in data.get('first_mes','') and all('[STATUS — STANDARD MODE]' in str(x) for x in data.get('alternate_greetings',[])), 'Dragon Ball RPG primary and alternate openings include their mandatory status footer')
@@ -598,7 +668,7 @@ if marvel_universal_path.exists() and marvel_system_path.exists():
         marvel_system=json.loads(marvel_system_path.read_text(encoding='utf-8-sig'))
         mu_entries=marvel_universal.get('entries',[])
         ms_entries=marvel_system if isinstance(marvel_system,list) else marvel_system.get('entries',[])
-        check(len(mu_entries)==77, 'Marvel Universal Lorebook has 77 factual entries', str(len(mu_entries)))
+        check(len(mu_entries)==97, 'Marvel Universal Lorebook has 97 factual entries', str(len(mu_entries)))
         check(len(ms_entries)==148, 'Marvel RPG System Lorebook has 148 executable entries', str(len(ms_entries)))
         check(len({x.get('id') for x in mu_entries})==len(mu_entries), 'Marvel Universal entry IDs are unique')
         check(len({x.get('name') for x in mu_entries})==len(mu_entries), 'Marvel Universal entry names are unique')
@@ -650,15 +720,15 @@ if marvel_universal_path.exists() and marvel_system_path.exists():
             check(not re.search(r'PLAYER-ONLY HIGH-POWER START|PRIVATE USER-SIDE PROFILE',card_text,re.I), f'{marvel_name} card contains no private player-side profile')
             entries=data.get('character_book',{}).get('entries',[])
             if marvel_name=='Marvel — Story':
-                check(len(entries)==77, 'Marvel Story embeds only the 77-entry factual Universal Lorebook', str(len(entries)))
+                check(len(entries)==97, 'Marvel Story embeds only the 97-entry factual Universal Lorebook', str(len(entries)))
                 check(all(x.get('extensions',{}).get('goonpai_book')=='MAR.Universal Lorebook' for x in entries), 'Marvel Story embedded entries are factual-source only')
                 check('MAR.RPG System Lorebook' not in prompt, 'Marvel Story prompt excludes RPG mechanics')
                 check(data.get('first_mes','').rstrip().endswith('?') and data.get('mes_example','').rstrip().endswith('?'), 'Marvel Story first message and example end with answerable prompts')
             else:
-                check(len(entries)==225, 'Marvel RPG embeds 225 portability entries', str(len(entries)))
-                check(len({x.get('id') for x in entries})==225, 'Marvel RPG portability snapshot entry IDs are unique')
+                check(len(entries)==245, 'Marvel RPG embeds 245 portability entries', str(len(entries)))
+                check(len({x.get('id') for x in entries})==245, 'Marvel RPG portability snapshot entry IDs are unique')
                 book_counts={name:sum(1 for x in entries if x.get('extensions',{}).get('goonpai_book')==name) for name in ('MAR.Universal Lorebook','MAR.RPG System Lorebook')}
-                check(book_counts=={'MAR.Universal Lorebook':77,'MAR.RPG System Lorebook':148}, 'Marvel RPG portability snapshot retains 77 Universal + 148 System entries', str(book_counts))
+                check(book_counts=={'MAR.Universal Lorebook':97,'MAR.RPG System Lorebook':148}, 'Marvel RPG portability snapshot retains 97 Universal + 148 System entries', str(book_counts))
                 check('MAR.RPG System Lorebook' in prompt and 'MAR.Universal Lorebook' in prompt, 'Marvel RPG prompt declares both separate source Lorebooks')
                 check('no universal marvel mana pool' in prompt.lower(), 'Marvel RPG prompt prevents a universal Mana assumption')
                 check('Power Resource: Not Applicable' in prompt, 'Marvel RPG prompt defines non-Mana resource handling')
