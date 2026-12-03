@@ -14,6 +14,7 @@ An always-on Attack on Titan RPG. Build your character, survive, train and shape
 
 ## Bot-level tags
 Add these in this exact order. The final two slots are reserved for RPG and Game.
+**Tags**
 ```text
 action
 adventure
@@ -31,7 +32,7 @@ Game
 
 ## Look controls
 Frame: Plain  
-Name font (`style_title`): Serif  
+**Name font** (`style_title`): Serif  
 Name colour (`style_title_color`): `#F8E8DF`  
 Accent (`style_accent`): `#B88979`  
 Accent 2 (`style_accent2`): `#79515A`  
@@ -52,7 +53,10 @@ Attach both source Lorebooks separately:
 Do not also attach the 236-entry merged Character Book portability snapshot as a third copy.
 
 ## Trackers
-Character Sheet: ON  
+**Character Sheet**
+```text
+ON
+```  
 Bonds: ON  
 Scene / World: ON  
 People / Cast: ON  
@@ -65,7 +69,7 @@ Model 2: Kimi K3 / K3 (Moonshot) — `fta/kimi/k3`
 Recommendations only; no runtime test is claimed.
 
 ## Theme song
-SoundCloud only. Leave blank until a suitable track and actual SoundCloud page have been verified. Do not substitute Spotify, Apple Music or YouTube.
+SoundCloud only. Leave blank until a suitable SoundCloud track has been verified and its actual page can be linked. Do not substitute Spotify, Apple Music, YouTube or another service.
 
 ## Reader-supplied API-key permission
 Allow readers to use their own API key: ON. This is a Studio/account permission, not a V2 field. Never store API keys in the repository.
@@ -76,4 +80,4 @@ Leave blank until separately approved artwork is selected.
 ## Character Card V2 / Studio separation
 The import JSON must omit `data.tags`, `data.character_book.description` and `data.extensions.goonpai`. Enter tagline, tags, summary, Look, trackers, privacy, model choices, theme song and API-key permission manually.
 
-Static package QA excludes live imports, Studio configuration, account permissions and runtime-model tests.
+Never claim that a Studio-only setting has been applied unless you have verified it in Studio. Static package QA excludes live imports, Studio configuration, account permissions and runtime-model tests.
