@@ -1,6 +1,6 @@
 {
   "project": "RP Bots Full Catalogue",
-  "release_baseline": "Dragon Ball-inclusive catalogue candidate: target 17 Character Card V2 exports, 17 bot-specific Studio packs and seven shared franchise themes — 2026-12-02",
+  "release_baseline": "Marvel + Dragon Ball catalogue candidate: 17 Character Card V2 exports (eight Story, nine RPG), 17 Studio setup packs and seven franchise themes — 2026-12-03",
   "release_notes": "Bot Setup/RPG Project Release Notes.docx.txt",
   "manifest_purpose": "Current release inventory, prompt/lorebook versions, counts, bot loadouts and file hashes. This is the release-specific source of truth.",
   "system_lorebooks": {
@@ -512,8 +512,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 82921,
-      "git_blob_sha": "8db7b4115d56d4246106de99235e54c3141b8ec6"
+      "size_bytes": 87340,
+      "git_blob_sha": "8d7583fbc15a10cecc4dec11c1fdc253962f8c2a"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -562,13 +562,13 @@
     },
     {
       "path": "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — RPG.json",
-      "size_bytes": 906886,
-      "git_blob_sha": "d0d994781ecaba30756cfcaca3a84e232a739666"
+      "size_bytes": 904607,
+      "git_blob_sha": "6f80e6d9c8b6ec5ec818172683cc1afbefe27b1e"
     },
     {
       "path": "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — Story.json",
-      "size_bytes": 177729,
-      "git_blob_sha": "5ef2f987363a59c7730c2ddd818428b94d7ab708"
+      "size_bytes": 184425,
+      "git_blob_sha": "bba2194a85763e0074f26b263113b78b2767020a"
     },
     {
       "path": "Bots/File Prefix Key.txt",
@@ -822,13 +822,13 @@
     },
     {
       "path": "Bots/Marvel/Full bot .json exports/Marvel — RPG.json",
-      "size_bytes": 885010,
-      "git_blob_sha": "b56c43f8aa04e87ca1c0ac25090f01b21dc58bb5"
+      "size_bytes": 885970,
+      "git_blob_sha": "e570b6d0242d4fade105ba94f7cfa4c9084dd539"
     },
     {
       "path": "Bots/Marvel/Full bot .json exports/Marvel — Story.json",
-      "size_bytes": 165143,
-      "git_blob_sha": "24d2338e70900552d0c2af13c8886f577fe844ba"
+      "size_bytes": 166084,
+      "git_blob_sha": "e52ffee2a678a543144557db2604a52b8624fd90"
     },
     {
       "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Full Behavior Prompt.txt",
@@ -902,18 +902,18 @@
     },
     {
       "path": "QA Tools/README.md",
-      "size_bytes": 4270,
-      "git_blob_sha": "194c1902b4fc01fe7699d54a9c67e6fa67ce3706"
+      "size_bytes": 4752,
+      "git_blob_sha": "c2c62605a8c8380a368a20ecf564f38f23bbc2fc"
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 88652,
-      "git_blob_sha": "a69a567d8b6f1ef81f797cdcb7de3772f3ec09f8"
+      "size_bytes": 90055,
+      "git_blob_sha": "9f36393aca4c9473cf9aa2bf795af286140d3ee8"
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 13786,
-      "git_blob_sha": "e60542486633a9f2a84c8ebb9c0d17b77274c882"
+      "size_bytes": 14435,
+      "git_blob_sha": "1eb4ccb114cdabc999858063a5299f5b6fd38dd7"
     }
   ],
   "qa_policy": {
@@ -2147,7 +2147,7 @@
       "Bot Setup/RPG Project Release Notes.docx.txt"
     ],
     "binary_docx_files_updated": false,
-    "note": "As of 3 December 2026, the four .docx.txt companions, release notes, Creator's Notes QA record, Static_QA snapshot and QA README are synchronized for the 17-card catalogue candidate (eight Story, nine RPG). All seventeen Studio packs point to their corresponding shared theme, and nine RPG Creator's Notes HTML/card pairs are exact matches. Seven franchise CSS themes are present in the catalogue candidate; the five established themes remain byte-identical in the main catalogue and Echo theme repository, while Marvel and Dragon Ball CSS are staged for the final chat-theme phase and are not yet mirrored. WWM's four source files remain synchronized across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build remains unclassified. The HP non-hybrid 1991 configuration retains its ten-file zero-reference isolation record. Four older binary DOCX copies remain behind current .docx.txt companions.",
+    "note": "As of 3 December 2026, the four .docx.txt companions, release notes, Creator's Notes QA record, Static_QA snapshot and QA README are synchronized for the 17-card catalogue candidate (eight Story, nine RPG). All seventeen Studio packs point to their corresponding shared theme, and nine RPG Creator's Notes HTML/card pairs are exact matches. Seven franchise CSS themes are present in the catalogue candidate; the five established themes remain byte-identical in the main catalogue and Echo theme repository, while Marvel and Dragon Ball CSS are staged for the final chat-theme phase and are not yet mirrored. WWM's four source files remain synchronized across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build remains unclassified. Marvel and Dragon Ball primary openings, all nine alternate greetings and example dialogues now end with player-facing questions; RPG questions precede the mandatory status footer. Duplicate Dragon Ball closing boilerplate has been removed, and its first Story alternate is now a distinct start. The HP non-hybrid 1991 configuration retains its ten-file zero-reference isolation record. Four older binary DOCX copies remain behind current .docx.txt companions.",
     "remaining": "Four older binary DOCX copies remain behind current .docx.txt companions. Live imports, Studio configurations and runtime-model tests remain outside source-only QA.",
     "last_verified": "2026-12-03"
   },
@@ -2175,7 +2175,7 @@
     "dedicated_repository_latest_commit": "981d9d14bcd6983305c12f287c67f29f45da7342",
     "last_verified": "2026-12-01"
   },
-  "release_updated_at": "2026-12-02",
+  "release_updated_at": "2026-12-03",
   "hp_rpg_card_review": {
     "completed": "2026-11-30",
     "cards": {
