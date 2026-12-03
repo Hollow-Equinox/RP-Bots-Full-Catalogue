@@ -40,7 +40,7 @@ Creator's Notes typography: Georgia, serif; preserve the full styled HTML.
 
 **Franchise stylesheet:** Deferred until the final chat-theme phase. Do not add a placeholder or duplicate stylesheet now.
 
-## Lorebook summary (`char_book_summary`, maximum 600 characters)
+**Lorebook summary** (`char_book_summary`, maximum 600 characters)
 ```text
 Combined 236-entry deployment: the 148-entry AOT RPG System governs character creation, progression, Health/Stamina, human abilities and skills, action resolution, injuries, ODM operation, finite supplies, military roles, quests and the mandatory four-part Section 20 footer. The 88-entry Universal Lorebook supplies factual continuity, Titans, factions, locations and chronology. No universal Mana/Ki or automatic Titan inheritance.
 ```
