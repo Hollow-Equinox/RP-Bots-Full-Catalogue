@@ -176,7 +176,12 @@
       "rpg_opening_footers": true,
       "creator_notes_parity_exact": true,
       "live_import_performed": false,
-      "runtime_playtest_performed": false
+      "runtime_playtest_performed": false,
+      "opening_prompt_endings": {
+        "story_primary_and_nine_alternates": true,
+        "rpg_primary_and_nine_alternates_before_status_footer": true,
+        "both_examples_end_with_player_facing_questions": true
+      }
     },
     "all_17_cards_json_parsed": true,
     "dragon_ball": {
@@ -195,7 +200,16 @@
       "ki_distinct_from_mana": true,
       "private_profile_public_leaks": 0,
       "live_import_performed": false,
-      "runtime_playtest_performed": false
+      "runtime_playtest_performed": false,
+      "opening_prompt_endings": {
+        "story_primary_and_nine_alternates": true,
+        "rpg_primary_and_nine_alternates_before_status_footer": true,
+        "both_examples_end_with_player_facing_questions": true,
+        "story_first_alternate_is_distinct": true,
+        "repeated_closing_boilerplate_removed": true
+      },
+      "story_duplicate_closing_count_max": 1,
+      "rpg_duplicate_closing_count_max": 1
     }
   },
   "franchise_themes": {
