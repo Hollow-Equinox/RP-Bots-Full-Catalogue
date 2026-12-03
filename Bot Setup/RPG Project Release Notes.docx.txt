@@ -1,3 +1,15 @@
+# 3 December 2026 — AOT Universal Lorebook character coverage expansion (round 2)
+
+Expanded the AOT factual Universal Lorebook from 98 to 108 entries. Added dedicated character references for Hannes, Mike Zacharias, Moblit Berner, Nile Dok, Marlo Freudenberg, Hitch Dreyse, Niccolo, Colt Grice, Marcel Galliard and Lara Tybur. This supplements the first character pass and gives supporting officers, squad members and additional Marleyan/Warrior figures their own knowledge, duties and timeline boundaries.
+
+Synchronized the 10 additions into the Story and RPG Character Card V2 snapshots. AOT Universal and Story now contain 108 entries; AOT RPG contains 256 entries (108 Universal + 148 RPG System). The RPG System itself remains unchanged at 148 entries. Each addition is enabled, uniquely identified and marked as AOT Universal.
+
+Research references: [official Season 1 character profiles](https://shingeki.tv/season1/character/), [official The Final Season cast list](https://shingeki.tv/final/staff/), [official The Last Attack cast list](https://shingeki.tv/movie_final/introduction/), [Kodansha's Attack on Titan Character Encyclopedia](https://kodansha.us/book/attack-on-titan-character-encyclopedia/).
+
+No chat theme created or mirrored. No branch merge, live import, Studio configuration test or runtime-model test performed.
+
+---
+
 # 3 December 2026 — AOT Universal Lorebook character coverage expansion
 
 Expanded the AOT factual Universal Lorebook from 88 to 98 entries. Added dedicated character references for Hange Zoë, Jean Kirstein, Sasha Blouse, Connie Springer, Dot Pixis, Keith Shadis, Kenny Ackerman, Floch Forster, Yelena and Onyankopon. This separates their individual relationships, duties, knowledge and period-specific positions from the broader 104th Cadet and Anti-Marleyan Volunteer group entries.
