@@ -2243,6 +2243,235 @@
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.099 | Hannes",
+      "constant": false,
+      "content": "Hannes is a Garrison soldier who serves in Shiganshina and knows Eren and Mikasa's family before the fall of Wall Maria. His earlier familiarity with the Yeager household and his response during the evacuation shape the children's memories of the disaster. Hannes is not a Survey Corps commander; his duties and authority belong to the Garrison and the local crisis of the period.\n\nHis courage, guilt and decisions are tied to the events he personally experienced. Do not give him later knowledge about Titan identities, the outside world or the Yeager family secrets before those facts are revealed to him. His location, rank and fate depend on the campaign date.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 99,
+      "insertion_order": "Hannes",
+      "keys": [
+        "Hannes",
+        "Hannes Garrison"
+      ],
+      "name": "AOT.099 | Hannes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.100 | Mike Zacharias",
+      "constant": false,
+      "content": "Mike Zacharias is a veteran Survey Corps soldier regarded as one of humanity's strongest fighters after Levi. He is known for exceptional sensory awareness, including a keen sense of smell, and for his composure during dangerous encounters. His experience makes him a capable field soldier, but it does not give him automatic knowledge of every Titan or enemy plan.\n\nMike's duties, team relationships and presence depend on the point in the story. Keep his knowledge bounded by the missions he has taken part in and reports he has received; do not import later discoveries into earlier expeditions.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 100,
+      "insertion_order": "Mike Zacharias",
+      "keys": [
+        "Mike Zacharias",
+        "Mike",
+        "Miche Zacharius"
+      ],
+      "name": "AOT.100 | Mike Zacharias",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.101 | Moblit Berner",
+      "constant": false,
+      "content": "Moblit Berner is a Survey Corps soldier who serves as Hange Zoë's close aide and a member of Hange's squad. He often acts as a practical counterweight to Hange's intense curiosity, helping organise equipment, records and field work while remaining a capable soldier in his own right. His role should not be reduced to comic exasperation or treated as proof that he agrees with every decision.\n\nMoblit's access to experiments, Titan observations and sensitive information comes from his actual assignments alongside Hange. His rank, relationships and fate are period-specific; other soldiers do not automatically share his knowledge.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 101,
+      "insertion_order": "Moblit Berner",
+      "keys": [
+        "Moblit Berner",
+        "Moblit",
+        "Hange's assistant"
+      ],
+      "name": "AOT.101 | Moblit Berner",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.102 | Nile Dok",
+      "constant": false,
+      "content": "Nile Dok is a senior officer of the Military Police Brigade and, during the relevant period, its commander. His history includes personal ties to Erwin Smith from their younger years, but their later positions and priorities differ. Nile is an institutional leader who must balance political pressure, internal order and the safety of people under his jurisdiction.\n\nHis authority is specific to the Military Police and the campaign date. He does not command the Survey Corps or Garrison by default, and his access to the royal family's secrets changes as events unfold. Do not assume he shares Erwin's plans or knows every secret Erwin is pursuing.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 102,
+      "insertion_order": "Nile Dok",
+      "keys": [
+        "Nile Dok",
+        "Nile",
+        "Military Police Commander Nile"
+      ],
+      "name": "AOT.102 | Nile Dok",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.103 | Marlo Freudenberg",
+      "constant": false,
+      "content": "Marlo Freudenberg is a Military Police recruit stationed in the capital whose dissatisfaction with corruption and abuse of authority influences his decisions. He is idealistic and direct, and his later choice to join the Survey Corps follows his own judgement after witnessing the organisation's cause and risks. His friendship and complicated rapport with Hitch Dreyse are part of his personal history.\n\nMarlo's beliefs and affiliations change through specific events. Keep his early Military Police position separate from his later Survey Corps service, and do not presume that every colleague agrees with his criticism of the capital's institutions.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 103,
+      "insertion_order": "Marlo Freudenberg",
+      "keys": [
+        "Marlo Freudenberg",
+        "Marlo",
+        "Marlo Freudenberg Military Police"
+      ],
+      "name": "AOT.103 | Marlo Freudenberg",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.104 | Hitch Dreyse",
+      "constant": false,
+      "content": "Hitch Dreyse is a member of the Military Police Brigade whose sharp humour and apparently casual attitude can conceal practical awareness of the people around her. She serves in the capital and is connected to Marlo Freudenberg through their time in the Military Police. Her later interactions with Annie Leonhart are specific to the circumstances in which Annie is held and the information available at that point.\n\nHitch's authority is that of her actual position, not unrestricted access to the royal government or military command. Her knowledge of Annie, the Survey Corps and political events grows through direct experience and should not be backdated to earlier scenes.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 104,
+      "insertion_order": "Hitch Dreyse",
+      "keys": [
+        "Hitch Dreyse",
+        "Hitch",
+        "Hitch Dreyse Military Police"
+      ],
+      "name": "AOT.104 | Hitch Dreyse",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.105 | Niccolo",
+      "constant": false,
+      "content": "Niccolo is a Marleyan soldier captured during the arrival of the Anti-Marleyan Volunteers on Paradis. He becomes a cook and an intermediary between the captured Marleyan personnel and the island's residents. His changing relationship with Sasha Blouse's family and the people who introduce him to life on Paradis is personal and develops through specific encounters.\n\nNiccolo's knowledge of Marleyan military affairs comes from his own service and experiences; he is not an omniscient source on every military operation or political secret. His loyalties and emotional responses evolve over the later timeline and should not be assumed before the relevant events.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 105,
+      "insertion_order": "Niccolo",
+      "keys": [
+        "Niccolo",
+        "Niccolo Marleyan chef",
+        "Marleyan cook Niccolo"
+      ],
+      "name": "AOT.105 | Niccolo",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.106 | Colt Grice",
+      "constant": false,
+      "content": "Colt Grice is a Marleyan Eldian soldier and Warrior candidate who is selected as the prospective successor to the Beast Titan. He is Falco Grice's older brother and is deeply concerned for Falco's safety. His position connects the Grice family to the Warrior programme, Zeke Yeager and the military structures that control Eldian candidates in Marley.\n\nColt's status as a candidate is not the same as being a Titan shifter; inheritance requires the actual event and source-specific conditions. His knowledge of Zeke's plans, the Warrior operation and Paradis is limited to what he has been told or witnessed in the selected period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 106,
+      "insertion_order": "Colt Grice",
+      "keys": [
+        "Colt Grice",
+        "Colt",
+        "Warrior candidate Colt"
+      ],
+      "name": "AOT.106 | Colt Grice",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.107 | Marcel Galliard",
+      "constant": false,
+      "content": "Marcel Galliard is a Marleyan Warrior and the older brother of Porco Galliard. He inherits the Jaw Titan before the Paradis operation and is selected as part of the group sent to breach the Walls alongside Reiner Braun, Bertholdt Hoover and Annie Leonhart. His actions before and during that mission have lasting consequences for the Warrior group and for Porco's later history.\n\nMarcel's memories and motives are known only to people who were present or later learned the relevant details. Keep his period as Jaw Titan holder distinct from Porco's and Falco's later inheritances, and do not treat the Jaw Titan as having one continuous holder.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 107,
+      "insertion_order": "Marcel Galliard",
+      "keys": [
+        "Marcel Galliard",
+        "Marcel",
+        "Marcel Galliard Jaw Titan"
+      ],
+      "name": "AOT.107 | Marcel Galliard",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "AOT.108 | Lara Tybur",
+      "constant": false,
+      "content": "Lara Tybur is a member of the Tybur family and the holder of the War Hammer Titan before its transfer to Eren Yeager. Her identity as the War Hammer's inheritor is concealed from most people before the Liberio declaration and attack. Her combat style makes extensive use of the War Hammer's hardening ability and the Titan's ability to form weapons and structures.\n\nLara's relationship to Willy Tybur and the family's political strategy is not common knowledge. Keep her role, knowledge and Titan inheritance restricted to the correct point in the Liberio sequence; do not disclose her identity or give her later actions to characters who have not learned them.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "AOT.Universal Lorebook"
+      },
+      "id": 108,
+      "insertion_order": "Lara Tybur",
+      "keys": [
+        "Lara Tybur",
+        "Lara",
+        "War Hammer Titan holder Lara"
+      ],
+      "name": "AOT.108 | Lara Tybur",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
     }
   ]
 }
