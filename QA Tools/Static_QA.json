@@ -1,7 +1,7 @@
 {
   "report_date": "2026-12-03",
-  "report_type": "source-level Marvel and Dragon Ball Universal Lorebook expansion audit",
-  "status": "Updated source snapshot for the 17-card catalogue. Marvel Universal expanded 77→87 entries and Dragon Ball Universal 101→111; both Story/RPG card snapshots were synchronized. Full Python release QA remains unexecuted in this environment; no live GoonPAI import, Studio configuration or runtime-model test is claimed.",
+  "report_type": "source-level Marvel and Dragon Ball Universal Lorebook coverage expansion audit (round 2)",
+  "status": "Updated source snapshot for the 17-card catalogue. Marvel Universal expanded 87→97 entries and Dragon Ball Universal 111→121; Story/RPG card snapshots synchronized to 97/245 and 121/269 entries. Full Python release QA remains unexecuted; no live GoonPAI import, Studio configuration or runtime-model test is claimed.",
   "main_repository": "Hollow-Equinox/RP-Bots-Full-Catalogue",
   "current_inventory": {
     "files": 116,
@@ -151,12 +151,12 @@
     },
     "all_15_cards_json_parsed": true,
     "marvel": {
-      "universal_entries": 87,
+      "universal_entries": 97,
       "rpg_system_entries": 148,
-      "story_card_embedded_entries": 87,
-      "rpg_card_portability_snapshot_entries": 235,
+      "story_card_embedded_entries": 97,
+      "rpg_card_portability_snapshot_entries": 245,
       "rpg_card_source_counts": {
-        "MAR.Universal Lorebook": 87,
+        "MAR.Universal Lorebook": 97,
         "MAR.RPG System Lorebook": 148
       },
       "all_universal_entries_enabled": true,
@@ -192,7 +192,17 @@
         "Thanos",
         "Loki",
         "Deadpool",
-        "Punisher"
+        "Punisher",
+        "Cyclops",
+        "Jean Grey/Phoenix",
+        "Storm",
+        "Professor X",
+        "Nightcrawler",
+        "Rogue",
+        "Gambit",
+        "Green Goblin",
+        "Doctor Octopus",
+        "Kingpin"
       ],
       "new_entries_enabled": true,
       "new_entries_unique_ids_and_names": true,
@@ -202,12 +212,12 @@
     "all_17_cards_json_parsed": true,
     "dragon_ball": {
       "all_required_paths_present": true,
-      "universal_entries": 111,
+      "universal_entries": 121,
       "rpg_system_entries": 148,
       "story_card_present": true,
       "rpg_card_present": true,
-      "story_embedded_entries": 111,
-      "rpg_portability_entries": 259,
+      "story_embedded_entries": 121,
+      "rpg_portability_entries": 269,
       "story_greetings": 9,
       "rpg_greetings": 9,
       "nine_long_greetings": true,
@@ -236,7 +246,17 @@
         "Caulifla",
         "Kale",
         "Bardock",
-        "Broly"
+        "Broly",
+        "Raditz",
+        "Frieza",
+        "Cell",
+        "Android 16",
+        "Great Demon King Piccolo",
+        "Goku Black",
+        "Zamasu",
+        "Gotenks",
+        "Kefla",
+        "Champa"
       ],
       "new_entries_enabled": true,
       "new_entries_unique_ids_and_names": true,
@@ -323,7 +343,7 @@
   "lorebook_metadata_integrity": {
     "source_json_files": 22,
     "parsed_successfully": true,
-    "total_entry_copies_across_source_and_standalone_files": 5188,
+    "total_entry_copies_across_source_and_standalone_files": 5208,
     "unique_entry_names_in_every_file": true,
     "duplicate_ids_found": 0,
     "inventory_byte_sizes_match": 22,
@@ -345,9 +365,9 @@
     "note": "Entry total is the sum of all 20 Lorebook source/deployment/standalone file copies; Harry Potter standalone files intentionally duplicate content from the branched alternatives.",
     "no_preexisting_lorebook_content_changed": true,
     "marvel": {
-      "universal_entries": 87,
+      "universal_entries": 97,
       "rpg_system_entries": 148,
-      "entries_in_rpg_portability_snapshot": 235,
+      "entries_in_rpg_portability_snapshot": 245,
       "source_json_files": 2,
       "unique_entry_names_and_ids": true,
       "all_system_entries_have_key_and_tags": true,
@@ -355,9 +375,9 @@
       "public_private_profile_leaks": 0
     },
     "dragon_ball": {
-      "universal_entries": 111,
+      "universal_entries": 121,
       "rpg_system_entries": 148,
-      "entries_in_rpg_portability_snapshot": 259,
+      "entries_in_rpg_portability_snapshot": 269,
       "source_json_files": 2,
       "unique_entry_names_and_ids": true,
       "continuity_boundaries_preserved": true,
