@@ -1,3 +1,15 @@
+# 3 December 2026 — AOT Universal Lorebook character coverage expansion
+
+Expanded the AOT factual Universal Lorebook from 88 to 98 entries. Added dedicated character references for Hange Zoë, Jean Kirstein, Sasha Blouse, Connie Springer, Dot Pixis, Keith Shadis, Kenny Ackerman, Floch Forster, Yelena and Onyankopon. This separates their individual relationships, duties, knowledge and period-specific positions from the broader 104th Cadet and Anti-Marleyan Volunteer group entries.
+
+The new source entries were synchronized into the Story and RPG Character Card V2 portability snapshots. AOT Story now embeds 98 Universal entries. AOT RPG now embeds 246 entries (98 Universal + 148 RPG System). The RPG System remains unchanged at 148 entries. All additions are enabled, use unique source IDs/names, and preserve the `AOT.Universal Lorebook` source marker. Character timelines and the anime/manga continuity boundary remain explicit.
+
+Research references: [official Attack on Titan Season 2 character roster](https://shingeki.tv/season2/character/), [official Kodansha Character Encyclopedia description](https://kodansha.us/series/attack-on-titan-character-encyclopedia/), [official Kodansha manga series](https://kodansha.us/series/attack-on-titan/).
+
+No theme or mirror created. No branch merge, live import, Studio configuration test or runtime-model test performed.
+
+---
+
 # 3 December 2026 — Attack on Titan source/card integration on the current catalogue candidate
 
 Created a current-baseline AOT work branch from `work/dragon-ball-catalogue` rather than merging the older draft branch with its stale 15-card baseline. Ported the existing AOT Story and RPG behaviour prompts, private user-sided master prompt, 88-entry Universal Lorebook and 148-entry RPG System Lorebook. The Story Character Card V2 export was registered on the current candidate and its duplicated closing boilerplate was removed from the primary greeting.
