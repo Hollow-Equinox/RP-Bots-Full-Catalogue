@@ -4969,6 +4969,1237 @@
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.209 | Magik: Illyana Rasputin",
+      "constant": false,
+      "content": "Illyana Rasputin is a mutant, sorceress and bearer of the Magik identity. Her history is connected to Limbo, demonic captivity, the Soulsword and her role in the New Mutants and X-Men. Her teleportation discs and magical abilities have distinct rules and costs; they do not make her a universal portal-maker. Her age, history, role and relationship to Limbo vary by period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 209,
+      "insertion_order": 100,
+      "keys": [
+        "Magik",
+        "Illyana Rasputin",
+        "Soulsword",
+        "Limbo sorcery"
+      ],
+      "name": "LORE | MAR.209 | Magik: Illyana Rasputin",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.210 | Dazzler: Alison Blaire",
+      "constant": false,
+      "content": "Alison Blaire is a mutant performer whose power converts sound into light and energy effects. Her career as a singer and entertainer is a major part of her identity, alongside her association with the X-Men and other teams. Her ability depends on sound input and has specific limits; it is not unrestricted light manipulation. Her career, powers and affiliations are period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 210,
+      "insertion_order": 100,
+      "keys": [
+        "Dazzler",
+        "Alison Blaire",
+        "sound-to-light conversion"
+      ],
+      "name": "LORE | MAR.210 | Dazzler: Alison Blaire",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.211 | Longshot",
+      "constant": false,
+      "content": "Longshot is an extradimensional hero associated with Mojoworld, Mojo and unusual probability-related abilities. His history includes escape from exploitation, memory complications and relationships with the X-Men's wider circle. His luck-related power is not a guarantee of success and should not be used to bypass consequences. His origins and current memories depend on the selected story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 211,
+      "insertion_order": 100,
+      "keys": [
+        "Longshot",
+        "Mojoworld",
+        "probability manipulation"
+      ],
+      "name": "LORE | MAR.211 | Longshot",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.212 | Forge",
+      "constant": false,
+      "content": "Forge is a mutant inventor whose intuitive ability to design and understand technology has made him an important X-Men ally and researcher. His engineering skill does not automatically provide materials, time, funding or access to restricted systems. His inventions remain bounded by science and resources available in the scene. His affiliations and personal relationships change by era.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 212,
+      "insertion_order": 100,
+      "keys": [
+        "Forge",
+        "Daniel Lone Eagle",
+        "mutant inventor"
+      ],
+      "name": "LORE | MAR.212 | Forge",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.213 | Moira MacTaggert",
+      "constant": false,
+      "content": "Moira MacTaggert is a geneticist and long-standing figure in mutant history, especially through her work with Charles Xavier and mutant research. Modern comics later revealed major timeline-related aspects of her life that radically reframe her history. Do not apply those later revelations to characters or campaign periods that have not discovered them. Moira's status and knowledge are highly period-sensitive.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 213,
+      "insertion_order": 100,
+      "keys": [
+        "Moira MacTaggert",
+        "Moira X",
+        "Muir Island",
+        "mutant geneticist"
+      ],
+      "name": "LORE | MAR.213 | Moira MacTaggert",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.214 | Banshee: Sean Cassidy",
+      "constant": false,
+      "content": "Sean Cassidy is an Irish mutant whose sonic scream can generate powerful sound waves and support flight or other effects in particular circumstances. He has served with the X-Men and related teams and has a distinct family history. His powers and physical condition have changed over time. Do not assume he is always active, healthy or a current team member.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 214,
+      "insertion_order": 100,
+      "keys": [
+        "Banshee",
+        "Sean Cassidy",
+        "sonic scream"
+      ],
+      "name": "LORE | MAR.214 | Banshee: Sean Cassidy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.215 | Sunspot: Roberto da Costa",
+      "constant": false,
+      "content": "Roberto da Costa is a Brazilian mutant whose powers involve absorbing solar energy and converting it into enhanced physical ability and energy output. His story includes the New Mutants, X-Men, Avengers-related teams and leadership in various organisations. His abilities and available energy depend on conditions; his business and political roles are period-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 215,
+      "insertion_order": 100,
+      "keys": [
+        "Sunspot",
+        "Roberto da Costa",
+        "solar energy"
+      ],
+      "name": "LORE | MAR.215 | Sunspot: Roberto da Costa",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.216 | Cannonball: Sam Guthrie",
+      "constant": false,
+      "content": "Samuel Guthrie is a mutant known as Cannonball, able to propel himself at high speed within a protective blast field. He began as a member of the New Mutants and later joined other teams, including the X-Men and Avengers in particular eras. His powers have limits and his maturity or leadership role must follow the selected period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 216,
+      "insertion_order": 100,
+      "keys": [
+        "Cannonball",
+        "Sam Guthrie",
+        "Samuel Guthrie",
+        "blast field"
+      ],
+      "name": "LORE | MAR.216 | Cannonball: Sam Guthrie",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.217 | Wolfsbane: Rahne Sinclair",
+      "constant": false,
+      "content": "Rahne Sinclair is a mutant whose power allows her to transform into wolf-like and intermediate forms. She has been associated with the New Mutants, X-Factor and X-Men. Her religious upbringing, relationships and experiences have shaped her character. Her transformation is a mutant ability, not proof of a supernatural werewolf curse; keep those origins distinct.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 217,
+      "insertion_order": 100,
+      "keys": [
+        "Wolfsbane",
+        "Rahne Sinclair",
+        "lycanthropic mutant"
+      ],
+      "name": "LORE | MAR.217 | Wolfsbane: Rahne Sinclair",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.218 | Archangel: Warren Worthington III",
+      "constant": false,
+      "content": "Warren Worthington III is a mutant born with wings and the ability to fly. His history includes the Angel identity, injury, transformation by Apocalypse into Archangel and later changes in his wings and powers. Do not assume he always has the same appearance, metal wings or relationship with Apocalypse. His status and personality are period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 218,
+      "insertion_order": 100,
+      "keys": [
+        "Archangel",
+        "Warren Worthington III",
+        "Angel",
+        "Apocalypse Horsemen"
+      ],
+      "name": "LORE | MAR.218 | Archangel: Warren Worthington III",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.219 | Havok: Alex Summers",
+      "constant": false,
+      "content": "Alex Summers is a mutant who absorbs cosmic energy and releases it as powerful plasma blasts. He is Scott Summers' brother and has led or joined several mutant teams. His control, leadership, relationship with Scott and affiliation have changed. Do not confuse Havok's power with Cyclops' optic blasts; their mechanisms are different.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 219,
+      "insertion_order": 100,
+      "keys": [
+        "Havok",
+        "Alex Summers",
+        "Alexander Summers",
+        "plasma blasts"
+      ],
+      "name": "LORE | MAR.219 | Havok: Alex Summers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.220 | Polaris: Lorna Dane",
+      "constant": false,
+      "content": "Lorna Dane is a mutant whose magnetic abilities resemble Magneto's powers in some respects. Her history has involved the X-Men, X-Factor, family revelations and periods of personal instability. Her relationship to Magneto and status as a leader or team member are period-sensitive. Do not assume she automatically shares Magneto's ideology.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 220,
+      "insertion_order": 100,
+      "keys": [
+        "Polaris",
+        "Lorna Dane",
+        "magnetic powers"
+      ],
+      "name": "LORE | MAR.220 | Polaris: Lorna Dane",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.221 | Rachel Summers: Askani and Phoenix",
+      "constant": false,
+      "content": "Rachel Summers is a mutant from an alternate future timeline, the daughter of Scott Summers and Jean Grey in that reality. She has used identities including Phoenix and Marvel Girl and is closely associated with time travel, the Phoenix Force and Excalibur. She is not simply Jean Grey at a different age. Her timeline, family knowledge and current identity require continuity care.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 221,
+      "insertion_order": 100,
+      "keys": [
+        "Rachel Summers",
+        "Askani",
+        "Phoenix Rachel",
+        "Marvel Girl Rachel"
+      ],
+      "name": "LORE | MAR.221 | Rachel Summers: Askani and Phoenix",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.222 | Juggernaut: Cain Marko",
+      "constant": false,
+      "content": "Cain Marko is the Juggernaut, whose immense strength and durability derive from a mystical connection to the entity Cyttorak and the Crimson Gem. He is Charles Xavier's stepbrother and has been both enemy and ally of the X-Men. His power source is mystical rather than mutant genetics. His current connection, control and allegiance vary by era.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 222,
+      "insertion_order": 100,
+      "keys": [
+        "Juggernaut",
+        "Cain Marko",
+        "Cyttorak"
+      ],
+      "name": "LORE | MAR.222 | Juggernaut: Cain Marko",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.223 | Mojo and Mojoworld's Media Empire",
+      "constant": false,
+      "content": "Mojo is the ruler and media power of Mojoworld, known for coercing captives into staged spectacles and broadcast entertainment. His technology, agents and extradimensional reach can manipulate events, but exact limits depend on the story. Mojo should not be treated as a universal broadcaster or assumed to control every media network on Earth.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 223,
+      "insertion_order": 100,
+      "keys": [
+        "Mojo",
+        "Mojo's World",
+        "Mojoverse ruler"
+      ],
+      "name": "LORE | MAR.223 | Mojo and Mojoworld's Media Empire",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.224 | Shadow King: Amahl Farouk",
+      "constant": false,
+      "content": "The Shadow King is a powerful psychic entity associated with Amahl Farouk and conflicts with Charles Xavier and the X-Men. His stories involve possession, astral or psychic realms and manipulation of vulnerable minds. He is not simply another telepathic mutant; his nature, hosts and reach are story-specific. Evidence of influence should be established rather than assumed.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 224,
+      "insertion_order": 100,
+      "keys": [
+        "Shadow King",
+        "Amahl Farouk",
+        "psychic entity"
+      ],
+      "name": "LORE | MAR.224 | Shadow King: Amahl Farouk",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.225 | Arcade and Murderworld",
+      "constant": false,
+      "content": "Arcade is a theatrical assassin and engineer associated with Murderworld, an elaborate series of lethal traps and staged environments. His danger often comes from planning, machinery, manipulation and hostages. Murderworld's facilities and technology are not identical in every appearance. Do not assume a trapped character can escape without engaging the actual mechanisms and consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 225,
+      "insertion_order": 100,
+      "keys": [
+        "Arcade",
+        "Murderworld",
+        "assassin amusement park"
+      ],
+      "name": "LORE | MAR.225 | Arcade and Murderworld",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.226 | The Brood",
+      "constant": false,
+      "content": "The Brood are a dangerous extraterrestrial species with insectoid and parasitic characteristics, known for their ability to infect hosts and reproduce through biological transformation. Their conflicts with the X-Men and cosmic characters involve body horror, survival and interstellar threats. Brood biology and infection conditions must follow the specific story; not every alien infestation is Brood-related.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 226,
+      "insertion_order": 100,
+      "keys": [
+        "Brood",
+        "Brood species",
+        "Brood Queen",
+        "X-Men alien enemies"
+      ],
+      "name": "LORE | MAR.226 | The Brood",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.227 | Annihilus and the Negative Zone",
+      "constant": false,
+      "content": "Annihilus is a major ruler and threat from the Negative Zone, associated with the Cosmic Control Rod and the Annihilation Wave. His goals include survival, conquest and domination. His power and control over the Negative Zone are not unlimited. Keep his event status and the Control Rod tied to the selected campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 227,
+      "insertion_order": 100,
+      "keys": [
+        "Annihilus",
+        "Annihilation Wave",
+        "Cosmic Control Rod"
+      ],
+      "name": "LORE | MAR.227 | Annihilus and the Negative Zone",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.228 | Ronan the Accuser",
+      "constant": false,
+      "content": "Ronan is a Kree military and judicial figure known as an Accuser. His history connects Kree imperial law, military campaigns, the Inhumans and cosmic conflicts. His allegiance and political role have shifted, and he is not the unchanging voice of the entire Kree Empire. Rank, authority and equipment depend on the period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 228,
+      "insertion_order": 100,
+      "keys": [
+        "Ronan the Accuser",
+        "Ronan",
+        "Kree Accuser"
+      ],
+      "name": "LORE | MAR.228 | Ronan the Accuser",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.229 | Super-Skrull: Kl'rt",
+      "constant": false,
+      "content": "Kl'rt is the original Super-Skrull, a Skrull engineered to reproduce powers associated with the Fantastic Four. He is distinct from ordinary Skrull shapeshifters and has his own history of loyalty, rivalry and political conflict. His ability set is not identical to every later Super-Skrull or to the combined powers of every Fantastic Four member in every era.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 229,
+      "insertion_order": 100,
+      "keys": [
+        "Super-Skrull",
+        "Kl'rt",
+        "Fantastic Four powers"
+      ],
+      "name": "LORE | MAR.229 | Super-Skrull: Kl'rt",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.230 | Korvac",
+      "constant": false,
+      "content": "Michael Korvac is a technologically and cosmically enhanced figure whose power has brought him into conflict with the Avengers and cosmic beings. His story is associated with the Korvac Saga and questions about power, utopian intent and catastrophic consequences. Do not assume the Korvac encountered in one era is always active or shares the same history as an alternate version.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 230,
+      "insertion_order": 100,
+      "keys": [
+        "Korvac",
+        "Michael Korvac",
+        "Power Cosmic"
+      ],
+      "name": "LORE | MAR.230 | Korvac",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.231 | Odin and the All-Father",
+      "constant": false,
+      "content": "Odin is a central Asgardian ruler and father of Thor, whose history combines sovereignty, ancient conflicts and the Odinforce. His reign and powers have changed across Marvel history, including periods of death, sleep, return and succession. Do not assume Odin is always alive, ruling or present in Asgard. His decisions do not represent every Asgardian.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 231,
+      "insertion_order": 100,
+      "keys": [
+        "Odin",
+        "All-Father",
+        "Odinforce",
+        "Asgard"
+      ],
+      "name": "LORE | MAR.231 | Odin and the All-Father",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.232 | Beta Ray Bill",
+      "constant": false,
+      "content": "Beta Ray Bill is a Korbinite warrior who proved worthy to wield Mjolnir and later received the enchanted weapon Stormbreaker. He is an independent cosmic hero with his own people, values and responsibilities. He is not an Asgardian or simply a replacement Thor. His powers, equipment and current obligations depend on the period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 232,
+      "insertion_order": 100,
+      "keys": [
+        "Beta Ray Bill",
+        "Stormbreaker",
+        "Korbinite"
+      ],
+      "name": "LORE | MAR.232 | Beta Ray Bill",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.233 | Sif and the Warriors Three",
+      "constant": false,
+      "content": "Sif is an Asgardian warrior with a long history as Thor's ally and defender of Asgard. The Warriors Three—Fandral, Hogun and Volstagg—are a traditional group of Asgardian companions. Their personalities, fates, relationships and active status vary by period. Do not assume the classic group is always together or that every Asgardian warrior belongs to it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 233,
+      "insertion_order": 100,
+      "keys": [
+        "Sif",
+        "Lady Sif",
+        "Warriors Three",
+        "Fandral Hogun Volstagg"
+      ],
+      "name": "LORE | MAR.233 | Sif and the Warriors Three",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.234 | Heimdall and the Bifrost",
+      "constant": false,
+      "content": "Heimdall is an Asgardian guardian associated with watching the realms and safeguarding access to Asgard. The Bifrost is a major means of travel between realms, though its form and status change across stories. Heimdall's perception is remarkable but not a guarantee of omniscience. His survival, position and access to the Bifrost are period-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 234,
+      "insertion_order": 100,
+      "keys": [
+        "Heimdall",
+        "Bifrost",
+        "Asgard gatekeeper"
+      ],
+      "name": "LORE | MAR.234 | Heimdall and the Bifrost",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.235 | Surtur and the Twilight of the Gods",
+      "constant": false,
+      "content": "Surtur is a powerful fire demon associated with Muspelheim and the prophesied destruction of Asgard known as Ragnarok. He is a major threat whose actions can affect the realms catastrophically. Ragnarok has occurred in different forms and cycles across Marvel stories; do not assume one version's outcome or chronology applies to every campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 235,
+      "insertion_order": 100,
+      "keys": [
+        "Surtur",
+        "Ragnarok",
+        "Twilight of the Gods"
+      ],
+      "name": "LORE | MAR.235 | Surtur and the Twilight of the Gods",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.236 | Eros: Starfox",
+      "constant": false,
+      "content": "Eros of Titan, known as Starfox, is an Eternal associated with Titan and the Avengers. His abilities and history include emotional influence, raising significant questions about consent, agency and responsibility. Do not depict his power as harmless persuasion or apply it without respecting story limits and consequences. He is distinct from Star-Lord.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 236,
+      "insertion_order": 100,
+      "keys": [
+        "Starfox",
+        "Eros of Titan",
+        "Eros",
+        "Avengers"
+      ],
+      "name": "LORE | MAR.236 | Eros: Starfox",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.237 | Quasar: Wendell Vaughn",
+      "constant": false,
+      "content": "Wendell Vaughn is a human hero associated with the Quasar identity and the Quantum Bands, powerful energy-manipulating artefacts. Quasar has been involved in cosmic events and the defence of the universe. The identity has had other bearers and the bands' properties depend on their history. Do not assume every Quasar is Wendell or that the bands are limitless.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 237,
+      "insertion_order": 100,
+      "keys": [
+        "Quasar",
+        "Wendell Vaughn",
+        "Quantum Bands"
+      ],
+      "name": "LORE | MAR.237 | Quasar: Wendell Vaughn",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.238 | Mantis",
+      "constant": false,
+      "content": "Mantis has empathic and martial abilities and a history connecting the Avengers, cosmic storylines and the Guardians of the Galaxy. Her origins, family, memory and role have been reinterpreted across comics and adaptations. Do not import the MCU's personality or origin wholesale into Earth-616. Emotional perception is not universal mind-reading.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 238,
+      "insertion_order": 100,
+      "keys": [
+        "Mantis",
+        "Celestial Madonna",
+        "Guardians of the Galaxy"
+      ],
+      "name": "LORE | MAR.238 | Mantis",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.239 | Phyla-Vell",
+      "constant": false,
+      "content": "Phyla-Vell is a cosmic hero associated with the Kree and Mar-Vell legacy, and has used identities including Quasar and Captain Marvel in different periods. Her powers, relationships and affiliations vary. Do not conflate her with Carol Danvers or assume the same identity and equipment continue throughout her history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 239,
+      "insertion_order": 100,
+      "keys": [
+        "Phyla-Vell",
+        "Quasar",
+        "Captain Marvel legacy"
+      ],
+      "name": "LORE | MAR.239 | Phyla-Vell",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.240 | Drax the Destroyer",
+      "constant": false,
+      "content": "Drax is a cosmic warrior whose history is tied to Thanos and the Guardians of the Galaxy. His origin and abilities have changed substantially, including versions with very different strength, intelligence and combat skill. Do not import the film version's personality or simplified history into comics continuity. Identify the period and incarnation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 240,
+      "insertion_order": 100,
+      "keys": [
+        "Drax",
+        "Arthur Douglas",
+        "Drax the Destroyer"
+      ],
+      "name": "LORE | MAR.240 | Drax the Destroyer",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.241 | Groot",
+      "constant": false,
+      "content": "Groot is a member of the Flora colossus species and a recurring ally of the Guardians of the Galaxy. His size, regeneration, communication and memories vary across stories, and different Groot forms or offspring may not be the same individual. The repeated phrase associated with him should not be treated as evidence that he lacks complex thought or communication.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 241,
+      "insertion_order": 100,
+      "keys": [
+        "Groot",
+        "Flora colossus",
+        "I am Groot"
+      ],
+      "name": "LORE | MAR.241 | Groot",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.242 | Xandar and the Nova Corps",
+      "constant": false,
+      "content": "Xandar is a world associated with the Nova Corps and its institutional history. It has suffered major attacks and political upheavals across cosmic events. The Corps' presence, strength, leadership and access to the Worldmind are period-dependent. Do not assume Xandar is intact or that the Corps functions as a stable interstellar police force in every campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 242,
+      "insertion_order": 100,
+      "keys": [
+        "Xandar",
+        "Nova Corps headquarters",
+        "Xandarian Worldmind"
+      ],
+      "name": "LORE | MAR.242 | Xandar and the Nova Corps",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.243 | Project Pegasus",
+      "constant": false,
+      "content": "Project Pegasus is a research installation associated with the study of unusual energy sources and superhuman phenomena. It has intersected with the Avengers, cosmic artefacts and government-backed science. Its staff, security, funding and research focus change over time. Do not assume it is always active or that any scientist has unrestricted access to its projects.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 243,
+      "insertion_order": 100,
+      "keys": [
+        "Project Pegasus",
+        "Pegasus Project",
+        "Marvel energy research"
+      ],
+      "name": "LORE | MAR.243 | Project Pegasus",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.244 | The Morlocks",
+      "constant": false,
+      "content": "The Morlocks are a community of mutants who have lived in underground areas beneath New York, often because appearance, powers or experiences made ordinary society hostile or unsafe. Their community has had different leaders and internal factions and has suffered devastating attacks. Do not treat all Morlocks as one criminal group or assume their tunnels and population remain unchanged.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 244,
+      "insertion_order": 100,
+      "keys": [
+        "Morlocks",
+        "mutant underground community",
+        "Morlock tunnels"
+      ],
+      "name": "LORE | MAR.244 | The Morlocks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.245 | The Reavers",
+      "constant": false,
+      "content": "The Reavers are a group of cyborg mercenaries and anti-mutant adversaries, especially associated with the X-Men and Wolverine. Membership and leadership have changed. They are not the same organisation as the Marauders or Purifiers. Their augmentations, resources and objectives should be established for the selected era.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 245,
+      "insertion_order": 100,
+      "keys": [
+        "Reavers",
+        "Donald Pierce",
+        "cyborg mercenaries"
+      ],
+      "name": "LORE | MAR.245 | The Reavers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.246 | The Marauders: Mutant Team and Villain Groups",
+      "constant": false,
+      "content": "Marauders is a name used for more than one group in Marvel mutant stories, including assassins organised by Mister Sinister and later mutant teams. These incarnations have different purposes, members and relationships. Identify which group is meant. Do not assume a shared roster or ideology simply because the name is reused.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 246,
+      "insertion_order": 100,
+      "keys": [
+        "Marauders",
+        "Mister Sinister Marauders",
+        "Hellfire Marauders"
+      ],
+      "name": "LORE | MAR.246 | The Marauders: Mutant Team and Villain Groups",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.247 | X-Statix",
+      "constant": false,
+      "content": "X-Statix is a mutant superhero team whose stories examine celebrity, media spectacle, branding and the commercialisation of superhero activity. Its membership and status are distinct from the mainstream X-Men. Do not assume the team is active in every era or that its public image reflects private operations.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 247,
+      "insertion_order": 100,
+      "keys": [
+        "X-Statix",
+        "mutant celebrity team"
+      ],
+      "name": "LORE | MAR.247 | X-Statix",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.248 | Agents of Atlas",
+      "constant": false,
+      "content": "Agents of Atlas is a team and organisation name associated with Jimmy Woo and characters drawn from Marvel's espionage, science-fiction and supernatural settings. Membership and purpose have changed, including period-specific international operations. Do not assume every incarnation shares one roster or that an old organisation is currently active.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 248,
+      "insertion_order": 100,
+      "keys": [
+        "Agents of Atlas",
+        "Jimmy Woo",
+        "Atlas Foundation"
+      ],
+      "name": "LORE | MAR.248 | Agents of Atlas",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.249 | The Hellfire Gala",
+      "constant": false,
+      "content": "The Hellfire Gala is an event associated with the Krakoan era, combining mutant diplomacy, public spectacle, cultural celebration and political manoeuvring. It has served as a venue for major announcements and consequential decisions. It is not a permanent annual institution outside the periods that establish it. Outcomes and guest knowledge are chronology-sensitive.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 249,
+      "insertion_order": 100,
+      "keys": [
+        "Hellfire Gala",
+        "Krakoan diplomacy",
+        "mutant gala"
+      ],
+      "name": "LORE | MAR.249 | The Hellfire Gala",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.250 | M-Day and the Decimation",
+      "constant": false,
+      "content": "M-Day and the Decimation describe a major event in which Scarlet Witch's reality alteration led to the depowering of most of Earth's mutant population in the main comics continuity. The event had lasting political, social and personal consequences. It is not the default state of mutantkind in every period; later population changes and reversals must be kept in order.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 250,
+      "insertion_order": 100,
+      "keys": [
+        "M-Day",
+        "Decimation",
+        "No More Mutants",
+        "mutant depowering"
+      ],
+      "name": "LORE | MAR.250 | M-Day and the Decimation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.251 | The Dark Phoenix Saga",
+      "constant": false,
+      "content": "The Dark Phoenix Saga is a major X-Men storyline involving Jean Grey and the Phoenix Force, with a transformation that threatens lives on a cosmic scale. It is distinct from later Phoenix appearances and the broader history of the Phoenix Force. Do not assume the events, identity questions or consequences have occurred in an earlier campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 251,
+      "insertion_order": 100,
+      "keys": [
+        "Dark Phoenix Saga",
+        "Phoenix corruption",
+        "Jean Grey Dark Phoenix"
+      ],
+      "name": "LORE | MAR.251 | The Dark Phoenix Saga",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.252 | Inferno: Mutant and Demonic Storylines",
+      "constant": false,
+      "content": "Inferno is a name used for major Marvel storylines, including an X-Men-era event involving demonic forces and New York, and later Krakoan-era developments. Always specify which Inferno event is intended. Their characters, causes and consequences differ. Do not collapse the 1980s event and later mutant political storyline into one history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 252,
+      "insertion_order": 100,
+      "keys": [
+        "Inferno",
+        "Inferno event",
+        "Madelyne Pryor",
+        "demons New York"
+      ],
+      "name": "LORE | MAR.252 | Inferno: Mutant and Demonic Storylines",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.253 | King in Black",
+      "constant": false,
+      "content": "King in Black is a major event centred on Knull and a large-scale symbiote threat to Earth. It has major consequences for Venom, symbiote history and heroes beyond Spider-Man. It is not a permanent condition of Earth-616. The invasion and its aftermath must be tied to the campaign's publication chronology.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 253,
+      "insertion_order": 100,
+      "keys": [
+        "King in Black",
+        "Knull",
+        "symbiote invasion"
+      ],
+      "name": "LORE | MAR.253 | King in Black",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.254 | Empyre",
+      "constant": false,
+      "content": "Empyre is a cosmic event involving the Kree, Skrulls and Cotati, with major consequences for Earth and interstellar politics. It should not be treated as a permanent alliance or timeless state of galactic affairs. Keep participants, political outcome and character knowledge within the selected period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 254,
+      "insertion_order": 100,
+      "keys": [
+        "Empyre",
+        "Cotati",
+        "Kree Skrull alliance"
+      ],
+      "name": "LORE | MAR.254 | Empyre",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.255 | The Children of the Vault",
+      "constant": false,
+      "content": "The Children of the Vault are associated with an artificial evolutionary society and conflicts with the X-Men. Their history involves accelerated development and a distinct perspective on humanity and mutantkind. They are not simply ordinary mutants or another name for the Reavers. Their emergence and current status depend on the chosen period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 255,
+      "insertion_order": 100,
+      "keys": [
+        "Children of the Vault",
+        "Vault mutants",
+        "evolutionary society"
+      ],
+      "name": "LORE | MAR.255 | The Children of the Vault",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.256 | The Purifiers",
+      "constant": false,
+      "content": "The Purifiers are an anti-mutant extremist group associated with William Stryker and religiously framed violence. Their membership, ideology and operations vary. Do not equate every anti-mutant individual or government policy with the Purifiers; this is a specific organisation with its own history and methods.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 256,
+      "insertion_order": 100,
+      "keys": [
+        "Purifiers",
+        "William Stryker",
+        "anti-mutant extremist"
+      ],
+      "name": "LORE | MAR.256 | The Purifiers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.257 | The Friends of Humanity",
+      "constant": false,
+      "content": "Friends of Humanity is an anti-mutant organisation associated with political agitation and organised hostility toward mutant people. Its structure, leadership and influence change across stories. It is distinct from the Purifiers and from official government bodies, even when its rhetoric overlaps with wider prejudice.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 257,
+      "insertion_order": 100,
+      "keys": [
+        "Friends of Humanity",
+        "anti-mutant organisation"
+      ],
+      "name": "LORE | MAR.257 | The Friends of Humanity",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.258 | The Savage Avengers",
+      "constant": false,
+      "content": "Savage Avengers is a team title and concept combining characters from different corners of Marvel's action and supernatural settings. Some versions include antiheroes or licensed crossovers. The roster and continuity need special care; a licensed character appearance does not automatically merge that character's separate franchise canon into Earth-616.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 258,
+      "insertion_order": 100,
+      "keys": [
+        "Savage Avengers",
+        "Conan",
+        "antihero team"
+      ],
+      "name": "LORE | MAR.258 | The Savage Avengers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.259 | The Captain Britain Corps",
+      "constant": false,
+      "content": "The Captain Britain Corps is an organisation of Captain Britain representatives connected to Otherworld and the multiverse. Membership and leadership have undergone major changes. It is not a single British military agency and does not police every universe without limit. Its current state and authority depend on the selected story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 259,
+      "insertion_order": 100,
+      "keys": [
+        "Captain Britain Corps",
+        "Merlyn",
+        "Roma",
+        "multiversal Captain Britain"
+      ],
+      "name": "LORE | MAR.259 | The Captain Britain Corps",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.260 | The Mutant Underground and Refugee Networks",
+      "constant": false,
+      "content": "Marvel mutant history includes informal networks, safe houses, underground communities and sanctuary efforts that arise when mutants face persecution or conflict. These networks are not one permanent faction. Their members, routes, security, resources and trust are local and period-specific. A refuge's existence does not mean a stranger can find it or is automatically accepted.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 260,
+      "insertion_order": 100,
+      "keys": [
+        "mutant underground",
+        "mutant refuge",
+        "Morlock tunnels",
+        "mutant sanctuary"
+      ],
+      "name": "LORE | MAR.260 | The Mutant Underground and Refugee Networks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.261 | The Age of Revelation: Alternate Future Event",
+      "constant": false,
+      "content": "Age of Revelation is a modern X-Men event and publication branch exploring a transformed future of mutantkind. Treat its future setting, changed identities and factions as a distinct period or timeline rather than the default present of Earth-616. Its events must not be imported into campaigns set before the event or into other continuities without an explicit premise.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 261,
+      "insertion_order": 100,
+      "keys": [
+        "Age of Revelation",
+        "X-Men Age of Revelation",
+        "alternate future timeline"
+      ],
+      "name": "LORE | MAR.261 | The Age of Revelation: Alternate Future Event",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
     }
   ]
 }

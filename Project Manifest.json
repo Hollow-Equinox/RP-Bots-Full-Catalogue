@@ -466,8 +466,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 82063,
-      "git_blob_sha": "3b6f77cadfa4dfd3149b8e8fbb55a445f85de80b"
+      "size_bytes": 83181,
+      "git_blob_sha": "d1c3d05fc660562e789e02655967d42d8de21bb6"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -791,8 +791,8 @@
     },
     {
       "path": "Bots/Marvel/Deployment Lorebooks/Marvel.Universal Lorebook.json",
-      "size_bytes": 234762,
-      "git_blob_sha": "bfc8ff752e2a09a476c614b3f452ae9e0fdcdd41"
+      "size_bytes": 285498,
+      "git_blob_sha": "98520889a05bb15e5501d83e8aee01f9fed20f15"
     }
   ],
   "qa_policy": {
@@ -2221,9 +2221,9 @@
     "continuity_policy": "Comics-first. Default to mainstream Earth-616 only when the user has not selected another continuity. Keep Ultimate, MCU, animation, game and other alternate continuities separate.",
     "universal_lorebook": {
       "path": "Bots/Marvel/Deployment Lorebooks/Marvel.Universal Lorebook.json",
-      "entries": 208,
-      "status": "Model 1 expanded reference; further canon/source audit required before final Story/RPG card deployment",
-      "size_bytes": 234762
+      "entries": 261,
+      "status": "Model 1 broad setting reference; source audit and targeted corrections remain before final Story/RPG card deployment",
+      "size_bytes": 285498
     },
     "source_references": [
       {
@@ -2373,6 +2373,18 @@
       {
         "title": "Marvel — Quicksilver",
         "url": "https://www.marvel.com/characters/quicksilver-pietro-maximoff"
+      },
+      {
+        "title": "Marvel — Excalibur official team history",
+        "url": "https://www.marvel.com/teams-and-groups/excalibur"
+      },
+      {
+        "title": "Marvel — Cosmic Events Explained",
+        "url": "https://www.marvel.com/articles/comics/marvel-cosmic-events-explained"
+      },
+      {
+        "title": "Marvel — Avengers: Armageddon (2026) #1",
+        "url": "https://www.marvel.com/comics/issue/136354/avengers_armageddon_2026_1_variant/variant"
       }
     ],
     "pending": [
@@ -2384,7 +2396,7 @@
       "Create one shared Marvel franchise CSS theme and mirror it in Echo-s-GoonPAI-Chat-Themes.",
       "Update static QA, manifests, checksums and release notes when the complete source/card set is ready."
     ],
-    "static_validation": "Static authoring checks pass for 208 sequential unique IDs, unique names, non-empty trigger keys and consistent entry structure. Final release QA registration remains pending."
+    "static_validation": "Static authoring checks pass for 261 sequential unique IDs, unique names, non-empty trigger keys and consistent fields. Final release QA registration remains pending."
   },
   "new_franchise_queue": [
     "Marvel",

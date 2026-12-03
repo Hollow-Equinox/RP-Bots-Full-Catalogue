@@ -1,3 +1,11 @@
+# 2026-12-03 — Marvel broad setting reference expansion
+
+Expanded Marvel.Universal Lorebook to 261 entries. New records add further named X-Men, mystical and cosmic characters, villains, mutant communities, teams and organisations, devices and artefacts, and continuity-specific event records including major Phoenix, mutant, symbiote and cosmic storylines. Shared names such as Inferno, Psylocke, Captain Britain, Marauders and Ultimate Universe are scoped to their particular history.
+
+The official Marvel reference index has been checked for Excalibur, cosmic event history and the current series catalogue. The Avengers: Armageddon / post-Armageddon material remains a dated publication snapshot, not a permanent roster claim. Marvel's catalogue also lists Age of Revelation material; it is handled as a distinct event/future branch rather than the default campaign present.
+
+Static authoring checks pass for sequential unique IDs, unique entry names and non-empty trigger keys. This broad reference foundation still requires final claim-by-claim source validation and dedicated QA before Story/RPG deployment.
+
 # 2026-12-03 — Marvel profile and event coverage expansion
 
 Expanded the Marvel Universal Lorebook to 208 entries with additional Inhuman and Asgardian profiles, more named X-Men, supernatural and street-level characters, Spider-Man adversaries, mutant and government-linked teams, corporate and detention institutions, major devices and artefacts, and period-specific event records. The expansion keeps identities, mantles, alternate Earths, adaptations and campaign periods distinct.
