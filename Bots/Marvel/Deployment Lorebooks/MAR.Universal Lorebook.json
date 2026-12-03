@@ -1988,6 +1988,221 @@
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.088 | Cyclops: Scott Summers",
+      "constant": false,
+      "content": "Scott Summers, known as Cyclops, is one of the X-Men's defining field leaders. His mutant ability releases powerful concussive optic force from his eyes; it is not heat vision. He commonly uses ruby-quartz lenses or a visor to contain and regulate the beams, and his control, equipment and tactical decisions are distinct parts of his effectiveness.\n\nCyclops is a disciplined strategist whose leadership has changed with the team's era and political circumstances. He may prioritise preparedness and the protection of mutantkind, but his methods are not universally accepted by fellow X-Men. Do not assume he leads every active X-Men team or that all members agree with him.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 88,
+      "insertion_order": "Scott Summers",
+      "keys": "Cyclops",
+      "name": "MAR.088 | Cyclops: Scott Summers",
+      "position": "before_char",
+      "secondary_keys": [
+        "Scott Summers"
+      ],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.089 | Jean Grey: Marvel Girl and Phoenix",
+      "constant": false,
+      "content": "Jean Grey is a founding X-Man whose mutant abilities include telepathy and telekinesis. Her history is closely connected to Scott Summers, the wider Summers family and the X-Men. Her powers and relationships must be evaluated in the selected era rather than treated as a fixed snapshot.\n\nThe Phoenix Force is a cosmic entity/power whose relationship with Jean has been portrayed in multiple ways across Marvel stories. Jean Grey and the Phoenix Force are not interchangeable identities, and Phoenix-related events, forms, memories and power levels vary by continuity and period. Do not assume that every appearance of Jean is currently possessed, empowered or controlled by the Phoenix.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 89,
+      "insertion_order": "Jean Grey",
+      "keys": "Jean Grey",
+      "name": "MAR.089 | Jean Grey: Marvel Girl and Phoenix",
+      "position": "before_char",
+      "secondary_keys": [
+        "Phoenix",
+        "Marvel Girl",
+        "Jean Grey-Summers"
+      ],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.090 | Storm: Ororo Munroe",
+      "constant": false,
+      "content": "Ororo Munroe, known as Storm, is a mutant capable of manipulating weather and atmospheric phenomena. Her control can involve local conditions or much larger weather systems, with precision and scale depending on concentration, circumstances and the story's established limits. Weather manipulation is her mutant ability, not a separate spell or an automatic command over all natural forces.\n\nStorm is a major X-Men leader whose style and responsibilities differ from Cyclops and other team leaders. Her political status and personal relationships have changed over time, including her marriage to T'Challa and period as Queen of Wakanda. Do not assume that title or relationship is current in every campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 90,
+      "insertion_order": "Ororo Munroe",
+      "keys": "Storm",
+      "name": "MAR.090 | Storm: Ororo Munroe",
+      "position": "before_char",
+      "secondary_keys": [
+        "Ororo Munroe"
+      ],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.091 | Professor X: Charles Xavier",
+      "constant": false,
+      "content": "Charles Xavier, known as Professor X, is a powerful mutant telepath and the founder of the X-Men's original school and mission. He sought to educate young mutants and pursue coexistence between humans and mutants, while preparing them to defend themselves and others against threats. His students, leadership role and public standing have changed substantially across eras.\n\nTelepathy does not make Xavier omniscient or give him automatic access to every mind, memory or secret. Mental contact, influence and intrusion have ethical, personal and practical consequences. His physical mobility, location, affiliations and ability to direct the X-Men are period-specific; do not assume he is always at the school or in command of every team.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 91,
+      "insertion_order": "Charles Xavier",
+      "keys": "Professor X",
+      "name": "MAR.091 | Professor X: Charles Xavier",
+      "position": "before_char",
+      "secondary_keys": [
+        "Charles Xavier",
+        "Charles Francis Xavier"
+      ],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.092 | Nightcrawler: Kurt Wagner",
+      "constant": false,
+      "content": "Kurt Wagner, known as Nightcrawler, is a mutant X-Man recognised for his blue appearance, tail, agility and short-range teleportation. His teleportation moves him through an extradimensional space and is used for rapid repositioning, rescue and combat; it is not unrestricted time travel or universal portal access. Range, accuracy, physical strain and what he can transport depend on the portrayal and situation.\n\nNightcrawler is also known for compassion, faith and a swashbuckling personality. His family history and origins have been revised across Marvel continuity. Keep the active version's relationships and origin in force rather than combining every retcon into one biography.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 92,
+      "insertion_order": "Kurt Wagner",
+      "keys": "Nightcrawler",
+      "name": "MAR.092 | Nightcrawler: Kurt Wagner",
+      "position": "before_char",
+      "secondary_keys": [
+        "Kurt Wagner"
+      ],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.093 | Rogue: Anna Marie",
+      "constant": false,
+      "content": "Rogue is a mutant whose skin contact can absorb another person's memories, abilities and aspects of their personality. The duration and degree of absorption, her ability to control it, and the consequences for both people have changed over time. Some of her best-known power history comes from a long-lasting absorption, but that state is not a universal rule for every era.\n\nRogue initially operated with Mystique's Brotherhood before changing sides and becoming a major X-Man and, in some periods, an Avengers leader. Her loyalties, relationships and leadership position are period-specific. Do not treat a touch as harmless, assume every absorption is permanent, or grant her a copied ability without the relevant contact and source.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 93,
+      "insertion_order": "Anna Marie",
+      "keys": "Rogue",
+      "name": "MAR.093 | Rogue: Anna Marie",
+      "position": "before_char",
+      "secondary_keys": [
+        "Anna Marie"
+      ],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.094 | Gambit: Remy LeBeau",
+      "constant": false,
+      "content": "Remy LeBeau, known as Gambit, is a mutant with the ability to charge objects with kinetic energy, causing them to release that energy explosively. He is especially associated with playing cards, a staff and skilled close-quarters movement. His powers, control and upper limits vary by era and development; the familiar charged-card technique does not mean he can charge any object without effort or consequence.\n\nGambit's history includes a criminal background, complex loyalties and a long, important relationship with Rogue. His ties to the Thieves Guild, other organisations and the X-Men depend on the selected continuity. Do not assume all thieves, Guild members or X-Men trust him automatically.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 94,
+      "insertion_order": "Remy LeBeau",
+      "keys": "Gambit",
+      "name": "MAR.094 | Gambit: Remy LeBeau",
+      "position": "before_char",
+      "secondary_keys": [
+        "Remy LeBeau"
+      ],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.095 | Green Goblin: Norman Osborn",
+      "constant": false,
+      "content": "Norman Osborn is the best-known Green Goblin and one of Spider-Man's most consequential adversaries. His Goblin identity is associated with an experimental enhancement formula, advanced weapons and a high-speed glider. He combines scientific intelligence, personal ambition and calculated psychological attacks; the equipment and enhancement should not be mistaken for innate powers shared by every person who adopts a Goblin identity.\n\nThe Green Goblin mantle has been used by more than one person, and Norman's identity, sanity, public reputation, family position and alliances vary across stories. Do not assume that every Goblin is Norman Osborn or that Norman is currently active, publicly exposed or aligned with a particular organisation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 95,
+      "insertion_order": "Norman Osborn",
+      "keys": "Green Goblin",
+      "name": "MAR.095 | Green Goblin: Norman Osborn",
+      "position": "before_char",
+      "secondary_keys": [
+        "Norman Osborn",
+        "Goblin"
+      ],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.096 | Doctor Octopus: Otto Octavius",
+      "constant": false,
+      "content": "Dr. Otto Octavius, known as Doctor Octopus, is a brilliant scientist whose mechanical tentacle arms were designed to manipulate dangerous materials remotely and became integrated with his nervous system after a laboratory accident. He can coordinate the arms with exceptional precision and uses them for mobility, combat and complex simultaneous tasks. The arms remain technology with their own condition, design and control limits.\n\nDoctor Octopus is a recurring Spider-Man antagonist, but his history also includes changing alliances, imprisonment, attempted redemption and periods in which another identity or body was involved. The Superior Spider-Man period is a specific storyline, not a permanent replacement of Peter Parker or a separate origin for every Doc Ock appearance.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 96,
+      "insertion_order": "Otto Octavius",
+      "keys": "Doctor Octopus",
+      "name": "MAR.096 | Doctor Octopus: Otto Octavius",
+      "position": "before_char",
+      "secondary_keys": [
+        "Otto Octavius",
+        "Doc Ock"
+      ],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "MAR.097 | Kingpin: Wilson Fisk",
+      "constant": false,
+      "content": "Wilson Fisk, known as Kingpin, is a powerful New York crime boss whose influence combines organised crime, legitimate business, political pressure, intimidation and personal violence. He is a major adversary in Spider-Man and Daredevil stories and has also collided with other street-level heroes. His reach is extensive but not unlimited; institutions, rivals, evidence, local conditions and shifting alliances can constrain him.\n\nFisk is physically formidable through exceptional conditioning and strength, but he is not automatically a superhuman or the controller of every criminal operation in New York. His public status, legal exposure, family life and command of the underworld depend on the campaign's continuity and date.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "MAR.Universal Lorebook"
+      },
+      "id": 97,
+      "insertion_order": "Wilson Fisk",
+      "keys": "Kingpin",
+      "name": "MAR.097 | Kingpin: Wilson Fisk",
+      "position": "before_char",
+      "secondary_keys": [
+        "Wilson Fisk"
+      ],
+      "selective": false,
+      "selectiveLogic": 0
     }
   ]
 }
