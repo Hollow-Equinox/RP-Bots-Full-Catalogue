@@ -1,16 +1,18 @@
 {
   "report_date": "2026-12-03",
-  "report_type": "source-level Marvel and Dragon Ball Universal Lorebook coverage expansion audit (round 2)",
-  "status": "Updated source snapshot for the 17-card catalogue. Marvel Universal expanded 87→97 entries and Dragon Ball Universal 111→121; Story/RPG card snapshots synchronized to 97/245 and 121/269 entries. Full Python release QA remains unexecuted; no live GoonPAI import, Studio configuration or runtime-model test is claimed.",
+  "report_type": "source-level 19-card catalogue candidate with Marvel/Dragon Ball coverage expansion and AOT Story/RPG integration",
+  "status": "Current candidate branch: 19 Character Card V2 exports (nine Story, ten RPG), 19 manual Studio setup packs, seven franchise themes (AOT theme deferred). Static source checks only; no live imports or runtime model tests.",
   "main_repository": "Hollow-Equinox/RP-Bots-Full-Catalogue",
   "current_inventory": {
-    "files": 116,
-    "manifest_files_inventory_count": 116,
+    "files": 126,
+    "manifest_files_inventory_count": 126,
     "character_card_v2_exports": {
-      "total": 17,
-      "story": 8,
-      "rpg": 9,
+      "total": 19,
+      "story": 9,
+      "rpg": 10,
       "paths": [
+        "Bots/Attack on Titan/Full bot .json exports/Attack on Titan — RPG.json",
+        "Bots/Attack on Titan/Full bot .json exports/Attack on Titan — Story.json",
         "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — RPG.json",
         "Bots/Dragon Ball/Full bot .json exports/Dragon Ball — Story.json",
         "Bots/Genshin Impact/Full bot .json exports/Genshin Impact — RPG.json",
@@ -31,39 +33,42 @@
       ]
     },
     "studio_setup_packs": {
-      "total": 17,
+      "total": 19,
       "keys": [
-        "Genshin_Story",
-        "Genshin_RPG",
-        "HP_1991_Story",
-        "HP_1991_RPG",
-        "HP_1890_Story",
-        "HP_1890_RPG",
-        "HP_Hybrid_Story",
-        "HP_Hybrid_RPG",
-        "JJK_Story",
-        "JJK_RPG",
-        "MHA_Story",
-        "MHA_RPG",
-        "WWM_RPG",
-        "Marvel_Story",
-        "Marvel_RPG",
+        "Attack_on_Titan_RPG",
+        "Attack_on_Titan_Story",
+        "Dragon_Ball_RPG",
         "Dragon_Ball_Story",
-        "Dragon_Ball_RPG"
+        "Genshin_RPG",
+        "Genshin_Story",
+        "HP_1890_RPG",
+        "HP_1890_Story",
+        "HP_1991_RPG",
+        "HP_1991_Story",
+        "HP_Hybrid_RPG",
+        "HP_Hybrid_Story",
+        "JJK_RPG",
+        "JJK_Story",
+        "MHA_RPG",
+        "MHA_Story",
+        "Marvel_RPG",
+        "Marvel_Story",
+        "WWM_RPG"
       ]
     },
     "creator_notes_html": {
-      "total": 9,
+      "total": 10,
       "paths": [
+        "Bot Setup/Creator Notes/Attack on Titan RPG.html",
+        "Bot Setup/Creator Notes/Dragon Ball RPG.html",
         "Bot Setup/Creator Notes/Genshin Impact RPG.html",
         "Bot Setup/Creator Notes/Harry Potter 1991 RPG.html",
         "Bot Setup/Creator Notes/Harry Potter Hybrid 1991 RPG.html",
         "Bot Setup/Creator Notes/Hogwarts Legacy 1890 RPG.html",
         "Bot Setup/Creator Notes/Jujutsu Kaisen RPG.html",
-        "Bot Setup/Creator Notes/My Hero Academia RPG.html",
-        "Bot Setup/Creator Notes/Where Winds Meet RPG.html",
         "Bot Setup/Creator Notes/Marvel RPG.html",
-        "Bot Setup/Creator Notes/Dragon Ball RPG.html"
+        "Bot Setup/Creator Notes/My Hero Academia RPG.html",
+        "Bot Setup/Creator Notes/Where Winds Meet RPG.html"
       ]
     },
     "registered_zip_archives": [],
@@ -262,6 +267,42 @@
       "new_entries_unique_ids_and_names": true,
       "story_rpg_universal_parity": true,
       "rpg_system_unchanged": true
+    },
+    "attack_on_titan": {
+      "universal_entries": 88,
+      "rpg_system_entries": 148,
+      "story_card_present": true,
+      "rpg_card_present": true,
+      "story_embedded_entries": 88,
+      "rpg_portability_snapshot_entries": 236,
+      "rpg_snapshot_source_counts": {
+        "AOT.Universal Lorebook": 88,
+        "AOT.RPG System Lorebook": 148
+      },
+      "story_prompt_chars": 6716,
+      "rpg_prompt_chars": 8009,
+      "user_sided_master_chars": 8022,
+      "system_prompt_within_28000": true,
+      "nine_story_alternate_greetings": true,
+      "nine_rpg_alternate_greetings": true,
+      "all_greetings_over_1700": true,
+      "story_primary_greeting_expanded": true,
+      "story_duplicate_boilerplate_removed": true,
+      "rpg_opening_footers": true,
+      "rpg_standard_mode_marker_on_all_ten_openings": true,
+      "player_facing_greeting_questions": true,
+      "character_placeholders_in_greetings_or_examples": 0,
+      "private_profile_public_leaks": 0,
+      "no_universal_mana_or_ki": true,
+      "titan_inheritance_source_gated": true,
+      "story_rpg_attachment_separation": true,
+      "creator_notes_html_card_parity": true,
+      "creator_notes_html_chars": 12527,
+      "manual_setup_packs": 2,
+      "live_import_performed": false,
+      "studio_configuration_checked": false,
+      "runtime_playtest_performed": false,
+      "theme_deferred_to_final_phase": true
     }
   },
   "franchise_themes": {
@@ -299,12 +340,13 @@
       "background_images_packaged": 0,
       "direct_contrast_check": "All normal-size text combinations exceed 4.5:1; large headings exceed 3:1."
     },
-    "all_17_setup_packs_reference_the_shared_franchise_theme": true,
     "all_fourteen_franchise_mode_palettes_passed_direct_contrast_checks": true,
     "pending_echo_theme_mirrors": [
       "Marvel",
       "Dragon Ball"
-    ]
+    ],
+    "aot_theme_status": "Deferred until final chat-theme phase; no AOT CSS or mirror created.",
+    "all_19_setup_packs_theme_status": "Eighteen existing bot packs point at the six current franchise themes as documented; AOT Story/RPG setup packs intentionally defer stylesheet reference until the final chat-theme phase."
   },
   "studio_rules": {
     "tag_slot_limit": 12,
@@ -321,7 +363,9 @@
       "Marvel — Story",
       "Marvel — RPG",
       "Dragon Ball — Story",
-      "Dragon Ball — RPG"
+      "Dragon Ball — RPG",
+      "Attack on Titan — Story",
+      "Attack on Titan — RPG"
     ],
     "soundcloud_policy": "SoundCloud only. These five entries remain blank until an actual eligible SoundCloud upload is verified; no other service or unverified link substituted."
   },
