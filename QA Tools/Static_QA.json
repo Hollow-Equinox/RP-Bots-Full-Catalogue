@@ -297,12 +297,16 @@
       "titan_inheritance_source_gated": true,
       "story_rpg_attachment_separation": true,
       "creator_notes_html_card_parity": true,
-      "creator_notes_html_chars": 12527,
+      "creator_notes_html_chars": 12526,
       "manual_setup_packs": 2,
       "live_import_performed": false,
       "studio_configuration_checked": false,
       "runtime_playtest_performed": false,
-      "theme_deferred_to_final_phase": true
+      "theme_deferred_to_final_phase": true,
+      "story_first_message_chars": 1999,
+      "rpg_description_chars": 8813,
+      "rpg_scenario_chars": 933,
+      "rpg_creator_notes_chars": 12526
     }
   },
   "franchise_themes": {
@@ -346,7 +350,8 @@
       "Dragon Ball"
     ],
     "aot_theme_status": "Deferred until final chat-theme phase; no AOT CSS or mirror created.",
-    "all_19_setup_packs_theme_status": "Eighteen existing bot packs point at the six current franchise themes as documented; AOT Story/RPG setup packs intentionally defer stylesheet reference until the final chat-theme phase."
+    "all_19_setup_packs_theme_status": "Seventeen existing bot setup packs point to their current shared franchise themes. The two AOT packs intentionally defer stylesheet reference until the final chat-theme phase.",
+    "all_17_setup_packs_reference_the_shared_franchise_theme": true
   },
   "studio_rules": {
     "tag_slot_limit": 12,
