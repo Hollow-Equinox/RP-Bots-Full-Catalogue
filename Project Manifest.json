@@ -817,18 +817,18 @@
     },
     {
       "path": "Bots/Marvel/Deployment Lorebooks/MAR.Universal Lorebook.json",
-      "size_bytes": 116255,
-      "git_blob_sha": "6663b71e0ad9db06244f1ef7c732dc923696ee6f"
+      "size_bytes": 116265,
+      "git_blob_sha": "97aa058e2bbd6a338c41fe551ca22cf93b17a356"
     },
     {
       "path": "Bots/Marvel/Full bot .json exports/Marvel — RPG.json",
-      "size_bytes": 898577,
-      "git_blob_sha": "65dae6aec61b80b2fb67cd366dae7bd70ea486c6"
+      "size_bytes": 898587,
+      "git_blob_sha": "9b2b4d901c95e84ef70afe6f4ccf6ef0c3a6d7be"
     },
     {
       "path": "Bots/Marvel/Full bot .json exports/Marvel — Story.json",
-      "size_bytes": 178671,
-      "git_blob_sha": "e282c590f2db4725db7bebb3298157ee7300cca1"
+      "size_bytes": 178681,
+      "git_blob_sha": "d7c45d26f4ad5567bfb2a5a55de624bbbdac0289"
     },
     {
       "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Full Behavior Prompt.txt",
