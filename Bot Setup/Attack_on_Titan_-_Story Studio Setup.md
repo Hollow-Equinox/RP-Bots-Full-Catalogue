@@ -40,12 +40,12 @@ Creator's Notes typography: Georgia, serif; preserve the full styled HTML.
 
 **Lorebook summary** (`char_book_summary`, maximum 600 characters)
 ```text
-Factual 98-entry Attack on Titan reference: completed manga default, distinct anime/AU boundaries, Walls, districts, military branches, Marley, Titan biology, the Nine Titans, Paths, locations, characters and chronology. Lorebook entries are narrator reference only; player identity, knowledge, rank, equipment and power ownership remain source-specific.
+Factual 108-entry Attack on Titan reference: completed manga default, distinct anime/AU boundaries, Walls, districts, military branches, Marley, Titan biology, the Nine Titans, Paths, locations, characters and chronology. Lorebook entries are narrator reference only; player identity, knowledge, rank, equipment and power ownership remain source-specific.
 ```
 Length: 354 / 600 characters.
 
 Attach only this source Lorebook:
-- `Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json` — 98 entries.
+- `Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json` — 108 entries.
 
 Do not attach the RPG System Lorebook to Story. When the source Universal book is attached, do not also load the embedded Character Book copy.
 
