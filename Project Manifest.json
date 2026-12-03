@@ -1,6 +1,6 @@
 {
   "project": "RP Bots Full Catalogue",
-  "release_baseline": "Marvel + Dragon Ball catalogue candidate: 17 Character Card V2 exports (eight Story, nine RPG), 17 Studio setup packs and seven franchise themes — 2026-12-03",
+  "release_baseline": "Marvel + Dragon Ball + Attack on Titan catalogue candidate: 19 Character Card V2 exports (nine Story, ten RPG), 19 Studio setup packs and seven franchise themes — 2026-12-03",
   "release_notes": "Bot Setup/RPG Project Release Notes.docx.txt",
   "manifest_purpose": "Current release inventory, prompt/lorebook versions, counts, bot loadouts and file hashes. This is the release-specific source of truth.",
   "system_lorebooks": {
@@ -77,6 +77,17 @@
       "size_bytes": 191503,
       "git_blob_sha": "6501a3d8315e8243e7ec49f132099ad06e9dd807",
       "sha256": "79b5a617687ec3065ecd219609f5aac8354fc34c13512e6a70466aa99cda34ae"
+    },
+    "attack_on_titan": {
+      "path": "Bots/Attack on Titan/Deployment Lorebooks/AOT.RPG System Lorebook.json",
+      "entries": 148,
+      "size_bytes": 664233,
+      "git_blob_sha": "fa05659767fe433daae68d0800a99a0aa30768b8",
+      "universal_path": "Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json",
+      "universal_entries": 88,
+      "universal_size_bytes": 89297,
+      "universal_git_blob_sha": "6cb6fcb9b8f1ee8a39e0149634657e33bc610590",
+      "attachment_rule": "Story attaches only the 88-entry AOT Universal Lorebook. RPG attaches this 148-entry AOT RPG System Lorebook plus the Universal source; the RPG card's 236-entry embedded Character Book is a portability snapshot, not a third attachment."
     }
   },
   "hp_setting_lorebooks": {
@@ -267,6 +278,10 @@
     "Dragon_Ball_RPG": [
       "DB.RPG System Lorebook",
       "DB.Universal Lorebook"
+    ],
+    "Attack_on_Titan_RPG": [
+      "AOT.RPG System Lorebook",
+      "AOT.Universal Lorebook"
     ]
   },
   "story_bot_attachment_rule": "Story bots receive factual setting references only. RPG system lorebooks and RPG behaviour prompts are attached only to their corresponding RPG bots.",
@@ -305,7 +320,10 @@
     "Bot Setup/Marvel_-_Story Studio Setup.md",
     "Bot Setup/Marvel_-_RPG Studio Setup.md",
     "Bot Setup/Dragon_Ball_-_Story Studio Setup.md",
-    "Bot Setup/Dragon_Ball_-_RPG Studio Setup.md"
+    "Bot Setup/Dragon_Ball_-_RPG Studio Setup.md",
+    "Bot Setup/Attack_on_Titan_-_Story Studio Setup.md",
+    "Bot Setup/Attack_on_Titan_-_RPG Studio Setup.md",
+    "Bot Setup/Creator Notes/Attack on Titan RPG.html"
   ],
   "studio_setup_packs": {
     "Genshin_Story": "Bot Setup/Genshin_Impact_-_Story Studio Setup.md",
@@ -324,7 +342,9 @@
     "Marvel_Story": "Bot Setup/Marvel_-_Story Studio Setup.md",
     "Marvel_RPG": "Bot Setup/Marvel_-_RPG Studio Setup.md",
     "Dragon_Ball_Story": "Bot Setup/Dragon_Ball_-_Story Studio Setup.md",
-    "Dragon_Ball_RPG": "Bot Setup/Dragon_Ball_-_RPG Studio Setup.md"
+    "Dragon_Ball_RPG": "Bot Setup/Dragon_Ball_-_RPG Studio Setup.md",
+    "Attack_on_Titan_Story": "Bot Setup/Attack_on_Titan_-_Story Studio Setup.md",
+    "Attack_on_Titan_RPG": "Bot Setup/Attack_on_Titan_-_RPG Studio Setup.md"
   },
   "studio_setup_pack_index": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
   "removed_from_new_baseline": [
@@ -336,9 +356,24 @@
   ],
   "files": [
     {
+      "path": "Bot Setup/Attack_on_Titan_-_RPG Studio Setup.md",
+      "size_bytes": 3092,
+      "git_blob_sha": "611177ec4377f5506ea4d4b23afdeaebcedc55c9"
+    },
+    {
+      "path": "Bot Setup/Attack_on_Titan_-_Story Studio Setup.md",
+      "size_bytes": 2942,
+      "git_blob_sha": "ceebca53ecc8aa3ef07afd8d76e0790bddf64858"
+    },
+    {
+      "path": "Bot Setup/Creator Notes/Attack on Titan RPG.html",
+      "size_bytes": 12534,
+      "git_blob_sha": "5512c402fee58bcfd58a8471a2d78841bdf0e496"
+    },
+    {
       "path": "Bot Setup/Creator Notes/Creator_Notes_QA.json",
-      "size_bytes": 2748,
-      "git_blob_sha": "2861d0879f011651a1020b62fc2a174536a0268a"
+      "size_bytes": 3201,
+      "git_blob_sha": "51589d12c1b4fc1001bd961e8292c67221e247b4"
     },
     {
       "path": "Bot Setup/Creator Notes/Dragon Ball RPG.html",
@@ -417,8 +452,8 @@
     },
     {
       "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
-      "size_bytes": 5215,
-      "git_blob_sha": "62c1eedac083609ecbe272ab2629b5395e6bca73"
+      "size_bytes": 5650,
+      "git_blob_sha": "2429ad22b47a2162b27a4f8b7faa44efe34f4605"
     },
     {
       "path": "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
@@ -512,8 +547,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 93852,
-      "git_blob_sha": "61d020328bfc62ab01dd57c5a403933e079b8dd4"
+      "size_bytes": 96765,
+      "git_blob_sha": "5cece59c15e769634f35471c84d8a25c749cbd98"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -521,14 +556,49 @@
       "git_blob_sha": "fcc294405483ddeb0a47b33ec37e31422bed99f5"
     },
     {
-      "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
-      "size_bytes": 191503,
-      "git_blob_sha": "1fc6d748d59e805c0132a2a578c48745a0fdef2d"
+      "path": "Bots/Attack on Titan/Behavior Prompts/AOT.RPG Full Behavior Prompt.txt",
+      "size_bytes": 8017,
+      "git_blob_sha": "0b0030d34b6efae1ad0786e2af0e80ee70753e53"
+    },
+    {
+      "path": "Bots/Attack on Titan/Behavior Prompts/AOT.Story Full Behavior Prompt.txt",
+      "size_bytes": 6720,
+      "git_blob_sha": "9636554cbdc4a5a292f4ca5520dcec3ece02558a"
+    },
+    {
+      "path": "Bots/Attack on Titan/Behavior Prompts/AOT.User-Sided RPG Master Behavior Prompt.txt",
+      "size_bytes": 8026,
+      "git_blob_sha": "2eceafe267262e10dd1d3f6aa4dda4f33e122bc9"
+    },
+    {
+      "path": "Bots/Attack on Titan/Deployment Lorebooks/AOT.RPG System Lorebook.json",
+      "size_bytes": 664233,
+      "git_blob_sha": "fa05659767fe433daae68d0800a99a0aa30768b8"
+    },
+    {
+      "path": "Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json",
+      "size_bytes": 89297,
+      "git_blob_sha": "6cb6fcb9b8f1ee8a39e0149634657e33bc610590"
+    },
+    {
+      "path": "Bots/Attack on Titan/Full bot .json exports/Attack on Titan — RPG.json",
+      "size_bytes": 823579,
+      "git_blob_sha": "d2f38652a10f16b4f63879696897c859a24a0b35"
+    },
+    {
+      "path": "Bots/Attack on Titan/Full bot .json exports/Attack on Titan — Story.json",
+      "size_bytes": 151511,
+      "git_blob_sha": "6d498633815e5785da401fd8b93946b673f4c279"
     },
     {
       "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
       "size_bytes": 311258,
       "git_blob_sha": "d377df5b7e6f1fe46b97a36a8b8b2f277f3a7e80"
+    },
+    {
+      "path": "Bots/Dandy's World/Deployment Lorebooks/DW.RPG System Lorebook.json",
+      "size_bytes": 191503,
+      "git_blob_sha": "1fc6d748d59e805c0132a2a578c48745a0fdef2d"
     },
     {
       "path": "Bots/Dragon Ball/Behavior Prompts/DB.RPG Full Behavior Prompt.txt",
@@ -572,8 +642,8 @@
     },
     {
       "path": "Bots/File Prefix Key.txt",
-      "size_bytes": 218,
-      "git_blob_sha": "1124dc75c038900bd4ee294a20e10907eee73a42"
+      "size_bytes": 250,
+      "git_blob_sha": "2fe66746d5b8ed0566b8dd3d10d17ed5384257d9"
     },
     {
       "path": "Bots/Generic/Behavior Prompts/Ge.User-Sided RPG Master Behavior Prompt.txt",
@@ -787,8 +857,8 @@
     },
     {
       "path": "Bots/Lorebook Entry Prefix Key.txt",
-      "size_bytes": 282,
-      "git_blob_sha": "3678c20b112065d4ba89587abc4009e723fe630c"
+      "size_bytes": 314,
+      "git_blob_sha": "9522a97ea032ecdbd052374d7cbe8cef277468ac"
     },
     {
       "path": "Bots/Marvel/Behavior Prompts/Marvel.RPG Full Behavior Prompt.txt",
@@ -902,18 +972,18 @@
     },
     {
       "path": "QA Tools/README.md",
-      "size_bytes": 4768,
-      "git_blob_sha": "08370d9a4c18b3d789672ba80194f1f68badc299"
-    },
-    {
-      "path": "QA Tools/run release qa.py",
-      "size_bytes": 90055,
-      "git_blob_sha": "9f36393aca4c9473cf9aa2bf795af286140d3ee8"
+      "size_bytes": 5639,
+      "git_blob_sha": "0958b1151b0951b85746498c5e37fd06892676a1"
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 16095,
-      "git_blob_sha": "c904f4b8fd457c8241702527e1ce45814ba14f22"
+      "size_bytes": 18254,
+      "git_blob_sha": "83d21063aae6ef7de135bf605cdef227132f3f47"
+    },
+    {
+      "path": "QA Tools/run release qa.py",
+      "size_bytes": 97659,
+      "git_blob_sha": "3c58198f9c41b7f0698d4f304016d5af0321386e"
     }
   ],
   "qa_policy": {
@@ -1932,7 +2002,8 @@
       "Where_Winds_Meet": 209,
       "Dandys_World": 157,
       "Marvel": 97,
-      "Dragon Ball": 121
+      "Dragon Ball": 121,
+      "Attack_on_Titan": 88
     },
     "character_card_entry_counts": {
       "MHA": {
@@ -1954,11 +2025,15 @@
       "Dragon Ball": {
         "story": 121,
         "rpg": 269
+      },
+      "Attack_on_Titan": {
+        "story": 88,
+        "rpg": 236
       }
     },
     "hp_lorebooks_unchanged": "Harry Potter factual setting-reference sources remain separately maintained; the 1991 non-hybrid RPG card's embedded configuration is explicitly Ancient-Magic-free.",
     "where_winds_meet_system_entries": 226,
-    "notes": "Marvel adds 10 core X-Men and Spider-Man figures; Dragon Ball adds 10 major Z, Super and classic-era characters. Both RPG System Lorebooks remain 148 entries. No chat-theme mirroring or live GoonPAI operation is included."
+    "notes": "Marvel adds 10 core X-Men and Spider-Man figures; Dragon Ball adds 10 major Z, Super and classic-era characters. Both RPG System Lorebooks remain 148 entries. No chat-theme mirroring or live GoonPAI operation is included. Attack on Titan is now registered on the current candidate with an 88-entry Universal source and a 148-entry RPG System source; its Story/RPG cards embed 88/236 entries respectively. Its theme remains deferred until the final theme phase."
   },
   "repository_sync_status": {
     "status": "Active source files synchronized; superseded scratch archives, redundant ZIP packages, obsolete Studio copy packs and temporary renders excluded.",
@@ -2012,10 +2087,13 @@
       "harry_potter": "Bots/Harry Potter/Behavior Prompts/HP.User-Sided RPG Master Behavior Prompt.txt",
       "jujutsu_kaisen": "Bots/Jujutsu Kaisen/Behavior Prompts/JJK.User-Sided RPG Master Behavior Prompt.txt",
       "my_hero_academia": "Bots/My Hero Academia/Behavior Prompts/MHA.User-Sided RPG Master Behavior Prompt.txt",
-      "where_winds_meet": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt"
+      "where_winds_meet": "Bots/Where Winds Meet/Behavior Prompts/WWM.User-Sided RPG Master Behavior Prompt.txt",
+      "attack_on_titan": "Bots/Attack on Titan/Behavior Prompts/AOT.User-Sided RPG Master Behavior Prompt.txt"
     },
     "bot_side_deployment_prompts": {
-      "where_winds_meet": "Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt"
+      "where_winds_meet": "Bots/Where Winds Meet/Behavior Prompts/WWM.RPG Bot Behavior Prompt.txt",
+      "attack_on_titan_story": "Bots/Attack on Titan/Behavior Prompts/AOT.Story Full Behavior Prompt.txt",
+      "attack_on_titan_rpg": "Bots/Attack on Titan/Behavior Prompts/AOT.RPG Full Behavior Prompt.txt"
     },
     "separation_rule": "User-sided master prompts are private player-side operating context. Their player-only starting grants must never be copied into deployed bot System Prompts, Creator's Notes, Character Cards, NPC sheets or deployment Lorebooks.",
     "marvel_story": "Bots/Marvel/Behavior Prompts/Marvel.Story Full Behavior Prompt.txt",
@@ -2129,7 +2207,10 @@
     "marvel_rpg": 245,
     "marvel_universal_lorebook": 97,
     "dragon_ball_story": 121,
-    "dragon_ball_rpg": 269
+    "dragon_ball_rpg": 269,
+    "attack_on_titan_story": 88,
+    "attack_on_titan_rpg": 236,
+    "attack_on_titan_universal_lorebook": 88
   },
   "local_audited_import_card_entry_counts": {
     "genshin_impact_rpg": 435,
@@ -2147,15 +2228,15 @@
       "Bot Setup/RPG Project Release Notes.docx.txt"
     ],
     "binary_docx_files_updated": false,
-    "note": "As of 3 December 2026, the four .docx.txt companions, release notes, Creator's Notes QA record, Static_QA snapshot and QA README are synchronized for the 17-card catalogue candidate (eight Story, nine RPG). All seventeen Studio packs point to their corresponding shared theme, and nine RPG Creator's Notes HTML/card pairs are exact matches. Seven franchise CSS themes are present in the catalogue candidate; the five established themes remain byte-identical in the main catalogue and Echo theme repository, while Marvel and Dragon Ball CSS are staged for the final chat-theme phase and are not yet mirrored. WWM's four source files remain synchronized across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build remains unclassified. Marvel and Dragon Ball primary openings, all nine alternate greetings and example dialogues now end with player-facing questions; RPG questions precede the mandatory status footer. Duplicate Dragon Ball closing boilerplate has been removed, and its first Story alternate is now a distinct start. The HP non-hybrid 1991 configuration retains its ten-file zero-reference isolation record. Four older binary DOCX copies remain behind current .docx.txt companions.",
-    "remaining": "Four older binary DOCX copies remain behind current .docx.txt companions. Live imports, Studio configurations and runtime-model tests remain outside source-only QA.",
+    "note": "As of 3 December 2026, the current candidate branch contains 19 Character Card V2 exports (nine Story, ten RPG), 19 manual Studio setup packs, ten RPG Creator's Notes HTML/card pairs and seven shared franchise themes. Marvel Universal/RPG/Story counts are 97/148/97 with a 245-entry RPG portability snapshot; Dragon Ball counts are 121/148/121 with a 269-entry RPG snapshot; AOT adds an 88-entry Universal source and 148-entry RPG System with Story/RPG snapshots of 88/236. AOT Story/RPG setup packs and the RPG Creator's Notes HTML/card companion are registered. AOT's shared theme remains deferred to the final chat-theme phase; its files are not mirrored. WWM's four source files remain synchronized across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build remains unclassified. Marvel/DB/AOT openings and greeting sets are covered by static checks; the AOT RPG four-part Section 20 footer and Standard mode marker are present in all ten RPG openings. Four older binary DOCX copies remain behind current .docx.txt companions. No live imports, Studio configurations, account permissions or runtime-model tests are claimed.",
+    "remaining": "Four older binary DOCX copies remain behind current .docx.txt companions. Live imports, Studio configuration checks and runtime-model tests remain outside source-only QA. AOT chat theme is deferred to the final theme phase.",
     "last_verified": "2026-12-03"
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 116,
+  "files_inventory_count": 126,
   "static_qa_reference": "QA Tools/Static_QA.json; source-level audit only, with live imports, Studio configuration and runtime-model tests excluded.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
