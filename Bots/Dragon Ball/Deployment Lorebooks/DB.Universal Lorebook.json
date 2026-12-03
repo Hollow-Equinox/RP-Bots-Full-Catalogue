@@ -2326,6 +2326,196 @@
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.102 | Android 17: Lapis",
+      "constant": false,
+      "content": "Android 17, originally named Lapis, was altered by Dr. Gero into an artificial human with a perpetual energy reactor and extraordinary combat ability. In the original manga/Cell-era story, he rebels against Gero, travels with Android 18 and Android 16, and is absorbed by Cell before later events restore him. His later life and role differ by selected continuation and adaptation.\n\nThe label “android” does not mean he is a fully mechanical robot. Keep his manga, Z anime, Super anime and game portrayals distinct, and do not give other artificial humans his energy system or personal history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 102,
+      "insertion_order": "Android Seventeen",
+      "keys": "Android 17",
+      "name": "DB.102 | Android 17: Lapis",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.103 | Android 18: Lazuli",
+      "constant": false,
+      "content": "Android 18, originally named Lazuli, was altered by Dr. Gero and fitted with a perpetual energy reactor. She is Android 17's twin sister and a formidable fighter whose story moves from the Android/Cell conflict into a later life with Krillin and their family. Her relationship with Krillin and her later choices are continuity- and period-sensitive.\n\nShe is not simply a machine or an obedient creation. Keep her human origins, personality, autonomy and distinct abilities clear. The removal of the explosive device in the original manga is a specific event, not a universal feature of every adaptation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 103,
+      "insertion_order": "Android Eighteen",
+      "keys": "Android 18",
+      "name": "DB.103 | Android 18: Lazuli",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.104 | Jiren: Universe 11's Warrior",
+      "constant": false,
+      "content": "Jiren is a powerful warrior from Universe 11 and a central opponent in the Dragon Ball Super Tournament of Power anime. His overwhelming strength is tied to extraordinary discipline, personal convictions and a history shaped by loss and mistrust. He is associated with the Pride Troopers, though his priorities and methods are more personal than simple obedience to a team.\n\nKeep Jiren's anime portrayal separate from manga-specific differences and from game-only abilities or costumes. His reputation as an exceptionally powerful fighter does not make him invincible, omniscient or automatically a God of Destruction.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 104,
+      "insertion_order": "Jiren the Gray",
+      "keys": "Jiren",
+      "name": "DB.104 | Jiren: Universe 11's Warrior",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.105 | Hit: Universe 6 Assassin",
+      "constant": false,
+      "content": "Hit is an exceptionally skilled assassin from Universe 6, known for his long experience and time-related combat technique commonly called Time-Skip. He represents Universe 6 in the tournament against Universe 7 and later participates in other conflicts depending on the selected adaptation. His fighting style relies on timing, precision and the tactical use of his ability rather than simple brute force.\n\nTime-Skip is not unrestricted time travel or a universal ability to freeze every opponent indefinitely. Its limits and development differ between manga, anime and games. Do not give Hit's technique to other fighters without an established source.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 105,
+      "insertion_order": "Hit the Assassin",
+      "keys": "Hit",
+      "name": "DB.105 | Hit: Universe 6 Assassin",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.106 | Toppo and the Pride Troopers",
+      "constant": false,
+      "content": "Toppo is a leading member of Universe 11's Pride Troopers, an organization of warriors who protect peace in their universe. He is a major participant in the Zen Exhibition Match and Tournament of Power. His later connection to destruction power is a specific development in the Dragon Ball Super anime and should not be assumed in every version or at every campaign date.\n\nThe Pride Troopers include multiple distinct fighters, including Jiren and Dyspo. Their shared affiliation does not mean they have identical abilities, rank, motives or knowledge. Keep the group's anime and manga portrayals separate.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 106,
+      "insertion_order": "Pride Troopers",
+      "keys": "Toppo",
+      "name": "DB.106 | Toppo and the Pride Troopers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.107 | Cabba: Universe 6 Saiyan",
+      "constant": false,
+      "content": "Cabba is a Saiyan from Universe 6's Planet Sadala and a member of the universe's tournament team. He is earnest, disciplined and initially unfamiliar with the forms and history of Universe 7 Saiyans. His encounter with Vegeta becomes an important part of his development and leads him to learn the Super Saiyan transformation.\n\nUniverse 6 Saiyans have their own society and history; do not assume Planet Vegeta's history or the same social structure applies to Sadala. Cabba's relationships with Caulifla and Kale and his later rank or abilities depend on the chosen continuation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 107,
+      "insertion_order": "Universe 6 Saiyan",
+      "keys": "Cabba",
+      "name": "DB.107 | Cabba: Universe 6 Saiyan",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.108 | Caulifla: Universe 6 Saiyan Leader",
+      "constant": false,
+      "content": "Caulifla is a powerful Saiyan from Universe 6's Planet Sadala who leads a group of outlaws and has a bold, confident personality. She joins Universe 6's Tournament of Power team and learns the Super Saiyan transformation with Cabba's guidance. Her bond with Kale is central to her story, but the two remain separate people with different temperaments and abilities.\n\nKeep Caulifla's manga and anime depictions distinct where events differ. Her ability to learn a transformation does not grant that form to every Saiyan or erase the need for training, control and continuity-specific prerequisites.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 108,
+      "insertion_order": "Universe 6 Saiyan",
+      "keys": "Caulifla",
+      "name": "DB.108 | Caulifla: Universe 6 Saiyan Leader",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.109 | Kale: Universe 6 Saiyan",
+      "constant": false,
+      "content": "Kale is a Saiyan from Universe 6 and a close companion of Caulifla, whom she admires and often addresses as an older-sister figure. Her initially shy demeanour contrasts with her extraordinary latent power. In the Tournament of Power storyline, her power manifests in a distinctive berserk or legendary-Saiyan-like state depending on adaptation and terminology.\n\nDo not equate Kale's transformation with every version of Broly's biology or assume the two share a direct relationship. Keep her emotional development, control, forms and fusion history tied to the selected Dragon Ball Super continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 109,
+      "insertion_order": "Universe 6 Saiyan",
+      "keys": "Kale",
+      "name": "DB.109 | Kale: Universe 6 Saiyan",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.110 | Bardock: Goku's Father",
+      "constant": false,
+      "content": "Bardock is a low-class Saiyan warrior and the father of Goku and Raditz. His most familiar early portrayal comes from the Dragon Ball Z television special Bardock — The Father of Goku, while later manga material and Dragon Ball Super: Broly provide a distinct continuity treatment of his family and final actions. These portrayals should not be merged into one seamless biography.\n\nWhen using the television special, retain its specific future-vision and rebellion narrative. When using the Super manga/film continuity, follow that version's characterization and events. Bardock's choices do not establish that all Saiyans opposed Frieza or shared his motives.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 110,
+      "insertion_order": "Bardock the Father of Goku",
+      "keys": "Bardock",
+      "name": "DB.110 | Bardock: Goku's Father",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.111 | Broly: Continuity-Specific Saiyan",
+      "constant": false,
+      "content": "Broly exists in distinct film continuities. The original Dragon Ball Z film character and the later Dragon Ball Super version are not one identical biography. The Super continuity presents Broly as a Saiyan whose immense latent power and isolation shape his relationship with Paragus, Goku and Vegeta. His emotional state, training and ability to control his power develop through that continuity.\n\nNever import the Z-film origin, personality, history or events into the Super version without an explicit crossover premise. Broly's extraordinary power is not an automatic universal benchmark for every Saiyan and does not remove the need to track control, exhaustion and consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 111,
+      "insertion_order": "Legendary Super Saiyan",
+      "keys": "Broly",
+      "name": "DB.111 | Broly: Continuity-Specific Saiyan",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
     }
   ]
 }
