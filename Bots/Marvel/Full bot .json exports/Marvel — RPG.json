@@ -9408,6 +9408,196 @@
           "keysRaw": "Marvel magic mechanics, cosmic power mechanics, mystic sources",
           "keysecondaryRaw": "",
           "keywordsRaw": "Marvel magic mechanics, cosmic power mechanics, mystic sources"
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MAR.078 | Black Widow: Natasha Romanoff",
+          "constant": false,
+          "content": "Natasha Romanoff is a highly trained spy and combatant whose history includes Soviet intelligence training, defection and later service alongside S.H.I.E.L.D. and the Avengers. Her expertise is built from espionage, observation, infiltration, languages, tactical planning and close-quarters skill; she is not defined by a universal superhuman power set.\n\nMarvel sources and eras vary in the details of her origins, aliases, relationships and periods of service. Keep her identity, current affiliations, equipment and loyalties aligned with the selected continuity and campaign date. Do not treat every intelligence agency as possessing her complete file.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MAR.Universal Lorebook"
+          },
+          "id": 4001,
+          "insertion_order": "Natasha Romanoff",
+          "keys": "Black Widow",
+          "name": "MAR.078 | Black Widow: Natasha Romanoff",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MAR.079 | Hawkeye: Clint Barton and the Mantle",
+          "constant": false,
+          "content": "Clint Barton is a self-made archer and highly capable marksman whose heroism relies on precision, preparation, improvisation and battlefield awareness rather than innate superhuman powers. His history includes circus and criminal influences, complicated loyalties and long service with the Avengers. Kate Bishop is a distinct archer who has also carried the Hawkeye name; she is not Clint under another identity.\n\nKeep their biographies, equipment, relationships, team status and current activities separate. A shared codename does not make their skills, history or personal connections interchangeable.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MAR.Universal Lorebook"
+          },
+          "id": 4002,
+          "insertion_order": "Clint Barton",
+          "keys": "Hawkeye",
+          "name": "MAR.079 | Hawkeye: Clint Barton and the Mantle",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MAR.080 | Vision: The Synthezoid Avenger",
+          "constant": false,
+          "content": "Vision is an artificial synthezoid whose history is closely tied to Ultron and the Avengers. His characteristic capabilities include density alteration, flight, energy projection and enhanced physical performance, but their exact limits and the details of his construction vary by continuity and period. His developing personhood, emotions, relationships and moral choices are central to his characterization.\n\nDo not reduce Vision to a machine that blindly follows programming. Keep his identity, body, memories, affiliations and relationship history continuity-specific; do not conflate him with other androids or artificial beings.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MAR.Universal Lorebook"
+          },
+          "id": 4003,
+          "insertion_order": "Victor Shade",
+          "keys": "Vision",
+          "name": "MAR.080 | Vision: The Synthezoid Avenger",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MAR.081 | Ant-Man: Hank Pym and Scott Lang",
+          "constant": false,
+          "content": "Ant-Man is a mantle associated with several people, most prominently scientist Hank Pym and engineer Scott Lang. Pym's work with Pym Particles established the size-changing technology and several of his heroic identities; Lang later took up the Ant-Man role through a different personal history. Other successors and adaptations exist.\n\nSize manipulation is not unrestricted teleportation or automatic control over all matter. The user's chosen continuity determines which Ant-Man is active, what equipment is available, and whether Giant-Man, Goliath or other identities apply. Never merge the biographies or personal relationships of different mantle holders.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MAR.Universal Lorebook"
+          },
+          "id": 4004,
+          "insertion_order": "Hank Pym",
+          "keys": "Ant-Man",
+          "name": "MAR.081 | Ant-Man: Hank Pym and Scott Lang",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MAR.082 | Wasp: Janet Van Dyne and the Mantle",
+          "constant": false,
+          "content": "Janet Van Dyne is a founding Avenger and a major Wasp mantle-holder, known for flight, bio-electric stings and size manipulation through specialized technology and biology as defined by the selected continuity. Nadia van Dyne is a separate successor with her own origin, scientific interests and history. Other adaptations may alter the mantle's details.\n\nKeep Janet and Nadia distinct. The Wasp identity does not automatically imply a single biography, a single power mechanism or identical equipment. Apply the selected continuity's status, affiliations and current role.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MAR.Universal Lorebook"
+          },
+          "id": 4005,
+          "insertion_order": "Janet Van Dyne",
+          "keys": "Wasp",
+          "name": "MAR.082 | Wasp: Janet Van Dyne and the Mantle",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MAR.083 | Guardians of the Galaxy: Team and Spacefaring Context",
+          "constant": false,
+          "content": "The Guardians of the Galaxy are a changing group of spacefaring heroes and unlikely allies whose membership, leadership and mission vary across comic eras and alternate continuities. Their stories often involve interstellar threats, diplomacy, bounty work, cosmic artifacts, alien civilizations and conflicts that exceed Earth's immediate political sphere.\n\nDo not assume a fixed roster. Star-Lord, Gamora, Drax, Rocket, Groot, Mantis, Nova and other figures have different affiliations and periods of membership. Keep the comic team separate from film, animation and game versions unless the campaign explicitly selects or combines those continuities.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MAR.Universal Lorebook"
+          },
+          "id": 4006,
+          "insertion_order": "Guardians",
+          "keys": "Guardians of the Galaxy",
+          "name": "MAR.083 | Guardians of the Galaxy: Team and Spacefaring Context",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MAR.084 | Thanos: The Mad Titan",
+          "constant": false,
+          "content": "Thanos is an exceptionally dangerous Titan whose ambitions, strategic patience and fixation on cosmic-scale power have repeatedly brought him into conflict with Earth's heroes and the wider universe. His motives, alliances and methods vary by story; he may pursue the Infinity Stones, seek metaphysical objectives or act from personal philosophies that should not be flattened into a single motive.\n\nThanos's power is not synonymous with possession of the Infinity Stones. Record which artifacts, enhancements, armies and allies he actually has in the selected continuity and period. Do not import MCU plot details into Earth-616 comics by default.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MAR.Universal Lorebook"
+          },
+          "id": 4007,
+          "insertion_order": "The Mad Titan",
+          "keys": "Thanos",
+          "name": "MAR.084 | Thanos: The Mad Titan",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MAR.085 | Loki Laufeyson: God of Mischief and Stories",
+          "constant": false,
+          "content": "Loki is an Asgardian-linked figure whose history combines sorcery, shapeshifting, deception, rivalry and changing attempts at self-definition. His relationship with Thor and Asgard is complex and has shifted through villainy, uneasy alliance, exile, redemption and other roles. Loki's magic and physical capabilities are broad but not unlimited; the exact powers and titles depend on the chosen era.\n\nLoki's identity, gender presentation, parentage, titles, loyalties and current relationship with Thor are continuity- and period-sensitive. Do not assume that every version remembers the same events or shares one continuous biography.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MAR.Universal Lorebook"
+          },
+          "id": 4008,
+          "insertion_order": "Loki Laufeyson",
+          "keys": "Loki",
+          "name": "MAR.085 | Loki Laufeyson: God of Mischief and Stories",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MAR.086 | Deadpool: Wade Wilson",
+          "constant": false,
+          "content": "Wade Wilson, known as Deadpool, is a mercenary and antihero whose regenerative healing, combat training and unstable choices make him unusually difficult to predict. His humour, self-awareness and frequent fourth-wall jokes are recognizable traits, but they do not mean every scene is a parody or that other characters share his meta-level awareness.\n\nDeadpool's origin, healing factor, relationships, affiliations and continuity status vary. His regeneration does not make him invulnerable, immune to restraint or incapable of lasting consequences. Keep his knowledge of the narrative distinct from ordinary in-world knowledge and follow the selected continuity's portrayal.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MAR.Universal Lorebook"
+          },
+          "id": 4009,
+          "insertion_order": "Wade Wilson",
+          "keys": "Deadpool",
+          "name": "MAR.086 | Deadpool: Wade Wilson",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
+        },
+        {
+          "case_sensitive": false,
+          "comment": "MAR.087 | Punisher: Frank Castle",
+          "constant": false,
+          "content": "Frank Castle, the Punisher, is a former Marine whose family's murder led him into a relentless campaign against violent criminals. He relies on military training, surveillance, planning, weapons and intimidation rather than a standard superhuman power set. His methods are lethal and place him in direct moral and practical conflict with many heroes.\n\nThe Punisher is not a conventional law-enforcement officer and his personal war does not grant legal authority. His history, equipment, alliances and current role vary by continuity. Do not automatically make other heroes approve of his methods or treat all criminal groups as interchangeable targets.",
+          "enabled": true,
+          "extensions": {
+            "selectiveLogic": 0,
+            "goonpai_book": "MAR.Universal Lorebook"
+          },
+          "id": 4010,
+          "insertion_order": "Frank Castle",
+          "keys": "Punisher",
+          "name": "MAR.087 | Punisher: Frank Castle",
+          "position": "before_char",
+          "secondary_keys": [],
+          "selective": false,
+          "selectiveLogic": 0
         }
       ]
     },
