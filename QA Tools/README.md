@@ -29,3 +29,8 @@ The reported external-API user-side custom-prompt storage limit is 120,000 chara
 
 
 Dragon Ball source candidate adds 101 factual Universal entries and 148 RPG System entries. Ki is distinct from Mana; finite Ki is tracked only where a character's established abilities and rules define a spendable reserve. The Story card should attach only the Universal source, and RPG attaches both separate sources with a 249-entry card portability snapshot. No live imports or runtime tests are claimed.
+
+
+## Candidate opening-prompt checks
+
+For the Marvel and Dragon Ball candidate cards, static QA checks the primary opening and all nine alternate greetings for an answerable player-facing question. RPG checks evaluate the narrative portion before the mandatory status footer. Example dialogue must also return the next move to the player. Dragon Ball checks additionally guard against duplicate generic closing paragraphs and an alternate greeting identical to the primary opening.
