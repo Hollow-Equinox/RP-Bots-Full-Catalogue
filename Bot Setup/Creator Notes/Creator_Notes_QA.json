@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02",
-  "modified_card_count": 10,
+  "updated_at": "2026-12-03",
+  "modified_card_count": 11,
   "unchanged_story_cards": 7,
   "creator_notes": {
     "Genshin Impact": {
@@ -84,14 +84,24 @@
       "dividers": 0,
       "internal_revision_labels": 0,
       "embedded_card_html_exact_match": true
+    },
+    "Attack on Titan": {
+      "html_characters": 12526,
+      "plain_characters": 10661,
+      "approximate_words": 1497,
+      "section_headings": 12,
+      "images": 0,
+      "dividers": 0,
+      "internal_revision_labels": 0,
+      "embedded_card_html_exact_match": true
     }
   },
-  "source": "Static source read-back on 2 December 2026. Dragon Ball RPG Creator's Notes HTML is checked against the RPG card where that export exists. No live GoonPAI import/runtime test was performed.",
+  "source": "Static source read-back on 3 December 2026. AOT RPG Creator's Notes standalone HTML is checked against the AOT RPG Character Card V2 field. No live GoonPAI import or runtime test was performed.",
   "card_html_parity": {
-    "checked": 9,
-    "exact_matches": 9,
+    "checked": 10,
+    "exact_matches": 10,
     "failed": 0,
-    "checked_at": "2026-12-02"
+    "checked_at": "2026-12-03"
   },
   "story_creator_notes_embedded": {
     "card_path": "Bots/Marvel/Full bot .json exports/Marvel — Story.json",
