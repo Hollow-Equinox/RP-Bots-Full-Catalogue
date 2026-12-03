@@ -1,3 +1,9 @@
+# 2026-12-03 — Marvel character, location, artefact and event coverage
+
+Expanded the Marvel Universal Lorebook to 156 entries. New records add X-Men profiles, additional street-level and supernatural heroes, alternate-universe Spider-characters, teams, mutant locations, mystical/cosmic artefacts and major event boundaries. The Marvel system remains comics-first and continuity-separated; adaptation, alternate-Earth and period-specific material is labelled.
+
+Static authoring checks pass for sequential unique IDs, unique entry names, non-empty trigger keys and consistent entry structure. This source remains an in-progress foundation; it is not yet a final deployment Lorebook or completed Marvel bot. Further coverage and source review precede Story/RPG card creation.
+
 # 2026-12-03 — Marvel Universal Lorebook expansion
 
 Expanded the Marvel comics-first Universal Lorebook foundation with additional street-level heroes, teams, organisations, technology, locations, villains and major event boundaries. The book remains in progress and is not yet a final deployment attachment. Earth-616 remains the default only when no other campaign continuity is selected; screen and alternate-universe facts stay isolated.

@@ -2443,6 +2443,1320 @@
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.102 | Cyclops: Scott Summers",
+      "constant": false,
+      "content": "Scott Summers is a mutant who projects powerful concussive optic blasts. He typically uses a specialised visor or other control device to regulate the output. Cyclops has been a central X-Men leader, known for tactical discipline, battlefield coordination and responsibility. His role and leadership style have changed over time. Scott's relationships with Jean Grey, Emma Frost, Xavier and mutant political movements vary by period. Do not assume he is always the active field leader or that his decisions represent every mutant.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 102,
+      "insertion_order": 100,
+      "keys": [
+        "Cyclops",
+        "Scott Summers",
+        "Slim",
+        "X-Men field leader"
+      ],
+      "name": "LORE | MAR.102 | Cyclops: Scott Summers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.103 | Jean Grey and the Phoenix",
+      "constant": false,
+      "content": "Jean Grey is a founding X-Man whose telepathic and telekinetic abilities have been central to many mutant stories. Her history is deeply connected to the Phoenix Force, a vast cosmic entity or force associated with life, death, rebirth and cosmic-scale power. Jean and the Phoenix are related but not interchangeable. Different stories distinguish Jean, Phoenix manifestations, hosts, fragments and copies. Do not assume every Phoenix appearance means Jean is present or that a Phoenix-era event has happened in an earlier campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 103,
+      "insertion_order": 100,
+      "keys": [
+        "Jean Grey",
+        "Phoenix",
+        "Marvel Girl",
+        "Phoenix Force"
+      ],
+      "name": "LORE | MAR.103 | Jean Grey and the Phoenix",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.104 | Storm: Ororo Munroe",
+      "constant": false,
+      "content": "Ororo Munroe is a mutant able to manipulate weather and atmospheric phenomena. She has been a major X-Men leader and has also been connected to Wakanda through her relationship and marriage with T'Challa in particular periods. Her history includes leadership, diplomacy, faith and community. Her powers are extraordinary but not unlimited; weather manipulation has environmental consequences. Leadership, relationships and affiliations change across eras.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 104,
+      "insertion_order": 100,
+      "keys": [
+        "Storm",
+        "Ororo Munroe",
+        "weather manipulation",
+        "X-Men leader"
+      ],
+      "name": "LORE | MAR.104 | Storm: Ororo Munroe",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.105 | Beast: Hank McCoy",
+      "constant": false,
+      "content": "Hank McCoy is a mutant scientist and long-standing X-Man. His physical mutation, strength, agility and distinctive appearance have changed over time, while scientific knowledge has made him an important researcher and strategist. He has worked with the X-Men, Avengers and other groups. Beast's moral choices and reputation have become complicated in some modern stories. His current appearance, allegiance and ethics depend on the selected period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 105,
+      "insertion_order": 100,
+      "keys": [
+        "Beast",
+        "Hank McCoy",
+        "Henry McCoy",
+        "X-Men scientist"
+      ],
+      "name": "LORE | MAR.105 | Beast: Hank McCoy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.106 | Rogue: Anna Marie",
+      "constant": false,
+      "content": "Rogue is a mutant whose touch can absorb another person's memories, personality traits and powers, with potentially dangerous consequences. Her control and ability to make safe physical contact have changed through her history. She has been a prominent X-Man and developed major relationships and leadership responsibilities. Duration and effects of absorption depend on the story. Her past with Mystique and Destiny and later relationships are not automatically known to others.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 106,
+      "insertion_order": 100,
+      "keys": [
+        "Rogue",
+        "Anna Marie",
+        "power absorption",
+        "X-Men"
+      ],
+      "name": "LORE | MAR.106 | Rogue: Anna Marie",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.107 | Gambit: Remy LeBeau",
+      "constant": false,
+      "content": "Remy LeBeau is a mutant able to charge objects with kinetic energy, often using playing cards as projectiles. He is associated with New Orleans, thieves' networks and a complicated history with the X-Men. His charm and strategic thinking coexist with secrets and past mistakes. His powers have limits. His history with the Thieves Guild, Assassins Guild, Rogue and others is period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 107,
+      "insertion_order": 100,
+      "keys": [
+        "Gambit",
+        "Remy LeBeau",
+        "kinetic energy",
+        "Thieves Guild"
+      ],
+      "name": "LORE | MAR.107 | Gambit: Remy LeBeau",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.108 | Nightcrawler: Kurt Wagner",
+      "constant": false,
+      "content": "Kurt Wagner is a mutant with a distinctive appearance, prehensile tail, agility and teleportation. He is a long-standing X-Man whose faith, compassion and concern for others form important parts of his character. Teleportation has limits involving range, destination knowledge, physical conditions and the risks of transporting others. Do not assume Kurt can cross any barrier or reach any location without a plausible route. His family history and beliefs follow the selected continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 108,
+      "insertion_order": 100,
+      "keys": [
+        "Nightcrawler",
+        "Kurt Wagner",
+        "teleportation",
+        "X-Men"
+      ],
+      "name": "LORE | MAR.108 | Nightcrawler: Kurt Wagner",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.109 | Kitty Pryde: Shadowcat",
+      "constant": false,
+      "content": "Kitty Pryde is a mutant whose ability to phase through solid matter has made her a distinctive X-Man, teacher and leader. She has used identities including Sprite and Shadowcat and has taken part in mutant and spacefaring stories. Her age, experience, relationships and preferred identity change across eras. Phasing has limitations and affects other people or objects only under conditions established in the story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 109,
+      "insertion_order": 100,
+      "keys": [
+        "Kitty Pryde",
+        "Kate Pryde",
+        "Shadowcat",
+        "phasing mutant"
+      ],
+      "name": "LORE | MAR.109 | Kitty Pryde: Shadowcat",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.110 | Emma Frost: White Queen",
+      "constant": false,
+      "content": "Emma Frost is a powerful mutant telepath and, in many periods, has a secondary mutation allowing transformation into organic diamond. Her history includes the Hellfire Club, leadership and teaching roles with mutant students, and evolution from adversary to ally and leader. Her loyalties and relationships with the X-Men vary. Telepathy is powerful but not unlimited; mental defences, distance and interference matter.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 110,
+      "insertion_order": 100,
+      "keys": [
+        "Emma Frost",
+        "White Queen",
+        "Hellfire Club",
+        "telepath"
+      ],
+      "name": "LORE | MAR.110 | Emma Frost: White Queen",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.111 | Iceman: Bobby Drake",
+      "constant": false,
+      "content": "Bobby Drake is a founding X-Man whose powers involve generating and manipulating ice and cold. His capabilities have expanded across his history, and his understanding of his potential has developed. The scale and precision of his powers depend on the selected period. Do not apply later demonstrations to an earlier campaign or import unrelated adaptation details.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 111,
+      "insertion_order": 100,
+      "keys": [
+        "Iceman",
+        "Bobby Drake",
+        "Robert Drake",
+        "ice manipulation"
+      ],
+      "name": "LORE | MAR.111 | Iceman: Bobby Drake",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.112 | Colossus: Piotr Rasputin",
+      "constant": false,
+      "content": "Piotr Rasputin is a mutant who can transform his body into organic metal, greatly increasing strength and durability. He has been a core X-Man, artist, brother and participant in major team events. His transformed body is not invulnerable to every harm. His family, especially his relationship with Illyana, and personal values shape his choices. Do not assume transformation has no costs.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 112,
+      "insertion_order": 100,
+      "keys": [
+        "Colossus",
+        "Piotr Rasputin",
+        "organic steel"
+      ],
+      "name": "LORE | MAR.112 | Colossus: Piotr Rasputin",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.113 | Psylocke and the Captain Britain Legacy",
+      "constant": false,
+      "content": "The Psylocke identity has been associated with complex histories involving Betsy Braddock, Kwannon, body swaps, psychic powers and ninja training. Captain Britain is a separate mantle associated with the Braddock family and the mystical defence of Britain and Otherworld. Identify which person is using which name in the selected period. Do not collapse Betsy and Kwannon into one biography.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 113,
+      "insertion_order": 100,
+      "keys": [
+        "Psylocke",
+        "Betsy Braddock",
+        "Kwannon",
+        "Captain Britain",
+        "psychic knife"
+      ],
+      "name": "LORE | MAR.113 | Psylocke and the Captain Britain Legacy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.114 | Cable: Nathan Summers",
+      "constant": false,
+      "content": "Nathan Summers is a mutant and time-travelling soldier whose history connects Cyclops, Jean Grey, the Summers family, Apocalypse and future conflicts. He is often depicted with advanced weapons and technology as well as telekinetic and telepathic abilities affected by his circumstances. Cable's future origin does not make him omniscient. His timelines, missions, memories, technology and knowledge vary.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 114,
+      "insertion_order": 100,
+      "keys": [
+        "Cable",
+        "Nathan Summers",
+        "Askani",
+        "time-travelling mutant"
+      ],
+      "name": "LORE | MAR.114 | Cable: Nathan Summers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.115 | Bishop: Lucas Bishop",
+      "constant": false,
+      "content": "Lucas Bishop is a mutant with the ability to absorb and redirect energy. His history is associated with a dystopian future, time travel, law-enforcement training and complicated relationships with the X-Men. Future memories belong to a specific timeline and may not align with the campaign's future. His energy capacity is not limitless; loyalties and team role are period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 115,
+      "insertion_order": 100,
+      "keys": [
+        "Bishop",
+        "Lucas Bishop",
+        "X-Men time traveller"
+      ],
+      "name": "LORE | MAR.115 | Bishop: Lucas Bishop",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.116 | Jubilee: Jubilation Lee",
+      "constant": false,
+      "content": "Jubilation Lee is a mutant whose original powers manifested as colourful energy plasmoids or explosive light displays. She became associated with the X-Men and has often served as a bridge between younger mutants and established members. Later stories have altered her powers and circumstances. Her age, power set and team membership depend on the period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 116,
+      "insertion_order": 100,
+      "keys": [
+        "Jubilee",
+        "Jubilation Lee",
+        "fireworks mutant"
+      ],
+      "name": "LORE | MAR.116 | Jubilee: Jubilation Lee",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.117 | Deadpool: Wade Wilson",
+      "constant": false,
+      "content": "Wade Wilson is a mercenary and antihero known as Deadpool. His regenerative healing and combat skills coexist with a distinctive voice, unstable alliances and genre self-awareness. Deadpool's healing factor has limits and his memories and continuity can be unreliable. Fourth-wall awareness is a narrative device and should not be granted to other characters by default. Contracts, team memberships and relationships are period-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 117,
+      "insertion_order": 100,
+      "keys": [
+        "Deadpool",
+        "Wade Wilson",
+        "Merc with a Mouth",
+        "regenerative healing"
+      ],
+      "name": "LORE | MAR.117 | Deadpool: Wade Wilson",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.118 | Miles Morales: Earth-1610 Origin and Earth-616 Life",
+      "constant": false,
+      "content": "Miles Morales first became Spider-Man in the Ultimate Universe, Earth-1610, after Peter Parker's death in that continuity. Following the 2015 Secret Wars event, Miles and elements of his world became part of mainstream Earth-616. His history therefore contains a distinct Ultimate origin and a later life in Earth-616. Keep the migration and chronology accurate. His comics powers include spider-like abilities, bio-electric effects and camouflage.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 118,
+      "insertion_order": 100,
+      "keys": [
+        "Miles Morales",
+        "Miles",
+        "Spider-Man Miles",
+        "Earth-1610",
+        "Ultimate Spider-Man"
+      ],
+      "name": "LORE | MAR.118 | Miles Morales: Earth-1610 Origin and Earth-616 Life",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.119 | Spider-Gwen: Gwen Stacy of Earth-65",
+      "constant": false,
+      "content": "Gwen Stacy of Earth-65 is a separate-universe version of Gwen who became that world's Spider-Woman and has also been known as Ghost-Spider. Her origin, relationships, family history and supporting cast differ from Earth-616's Gwen Stacy. Do not import Earth-65 events into Earth-616 or treat her as the deceased Earth-616 Gwen returned under a new identity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 119,
+      "insertion_order": 100,
+      "keys": [
+        "Spider-Gwen",
+        "Ghost-Spider",
+        "Gwen Stacy Earth-65",
+        "Earth-65"
+      ],
+      "name": "LORE | MAR.119 | Spider-Gwen: Gwen Stacy of Earth-65",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.120 | She-Hulk: Jennifer Walters",
+      "constant": false,
+      "content": "Jennifer Walters is a lawyer and gamma-powered hero known as She-Hulk. Her stories combine legal practice, superhero work, family and social life, and gamma transformation. She has been associated with the Avengers and Fantastic Four and has worked on legal matters involving superhuman people. Her form, control, strength and relationship with her Hulk identity vary by era. Legal expertise does not guarantee success in every jurisdiction.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 120,
+      "insertion_order": 100,
+      "keys": [
+        "She-Hulk",
+        "Jennifer Walters",
+        "Jen Walters",
+        "Avengers lawyer"
+      ],
+      "name": "LORE | MAR.120 | She-Hulk: Jennifer Walters",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.121 | Ghost Rider Mantles and the Spirit of Vengeance",
+      "constant": false,
+      "content": "Ghost Rider is a supernatural mantle associated with a Spirit of Vengeance and different human hosts. Major bearers include Johnny Blaze, Danny Ketch and Robbie Reyes, each with distinct origins, vehicles, powers and personal histories. The Rider and host are related but not always identical in agency or motivation. Establish which bearer and continuity are active.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 121,
+      "insertion_order": 100,
+      "keys": [
+        "Ghost Rider",
+        "Johnny Blaze",
+        "Danny Ketch",
+        "Robbie Reyes",
+        "Spirit of Vengeance"
+      ],
+      "name": "LORE | MAR.121 | Ghost Rider Mantles and the Spirit of Vengeance",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.122 | Blade: Eric Brooks",
+      "constant": false,
+      "content": "Eric Brooks, known as Blade, is a vampire hunter whose hybrid nature gives him abilities and vulnerabilities distinct from ordinary humans and vampires. His work connects him to the supernatural underworld, occult threats and other monster hunters. Origin details and power profile can vary between comics and adaptations. Keep the selected continuity consistent; ordinary civilians do not automatically know the supernatural world exists.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 122,
+      "insertion_order": 100,
+      "keys": [
+        "Blade",
+        "Eric Brooks",
+        "Daywalker",
+        "vampire hunter"
+      ],
+      "name": "LORE | MAR.122 | Blade: Eric Brooks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.123 | Midnight Sons and Supernatural Allies",
+      "constant": false,
+      "content": "The Midnight Sons name has been used for supernatural teams and alliances confronting mystical or occult threats. Members have included different combinations of Ghost Rider, Doctor Strange, Blade, Moon Knight and other supernatural heroes. It is not one permanent roster. Identify the incarnation and period. Membership does not mean all participants share the same knowledge, powers or methods.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 123,
+      "insertion_order": 100,
+      "keys": [
+        "Midnight Sons",
+        "Midnight Sons team",
+        "supernatural heroes",
+        "Ghost Rider Blade Moon Knight"
+      ],
+      "name": "LORE | MAR.123 | Midnight Sons and Supernatural Allies",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.124 | Elsa Bloodstone and Monster Hunters",
+      "constant": false,
+      "content": "Elsa Bloodstone is a monster hunter associated with the Bloodstone family and a legacy of confronting supernatural creatures. Her work combines practical combat skill, occult knowledge and inherited resources. The Bloodstone family and its relics have their own history. A supernatural bestiary does not mean the general public knows every creature or weakness.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 124,
+      "insertion_order": 100,
+      "keys": [
+        "Elsa Bloodstone",
+        "Bloodstone",
+        "monster hunter",
+        "Bloodstone family"
+      ],
+      "name": "LORE | MAR.124 | Elsa Bloodstone and Monster Hunters",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.125 | Shang-Chi and the Ten Rings Legacy",
+      "constant": false,
+      "content": "Shang-Chi is a highly skilled martial artist whose stories centre on discipline, technique, family history and conflicts with secret organisations. His relationship to the Ten Rings and his father's legacy varies across comic storylines and adaptations. Do not import the MCU's Ten Rings origin into Earth-616. Martial skill is not a superpower by itself.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 125,
+      "insertion_order": 100,
+      "keys": [
+        "Shang-Chi",
+        "Master of Kung Fu",
+        "Ten Rings",
+        "Zheng Zu"
+      ],
+      "name": "LORE | MAR.125 | Shang-Chi and the Ten Rings Legacy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.126 | The Sentry: Robert Reynolds",
+      "constant": false,
+      "content": "The Sentry is associated with immense superhuman power and a complicated relationship with the Void, memory and public identity. His history has involved alterations to memory and reality. Do not treat the Sentry as a routine escalation device or assume every character remembers him. Status, power, stability and relationship with the Void follow the selected story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 126,
+      "insertion_order": 100,
+      "keys": [
+        "Sentry",
+        "Robert Reynolds",
+        "Void",
+        "Golden Guardian"
+      ],
+      "name": "LORE | MAR.126 | The Sentry: Robert Reynolds",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.127 | The Illuminati",
+      "constant": false,
+      "content": "The Illuminati is a secretive council formed by influential figures from different parts of the Marvel world to discuss large-scale threats and strategic decisions. Its membership has included Reed Richards, Tony Stark, Charles Xavier, Doctor Strange, Black Bolt and Namor in particular incarnations. It is not a public government or all-knowing command structure. Membership and participation vary; secrecy has serious ethical consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 127,
+      "insertion_order": 100,
+      "keys": [
+        "Illuminati",
+        "Marvel Illuminati",
+        "secret council"
+      ],
+      "name": "LORE | MAR.127 | The Illuminati",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.128 | Masters of Evil",
+      "constant": false,
+      "content": "The Masters of Evil is a name used by several villain teams assembled to oppose the Avengers. Membership, leaders and methods vary widely, and some incarnations have been destructive or politically strategic. Do not assume one permanent leader or roster. A villain may cooperate for a limited goal without becoming a loyal member.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 128,
+      "insertion_order": 100,
+      "keys": [
+        "Masters of Evil",
+        "Baron Zemo",
+        "Avengers enemies"
+      ],
+      "name": "LORE | MAR.128 | Masters of Evil",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.129 | Sinister Six",
+      "constant": false,
+      "content": "The Sinister Six is a recurring alliance of Spider-Man adversaries, originally organised by Doctor Octopus. Members and number have varied; some incarnations include larger or changing groups. The name does not identify a permanent roster. Not every Spider-Man enemy belongs to the Six, and members may cooperate out of shared interest rather than loyalty.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 129,
+      "insertion_order": 100,
+      "keys": [
+        "Sinister Six",
+        "Spider-Man villains",
+        "Doctor Octopus team"
+      ],
+      "name": "LORE | MAR.129 | Sinister Six",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.130 | The Wrecking Crew",
+      "constant": false,
+      "content": "The Wrecking Crew is a super-powered criminal team associated with the Wrecker and members who gained abilities through an enchanted crowbar and related events. They have appeared as opponents of Thor and other heroes. Capabilities and membership depend on the incarnation. Do not treat every demolition specialist as a member.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 130,
+      "insertion_order": 100,
+      "keys": [
+        "Wrecking Crew",
+        "Wrecker",
+        "Thunderball",
+        "Bulldozer",
+        "Piledriver"
+      ],
+      "name": "LORE | MAR.130 | The Wrecking Crew",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.131 | Madripoor",
+      "constant": false,
+      "content": "Madripoor is a fictional island nation in Southeast Asia associated with international intrigue, criminal networks, mercenaries and Wolverine's history. Its contrasting districts, including Hightown and Lowtown, feature wealth, exploitation, covert operations and local power. It is not a generic lawless island; government, communities, businesses and criminal groups have distinct agendas.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 131,
+      "insertion_order": 100,
+      "keys": [
+        "Madripoor",
+        "Lowtown",
+        "Hightown",
+        "Wolverine location"
+      ],
+      "name": "LORE | MAR.131 | Madripoor",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.132 | Genosha",
+      "constant": false,
+      "content": "Genosha is an island nation whose modern mutant history includes exploitation, conflict and catastrophic attacks, making it important to X-Men stories. Its governments, population and political role have changed substantially. Do not assume Genosha is always a functioning mutant state or that population, leadership and status remain constant. Destruction, reconstruction and governance are period-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 132,
+      "insertion_order": 100,
+      "keys": [
+        "Genosha",
+        "mutant nation",
+        "Genoshan mutates",
+        "Sentinel Genosha"
+      ],
+      "name": "LORE | MAR.132 | Genosha",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.133 | Otherworld and the Starlight Citadel",
+      "constant": false,
+      "content": "Otherworld is a mystical realm connected to the Captain Britain mythos, the Braddock family and the Captain Britain Corps. It contains its own geography, peoples, rulers and political structures. It is not interchangeable with Asgard, Limbo or another generic magical dimension. Rules, leadership, access and the Corps' status depend on the selected storyline.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 133,
+      "insertion_order": 100,
+      "keys": [
+        "Otherworld",
+        "Starlight Citadel",
+        "Captain Britain Corps",
+        "Merlyn"
+      ],
+      "name": "LORE | MAR.133 | Otherworld and the Starlight Citadel",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.134 | Mojoworld and the Mojoverse",
+      "constant": false,
+      "content": "Mojoworld is an extradimensional setting associated with Mojo, a media-obsessed ruler who exploits captives and performers for entertainment. Its stories use spectacle, coercion, manipulation and broadcast control as setting elements. Do not assume every broadcast or staged event is authentic or consensual. Mojo's power and reach are specific to this realm and story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 134,
+      "insertion_order": 100,
+      "keys": [
+        "Mojoworld",
+        "Mojoverse",
+        "Mojo",
+        "Spiral"
+      ],
+      "name": "LORE | MAR.134 | Mojoworld and the Mojoverse",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.135 | The M'Kraan Crystal",
+      "constant": false,
+      "content": "The M'Kraan Crystal is a major cosmic and reality-related artefact associated with the Shi'ar and important X-Men storylines. It has been linked to the structure and stability of reality, making its condition and handling consequential. It is not an ordinary energy source or safe tool. Its powers, safeguards, custodians and story function depend on the event.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 135,
+      "insertion_order": 100,
+      "keys": [
+        "M'Kraan Crystal",
+        "M'Kraan",
+        "Phoenix Saga"
+      ],
+      "name": "LORE | MAR.135 | The M'Kraan Crystal",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.136 | The Infinity Stones and Infinity Gems",
+      "constant": false,
+      "content": "The Infinity Stones, historically also called Infinity Gems, are powerful cosmic objects associated with fundamental aspects of existence. Names, colours, holders, capabilities and histories vary across stories and adaptations. The Infinity Gauntlet coordinates their power under particular conditions. Do not mix comics Gems with MCU Stones, assume all six are present, or allow unearned access.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 136,
+      "insertion_order": 100,
+      "keys": [
+        "Infinity Stones",
+        "Infinity Gems",
+        "Infinity Gauntlet",
+        "Soul Gem"
+      ],
+      "name": "LORE | MAR.136 | The Infinity Stones and Infinity Gems",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.137 | The Cosmic Cube",
+      "constant": false,
+      "content": "The Cosmic Cube is a reality-altering artefact originating in scientific experimentation in Marvel comics, often associated with A.I.M. and powerful adversaries. Capabilities can be vast, but exact nature, limits, consciousness and status vary. It is not the same artefact as the Infinity Stones or the MCU Tesseract. Access and control require a credible story basis.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 137,
+      "insertion_order": 100,
+      "keys": [
+        "Cosmic Cube",
+        "Kubik",
+        "Reality Cube",
+        "A.I.M. Cosmic Cube"
+      ],
+      "name": "LORE | MAR.137 | The Cosmic Cube",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.138 | Vibranium",
+      "constant": false,
+      "content": "Vibranium is a rare fictional metal associated most prominently with Wakanda. Its unusual energy-absorbing properties have influenced Wakandan technology, equipment and national history. A distinct Antarctic form has different properties and must not be conflated with Wakandan vibranium. It is not a universal answer to every threat. Access and manufacturing knowledge require an established basis.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 138,
+      "insertion_order": 100,
+      "keys": [
+        "Vibranium",
+        "Wakandan vibranium",
+        "Antarctic vibranium",
+        "anti-metal"
+      ],
+      "name": "LORE | MAR.138 | Vibranium",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.139 | Adamantium",
+      "constant": false,
+      "content": "Adamantium is an extremely durable synthetic metal associated with weapons and characters such as Wolverine's bonded skeleton and claws. Different formulations and production histories exist. Do not assume every adamantium item has the same composition, weight, strength or resistance. Bonding it to a living body is a distinct, consequential procedure. Vibranium and adamantium are different materials.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 139,
+      "insertion_order": 100,
+      "keys": [
+        "Adamantium",
+        "adamantium skeleton",
+        "Wolverine claws",
+        "metal alloy"
+      ],
+      "name": "LORE | MAR.139 | Adamantium",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.140 | Pym Particles and Size-Changing Technology",
+      "constant": false,
+      "content": "Pym Particles are fictional particles associated with size-changing technology developed by Hank Pym. They have been used to alter the size of people and objects and support Ant-Man, Wasp and Giant-Man identities. Size-changing is not unlimited or consequence-free. Mass, strength, storage, communication and safety rules vary across stories; use the selected continuity's demonstrated rules.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 140,
+      "insertion_order": 100,
+      "keys": [
+        "Pym Particles",
+        "size-changing",
+        "Ant-Man technology",
+        "Giant-Man"
+      ],
+      "name": "LORE | MAR.140 | Pym Particles and Size-Changing Technology",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.141 | The Super-Soldier Serum",
+      "constant": false,
+      "content": "The Super-Soldier experiment is associated with Steve Rogers and the enhancement that made him Captain America. Different programmes and derivatives have attempted to reproduce or improve the result, with varying outcomes and side effects. A successful result is not a universally available recipe. Enhancement does not automatically grant Rogers' skills, values, shield or identity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 141,
+      "insertion_order": 100,
+      "keys": [
+        "Super-Soldier Serum",
+        "Erskine serum",
+        "Captain America enhancement"
+      ],
+      "name": "LORE | MAR.141 | The Super-Soldier Serum",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.142 | The Darkhold",
+      "constant": false,
+      "content": "The Darkhold is a dangerous magical text associated with the elder god Chthon and dark magic. Its history includes corruption, spells, cults and supernatural conflicts. Different versions and adaptations alter its presentation and rules. Do not treat it as a neutral spellbook. Reading or using it may have serious consequences and require particular knowledge or access.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 142,
+      "insertion_order": 100,
+      "keys": [
+        "Darkhold",
+        "Book of Sins",
+        "Chthon",
+        "dark magic"
+      ],
+      "name": "LORE | MAR.142 | The Darkhold",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.143 | The Book of Vishanti",
+      "constant": false,
+      "content": "The Book of Vishanti is a major mystical reference associated with protective and benevolent magic and Doctor Strange's role as defender of Earth. It is often contrasted with the Darkhold, though status and accessibility vary. It is not a source of unlimited solutions. Its location, custodians and usefulness are period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 143,
+      "insertion_order": 100,
+      "keys": [
+        "Book of Vishanti",
+        "Vishanti",
+        "Doctor Strange spellbook"
+      ],
+      "name": "LORE | MAR.143 | The Book of Vishanti",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.144 | Mjolnir: Thor's Hammer",
+      "constant": false,
+      "content": "Mjolnir is Thor's enchanted hammer, associated with Asgardian craft and powerful enchantments. Its classic properties include storm control and flight, and a worthiness enchantment that governs who can wield it in particular circumstances. Mjolnir has been destroyed, reforged, altered and wielded by others across Marvel history. Current bearer and condition must match the campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 144,
+      "insertion_order": 100,
+      "keys": [
+        "Mjolnir",
+        "Thor's hammer",
+        "worthiness enchantment"
+      ],
+      "name": "LORE | MAR.144 | Mjolnir: Thor's Hammer",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.145 | The Ten Rings: Comics Continuity",
+      "constant": false,
+      "content": "In Marvel comics, the Mandarin's Ten Rings are powerful alien artefacts with distinct functions and a history separate from the MCU organisation and interpretation. Origins, names, effects, custodians and status are story-specific. Do not import MCU mythology into Earth-616. The artefacts are not automatically available to the player or other characters.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 145,
+      "insertion_order": 100,
+      "keys": [
+        "Ten Rings comics",
+        "Mandarin rings",
+        "Mandarin",
+        "Ten Rings artefacts"
+      ],
+      "name": "LORE | MAR.145 | The Ten Rings: Comics Continuity",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.146 | The Mandarin: Comics Profile",
+      "constant": false,
+      "content": "The Mandarin is a major Iron Man adversary associated with the Ten Rings and technological and ideological conflict with Tony Stark. Identity, family history and presentation have been reinterpreted across comic eras and adaptations. Do not confuse the comics Mandarin with the MCU's use of the name or its Ten Rings criminal organisation. Status and powers follow the selected continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 146,
+      "insertion_order": 100,
+      "keys": [
+        "Mandarin",
+        "Zheng Zu",
+        "Iron Man villain",
+        "Ten Rings bearer"
+      ],
+      "name": "LORE | MAR.146 | The Mandarin: Comics Profile",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.147 | The Watchers and Uatu",
+      "constant": false,
+      "content": "The Watchers are an ancient extraterrestrial species that observe events across the universe. Uatu is the Watcher most often associated with Earth. Their code of non-interference has been challenged in major stories, and individual Watchers have distinct responsibilities. Observation does not equal omniscience or automatic intervention. A character generally cannot contact or perceive a Watcher without an established story route.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 147,
+      "insertion_order": 100,
+      "keys": [
+        "Watchers",
+        "Uatu",
+        "Watcher",
+        "What If"
+      ],
+      "name": "LORE | MAR.147 | The Watchers and Uatu",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.148 | The Living Tribunal and Cosmic Abstracts",
+      "constant": false,
+      "content": "Marvel includes cosmic entities associated with fundamental forces or aspects of reality, including the Living Tribunal, Eternity, Infinity and Death. Their scale and functions are far beyond ordinary superhero activity. They are not interchangeable gods or ordinary characters with larger power statistics. Authority, relationships and manifestation depend on specific cosmic storylines; do not use them as routine quest-givers.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 148,
+      "insertion_order": 100,
+      "keys": [
+        "Living Tribunal",
+        "Eternity",
+        "Infinity",
+        "Death",
+        "cosmic abstracts"
+      ],
+      "name": "LORE | MAR.148 | The Living Tribunal and Cosmic Abstracts",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.149 | Annihilation and the Annihilation Wave",
+      "constant": false,
+      "content": "Annihilation is a major cosmic comics event centred on Annihilus and the destructive Annihilation Wave, which threatens multiple worlds and civilisations. It reshapes the status of cosmic organisations and characters, including Nova and the Guardians. It is a specific historical event, not the permanent state of the galaxy. Keep chronology and consequences within the selected campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 149,
+      "insertion_order": 100,
+      "keys": [
+        "Annihilation",
+        "Annihilation Wave",
+        "Annihilus",
+        "Nova Corps"
+      ],
+      "name": "LORE | MAR.149 | Annihilation and the Annihilation Wave",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.150 | Infinity Gauntlet: Comics Event",
+      "constant": false,
+      "content": "The Infinity Gauntlet storyline is a major comics event involving Thanos and the Infinity Gems. Its events, motivations, participants and aftermath are distinct from the MCU adaptation. Do not assume the event has occurred, the Gems are assembled, or every character remembers the same consequences. The campaign must establish its position relative to this event.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 150,
+      "insertion_order": 100,
+      "keys": [
+        "Infinity Gauntlet",
+        "Thanos snap comics",
+        "Adam Warlock Infinity Gauntlet"
+      ],
+      "name": "LORE | MAR.150 | Infinity Gauntlet: Comics Event",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.151 | Age of Apocalypse",
+      "constant": false,
+      "content": "Age of Apocalypse is an alternate timeline in which the familiar X-Men world develops under Apocalypse's rule after a pivotal change in history. It has its own versions of characters, factions, alliances and outcomes and is commonly associated with Earth-295. Do not mix its character histories or power relationships into mainstream Earth-616. A crossover must identify the alternate reality.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 151,
+      "insertion_order": 100,
+      "keys": [
+        "Age of Apocalypse",
+        "Apocalypse alternate timeline",
+        "Earth-295"
+      ],
+      "name": "LORE | MAR.151 | Age of Apocalypse",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.152 | Ultimate Universe: Earth-1610 and Later Ultimate Lines",
+      "constant": false,
+      "content": "Marvel has published more than one Ultimate line. The original Ultimate Universe, Earth-1610, reimagined characters and events in a separate continuity. Miles Morales later crossed into Earth-616 after Secret Wars. A newer Ultimate line, including Earth-6160, is distinct again. Identify the specific Earth and period; keep histories separate unless an explicit crossover occurs.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 152,
+      "insertion_order": 100,
+      "keys": [
+        "Ultimate Universe",
+        "Earth-1610",
+        "Ultimate Marvel",
+        "Earth-6160"
+      ],
+      "name": "LORE | MAR.152 | Ultimate Universe: Earth-1610 and Later Ultimate Lines",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.153 | Spider-Verse and the Spider-Totems",
+      "constant": false,
+      "content": "Spider-Verse stories connect Spider-powered individuals from different universes and timelines. They may involve the Web of Life and Destiny, Spider-Totems, Inheritors and other multiversal structures, depending on the storyline. Do not assume every person with spider-like abilities is part of a Spider-Totem network or knows the others. Rules and participants vary by event.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 153,
+      "insertion_order": 100,
+      "keys": [
+        "Spider-Verse",
+        "Spider-Totem",
+        "Web of Life and Destiny",
+        "Spider Society"
+      ],
+      "name": "LORE | MAR.153 | Spider-Verse and the Spider-Totems",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.154 | Avengers Governance",
+      "constant": false,
+      "content": "The Avengers have operated under different founding arrangements, leadership structures, charters, funding sources, security policies and relationships with governments. A team's authority may derive from its members, a sponsor, an agreement or an emergency. Do not treat the Avengers as a standing world government or assume its leaders can command every hero. Membership grants only the authority and access established in the current incarnation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 154,
+      "insertion_order": 100,
+      "keys": [
+        "Avengers initiative",
+        "Avengers charter",
+        "Avengers leadership",
+        "team governance"
+      ],
+      "name": "LORE | MAR.154 | Avengers Governance",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.155 | Mutant Resurrection: Krakoan Protocols",
+      "constant": false,
+      "content": "Certain modern X-Men storylines introduced organised mutant resurrection through specialised protocols and the combined work of particular mutants known as the Five. These systems depend on extraordinary biological, psychic and institutional conditions. This is not a universal mutant ability and is not available in every period. Do not assume protocols exist outside the era and institutions that established them, or that every mutant can be restored without consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 155,
+      "insertion_order": 100,
+      "keys": [
+        "mutant resurrection",
+        "Krakoan resurrection protocols",
+        "Five mutants",
+        "The Five"
+      ],
+      "name": "LORE | MAR.155 | Mutant Resurrection: Krakoan Protocols",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.156 | Marvel Adaptation and Continuity Boundary",
+      "constant": false,
+      "content": "Marvel screen and game adaptations often rename, combine, remove, reorder or reinterpret characters, teams, events and power origins. The MCU is a distinct continuity from Earth-616; animated series and games can have their own continuities. If a campaign selects the MCU, use its chronology rather than inserting Earth-616 backstory. Identify the exact series or game for other adaptations. Crossovers require explicit permission.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 156,
+      "insertion_order": 100,
+      "keys": [
+        "MCU",
+        "Marvel Cinematic Universe",
+        "Marvel animation",
+        "Marvel games",
+        "adaptation boundary"
+      ],
+      "name": "LORE | MAR.156 | Marvel Adaptation and Continuity Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
     }
   ]
 }
