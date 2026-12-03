@@ -42,13 +42,13 @@ Creator's Notes typography: Georgia, serif; preserve the full styled HTML.
 
 **Lorebook summary** (`char_book_summary`, maximum 600 characters)
 ```text
-Combined 246-entry deployment: the 148-entry AOT RPG System governs character creation, progression, Health/Stamina, human abilities and skills, action resolution, injuries, ODM operation, finite supplies, military roles, quests and the mandatory four-part Section 20 footer. The 98-entry Universal Lorebook supplies factual continuity, Titans, factions, locations and chronology. No universal Mana/Ki or automatic Titan inheritance.
+Combined 256-entry deployment: the 148-entry AOT RPG System governs character creation, progression, Health/Stamina, human abilities and skills, action resolution, injuries, ODM operation, finite supplies, military roles, quests and the mandatory four-part Section 20 footer. The 108-entry Universal Lorebook supplies factual continuity, Titans, factions, locations and chronology. No universal Mana/Ki or automatic Titan inheritance.
 ```
 Length: 433 / 600 characters.
 
 Attach both source Lorebooks separately:
 - `Bots/Attack on Titan/Deployment Lorebooks/AOT.RPG System Lorebook.json` — 148 entries.
-- `Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json` — 98 entries.
+- `Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json` — 108 entries.
 
 Do not also attach the 236-entry merged Character Book portability snapshot as a third copy.
 
