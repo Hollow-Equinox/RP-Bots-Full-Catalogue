@@ -1,3 +1,9 @@
+# 2026-12-03 — Marvel profile and event coverage expansion
+
+Expanded the Marvel Universal Lorebook to 208 entries with additional Inhuman and Asgardian profiles, more named X-Men, supernatural and street-level characters, Spider-Man adversaries, mutant and government-linked teams, corporate and detention institutions, major devices and artefacts, and period-specific event records. The expansion keeps identities, mantles, alternate Earths, adaptations and campaign periods distinct.
+
+Static authoring checks pass for sequential unique IDs, unique names, non-empty trigger keys and consistent fields. The Universal Lorebook remains a source-in-progress, not a final deployment attachment. The next stages are source validation and further coverage before deriving the separate Marvel RPG System Lorebook and Story/RPG cards.
+
 # 2026-12-03 — Marvel character, location, artefact and event coverage
 
 Expanded the Marvel Universal Lorebook to 156 entries. New records add X-Men profiles, additional street-level and supernatural heroes, alternate-universe Spider-characters, teams, mutant locations, mystical/cosmic artefacts and major event boundaries. The Marvel system remains comics-first and continuity-separated; adaptation, alternate-Earth and period-specific material is labelled.

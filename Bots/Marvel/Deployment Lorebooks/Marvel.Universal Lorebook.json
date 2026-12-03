@@ -3757,6 +3757,1218 @@
       "secondary_keys": [],
       "selective": false,
       "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.157 | Black Bolt and the Inhuman Royal Family",
+      "constant": false,
+      "content": "Black Bolt is a central Inhuman ruler whose voice can release destructive energy, making silence and controlled communication essential to his character. His relationships with Medusa and the Inhuman royal family and his role as king have changed by era. Do not assume his current reign or the location and political status of Attilan without checking the campaign period. His power is not ordinary sound manipulation and should not be used casually.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 157,
+      "insertion_order": 100,
+      "keys": [
+        "Black Bolt",
+        "Blackagar Boltagon",
+        "Inhuman Royal Family"
+      ],
+      "name": "LORE | MAR.157 | Black Bolt and the Inhuman Royal Family",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.158 | Medusa: Queen of the Inhumans",
+      "constant": false,
+      "content": "Medusa is an Inhuman royal whose prehensile hair can be controlled with exceptional strength and precision. She has held leadership and diplomatic roles and is closely associated with Black Bolt. Her political position, relationships and public responsibilities vary by period. Do not assume she is always queen or that all Inhumans agree with the royal family's decisions.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 158,
+      "insertion_order": 100,
+      "keys": [
+        "Medusa",
+        "Medusalith Amaquelin",
+        "Inhuman queen"
+      ],
+      "name": "LORE | MAR.158 | Medusa: Queen of the Inhumans",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.159 | Crystal: Crystalia Amaquelin",
+      "constant": false,
+      "content": "Crystal is an Inhuman with the ability to manipulate the classical elements. Her stories connect the Inhuman royal family with the Fantastic Four, Avengers and wider superhero community. Her access to elemental forces is an individual ability with defined scope, not unrestricted control over all matter or weather. Family role and affiliations depend on the selected period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 159,
+      "insertion_order": 100,
+      "keys": [
+        "Crystal",
+        "Crystalia Amaquelin",
+        "elemental manipulation",
+        "Inhuman"
+      ],
+      "name": "LORE | MAR.159 | Crystal: Crystalia Amaquelin",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.160 | Karnak",
+      "constant": false,
+      "content": "Karnak is an Inhuman whose distinctive perception allows him to identify weaknesses in objects, systems and situations. This ability is not equivalent to omniscience: he must observe and reason about a subject and can be limited by incomplete information. He has served the Inhuman royal family and appeared in different team arrangements. His current loyalties and role are period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 160,
+      "insertion_order": 100,
+      "keys": [
+        "Karnak",
+        "Karnak Mander-Azur",
+        "Inhuman strategist"
+      ],
+      "name": "LORE | MAR.160 | Karnak",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.161 | Gorgon and Inhuman Military Leadership",
+      "constant": false,
+      "content": "Gorgon is an Inhuman warrior associated with the royal family and military defence of Attilan. His powerful legs and hooves can generate destructive force. His role, loyalties and leadership duties depend on the period. Do not treat the Inhuman military as a uniform unit or assume every soldier agrees with royal policy.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 161,
+      "insertion_order": 100,
+      "keys": [
+        "Gorgon",
+        "Gorgon Petragon",
+        "Inhuman royal guard"
+      ],
+      "name": "LORE | MAR.161 | Gorgon and Inhuman Military Leadership",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.162 | Black Knight: Dane Whitman",
+      "constant": false,
+      "content": "Dane Whitman is a modern bearer of the Black Knight identity, connected to the legacy of the Ebony Blade and the history of the Knights of the Round Table. His stories combine swordsmanship, supernatural responsibility and superhero team membership. The Ebony Blade has a dangerous history and psychological effects; it is not an ordinary enchanted weapon. Other characters have carried the Black Knight title in different eras.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 162,
+      "insertion_order": 100,
+      "keys": [
+        "Black Knight",
+        "Dane Whitman",
+        "Ebony Blade"
+      ],
+      "name": "LORE | MAR.162 | Black Knight: Dane Whitman",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.163 | Hercules: Prince of Power",
+      "constant": false,
+      "content": "Hercules is a powerful Olympian figure and frequent ally or rival of Earth's heroes, especially the Avengers. He draws on a mythic identity but has a distinct Marvel history, personality and relationships. His power, titles, family connections and place among the Olympians vary. Do not automatically treat Greek myth, other mythologies and Marvel's Olympian society as identical accounts.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 163,
+      "insertion_order": 100,
+      "keys": [
+        "Hercules",
+        "Heracles",
+        "Prince of Power",
+        "Olympian god"
+      ],
+      "name": "LORE | MAR.163 | Hercules: Prince of Power",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.164 | Valkyrie and the Asgardian Choosers of the Slain",
+      "constant": false,
+      "content": "Valkyrie is a mantle associated with Asgardian warrior traditions and the selection or escort of the slain. Brunnhilde is a prominent bearer, while other characters, including Jane Foster, have held the identity. Their powers, duties, relationships and status are different. Identify the person and period rather than treating Valkyrie as one unchanging individual.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 164,
+      "insertion_order": 100,
+      "keys": [
+        "Valkyrie",
+        "Brunnhilde",
+        "Jane Foster Valkyrie",
+        "Asgardian"
+      ],
+      "name": "LORE | MAR.164 | Valkyrie and the Asgardian Choosers of the Slain",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.165 | Hela: Asgardian Ruler of the Dead",
+      "constant": false,
+      "content": "Hela is an Asgardian death-associated figure whose rule, power and relationship to Asgard have varied across Marvel stories. She is not the same entity as the abstract cosmic force Death. Her realm, authority, family relationships and role in the afterlife must be kept separate from other underworlds and supernatural domains.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 165,
+      "insertion_order": 100,
+      "keys": [
+        "Hela",
+        "Goddess of Death",
+        "Hel",
+        "Asgard"
+      ],
+      "name": "LORE | MAR.165 | Hela: Asgardian Ruler of the Dead",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.166 | Mephisto and Hell-Lords",
+      "constant": false,
+      "content": "Mephisto is a powerful demonic entity who rules a hell-like dimension and frequently bargains with mortals and superhumans. His realm is not the only supernatural afterlife or dimension in Marvel. Deals, souls, contracts and apparent victories have specific story rules. Do not treat Mephisto as the universal ruler of all death or assume every supernatural event is his work.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 166,
+      "insertion_order": 100,
+      "keys": [
+        "Mephisto",
+        "Hell-Lord",
+        "Marvel demon",
+        "deal with the devil"
+      ],
+      "name": "LORE | MAR.166 | Mephisto and Hell-Lords",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.167 | Dormammu and the Dark Dimension",
+      "constant": false,
+      "content": "Dormammu is a major extradimensional mystical threat associated with the Dark Dimension and Doctor Strange. His nature, power and ambitions extend beyond an ordinary sorcerer. The Dark Dimension is a distinct realm with its own conditions and political structure, not a synonym for Limbo or the afterlife. Access and influence depend on the story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 167,
+      "insertion_order": 100,
+      "keys": [
+        "Dormammu",
+        "Dark Dimension",
+        "Clea",
+        "Faltine"
+      ],
+      "name": "LORE | MAR.167 | Dormammu and the Dark Dimension",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.168 | Nightmare and the Dream Dimension",
+      "constant": false,
+      "content": "Nightmare is a supernatural being associated with the Dream Dimension and the exploitation of fear and dreams. His influence can involve sleep, nightmares and psychological vulnerability, but not every dream or mental disturbance proves his involvement. The Dream Dimension and its rules must remain distinct from telepathy, illusion, astral projection and other supernatural realms.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 168,
+      "insertion_order": 100,
+      "keys": [
+        "Nightmare",
+        "Dream Dimension",
+        "Fear Lords"
+      ],
+      "name": "LORE | MAR.168 | Nightmare and the Dream Dimension",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.169 | Amora: The Enchantress",
+      "constant": false,
+      "content": "Amora, commonly called the Enchantress, is an Asgardian sorceress associated with manipulation, magical skill and conflicts involving Thor and Asgard. She has used charm, enchantment and political manoeuvring but is not simply a generic spellcaster. Her alliances, powers, motives and relationships are period-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 169,
+      "insertion_order": 100,
+      "keys": [
+        "Enchantress",
+        "Amora",
+        "Asgardian sorceress"
+      ],
+      "name": "LORE | MAR.169 | Amora: The Enchantress",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.170 | Baron Zemo and the Zemo Legacy",
+      "constant": false,
+      "content": "Baron Zemo is a title associated with a family of recurring Captain America and Avengers adversaries. Heinrich Zemo and Helmut Zemo are distinct individuals with different histories and motives. The title, resources and leadership of the Zemo legacy are not interchangeable; identify which bearer and era are active.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 170,
+      "insertion_order": 100,
+      "keys": [
+        "Baron Zemo",
+        "Heinrich Zemo",
+        "Helmut Zemo",
+        "Zemo family"
+      ],
+      "name": "LORE | MAR.170 | Baron Zemo and the Zemo Legacy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.171 | Taskmaster: Tony Masters",
+      "constant": false,
+      "content": "Tony Masters, known as Taskmaster, is a combat instructor and mercenary whose photographic reflexes allow him to reproduce physical movements he observes. This does not mean he copies every superpower or gains the strength, durability or specialised knowledge required to use every technique. His contracts, affiliations and identity history vary by story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 171,
+      "insertion_order": 100,
+      "keys": [
+        "Taskmaster",
+        "Tony Masters",
+        "photographic reflexes"
+      ],
+      "name": "LORE | MAR.171 | Taskmaster: Tony Masters",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.172 | Crossbones: Brock Rumlow",
+      "constant": false,
+      "content": "Brock Rumlow, known as Crossbones, is a highly trained combatant and recurring adversary of Captain America. His affiliations have included HYDRA and other criminal or extremist operations. He should not be treated as a superhuman by default; his danger comes from training, tactics, equipment and connections. His employers and objectives depend on the period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 172,
+      "insertion_order": 100,
+      "keys": [
+        "Crossbones",
+        "Brock Rumlow",
+        "Red Skull operative"
+      ],
+      "name": "LORE | MAR.172 | Crossbones: Brock Rumlow",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.173 | M.O.D.O.K.",
+      "constant": false,
+      "content": "M.O.D.O.K. is an engineered being associated with A.I.M. whose enormous intellect and psionic capabilities are supported by specialised technology. His identity, leadership and relationship with A.I.M. have varied, and several characters or forms have used related designations. Do not assume every A.I.M. operation is commanded by M.O.D.O.K.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 173,
+      "insertion_order": 100,
+      "keys": [
+        "M.O.D.O.K.",
+        "George Tarleton",
+        "Mental Organism Designed Only for Killing"
+      ],
+      "name": "LORE | MAR.173 | M.O.D.O.K.",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.174 | Abomination: Emil Blonsky",
+      "constant": false,
+      "content": "Emil Blonsky is a gamma-transformed adversary of the Hulk known as the Abomination. His transformation, strength and appearance differ from Bruce Banner's Hulk, and his history includes military, scientific and personal consequences. Do not treat gamma-powered characters as interchangeable or assume Abomination shares Banner's transformations or psychology.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 174,
+      "insertion_order": 100,
+      "keys": [
+        "Abomination",
+        "Emil Blonsky",
+        "gamma monster"
+      ],
+      "name": "LORE | MAR.174 | Abomination: Emil Blonsky",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.175 | The Leader: Samuel Sterns",
+      "constant": false,
+      "content": "Samuel Sterns, known as the Leader, is a gamma-altered antagonist whose intelligence and planning distinguish him from physically focused gamma characters. His schemes have involved experimentation, manipulation and attempts to exploit gamma science. The scale and nature of his intelligence and current condition are story-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 175,
+      "insertion_order": 100,
+      "keys": [
+        "Leader",
+        "Samuel Sterns",
+        "gamma-enhanced intellect"
+      ],
+      "name": "LORE | MAR.175 | The Leader: Samuel Sterns",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.176 | Red Hulk and Gamma Variants",
+      "constant": false,
+      "content": "Red Hulk is a gamma-powered identity most prominently associated with Thaddeus 'Thunderbolt' Ross, though the broader Red Hulk designation can have period-specific complications. His powers and physical effects differ from Bruce Banner's Hulk. Do not equate every red gamma being with Ross or assume their motivations and abilities are identical.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 176,
+      "insertion_order": 100,
+      "keys": [
+        "Red Hulk",
+        "Thunderbolt Ross",
+        "gamma variants"
+      ],
+      "name": "LORE | MAR.176 | Red Hulk and Gamma Variants",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.177 | Venom: Eddie Brock and the Symbiote",
+      "constant": false,
+      "content": "Venom is a symbiote identity most strongly associated with Eddie Brock, but the symbiote has bonded with other hosts and has an independent history. Its abilities, vulnerabilities, memories and relationship with a host differ across periods. Venom's role has ranged from adversary to antihero and ally. Do not assume the current Venom is always Eddie or that the symbiote has one fixed moral outlook.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 177,
+      "insertion_order": 100,
+      "keys": [
+        "Venom",
+        "Eddie Brock",
+        "Venom symbiote",
+        "Lethal Protector"
+      ],
+      "name": "LORE | MAR.177 | Venom: Eddie Brock and the Symbiote",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.178 | Carnage: Cletus Kasady",
+      "constant": false,
+      "content": "Carnage is a violent symbiote identity most famously bonded to Cletus Kasady. The relationship, powers and consciousness of the symbiote and host have changed through major events. Carnage is distinct from Venom in origin and typical behaviour. Do not attribute one host's actions or memories to every Carnage incarnation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 178,
+      "insertion_order": 100,
+      "keys": [
+        "Carnage",
+        "Cletus Kasady",
+        "Carnage symbiote"
+      ],
+      "name": "LORE | MAR.178 | Carnage: Cletus Kasady",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.179 | Black Cat: Felicia Hardy",
+      "constant": false,
+      "content": "Felicia Hardy is a skilled burglar and sometimes ally or adversary of Spider-Man. Her Black Cat identity combines agility, stealth, equipment and, in some periods, probability-related powers. Her relationship with Peter Parker and her moral alignment have changed. Do not assume she is always a villain, ally, romantic partner or member of a particular team.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 179,
+      "insertion_order": 100,
+      "keys": [
+        "Black Cat",
+        "Felicia Hardy",
+        "Felicia",
+        "Spider-Man ally"
+      ],
+      "name": "LORE | MAR.179 | Black Cat: Felicia Hardy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.180 | Silver Sable and the Wild Pack",
+      "constant": false,
+      "content": "Silver Sable is a mercenary leader and head of the Wild Pack, associated with the fictional nation of Symkaria and international security work. Her relationships with Spider-Man and other heroes have included both conflict and cooperation. Her government role, team strength, contracts and national circumstances depend on the period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 180,
+      "insertion_order": 100,
+      "keys": [
+        "Silver Sable",
+        "Silver Sablinova",
+        "Wild Pack",
+        "Symkaria"
+      ],
+      "name": "LORE | MAR.180 | Silver Sable and the Wild Pack",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.181 | Vulture: Adrian Toomes",
+      "constant": false,
+      "content": "Adrian Toomes is a recurring Spider-Man adversary whose Vulture identity uses technology that enables flight and aerial combat. Several people have used the Vulture identity, and their equipment and histories differ. Do not assume every Vulture encounter involves Toomes or that the harness grants biological flight.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 181,
+      "insertion_order": 100,
+      "keys": [
+        "Vulture",
+        "Adrian Toomes",
+        "flight harness"
+      ],
+      "name": "LORE | MAR.181 | Vulture: Adrian Toomes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.182 | Mysterio: Quentin Beck and Successors",
+      "constant": false,
+      "content": "Mysterio is an identity associated with elaborate illusions, stagecraft, robotics, chemical effects and psychological manipulation. Quentin Beck is its best-known bearer, but others have taken the name. Mysterio's apparent supernatural feats may be staged or technologically produced; establish evidence before deciding what is real.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 182,
+      "insertion_order": 100,
+      "keys": [
+        "Mysterio",
+        "Quentin Beck",
+        "illusion technology"
+      ],
+      "name": "LORE | MAR.182 | Mysterio: Quentin Beck and Successors",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.183 | Kraven the Hunter",
+      "constant": false,
+      "content": "Sergei Kravinoff is the best-known Kraven, a hunter whose obsession with proving superiority has made him a recurring Spider-Man adversary. Other Kraven family members have used the name. His combat skill, physical enhancement, rituals and personal motives must be tied to the specific bearer and period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 183,
+      "insertion_order": 100,
+      "keys": [
+        "Kraven",
+        "Sergei Kravinoff",
+        "Kraven the Hunter"
+      ],
+      "name": "LORE | MAR.183 | Kraven the Hunter",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.184 | The Lizard: Curt Connors",
+      "constant": false,
+      "content": "Dr. Curtis Connors is a scientist whose experiments with reptilian regeneration transformed him into the Lizard. His relationship with the transformation, his consciousness and his family life have varied. Do not treat the Lizard as always a mindless monster or assume Connors has no agency in every appearance.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 184,
+      "insertion_order": 100,
+      "keys": [
+        "Lizard",
+        "Curt Connors",
+        "Dr Curt Connors"
+      ],
+      "name": "LORE | MAR.184 | The Lizard: Curt Connors",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.185 | Electro: Max Dillon and Other Bearers",
+      "constant": false,
+      "content": "Electro is an identity associated with electrical manipulation and Spider-Man's enemies. Max Dillon is the best-known bearer, but others and altered power states have appeared. The capabilities, control, vulnerabilities and motives of an Electro encounter must match the individual and period. Electrical manipulation is not unlimited control over every electronic system.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 185,
+      "insertion_order": 100,
+      "keys": [
+        "Electro",
+        "Max Dillon",
+        "electrical powers"
+      ],
+      "name": "LORE | MAR.185 | Electro: Max Dillon and Other Bearers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.186 | Rhino: Aleksei Sytsevich",
+      "constant": false,
+      "content": "Aleksei Sytsevich is the best-known Rhino, a physically formidable Spider-Man adversary associated with a powerful armoured suit and enhancement. The Rhino identity has had other bearers and versions. Do not assume the armour, strength or intelligence of every Rhino is identical; identify the person and equipment in the scene.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 186,
+      "insertion_order": 100,
+      "keys": [
+        "Rhino",
+        "Aleksei Sytsevich",
+        "Rhino armour"
+      ],
+      "name": "LORE | MAR.186 | Rhino: Aleksei Sytsevich",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.187 | Scorpion: Mac Gargan and Other Bearers",
+      "constant": false,
+      "content": "Scorpion is an identity associated with a scorpion-themed suit and enhanced physical capabilities. Mac Gargan is a major bearer and has also been connected to the Venom symbiote in particular periods. Other characters have used the name. Keep the current bearer, equipment and symbiote history distinct.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 187,
+      "insertion_order": 100,
+      "keys": [
+        "Scorpion",
+        "Mac Gargan",
+        "Scorpion suit"
+      ],
+      "name": "LORE | MAR.187 | Scorpion: Mac Gargan and Other Bearers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.188 | Sandman: Flint Marko",
+      "constant": false,
+      "content": "Flint Marko, also known as William Baker and Sandman, can transform and control his body as sand. His abilities create unusual defensive and physical options, but his control, cohesion, vulnerability and relationship with water or other conditions depend on the story. He has been portrayed as both adversary and reformed ally.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 188,
+      "insertion_order": 100,
+      "keys": [
+        "Sandman",
+        "Flint Marko",
+        "William Baker",
+        "living sand"
+      ],
+      "name": "LORE | MAR.188 | Sandman: Flint Marko",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.189 | Falcon and the Captain America Legacy",
+      "constant": false,
+      "content": "Sam Wilson is a hero known as Falcon and has also carried the Captain America mantle. His flight equipment, aerial training, relationship with birds and leadership experience are distinct from Steve Rogers' Super-Soldier enhancement. Other characters have used the Falcon identity. Track which mantle and person are active rather than merging their histories.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 189,
+      "insertion_order": 100,
+      "keys": [
+        "Falcon",
+        "Sam Wilson",
+        "Joaquin Torres",
+        "Captain America Sam Wilson"
+      ],
+      "name": "LORE | MAR.189 | Falcon and the Captain America Legacy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.190 | Winter Soldier: James Buchanan Barnes",
+      "constant": false,
+      "content": "James Buchanan 'Bucky' Barnes is a former wartime partner of Steve Rogers whose later history includes capture, exploitation and use as the Winter Soldier. His identity, memories, prosthetic arm, affiliations and role in Captain America stories have changed. Do not assume he is always operating under the Winter Soldier identity or that every character knows his past.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 190,
+      "insertion_order": 100,
+      "keys": [
+        "Winter Soldier",
+        "Bucky Barnes",
+        "James Buchanan Barnes"
+      ],
+      "name": "LORE | MAR.190 | Winter Soldier: James Buchanan Barnes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.191 | War Machine: James Rhodes",
+      "constant": false,
+      "content": "James Rhodes is a military officer and close associate of Tony Stark who has operated powered armour under identities including War Machine and Iron Patriot. His suit is distinct from Tony's Iron Man armour, and his military service and independent judgment shape his role. Do not treat him as simply a substitute Iron Man or assume his current equipment and affiliations match every era.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 191,
+      "insertion_order": 100,
+      "keys": [
+        "War Machine",
+        "James Rhodes",
+        "Rhodey",
+        "Iron Patriot"
+      ],
+      "name": "LORE | MAR.191 | War Machine: James Rhodes",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.192 | Quicksilver: Pietro Maximoff",
+      "constant": false,
+      "content": "Pietro Maximoff is a super-speed character associated with the Maximoff family and the Avengers. His origins and relationship to Magneto and Wanda have been retconned and revised in different periods. His speed, personality, affiliations and family knowledge must follow the selected continuity. Do not import MCU family or origin details into comics continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 192,
+      "insertion_order": 100,
+      "keys": [
+        "Quicksilver",
+        "Pietro Maximoff",
+        "super speed"
+      ],
+      "name": "LORE | MAR.192 | Quicksilver: Pietro Maximoff",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.193 | Alpha Flight",
+      "constant": false,
+      "content": "Alpha Flight is a Canadian superhero team historically associated with government-linked operations and characters such as Guardian, Vindicator, Sasquatch, Snowbird and others. Its roster, mandate and relationship to Department H have changed. Do not assume the team is always active or that every member has the same national or political authority.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 193,
+      "insertion_order": 100,
+      "keys": [
+        "Alpha Flight",
+        "Department H",
+        "Guardian",
+        "Vindicator"
+      ],
+      "name": "LORE | MAR.193 | Alpha Flight",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.194 | Excalibur",
+      "constant": false,
+      "content": "Excalibur is a team identity associated with Captain Britain, mutant heroes and mystical or Otherworld-related adventures. Membership and purpose have varied across comic eras. Do not reduce every Excalibur incarnation to the same roster or assume it is always operating from the same base. Its connection to Otherworld does not make all team members mystic experts.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 194,
+      "insertion_order": 100,
+      "keys": [
+        "Excalibur",
+        "Captain Britain team",
+        "Otherworld mutants"
+      ],
+      "name": "LORE | MAR.194 | Excalibur",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.195 | New Warriors",
+      "constant": false,
+      "content": "The New Warriors are a team of younger heroes whose membership and public history have changed substantially. Their stories have addressed responsibility, celebrity, media, youth, team conflict and the consequences of superhuman intervention. The roster is period-dependent; do not assume one classic lineup is current or that a new young hero is automatically invited.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 195,
+      "insertion_order": 100,
+      "keys": [
+        "New Warriors",
+        "Speedball",
+        "Night Thrasher",
+        "Nova New Warriors"
+      ],
+      "name": "LORE | MAR.195 | New Warriors",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.196 | The Raft",
+      "constant": false,
+      "content": "The Raft is a high-security prison facility associated with the detention of superpowered criminals. Its security, location, administration and operational status depend on the period and storyline. A prison record does not mean every inmate is held there or that escape is inevitable. Custody, access and jurisdiction must be established within the story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 196,
+      "insertion_order": 100,
+      "keys": [
+        "Raft",
+        "Ryker's Island",
+        "supervillain prison"
+      ],
+      "name": "LORE | MAR.196 | The Raft",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.197 | Project Rebirth and Super-Soldier Research",
+      "constant": false,
+      "content": "Project Rebirth is associated with the experiment that transformed Steve Rogers into Captain America. Later attempts to reproduce or weaponise super-soldier enhancement have had different goals and results. It should not be treated as one continuously active laboratory or a universally available formula. Track the responsible institution and scientific version.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 197,
+      "insertion_order": 100,
+      "keys": [
+        "Project Rebirth",
+        "Abraham Erskine",
+        "Super-Soldier programme"
+      ],
+      "name": "LORE | MAR.197 | Project Rebirth and Super-Soldier Research",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.198 | Extremis",
+      "constant": false,
+      "content": "Extremis is a biotechnology programme associated with attempts to rewrite or enhance human biology and with major Iron Man stories. It has been used in different ways and has consequences beyond simple armour upgrades. Do not treat Extremis as a safe or universally reproducible treatment; establish the version, developers, limits and period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 198,
+      "insertion_order": 100,
+      "keys": [
+        "Extremis",
+        "Extremis virus",
+        "Maya Hansen"
+      ],
+      "name": "LORE | MAR.198 | Extremis",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.199 | Darkforce and Lightforce",
+      "constant": false,
+      "content": "Darkforce and Lightforce are unusual energy sources or dimensions associated with different powered characters and stories. Their properties, relationship and users vary. Do not assume every shadow-based ability draws from Darkforce or that Lightforce is a universal opposite with fixed rules. An individual's connection to these forces must be established from their history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 199,
+      "insertion_order": 100,
+      "keys": [
+        "Darkforce",
+        "Lightforce",
+        "Dark Dimension energy"
+      ],
+      "name": "LORE | MAR.199 | Darkforce and Lightforce",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.200 | Eye of Agamotto",
+      "constant": false,
+      "content": "The Eye of Agamotto is a major mystical artefact associated with Doctor Strange and the Vishanti. Its abilities and form have varied across stories. It is not an all-purpose truth detector or universal time machine. Its current bearer, enchantments, limits and access rules must follow the chosen period and specific artefact version.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 200,
+      "insertion_order": 100,
+      "keys": [
+        "Eye of Agamotto",
+        "Agamotto",
+        "Doctor Strange amulet"
+      ],
+      "name": "LORE | MAR.200 | Eye of Agamotto",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.201 | Cloak of Levitation",
+      "constant": false,
+      "content": "The Cloak of Levitation is a mystical garment associated with Doctor Strange and independent movement. It can act with a degree of autonomy in some stories. It is a specific artefact, not a generic sorcerer's accessory, and its abilities and loyalty depend on its history. Possession does not grant mastery of the mystic arts.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 201,
+      "insertion_order": 100,
+      "keys": [
+        "Cloak of Levitation",
+        "Doctor Strange cloak",
+        "mystic artefact"
+      ],
+      "name": "LORE | MAR.201 | Cloak of Levitation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.202 | All-Black the Necrosword",
+      "constant": false,
+      "content": "All-Black the Necrosword is a powerful symbiote-linked weapon associated with Knull and Gorr the God Butcher. Its history connects cosmic darkness, symbiote mythology and god-killing. It is distinct from ordinary blades and from other symbiote tools. Its powers and presence are event-specific; do not assume it is available or active in every campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 202,
+      "insertion_order": 100,
+      "keys": [
+        "All-Black",
+        "Necrosword",
+        "Knull",
+        "Gorr"
+      ],
+      "name": "LORE | MAR.202 | All-Black the Necrosword",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.203 | The Odinforce and Asgardian Power",
+      "constant": false,
+      "content": "The Odinforce is a vast source of power associated with Odin and Asgardian rulership, with related names and transfers appearing across stories. It is not simply Thor's ordinary strength or a generic Asgardian energy pool. Its current bearer, limits, history and relation to other Asgardian powers depend on the period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 203,
+      "insertion_order": 100,
+      "keys": [
+        "Odinforce",
+        "Thorforce",
+        "Asgardian power"
+      ],
+      "name": "LORE | MAR.203 | The Odinforce and Asgardian Power",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.204 | Avengers vs. X-Men",
+      "constant": false,
+      "content": "Avengers vs. X-Men is a major event involving the return of the Phoenix Force and a conflict between Avengers and X-Men over how to respond. Its aftermath affects relationships, leadership, mutant politics and the Phoenix narrative. It is not a permanent state of hostility between all Avengers and mutants. Keep the event and its consequences within the campaign chronology.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 204,
+      "insertion_order": 100,
+      "keys": [
+        "Avengers vs X-Men",
+        "AvX",
+        "Phoenix Five"
+      ],
+      "name": "LORE | MAR.204 | Avengers vs. X-Men",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.205 | Onslaught",
+      "constant": false,
+      "content": "Onslaught is a major psychic entity arising from a story involving Professor X and Magneto, with consequences for the Avengers, Fantastic Four and mutant communities. It represents a specific event and manifestation, not an ordinary alternate identity of either man. Do not assume it exists in every period or that characters know its origin before the relevant revelations.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 205,
+      "insertion_order": 100,
+      "keys": [
+        "Onslaught",
+        "Professor X Magneto fusion",
+        "Onslaught event"
+      ],
+      "name": "LORE | MAR.205 | Onslaught",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.206 | Secret Empire",
+      "constant": false,
+      "content": "Secret Empire is a specific comics event involving a major HYDRA-related political crisis and a controversial Captain America storyline. The event's revelations, altered history and aftermath must be scoped carefully to the publication period. Do not assume the premise is a timeless truth about Steve Rogers or that every campaign includes this altered history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 206,
+      "insertion_order": 100,
+      "keys": [
+        "Secret Empire",
+        "Hydra Captain America",
+        "Hail Hydra event"
+      ],
+      "name": "LORE | MAR.206 | Secret Empire",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.207 | Siege",
+      "constant": false,
+      "content": "Siege is a major event that culminates in an assault on Asgard during the Dark Reign period and has political and team consequences. It is distinct from other attacks on Asgard. The event should be treated as historical context only when the campaign date places it in the past or present; do not import its aftermath into an earlier story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 207,
+      "insertion_order": 100,
+      "keys": [
+        "Siege",
+        "Asgard siege",
+        "Dark Reign aftermath"
+      ],
+      "name": "LORE | MAR.207 | Siege",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "LORE | MAR.208 | Messiah Complex and the Mutant Birth Crisis",
+      "constant": false,
+      "content": "Messiah Complex is an X-Men event involving the first mutant birth after the Decimation and a struggle over the child Hope Summers. It has major consequences for Cable, the X-Men and mutant factions. This is a period-specific event. Do not assume Hope has been born or that the later conflict and alliances have occurred in earlier campaigns.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "Marvel.Universal Lorebook"
+      },
+      "id": 208,
+      "insertion_order": 100,
+      "keys": [
+        "Messiah Complex",
+        "Hope Summers",
+        "mutant birth crisis"
+      ],
+      "name": "LORE | MAR.208 | Messiah Complex and the Mutant Birth Crisis",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
     }
   ]
 }

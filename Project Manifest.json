@@ -466,8 +466,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 81233,
-      "git_blob_sha": "6debcd2b6774972192e05fcdd9bd09e9b7d8aa24"
+      "size_bytes": 82063,
+      "git_blob_sha": "3b6f77cadfa4dfd3149b8e8fbb55a445f85de80b"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -791,8 +791,8 @@
     },
     {
       "path": "Bots/Marvel/Deployment Lorebooks/Marvel.Universal Lorebook.json",
-      "size_bytes": 184491,
-      "git_blob_sha": "d0ac7405e789f524ba419937966b71a4d2ea1405"
+      "size_bytes": 234762,
+      "git_blob_sha": "bfc8ff752e2a09a476c614b3f452ae9e0fdcdd41"
     }
   ],
   "qa_policy": {
@@ -2221,9 +2221,9 @@
     "continuity_policy": "Comics-first. Default to mainstream Earth-616 only when the user has not selected another continuity. Keep Ultimate, MCU, animation, game and other alternate continuities separate.",
     "universal_lorebook": {
       "path": "Bots/Marvel/Deployment Lorebooks/Marvel.Universal Lorebook.json",
-      "entries": 156,
-      "status": "Model 1 expanded reference; further coverage and source audit required before final card deployment",
-      "size_bytes": 184491
+      "entries": 208,
+      "status": "Model 1 expanded reference; further canon/source audit required before final Story/RPG card deployment",
+      "size_bytes": 234762
     },
     "source_references": [
       {
@@ -2341,6 +2341,38 @@
       {
         "title": "Marvel — Shang-Chi",
         "url": "https://www.marvel.com/characters/shang-chi"
+      },
+      {
+        "title": "Marvel — Black Bolt",
+        "url": "https://www.marvel.com/characters/black-bolt"
+      },
+      {
+        "title": "Marvel — Medusa",
+        "url": "https://www.marvel.com/characters/medusa"
+      },
+      {
+        "title": "Marvel — Taskmaster",
+        "url": "https://www.marvel.com/characters/taskmaster"
+      },
+      {
+        "title": "Marvel — Venom",
+        "url": "https://www.marvel.com/characters/venom-eddie-brock"
+      },
+      {
+        "title": "Marvel — Carnage",
+        "url": "https://www.marvel.com/characters/carnage-cletus-kasady"
+      },
+      {
+        "title": "Marvel — Baron Zemo",
+        "url": "https://www.marvel.com/characters/baron-zemo"
+      },
+      {
+        "title": "Marvel — Hercules",
+        "url": "https://www.marvel.com/characters/hercules"
+      },
+      {
+        "title": "Marvel — Quicksilver",
+        "url": "https://www.marvel.com/characters/quicksilver-pietro-maximoff"
       }
     ],
     "pending": [
@@ -2352,7 +2384,7 @@
       "Create one shared Marvel franchise CSS theme and mirror it in Echo-s-GoonPAI-Chat-Themes.",
       "Update static QA, manifests, checksums and release notes when the complete source/card set is ready."
     ],
-    "static_validation": "Static authoring checks pass for 156 sequential unique IDs, unique names, non-empty trigger keys and consistent entry structure. Final release QA registration remains pending."
+    "static_validation": "Static authoring checks pass for 208 sequential unique IDs, unique names, non-empty trigger keys and consistent entry structure. Final release QA registration remains pending."
   },
   "new_franchise_queue": [
     "Marvel",
