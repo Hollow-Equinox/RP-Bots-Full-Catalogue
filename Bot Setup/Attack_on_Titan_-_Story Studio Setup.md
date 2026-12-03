@@ -38,7 +38,7 @@ Creator's Notes typography: Georgia, serif; preserve the full styled HTML.
 
 **Franchise stylesheet:** Deferred until the final chat-theme phase. Do not add a placeholder or duplicate stylesheet now.
 
-## Lorebook summary (`char_book_summary`, maximum 600 characters)
+**Lorebook summary** (`char_book_summary`, maximum 600 characters)
 ```text
 Factual 88-entry Attack on Titan reference: completed manga default, distinct anime/AU boundaries, Walls, districts, military branches, Marley, Titan biology, the Nine Titans, Paths, locations, characters and chronology. Lorebook entries are narrator reference only; player identity, knowledge, rank, equipment and power ownership remain source-specific.
 ```
