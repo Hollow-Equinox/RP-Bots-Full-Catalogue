@@ -1,3 +1,15 @@
+# 3 December 2026 — AOT Universal Lorebook character coverage expansion (round 3)
+
+Expanded the AOT factual Universal Lorebook from 108 to 119 entries. Added dedicated references for Grisha Yeager, Carla Yeager, Dina Fritz, Faye Yeager, Eren Kruger, Frieda Reiss, Rod Reiss, Uri Reiss, Willy Tybur, Theo Magath and Tom Ksaver. This separates the Yeager and Reiss family histories, the Attack and Founding Titan succession, and the Marley/Tybur command and political actors from broader family and faction entries.
+
+Synchronized all 11 entries into the Story and RPG Character Card V2 portability snapshots. The AOT Universal and Story books now contain 119 entries; the RPG snapshot contains 267 entries (119 Universal + 148 RPG System). The RPG System remains unchanged. The new entries are individually keyed, enabled and source-marked. Titan inheritance and hidden identities remain timeline-gated to prevent later canon revelations leaking into earlier scenes.
+
+Research reference: [Kodansha's official Attack on Titan Character Encyclopedia](https://kodansha.us/book/attack-on-titan-character-encyclopedia/) and [Kodansha's official manga series listing](https://kodansha.us/series/attack-on-titan/).
+
+No theme or mirror created. No branch merge, live import, Studio configuration test or runtime-model test performed.
+
+---
+
 # 3 December 2026 — AOT Universal Lorebook character coverage expansion (round 2)
 
 Expanded the AOT factual Universal Lorebook from 98 to 108 entries. Added dedicated character references for Hannes, Mike Zacharias, Moblit Berner, Nile Dok, Marlo Freudenberg, Hitch Dreyse, Niccolo, Colt Grice, Marcel Galliard and Lara Tybur. This supplements the first character pass and gives supporting officers, squad members and additional Marleyan/Warrior figures their own knowledge, duties and timeline boundaries.
