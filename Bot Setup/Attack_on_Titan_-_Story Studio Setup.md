@@ -14,6 +14,7 @@ An open-ended Attack on Titan story. Choose your character, your era and your pl
 
 ## Bot-level tags
 Add these selectable tags in this order. Story leaves the final two RPG-only slots unused.
+**Tags**
 ```text
 action
 adventure
@@ -29,7 +30,7 @@ roleplay
 
 ## Look controls
 Frame: Plain  
-Name font (`style_title`): Serif  
+**Name font** (`style_title`): Serif  
 Name colour (`style_title_color`): `#F8E8DF`  
 Accent (`style_accent`): `#B88979`  
 Accent 2 (`style_accent2`): `#79515A`  
@@ -43,10 +44,16 @@ Factual 88-entry Attack on Titan reference: completed manga default, distinct an
 ```
 Length: 358 / 600 characters.
 
-Attach only `Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json` (88 entries). Do not attach the RPG System Lorebook to Story. When the source Universal book is attached, do not also load the embedded Character Book copy.
+Attach only this source Lorebook:
+- `Bots/Attack on Titan/Deployment Lorebooks/AOT.Universal Lorebook.json` — 88 entries.
+
+Do not attach the RPG System Lorebook to Story. When the source Universal book is attached, do not also load the embedded Character Book copy.
 
 ## Trackers
-Character Sheet: OFF  
+**Character Sheet**
+```text
+OFF
+```  
 Bonds: ON  
 Scene / World: ON  
 People / Cast: ON  
@@ -59,7 +66,7 @@ Model 2: GLM 5.3 (Zhipu) — `fta/zai/glm-5.3`
 Recommendations only; no runtime test is claimed.
 
 ## Theme song
-SoundCloud only. Leave blank until a suitable track and actual SoundCloud page have been verified. Do not substitute Spotify, Apple Music or YouTube.
+SoundCloud only. Leave blank until a suitable SoundCloud track has been verified and its actual page can be linked. Do not substitute Spotify, Apple Music, YouTube or another service.
 
 ## Reader-supplied API-key permission
 Allow readers to use their own API key: ON. This is a Studio/account permission, not a V2 field. Never store API keys in the repository.
@@ -70,4 +77,4 @@ Leave blank until separately approved artwork is selected.
 ## Character Card V2 / Studio separation
 The import JSON must omit `data.tags`, `data.character_book.description` and `data.extensions.goonpai`. Enter tagline, tags, summary, Look, trackers, privacy, model choices, theme song and API-key permission manually.
 
-Static package QA excludes live imports, Studio configuration, account permissions and runtime-model tests.
+Never claim that a Studio-only setting has been applied unless you have verified it in Studio. Static package QA excludes live imports, Studio configuration, account permissions and runtime-model tests.
