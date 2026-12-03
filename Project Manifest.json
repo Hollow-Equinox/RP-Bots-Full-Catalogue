@@ -357,18 +357,18 @@
   "files": [
     {
       "path": "Bot Setup/Attack_on_Titan_-_RPG Studio Setup.md",
-      "size_bytes": 3092,
-      "git_blob_sha": "611177ec4377f5506ea4d4b23afdeaebcedc55c9"
+      "size_bytes": 3249,
+      "git_blob_sha": "caa549d95d2da6b85f74deeb45a3f8dddb22169e"
     },
     {
       "path": "Bot Setup/Attack_on_Titan_-_Story Studio Setup.md",
-      "size_bytes": 2942,
-      "git_blob_sha": "ceebca53ecc8aa3ef07afd8d76e0790bddf64858"
+      "size_bytes": 3126,
+      "git_blob_sha": "5e80e0c1a6f34105ba231be7b3b30c65e7659839"
     },
     {
       "path": "Bot Setup/Creator Notes/Attack on Titan RPG.html",
-      "size_bytes": 12534,
-      "git_blob_sha": "5512c402fee58bcfd58a8471a2d78841bdf0e496"
+      "size_bytes": 12533,
+      "git_blob_sha": "57e5a0cb2b70c153d487dbf5928ee3424d6c3866"
     },
     {
       "path": "Bot Setup/Creator Notes/Creator_Notes_QA.json",
@@ -587,8 +587,8 @@
     },
     {
       "path": "Bots/Attack on Titan/Full bot .json exports/Attack on Titan — Story.json",
-      "size_bytes": 151511,
-      "git_blob_sha": "6d498633815e5785da401fd8b93946b673f4c279"
+      "size_bytes": 151481,
+      "git_blob_sha": "820d83c61dd6d337d3675435399891dd01158101"
     },
     {
       "path": "Bots/Dandy's World/DW.Dandys World Story Lorebook.json",
@@ -977,13 +977,13 @@
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 18254,
-      "git_blob_sha": "83d21063aae6ef7de135bf605cdef227132f3f47"
+      "size_bytes": 18611,
+      "git_blob_sha": "f5f69a12211bd4fca4097ab99621673361431a68"
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 97659,
-      "git_blob_sha": "3c58198f9c41b7f0698d4f304016d5af0321386e"
+      "size_bytes": 97830,
+      "git_blob_sha": "834761327b41c448a4df8b5cca62ef037868e828"
     }
   ],
   "qa_policy": {
