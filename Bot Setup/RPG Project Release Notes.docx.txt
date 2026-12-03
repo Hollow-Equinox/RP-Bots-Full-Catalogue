@@ -1,3 +1,19 @@
+# 3 December 2026 — Marvel and Dragon Ball character coverage expansion (round 2)
+
+Expanded the Marvel factual Universal Lorebook from 87 to 97 entries. Added dedicated entries for Cyclops, Jean Grey/Phoenix, Storm, Professor X, Nightcrawler, Rogue, Gambit, Green Goblin, Doctor Octopus and Kingpin. These entries distinguish Jean Grey from the Phoenix Force, preserve the period-specific status of X-Men leaders and relationships, distinguish mantle holders, and keep technological equipment separate from innate powers.
+
+Expanded the Dragon Ball factual Universal Lorebook from 111 to 121 entries. Added dedicated entries for Raditz, Frieza, Cell, Android 16, Great Demon King Piccolo, Goku Black, Zamasu, Gotenks, Kefla and Champa. The new references distinguish Goku Black from Goku, timeline-specific Zamasu variants, Gotenks' Metamoran fusion from Kefla's Potara fusion, Android 16's fully synthetic design from Androids 17/18, and Cell from Cell Max.
+
+Synchronized the new entries into the Story and RPG Character Card V2 portability snapshots. Marvel Story now embeds 97 Universal entries and Marvel RPG carries 245 entries (97 Universal + 148 RPG System). Dragon Ball Story now embeds 121 Universal entries and Dragon Ball RPG carries 269 entries (121 Universal + 148 RPG System). Both RPG System Lorebooks remain unchanged at 148 entries. The Universal entries remain enabled and preserve their existing source markers. Character cards, Universal source books, the manifest, Static QA snapshot and checksum sidecar were updated together.
+
+Research references:
+- Marvel: [X-Men members and history](https://www.marvel.com/teams-and-groups/x-men/in-comics), [Cyclops](https://www.marvel.com/characters/cyclops-scott-summers), [Jean Grey/Phoenix](https://www.marvel.com/characters/phoenix-jean-grey), [Storm](https://www.marvel.com/characters/storm/in-comics), [Rogue](https://www.marvel.com/characters/rogue/in-comics), [Gambit](https://www.marvel.com/characters/gambit), [Green Goblin](https://share.marvel.com/comics/discover/984/green-goblin), [Doctor Octopus](https://www.marvel.com/characters/doctor-octopus-otto-octavius/in-comics), [Kingpin](https://www.marvel.com/characters/kingpin/).
+- Dragon Ball: [Raditz](https://en.dragon-ball-official.com/news/01_504.html), [Frieza](https://en.dragon-ball-official.com/news/01_576.html), [Mecha Frieza](https://en.dragon-ball-official.com/news/01_3077.html), [Android 16 and Cell laboratory profile](https://en.dragon-ball-official.com/news/01_531.html), [Cell](https://en.dragon-ball-official.com/news/01_158.html), [Perfect Cell techniques](https://en.dragon-ball-official.com/news/01_1258.html), [Great Demon King Piccolo](https://en.dragon-ball-official.com/news/01_4410.html), [Goku Black](https://en.dragon-ball-official.com/news/01_4339.html), [Gotenks](https://en.dragon-ball-official.com/news/01_4354.html), [Kefla](https://en.dragon-ball-official.com/news/01_4331.html), [Champa and Universe 6 tournament](https://en.dragon-ball-official.com/news/01_900.html), [Zamasu/Goku Black story boundary](https://en.dragon-ball-official.com/news/01_900.html).
+
+Static source review only. No live GoonPAI import, Studio configuration check or runtime-model playtest was performed. Chat-theme mirroring remains deferred until the final theme phase.
+
+---
+
 # 3 December 2026 — Marvel and Dragon Ball Universal Lorebook coverage expansion
 
 Expanded the Marvel factual Universal Lorebook from 77 to 87 entries. Added distinct reference entries for Black Widow, Hawkeye and Kate Bishop, Vision, Ant-Man mantle holders, Wasp mantle holders, the Guardians of the Galaxy, Thanos, Loki, Deadpool and the Punisher. The entries distinguish mantle holders and continuity variants, preserve Earth-616 as the default comics reference, and keep MCU/game/animation versions separate unless the campaign selects them.
