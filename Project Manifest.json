@@ -417,8 +417,8 @@
     },
     {
       "path": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
-      "size_bytes": 5213,
-      "git_blob_sha": "8a11784d9b06e8e6c7ef8c73c8054ee06f9a95fa"
+      "size_bytes": 5215,
+      "git_blob_sha": "62c1eedac083609ecbe272ab2629b5395e6bca73"
     },
     {
       "path": "Bot Setup/Harry_Potter_1991_-_RPG Studio Setup.md",
@@ -902,18 +902,18 @@
     },
     {
       "path": "QA Tools/README.md",
-      "size_bytes": 4268,
-      "git_blob_sha": "3bc91be64a8156a8b09f22b63afc272d63870fbd"
+      "size_bytes": 4270,
+      "git_blob_sha": "194c1902b4fc01fe7699d54a9c67e6fa67ce3706"
     },
     {
       "path": "QA Tools/run release qa.py",
-      "size_bytes": 88495,
-      "git_blob_sha": "6f74427e479a6c39dc918c8e47251ff8a2090e15"
+      "size_bytes": 88652,
+      "git_blob_sha": "a69a567d8b6f1ef81f797cdcb7de3772f3ec09f8"
     },
     {
       "path": "QA Tools/Static_QA.json",
-      "size_bytes": 13120,
-      "git_blob_sha": "39ea9a0d6bc0d19184bcf8abe147be14cbb5c115"
+      "size_bytes": 13786,
+      "git_blob_sha": "e60542486633a9f2a84c8ebb9c0d17b77274c882"
     }
   ],
   "qa_policy": {
@@ -1242,7 +1242,7 @@
     "limit_characters": 28000,
     "effective_reading_window_characters": 28000,
     "field": "data.system_prompt",
-    "scope": "All fifteen deployed Character Card V2 exports in the main catalogue; static source validation only, not live Studio/runtime verification.",
+    "scope": "All seventeen deployed Character Card V2 exports in this catalogue candidate branch; static source validation only, not live Studio/runtime verification.",
     "bots": [
       {
         "name": "Genshin Impact — RPG",
@@ -1485,11 +1485,11 @@
           "Marvel — RPG"
         ],
         "css_path": "Bots/Marvel/Chat Theme/MAR.Chat Theme.css",
-        "mirrored_theme_repo_path": "Marvel/MAR.Chat Theme.css",
         "palette": "Dark ink and charcoal blue with warm blush accents; pale rose light palette.",
         "background_images_packaged": [],
         "heading_text_token": "color-accent",
-        "contrast_check": "Direct calculations show normal text contrast above 4.5:1 and large-heading contrast above 3:1 in both modes."
+        "contrast_check": "Direct calculations show normal text contrast above 4.5:1 and large-heading contrast above 3:1 in both modes.",
+        "mirror_status": "Catalogue candidate CSS only; synchronisation to Echo's GoonPAI Chat Themes is deferred until the final chat-theme phase."
       },
       "dragon_ball": {
         "franchise": "Dragon Ball",
@@ -1498,10 +1498,10 @@
           "Dragon Ball — RPG"
         ],
         "css_path": "Bots/Dragon Ball/Chat Theme/DB.Chat Theme.css",
-        "mirrored_theme_repo_path": "Dragon Ball/DB.Chat Theme.css",
         "palette": "Dark ink and deep blue with warm Dragon Ball orange/gold accents; light parchment and pale gold.",
         "background_images_packaged": [],
-        "heading_text_token": "color-accent"
+        "heading_text_token": "color-accent",
+        "mirror_status": "Catalogue candidate CSS only; synchronisation to Echo's GoonPAI Chat Themes is deferred until the final chat-theme phase."
       }
     },
     "image_policy_note": "No background image binaries are packaged in the public theme repositories because redistribution permission was not established. Source-only candidates and credits remain in this manifest; CSS themes remain complete without image assets."
@@ -2147,9 +2147,9 @@
       "Bot Setup/RPG Project Release Notes.docx.txt"
     ],
     "binary_docx_files_updated": false,
-    "note": "As of 2 December 2026, the four .docx.txt companions, release notes, Creator's Notes QA record, Static_QA snapshot and QA README are synchronized for the 15-card catalogue. Six shared dark/light franchise CSS themes are mirrored in the main catalogue and Echo theme repository; all fifteen Studio packs point to the correct shared theme; eight RPG Creator's Notes HTML/card pairs are exact matches. WWM's four source files remain synchronized across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build remains unclassified. The HP non-hybrid 1991 configuration retains its ten-file zero-reference isolation record. Four older binary DOCX copies remain behind current .docx.txt companions.",
+    "note": "As of 3 December 2026, the four .docx.txt companions, release notes, Creator's Notes QA record, Static_QA snapshot and QA README are synchronized for the 17-card catalogue candidate (eight Story, nine RPG). All seventeen Studio packs point to their corresponding shared theme, and nine RPG Creator's Notes HTML/card pairs are exact matches. Seven franchise CSS themes are present in the catalogue candidate; the five established themes remain byte-identical in the main catalogue and Echo theme repository, while Marvel and Dragon Ball CSS are staged for the final chat-theme phase and are not yet mirrored. WWM's four source files remain synchronized across its main and dedicated repositories. Dandy's World remains source-only at 157 factual Story entries and 146 RPG System entries; the 1 December Roblox build remains unclassified. The HP non-hybrid 1991 configuration retains its ten-file zero-reference isolation record. Four older binary DOCX copies remain behind current .docx.txt companions.",
     "remaining": "Four older binary DOCX copies remain behind current .docx.txt companions. Live imports, Studio configurations and runtime-model tests remain outside source-only QA.",
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-03"
   },
   "files_inventory_excludes": [
     "Project Manifest.json",
