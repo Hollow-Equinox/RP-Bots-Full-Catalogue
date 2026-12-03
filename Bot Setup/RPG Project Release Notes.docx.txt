@@ -431,3 +431,12 @@ The six Harry Potter copy packs now provide a distinct Lorebook summary for both
 Corrected MHA Studio copy-pack counts to the current 275-entry Universal Lorebook and 447-entry combined RPG loadout. Corrected SoundCloud artist/uploader attribution fields, removed unresolved placeholders, and selected a directly verified official Hogwarts Legacy SoundCloud track for the 1890 Story bot. SoundCloud availability can still change and is not platform-tested.
 Expanded static QA to validate all twelve bot-specific Studio packs, exact tag order, tagline values, Lorebook summary limits, standalone HP summary alternatives, SoundCloud-only theme-song URLs, intended reader API-key permission wording, and the absence of all three Studio-only payloads from every V2 export. The QA remains a static file/content/package process; no live GoonPAI import, Studio configuration, account permission or runtime-model testing is part of release acceptance. Final validation of the extracted release archive passed 30,805 static checks with zero failures.
 Private project documentation  •  Keep version data in manifests
+
+
+3 December 2026 — Marvel / Dragon Ball opening and source-QA repair
+
+- Corrected the candidate inventory to 17 Character Card V2 exports (eight Story, nine RPG), 17 Studio setup packs and nine synchronized RPG Creator's Notes HTML/card pairs.
+- Corrected Lorebook prefix validation for GI, JJK, MAR and DB source books, and exempted the five intentionally blank SoundCloud fields from URL-required checks while retaining SoundCloud-only policy.
+- Repaired Marvel and Dragon Ball primary/alternate opening endings so all ten openings per card return control to the player with an answerable question. RPG questions appear before the required status footer.
+- Replaced the duplicate Dragon Ball Story tournament alternate with a distinct martial-arts-school opening. Removed repeated Dragon Ball generic closing paragraphs from openings and examples, and added explicit player-facing endings.
+- Updated source QA to enforce opening/example endings and duplicate-boilerplate checks. These are source-level checks only; no live imports, Studio configuration checks or runtime playtests were performed.
