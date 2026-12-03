@@ -331,6 +331,8 @@ expected_setup_bots=[
     ('Marvel_RPG','Marvel — RPG',True),
     ('Dragon_Ball_Story','Dragon Ball — Story',False),
     ('Dragon_Ball_RPG','Dragon Ball — RPG',True),
+    ('Attack_on_Titan_Story','Attack on Titan — Story',False),
+    ('Attack_on_Titan_RPG','Attack on Titan — RPG',True),
 ]
 check(len(setup_packs)==19, 'Manifest lists all nineteen bot-specific Studio setup packs', str(len(setup_packs)))
 index_rel=manifest_data.get('studio_setup_pack_index','Bot Setup/GoonPAI Studio Setup Packs - Index.md')
@@ -381,7 +383,7 @@ for key, expected_name, is_rpg in expected_setup_bots:
     check('Georgia, serif' in pack and '**Name font**' in pack and 'Serif' in pack, f'{expected_name} preserves Creator Notes and Serif Look guidance')
     check('Private' in pack and 'OFF' in pack and 'Show Lorebook entries publicly' in pack, f'{expected_name} records privacy controls')
     check('fta/kimi/k3' in pack and 'fta/zai/glm-5.3' in pack, f'{expected_name} includes both runtime model identifiers')
-    if key in {'WWM_RPG','Marvel_Story','Marvel_RPG','Dragon_Ball_Story','Dragon_Ball_RPG'}:
+    if key in {'WWM_RPG','Marvel_Story','Marvel_RPG','Dragon_Ball_Story','Dragon_Ball_RPG','Attack_on_Titan_Story','Attack_on_Titan_RPG'}:
         check(bool(re.search(r'\*\*Theme song\*\*.*?SoundCloud only',pack,re.S)) and ('leave blank until a suitable SoundCloud track has been verified' in pack or 'unassigned until a real SoundCloud track is confirmed' in pack), f'{expected_name} keeps an unverified SoundCloud theme unassigned')
         check('Do not substitute Spotify, Apple Music, YouTube' in pack, f'{expected_name} does not substitute non-SoundCloud music services')
     else:
