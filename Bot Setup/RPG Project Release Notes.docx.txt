@@ -1,3 +1,12 @@
+# 2026-12-03 — Marvel RPG System Lorebook foundation
+
+Created `Bots/Marvel/Deployment Lorebooks/Marvel.RPG System Lorebook.json` as a 166-entry executable mechanics collection. It preserves the complete 141-entry Generic RPG System framework and adds 25 Marvel-specific modules covering power-source taxonomy; mutant and non-mutant powers; technology; gamma; mysticism and source-bound resources; cosmic sources; symbiotes; psychic abilities; resource separation; movement; regeneration; power copying/suppression; equipment; team operations; civilian safety; law, identity, chronology and character-sheet boundaries.
+
+Critical adaptation: Marvel has no universal Mana pool. Non-mystical characters default to Mana 0/0 (Not Applicable); mystic resources are created only where the character's actual source and campaign define them. Mutant, gamma, technology, cosmic, alien, symbiote and other powers retain their own sources and limits. Generic Tier, Level, progression, combat and output formulas are preserved.
+
+The RPG deployment loadout is exactly two Lorebooks: Marvel RPG System Lorebook plus Marvel Universal Lorebook. Behaviour prompt, cards, Studio copy packs, theme and final static regression audit remain pending.
+
+Static authoring checks: inherited base 141; Marvel modules 25; total 166; unique names and IDs; all entries enabled with non-empty trigger keys.
 # 2026-12-03 — Marvel broad setting reference expansion
 
 Expanded Marvel.Universal Lorebook to 261 entries. New records add further named X-Men, mystical and cosmic characters, villains, mutant communities, teams and organisations, devices and artefacts, and continuity-specific event records including major Phoenix, mutant, symbiote and cosmic storylines. Shared names such as Inferno, Psylocke, Captain Britain, Marauders and Ultimate Universe are scoped to their particular history.
