@@ -1,3 +1,14 @@
+# 2026-12-05 — Marvel Story/RPG cards and Studio packs
+
+Completed the Marvel Model 1 Character Card V2 stage. Added `Marvel Universe — Story` and `Marvel Universe — RPG`, each with nine alternate greetings, Creator's Notes HTML and its complete bot-side prompt. Added separate user-side prompt copies and field-by-field manual Studio Setup Packs, and linked both packs in the catalogue index.
+
+Story card portability book: 261 Marvel Universal factual entries.
+RPG card portability snapshot: 427 entries (261 Universal + 166 RPG System). For actual Studio deployment, attach exactly the two standalone source Lorebooks; do not load the embedded combined snapshot as a third book.
+
+Static checks passed: Character Card V2 spec 2.0; exactly nine greetings each; unique embedded entry IDs and names; non-empty trigger keys; no Studio-only `data.tags`, `character_book.description` or `data.extensions.goonpai`; no user/character template placeholders in greetings or examples; and both bot-side prompts below the 28,000-character read window (Story 13,816; RPG 13,893).
+
+Studio-only settings remain separately documented for manual entry. The shared Marvel CSS theme is intentionally deferred until all franchise bots are completed because chat themes are last. Marvel still requires the final source/mechanics audit and theme before its franchise release is closed.
+
 # 2026-12-05 — Marvel RPG System inherited-default corrections
 
 Completed a targeted regression pass over the inherited 141-entry Generic RPG System before card deployment. Corrected the Marvel copy's new-character defaults so non-mystical characters receive Mana 0/0 (N/A), no Raw/Universal Mana Nature, no fantasy Bloodline/Guild Rank, no default currency and no unearned powers or items. Active non-mystical powers no longer automatically consume Mana; Mana capacity, regeneration and cost reductions apply only to characters with an established mystical Mana resource.
