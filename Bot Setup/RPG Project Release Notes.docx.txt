@@ -1,3 +1,14 @@
+# 2026-12-05 — Dragon Ball Story/RPG prompts and cards
+
+Added the Dragon Ball Story and always-on RPG full behaviour prompts, separate user-side prompt copies, Character Card V2 exports with nine alternate greetings each, and manual Studio Setup Packs linked from the catalogue index.
+
+Story card portability book: 202 DB Universal factual entries.
+RPG card portability snapshot: 361 entries (202 Universal + 159 RPG System). For actual Studio deployment, attach exactly the two standalone source Lorebooks; do not load the embedded combined snapshot as a third book.
+
+Static build checks passed in the card-generation step: both bot-side prompts were below the 28,000-character GoonPAI read window; nine alternate greetings per card; no Studio-only `data.tags`, `character_book.description` or `data.extensions.goonpai` fields; and no `{{user}}` or `{{char}}` placeholders in greetings. The Story and RPG setup packs document manual taglines, tags, summaries, model suggestions, Look, privacy, tracker and API-key settings. No live Studio import, UI verification or runtime playtest is represented.
+
+The shared Dragon Ball chat stylesheet is intentionally deferred until all franchise bots are complete because chat themes are last. The Universal source and RPG mechanics remain Model 1 foundations requiring a broader claim/mechanics audit before the Dragon Ball franchise release is closed.
+
 # 2026-12-05 — Dragon Ball RPG System Lorebook foundation
 
 Created `Bots/Dragon Ball/Deployment Lorebooks/DB.RPG System Lorebook.json` as a 159-entry mechanics collection. It preserves the complete 141-entry Generic RPG System framework and adds 18 Dragon Ball-specific modules for Ki access and resource accounting; Ki sensing and control; techniques; Stamina separation; transformations; Saiyan biology; species; divine Ki; magic; android technology; scouters; fusion; Dragon Ball wishes; training; tournaments; space travel; factions; chronology and deployment.

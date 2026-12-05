@@ -466,8 +466,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 91987,
-      "git_blob_sha": "a2f69bb75ee47fcbe690e4c4415934a16068430e"
+      "size_bytes": 93384,
+      "git_blob_sha": "12fd8a0bee9b4aafa5aef6148ed31aa12c41d869"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -2569,7 +2569,7 @@
     "Attack on Titan"
   ],
   "dragon_ball_work": {
-    "status": "in_progress — Universal source expanded to 202 entries; Ki-focused RPG System committed; behaviour prompts/cards/Studio packs pending",
+    "status": "in_progress — 202-entry Universal source, 159-entry RPG System, Story/RPG cards, prompts and manual Studio packs committed; broader factual/mechanics audit and shared theme remain",
     "initiated_on": "2026-12-05",
     "continuity_policy": "Manga-first. Original Dragon Ball manga is foundational; for a post-manga continuation, Dragon Ball Super manga is the default branch unless the user selects another. Super anime, DAIMA, GT, films, games and promotional continuities remain distinct.",
     "universal_lorebook": {
@@ -2660,6 +2660,31 @@
         }
       ],
       "result": "PASS — targeted Ki/Mana defaults and footer checked; broader mechanics audit remains"
+    },
+    "cards": {
+      "story": {
+        "path": "Bots/Dragon Ball/Full bot .json exports/Dragon Ball Universe — Story.json",
+        "alternate_greetings": 9,
+        "embedded_book_entries": 202,
+        "status": "Model 1 V2 export; generation-time static checks passed"
+      },
+      "rpg": {
+        "path": "Bots/Dragon Ball/Full bot .json exports/Dragon Ball Universe — RPG.json",
+        "alternate_greetings": 9,
+        "embedded_book_entries": 361,
+        "portability_snapshot": true,
+        "studio_source_books": [
+          "DB.RPG System Lorebook.json",
+          "DB.Universal Lorebook.json"
+        ],
+        "status": "Model 1 V2 export; generation-time static checks passed"
+      }
+    },
+    "studio_setup_packs": {
+      "story": "Bot Setup/Dragon_Ball_Story_Studio_Setup.md",
+      "rpg": "Bot Setup/Dragon_Ball_RPG_Studio_Setup.md",
+      "index": "Bot Setup/GoonPAI Studio Setup Packs - Index.md",
+      "status": "Prepared; fields are manual and not live-verified"
     }
   }
 }
