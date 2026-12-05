@@ -54,3 +54,7 @@ These are intended manual setup values. Static repository checks do not verify l
 ## Marvel
 - [Marvel Universe — Story Studio Setup](Marvel_Story_Studio_Setup.md)
 - [Marvel Universe — RPG Studio Setup](Marvel_RPG_Studio_Setup.md)
+
+## Dragon Ball
+- [Dragon Ball Universe — Story Studio Setup](Dragon_Ball_Story_Studio_Setup.md)
+- [Dragon Ball Universe — RPG Studio Setup](Dragon_Ball_RPG_Studio_Setup.md)
