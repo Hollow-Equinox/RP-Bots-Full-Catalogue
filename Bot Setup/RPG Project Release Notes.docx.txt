@@ -1,3 +1,10 @@
+# 2026-12-05 — Marvel RPG System inherited-default corrections
+
+Completed a targeted regression pass over the inherited 141-entry Generic RPG System before card deployment. Corrected the Marvel copy's new-character defaults so non-mystical characters receive Mana 0/0 (N/A), no Raw/Universal Mana Nature, no fantasy Bloodline/Guild Rank, no default currency and no unearned powers or items. Active non-mystical powers no longer automatically consume Mana; Mana capacity, regeneration and cost reductions apply only to characters with an established mystical Mana resource.
+
+Replaced the inherited four-part fantasy footer with the Marvel RPG status footer used by the full RPG prompt. Reclassified System Shop, System Currency, Instant Dungeons and related game-like features as optional and OFF by default, requiring explicit activation. The shared progression, combat, Tier/Level and general RPG formulas remain preserved.
+
+Static regression result: PASS for the targeted default and footer conflicts. This is not yet a full audit of every inherited mechanic or a live Studio test.
 # 2026-12-05 — Marvel Story and RPG behaviour prompts
 
 Added separate Marvel Story Mode and always-on RPG full behaviour prompts. Both are below GoonPAI's 28,000-character native read window. Story explicitly excludes RPG mechanics; RPG preserves always-on execution, source-specific powers and costs, Mana 0/0 for non-mystical characters, the exact two-Lorebook Studio loadout and the required status footer.
