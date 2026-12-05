@@ -50,3 +50,7 @@ No third-party background-image binaries are currently packaged in the public th
 Generic RPG is a system module rather than a deployed franchise bot. Dandy's World remains a source-only setting and has no Character Card V2 bot or franchise CSS theme in the current deployment set.
 
 These are intended manual setup values. Static repository checks do not verify live GoonPAI Studio state, account permissions or runtime model behaviour.
+
+## Marvel
+- [Marvel Universe — Story Studio Setup](Marvel_Story_Studio_Setup.md)
+- [Marvel Universe — RPG Studio Setup](Marvel_RPG_Studio_Setup.md)
