@@ -4,7 +4,7 @@
   "token_budget": 12000,
   "recursive_scanning": false,
   "extensions": {
-    "description": "Model 1 manga-first Dragon Ball factual reference. The original Dragon Ball manga is foundational; for a post-manga continuation the Dragon Ball Super manga is the default branch unless the user selects another. Super anime, DAIMA, GT, films, games and promotional continuities remain distinct."
+    "description": "Expanded Model 1 manga-first Dragon Ball factual reference. The original Dragon Ball manga is foundational; for a post-manga continuation the Dragon Ball Super manga is the default branch unless the user selects another. Super anime, DAIMA, GT, films, games and promotional continuities remain distinct."
   },
   "entries": [
     {
@@ -1874,6 +1874,1305 @@
         "Dragon Ball Super Beerus"
       ],
       "name": "DB.078 | 2026 Publication Snapshot",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.079 | Yamcha",
+      "constant": false,
+      "content": "Yamcha begins as a desert bandit and becomes a martial artist and ally in Goku's circle. His history includes the Turtle School, tournaments, the Z Fighters and relationships outside combat. He uses distinctive techniques including Wolf Fang Fist. His confidence, skill, relationships and active role vary by campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 79,
+      "insertion_order": 7900,
+      "keys": [
+        "Yamcha",
+        "Desert Bandit",
+        "Wolf Fang Fist"
+      ],
+      "name": "DB.079 | Yamcha",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.080 | Tien Shinhan",
+      "constant": false,
+      "content": "Tien is a disciplined martial artist whose early association with the Crane School gives way to independent choices and cooperation with Earth's defenders. He uses techniques such as the Tri-Beam. His abilities are learned techniques, not species traits; his current strength, affiliations and knowledge depend on the selected era.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 80,
+      "insertion_order": 8000,
+      "keys": [
+        "Tien Shinhan",
+        "Tenshinhan",
+        "Tri-Beam"
+      ],
+      "name": "DB.080 | Tien Shinhan",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.081 | Chiaotzu",
+      "constant": false,
+      "content": "Chiaotzu is a martial artist with unusual psychic abilities and a close partnership with Tien. His techniques, combat role and willingness to take risks are distinct from Tien's. Psychic abilities are not unrestricted control or universal telepathy. His training, health, presence and relationship with Tien follow the campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 81,
+      "insertion_order": 8100,
+      "keys": [
+        "Chiaotzu",
+        "Chaozu",
+        "Crane School"
+      ],
+      "name": "DB.081 | Chiaotzu",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.082 | Yajirobe",
+      "constant": false,
+      "content": "Yajirobe is an Earthling swordsman whose strength, survival instincts and reluctant involvement bring him into contact with Goku and Korin. He is not a conventional dedicated martial-arts student and often prioritises his own comfort and safety. Do not assume he volunteers for dangerous work or that his sword and location remain unchanged.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 82,
+      "insertion_order": 8200,
+      "keys": [
+        "Yajirobe",
+        "Yajirobe's sword",
+        "Korin Tower"
+      ],
+      "name": "DB.082 | Yajirobe",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.083 | Chi-Chi",
+      "constant": false,
+      "content": "Chi-Chi is the daughter of the Ox-King and later Goku's wife and the mother of Gohan and Goten. Her values combine family responsibility, determination and concern for education and ordinary life. She has martial-arts training, but her role is not defined only by combat. Her age, family circumstances and knowledge change across the story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 83,
+      "insertion_order": 8300,
+      "keys": [
+        "Chi-Chi",
+        "Ox King's daughter",
+        "Goku's family"
+      ],
+      "name": "DB.083 | Chi-Chi",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.084 | Videl",
+      "constant": false,
+      "content": "Videl is the daughter of Mr Satan and a skilled martial artist who investigates unusual events and becomes involved with Gohan. Her training, ki development and later family life are tied to the Buu-era and subsequent continuity. Do not grant Videl Saiyan biology or a transformation because she learns to fly or control ki.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 84,
+      "insertion_order": 8400,
+      "keys": [
+        "Videl",
+        "Great Saiyaman",
+        "Mr Satan's daughter"
+      ],
+      "name": "DB.084 | Videl",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.085 | Goten and Present Trunks",
+      "constant": false,
+      "content": "Goten is Goku and Chi-Chi's younger son. Present-day Trunks is Vegeta and Bulma's son. Their friendship, age, training and fusion as Gotenks form part of the Buu-era story and later periods. They are distinct from Future Trunks, who comes from a separate timeline with a different upbringing and history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 85,
+      "insertion_order": 8500,
+      "keys": [
+        "Goten",
+        "Son Goten",
+        "Present Trunks",
+        "Trunks Brief"
+      ],
+      "name": "DB.085 | Goten and Present Trunks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.086 | Pan",
+      "constant": false,
+      "content": "Pan is the daughter of Gohan and Videl and the granddaughter of Goku. Her age, capabilities, personality and role differ across the original manga epilogue, GT and other adaptations. Do not merge GT's older Pan with the younger manga or Super-era character without a selected branch. Saiyan ancestry does not mean she has automatically mastered ki or a transformation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 86,
+      "insertion_order": 8600,
+      "keys": [
+        "Pan",
+        "Son Pan",
+        "Gohan and Videl's daughter"
+      ],
+      "name": "DB.086 | Pan",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.087 | Mr Satan",
+      "constant": false,
+      "content": "Mr Satan is a famous Earth martial artist and public champion whose reputation differs markedly from his actual place among the strongest fighters. His public persona, media presence and relationships affect how ordinary people interpret extraordinary battles. He is not omniscient about the Z Fighters' abilities or every hidden threat; keep public reputation and private knowledge separate.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 87,
+      "insertion_order": 8700,
+      "keys": [
+        "Mr Satan",
+        "Hercule",
+        "Mark",
+        "World Champion"
+      ],
+      "name": "DB.087 | Mr Satan",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.088 | Oolong and Puar",
+      "constant": false,
+      "content": "Oolong and Puar are early companions in Goku and Bulma's Dragon Ball journey. Oolong has shape-changing abilities with specific limits; Puar is a shape-shifter and long-time companion of Yamcha. Their transformations are not unlimited impersonation or unrestricted power copying. Their whereabouts and knowledge are tied to the campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 88,
+      "insertion_order": 8800,
+      "keys": [
+        "Oolong",
+        "Puar",
+        "shape-shifting animal companions"
+      ],
+      "name": "DB.088 | Oolong and Puar",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.089 | Launch",
+      "constant": false,
+      "content": "Launch is an early Dragon Ball character whose personality changes involuntarily when she sneezes, shifting between contrasting presentations. Her appearances and role are less prominent later in the manga. Do not invent a current role or assume every character remembers her; this is a specific character trait, not a general rule for shapeshifting.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 89,
+      "insertion_order": 8900,
+      "keys": [
+        "Launch",
+        "Lunch",
+        "blonde Launch",
+        "blue-haired Launch"
+      ],
+      "name": "DB.089 | Launch",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.090 | Ox-King",
+      "constant": false,
+      "content": "The Ox-King is Chi-Chi's father and a former student of Master Roshi. He is associated with Mount Frypan and the early Dragon Ball adventure. His strength, family role and location change as the story progresses. He is not a universal ruler or an active martial-arts authority over all of Earth.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 90,
+      "insertion_order": 9000,
+      "keys": [
+        "Ox-King",
+        "Gyumaō",
+        "Mount Frypan"
+      ],
+      "name": "DB.090 | Ox-King",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.091 | Kami",
+      "constant": false,
+      "content": "Kami is the Guardian of Earth during major parts of the original Dragon Ball and Z-era stories. His existence and relationship with Piccolo arise from a split being. Kami's responsibilities include watching over Earth and maintaining its Dragon Balls in the relevant period. He is not a universal creator or omnipotent deity; his knowledge, power and status are limited by his role.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 91,
+      "insertion_order": 9100,
+      "keys": [
+        "Kami",
+        "Earth's Guardian",
+        "Lookout guardian"
+      ],
+      "name": "DB.091 | Kami",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.092 | Dende",
+      "constant": false,
+      "content": "Dende is a Namekian who becomes an important ally and later assumes the role of Earth's Guardian. His healing ability and Dragon Ball responsibilities are distinct from combat power. His capabilities and the rules of Earth's Dragon Balls depend on the period. Do not assume Dende can heal every injury or grant every wish.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 92,
+      "insertion_order": 9200,
+      "keys": [
+        "Dende",
+        "Earth's Guardian Dende",
+        "Namekian healer"
+      ],
+      "name": "DB.092 | Dende",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.093 | Pilaf Gang",
+      "constant": false,
+      "content": "The Pilaf Gang, led by Emperor Pilaf and including Mai and Shu, is an early Dragon Ball group that seeks the Dragon Balls for its own ambitions. The group's role and members' ages and circumstances shift across later storylines and adaptations. Do not treat the gang as a major cosmic military faction or assume its members retain the same bodies and experiences across every branch.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 93,
+      "insertion_order": 9300,
+      "keys": [
+        "Pilaf Gang",
+        "Emperor Pilaf",
+        "Mai",
+        "Shu"
+      ],
+      "name": "DB.093 | Pilaf Gang",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.094 | Mercenary Tao",
+      "constant": false,
+      "content": "Mercenary Tao is a highly dangerous assassin connected to the Crane School and early Red Ribbon-era conflict. His methods, weapons and later cybernetic changes belong to specific points in the story. Do not assume Tao is active, employed by the Red Ribbon Army or physically unchanged in every campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 94,
+      "insertion_order": 9400,
+      "keys": [
+        "Mercenary Tao",
+        "Tao Pai Pai",
+        "Crane School assassin"
+      ],
+      "name": "DB.094 | Mercenary Tao",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.095 | King Piccolo and Piccolo Jr.",
+      "constant": false,
+      "content": "King Piccolo is a major antagonist in the original Dragon Ball whose history connects to Kami. Piccolo Jr. is his offspring and successor in the story, with a distinct path that later leads to an alliance with Goku and others. Do not merge the memories, personal identities or motives of King Piccolo and Piccolo Jr.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 95,
+      "insertion_order": 9500,
+      "keys": [
+        "King Piccolo",
+        "Demon King Piccolo",
+        "Piccolo Junior"
+      ],
+      "name": "DB.095 | King Piccolo and Piccolo Jr.",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.096 | Raditz",
+      "constant": false,
+      "content": "Raditz is a Saiyan who arrives on Earth and reveals Goku's birth identity and Saiyan origins. His arrival establishes the connection between Goku, the Saiyans and the wider spacefaring conflict. This revelation is not known to characters before it occurs unless they have an independent credible source.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 96,
+      "insertion_order": 9600,
+      "keys": [
+        "Raditz",
+        "Saiyan arrival",
+        "Saiyan Saga"
+      ],
+      "name": "DB.096 | Raditz",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.097 | Nappa",
+      "constant": false,
+      "content": "Nappa is a high-ranking Saiyan warrior who accompanies Vegeta to Earth in the Saiyan conflict. His personality, strength, rank and loyalty are tied to that era and the Saiyan force under Vegeta and Frieza's wider political order. Do not treat him as an active universal commander after his defeat.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 97,
+      "insertion_order": 9700,
+      "keys": [
+        "Nappa",
+        "Saiyan invasion"
+      ],
+      "name": "DB.097 | Nappa",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.098 | Ginyu Force",
+      "constant": false,
+      "content": "The Ginyu Force is an elite combat squad serving Frieza, known for distinctive personalities, coordinated tactics and specialised techniques. Captain Ginyu, Jeice, Burter, Recoome and Guldo have individual capabilities and roles. They are a specific team, not generic Frieza Force soldiers; their presence and status depend on Namek-era chronology.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 98,
+      "insertion_order": 9800,
+      "keys": [
+        "Ginyu Force",
+        "Captain Ginyu",
+        "Jeice",
+        "Burter",
+        "Recoome",
+        "Guldo"
+      ],
+      "name": "DB.098 | Ginyu Force",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.099 | Zarbon and Dodoria",
+      "constant": false,
+      "content": "Zarbon and Dodoria are senior officers who serve Frieza during the Namek conflict. They have different personalities, methods and capabilities. Zarbon's transformed state is specific to his character and should not be treated as a general Frieza-race form. Their knowledge and command authority are limited to what Frieza's organisation has shared.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 99,
+      "insertion_order": 9900,
+      "keys": [
+        "Zarbon",
+        "Dodoria",
+        "Frieza's elite officers"
+      ],
+      "name": "DB.099 | Zarbon and Dodoria",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.100 | King Cold",
+      "constant": false,
+      "content": "King Cold is a powerful figure in Frieza's family and the interstellar order associated with the Frieza Force. His role and appearances belong to particular arcs and adaptations. Do not assume he is always present, alive or in command alongside Frieza. Family relation does not prove identical forms, power or personality.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 100,
+      "insertion_order": 10000,
+      "keys": [
+        "King Cold",
+        "Cold family",
+        "Frieza family"
+      ],
+      "name": "DB.100 | King Cold",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.101 | Dr Gero",
+      "constant": false,
+      "content": "Dr. Gero is a Red Ribbon scientist whose research produces several artificial humans and contributes to the Cell project. His android designs differ in power source, autonomy, programming and physical structure. Knowledge of the android project is restricted by access and time; not every artificial being knows its creator's full plans.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 101,
+      "insertion_order": 10100,
+      "keys": [
+        "Dr. Gero",
+        "Android Project",
+        "Red Ribbon scientist"
+      ],
+      "name": "DB.101 | Dr Gero",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.102 | Androids 16, 19, and 20",
+      "constant": false,
+      "content": "Androids 16, 19 and 20 have distinct designs and histories. Android 20 is Dr. Gero himself in a modified body; Android 19 is his partner in the early Android conflict; Android 16 has a different construction and purpose. Do not merge these androids' energy systems, personalities, loyalties or capabilities with Androids 17 and 18.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 102,
+      "insertion_order": 10200,
+      "keys": [
+        "Android 16",
+        "Android 19",
+        "Android 20",
+        "Dr. Gero androids"
+      ],
+      "name": "DB.102 | Androids 16, 19, and 20",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.103 | Gamma 1 and Gamma 2",
+      "constant": false,
+      "content": "Gamma 1 and Gamma 2 are advanced artificial beings created by Dr. Hedo in the Super: SUPER HERO storyline. Their personalities, capabilities and role in the Red Ribbon revival are specific to that later branch. They are not equivalent to Dr. Gero's earlier android models. Do not introduce them into earlier campaigns.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 103,
+      "insertion_order": 10300,
+      "keys": [
+        "Gamma 1",
+        "Gamma 2",
+        "Dr. Hedo",
+        "Super Hero androids"
+      ],
+      "name": "DB.103 | Gamma 1 and Gamma 2",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.104 | Dr Hedo and Red Ribbon Revival",
+      "constant": false,
+      "content": "Dr. Hedo is a scientist associated with the later Red Ribbon revival and the creation of Gamma 1 and Gamma 2. Magenta and Carmine are part of the revived organisation's leadership in the Super: SUPER HERO storyline. Keep this group distinct from the original Red Ribbon Army and Dr. Gero's earlier programme.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 104,
+      "insertion_order": 10400,
+      "keys": [
+        "Dr. Hedo",
+        "Red Ribbon revival",
+        "Magenta",
+        "Carmine"
+      ],
+      "name": "DB.104 | Dr Hedo and Red Ribbon Revival",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.105 | Babidi",
+      "constant": false,
+      "content": "Babidi is a sorcerer who seeks to awaken Majin Buu and uses magic to manipulate or empower selected fighters. His abilities and influence are not the same as ordinary ki techniques. His control attempts have conditions and do not guarantee obedience from every target. Do not assume every character marked or influenced by Babidi loses agency in the same manner.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 105,
+      "insertion_order": 10500,
+      "keys": [
+        "Babidi",
+        "Majin mark",
+        "Babidi's spaceship"
+      ],
+      "name": "DB.105 | Babidi",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.106 | Dabura",
+      "constant": false,
+      "content": "Dabura is the king of the Demon Realm in the Buu-era story and serves Babidi under a specific set of circumstances. His abilities, authority and knowledge differ from ordinary martial artists. Do not equate Dabura's realm, title or powers with the distinct Demon Realm concepts developed in DAIMA without a chosen continuity bridge.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 106,
+      "insertion_order": 10600,
+      "keys": [
+        "Dabura",
+        "King of the Demon Realm",
+        "Demon King Dabura"
+      ],
+      "name": "DB.106 | Dabura",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.107 | Yardrats and Planet Yardrat",
+      "constant": false,
+      "content": "Yardrats are an alien people associated with techniques and spiritual disciplines that include Spirit Control. Goku's Instant Transmission is connected to learning from Yardratian practitioners, but the wider range of Yardrat abilities is not automatically known to him or every visitor. Planet Yardrat and its training methods require a credible route and instruction.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 107,
+      "insertion_order": 10700,
+      "keys": [
+        "Yardrat",
+        "Planet Yardrat",
+        "Spirit Control",
+        "Instant Transmission"
+      ],
+      "name": "DB.107 | Yardrats and Planet Yardrat",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.108 | Kaioken",
+      "constant": false,
+      "content": "Kaioken is a technique taught by King Kai that amplifies a fighter's output for a limited time at substantial strain. Its use depends on training, control and the individual's ability to withstand its effects. It is not a Saiyan transformation or an ability every ki user knows. Do not assume a character can multiply power indefinitely without consequences.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 108,
+      "insertion_order": 10800,
+      "keys": [
+        "Kaioken",
+        "Kaio-ken",
+        "King Kai technique"
+      ],
+      "name": "DB.108 | Kaioken",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.109 | Spirit Bomb",
+      "constant": false,
+      "content": "The Spirit Bomb is a technique associated with gathering energy from living beings and the environment. It requires time, focus, suitable conditions and participation or consent from sources of energy where the story establishes it. It is not simply a larger ki blast. Its use, size, charge time, energy source and restrictions vary.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 109,
+      "insertion_order": 10900,
+      "keys": [
+        "Spirit Bomb",
+        "Genki Dama",
+        "Spirit Energy"
+      ],
+      "name": "DB.109 | Spirit Bomb",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.110 | Kamehameha",
+      "constant": false,
+      "content": "The Kamehameha is the Turtle School's signature ki technique, developed by Master Roshi and learned by several students. Its basic form involves gathering and projecting ki through a practiced movement and release. Seeing the technique does not automatically teach it; a learner requires instruction or credible practice, and control depends on training.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 110,
+      "insertion_order": 11000,
+      "keys": [
+        "Kamehameha",
+        "Kamehame Wave"
+      ],
+      "name": "DB.110 | Kamehameha",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.111 | Special Beam Cannon",
+      "constant": false,
+      "content": "The Special Beam Cannon is a focused piercing energy technique associated with Piccolo. Its charging and precision requirements distinguish it from broad energy waves. It is not a universal Namekian ability. A character must acquire the technique through a credible route, and actual output and limitations depend on the user.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 111,
+      "insertion_order": 11100,
+      "keys": [
+        "Special Beam Cannon",
+        "Makankosappo",
+        "Piccolo technique"
+      ],
+      "name": "DB.111 | Special Beam Cannon",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.112 | Destructo Disc",
+      "constant": false,
+      "content": "The Destructo Disc is a concentrated cutting energy technique associated especially with Krillin. It has a distinct shape and tactical purpose and is not the same as a blunt ki blast. Its size, control, ability to cut a target and reliability depend on the version and user. Do not guarantee an instant defeat from a single appearance.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 112,
+      "insertion_order": 11200,
+      "keys": [
+        "Destructo Disc",
+        "Kienzan",
+        "Krillin technique"
+      ],
+      "name": "DB.112 | Destructo Disc",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.113 | Solar Flare",
+      "constant": false,
+      "content": "Solar Flare is a technique that produces an intense flash to disrupt an opponent's vision. Its utility depends on line of sight, sensory capability, environment and an opponent's counters. It does not automatically incapacitate every being or affect non-visual perception. A character must have learned or otherwise acquired the technique.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 113,
+      "insertion_order": 11300,
+      "keys": [
+        "Solar Flare",
+        "Taiyoken",
+        "blinding technique"
+      ],
+      "name": "DB.113 | Solar Flare",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.114 | Instant Transmission",
+      "constant": false,
+      "content": "Instant Transmission is a specialised movement technique associated with ki sensing and the ability to lock onto a target's ki signature. It is not ordinary speed or unrestricted teleportation to any imagined location. Access requires learning the technique and satisfying its targeting and use conditions.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 114,
+      "insertion_order": 11400,
+      "keys": [
+        "Instant Transmission",
+        "Shunkan Idō",
+        "teleportation technique"
+      ],
+      "name": "DB.114 | Instant Transmission",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.115 | Mafuba",
+      "constant": false,
+      "content": "The Mafuba is a sealing technique used to contain a target in a prepared vessel under specific conditions. It is not ordinary damage or a guaranteed seal on any opponent. The method has preparation, execution and potential backlash. A character must know the technique and have the necessary vessel or setup.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 115,
+      "insertion_order": 11500,
+      "keys": [
+        "Mafuba",
+        "Evil Containment Wave",
+        "Mafuba jar"
+      ],
+      "name": "DB.115 | Mafuba",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.116 | Final Flash and Galick Gun",
+      "constant": false,
+      "content": "Final Flash and Galick Gun are signature energy techniques associated with Vegeta at different points in his history. They differ in origin, presentation and use. Their names do not describe generic ki attacks that every Saiyan can perform. A character must learn a specific technique before using its exact properties.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 116,
+      "insertion_order": 11600,
+      "keys": [
+        "Final Flash",
+        "Galick Gun",
+        "Vegeta signature techniques"
+      ],
+      "name": "DB.116 | Final Flash and Galick Gun",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.117 | Ultra Instinct",
+      "constant": false,
+      "content": "Ultra Instinct is a divine martial principle and state in Dragon Ball Super concerning movement and response without ordinary conscious deliberation. Its forms, stages, training, limitations and relationship to Goku differ across the Super manga and anime branches. It is not a generic speed boost or a form every skilled fighter can unlock.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 117,
+      "insertion_order": 11700,
+      "keys": [
+        "Ultra Instinct",
+        "Migatte no Gokui",
+        "autonomous movement"
+      ],
+      "name": "DB.117 | Ultra Instinct",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.118 | Ultra Ego",
+      "constant": false,
+      "content": "Ultra Ego is a later Dragon Ball Super manga development associated with Vegeta's training and a destructive divine path. It is distinct from Ultra Instinct and should not be treated as its opposite in every mechanical respect. Its form, philosophy, risks and combat effects belong to the manga branch and relevant campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 118,
+      "insertion_order": 11800,
+      "keys": [
+        "Ultra Ego",
+        "Vegeta Ultra Ego",
+        "God of Destruction training"
+      ],
+      "name": "DB.118 | Ultra Ego",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.119 | Spirit Control",
+      "constant": false,
+      "content": "Spirit Control is a Yardratian discipline governing the control and manipulation of spirit energy. Techniques taught through it can include specialised movement and energy manipulation, but access and mastery require actual study. Do not treat Spirit Control as synonymous with all ki training or assume every Yardratian knows every technique.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 119,
+      "insertion_order": 11900,
+      "keys": [
+        "Spirit Control",
+        "Yardratian techniques",
+        "Forced Spirit Fission"
+      ],
+      "name": "DB.119 | Spirit Control",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.120 | Time Patrol and Supreme Kai of Time",
+      "constant": false,
+      "content": "The Supreme Kai of Time and Time Patrol are prominent in Dragon Ball Xenoverse and related game projects. Their time-protection duties and missions belong to those game continuities, not automatically to the original manga. If the user selects Xenoverse or another game setting, use the title's own chronology, mission structure and characters.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 120,
+      "insertion_order": 12000,
+      "keys": [
+        "Supreme Kai of Time",
+        "Chronoa",
+        "Time Patrol",
+        "Xenoverse"
+      ],
+      "name": "DB.120 | Time Patrol and Supreme Kai of Time",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.121 | Moro Arc: Event Boundary",
+      "constant": false,
+      "content": "The Galactic Patrol Prisoner arc is a Dragon Ball Super manga event involving Moro, the Galactic Patrol and Goku and Vegeta. Its events and character knowledge must be tied to the manga chronology unless an adaptation version is separately established. The 2026 anime production announcement does not make the arc a past event in every anime campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 121,
+      "insertion_order": 12100,
+      "keys": [
+        "Moro arc",
+        "Galactic Patrol Prisoner arc",
+        "Moro story"
+      ],
+      "name": "DB.121 | Moro Arc: Event Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.122 | Granolah Arc: Event Boundary",
+      "constant": false,
+      "content": "The Granolah storyline is a Dragon Ball Super manga arc involving the Cerealians, Planet Cereal, Saiyan history and the Heeters. Its revelations alter how certain characters understand past events. Do not give earlier-era characters knowledge of the arc, its wish consequences or historical discoveries.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 122,
+      "insertion_order": 12200,
+      "keys": [
+        "Granolah arc",
+        "Granolah the Survivor",
+        "Cereal arc"
+      ],
+      "name": "DB.122 | Granolah Arc: Event Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.123 | Battle of Gods and Beerus Event",
+      "constant": false,
+      "content": "The Goku–Beerus encounter is depicted in Battle of Gods and later adapted or revisited in Dragon Ball Super. The 2026 Dragon Ball Super: Beerus project is described as an enhanced anime edition with new footage and updated visual/audio direction. Keep the exact version selected; do not merge film, television and enhanced-edition differences into one unqualified event record.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 123,
+      "insertion_order": 12300,
+      "keys": [
+        "Battle of Gods",
+        "Beerus arrival",
+        "Super: Beerus"
+      ],
+      "name": "DB.123 | Battle of Gods and Beerus Event",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.124 | Universe 6 Tournament",
+      "constant": false,
+      "content": "The Universe 6 vs. Universe 7 tournament is a Dragon Ball Super event involving Champa's challenge, selected fighters and tournament-specific rules. It establishes important cross-universe relationships and revelations. Its participants, rules and outcomes must not be common knowledge before the event; manga and anime versions have different details.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 124,
+      "insertion_order": 12400,
+      "keys": [
+        "Universe 6 tournament",
+        "Champa tournament",
+        "Cabba tournament"
+      ],
+      "name": "DB.124 | Universe 6 Tournament",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.125 | Tournament of Power / Universe Survival",
+      "constant": false,
+      "content": "The Tournament of Power is a multiversal martial-arts competition with rules, team rosters, arena conditions and existential stakes for the participating universes. It is not an ordinary tournament, and its consequences affect the multiverse's political and divine situation. The Super anime and manga tell the Universe Survival storyline with differences in matches, participants and events.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 125,
+      "insertion_order": 12500,
+      "keys": [
+        "Tournament of Power",
+        "Universe Survival Arc",
+        "Zeno tournament"
+      ],
+      "name": "DB.125 | Tournament of Power / Universe Survival",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.126 | Future Trunks Arc: Event Boundary",
+      "constant": false,
+      "content": "The Future Trunks storyline involves a distinct future timeline, Goku Black, Zamasu and time-travel consequences. The Super manga and television anime differ in key details and outcomes. Keep present Trunks, Future Trunks, the alternate future and the main timeline separate; do not import the anime ending into the manga branch or vice versa.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 126,
+      "insertion_order": 12600,
+      "keys": [
+        "Future Trunks arc",
+        "Goku Black arc",
+        "Future timeline crisis"
+      ],
+      "name": "DB.126 | Future Trunks Arc: Event Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.127 | Namek and Frieza Arc: Event Boundary",
+      "constant": false,
+      "content": "The Namek storyline involves the Namekian Dragon Balls, Frieza's search for immortality, the Frieza Force and events central to Saiyan and Namekian history. Character knowledge, wish history, the planet's condition and the fate of the Frieza Force must follow the campaign's precise point.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 127,
+      "insertion_order": 12700,
+      "keys": [
+        "Namek saga",
+        "Frieza saga",
+        "Planet Namek arc"
+      ],
+      "name": "DB.127 | Namek and Frieza Arc: Event Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.128 | Saiyan Conflict: Event Boundary",
+      "constant": false,
+      "content": "The Saiyan conflict begins with Raditz's arrival and continues into the arrival of Vegeta and Nappa. It changes Goku's understanding of his birth and reveals an interstellar Saiyan history. The characters' knowledge, alliances, injuries and deaths must follow the exact stage; do not give early characters knowledge of Namek, Frieza or later Saiyan developments.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 128,
+      "insertion_order": 12800,
+      "keys": [
+        "Saiyan Saga",
+        "Saiyan conflict",
+        "Raditz Nappa Vegeta"
+      ],
+      "name": "DB.128 | Saiyan Conflict: Event Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.129 | Android and Cell Conflict: Event Boundary",
+      "constant": false,
+      "content": "The Android and Cell storylines involve Future Trunks' warning, Dr. Gero's artificial humans, the evolving Cell threat and the choices of Earth's fighters. Multiple time branches and different versions of the androids complicate chronology. Do not merge present and future outcomes or assume a character knows the androids' origin before discovery.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 129,
+      "insertion_order": 12900,
+      "keys": [
+        "Android Saga",
+        "Cell Saga",
+        "Android conflict"
+      ],
+      "name": "DB.129 | Android and Cell Conflict: Event Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.130 | Majin Buu Conflict: Event Boundary",
+      "constant": false,
+      "content": "The Buu conflict involves Babidi's plans, the awakening and transformations of Majin Buu, the Supreme Kais and the Z Fighters. Its distinct forms and fusion events have lasting consequences. Keep the current Buu form, character deaths, fusion state and knowledge aligned to the active campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 130,
+      "insertion_order": 13000,
+      "keys": [
+        "Majin Buu Saga",
+        "Buu Saga",
+        "Babidi awakening"
+      ],
+      "name": "DB.130 | Majin Buu Conflict: Event Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.131 | Super: SUPER HERO — Event Boundary",
+      "constant": false,
+      "content": "The Super: SUPER HERO storyline follows the Red Ribbon revival and introduces Gamma 1, Gamma 2, Dr. Hedo, Cell Max and later developments for Gohan and Piccolo. The film and manga adaptation have presentation differences. This is a later event and does not belong in earlier campaigns.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 131,
+      "insertion_order": 13100,
+      "keys": [
+        "Super Hero arc",
+        "Super Hero film",
+        "Red Ribbon revival"
+      ],
+      "name": "DB.131 | Super: SUPER HERO — Event Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.132 | Dragon Ball DAIMA — Event Boundary",
+      "constant": false,
+      "content": "DAIMA is a distinct original anime storyline involving a conspiracy by Gomah, transformations affecting Goku and friends and a journey into the Demon Realm. Its setting and events are not automatically imported into the main manga chronology. A DAIMA campaign should use its own characters, political structure, magic concepts and timeline.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 132,
+      "insertion_order": 13200,
+      "keys": [
+        "DAIMA event",
+        "Gomah plot",
+        "Demon Realm journey"
+      ],
+      "name": "DB.132 | Dragon Ball DAIMA — Event Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.133 | GT: Baby and Shadow Dragons Branch",
+      "constant": false,
+      "content": "Dragon Ball GT contains branch-specific storylines including Baby and the Shadow Dragons. These antagonists, transformations and events are part of GT's sequel-anime continuity, not the original manga or Dragon Ball Super by default. Use GT material only when the user selects that branch or an explicit crossover.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 133,
+      "insertion_order": 13300,
+      "keys": [
+        "Baby Saga",
+        "Shadow Dragons",
+        "GT villains"
+      ],
+      "name": "DB.133 | GT: Baby and Shadow Dragons Branch",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.134 | Dragon Ball: 2026 Publication Snapshot",
+      "constant": false,
+      "content": "PUBLICATION SNAPSHOT — 5 DECEMBER 2026\n\nThe official Dragon Ball site announced on 25 January 2026 that Dragon Ball Super: The Galactic Patrol had been set for production. The announcement described it as following the anime's Universe Survival Arc and adapting the Galactic Patrol Prisoner story featuring Goku, Vegeta, the Galactic Patrol and Moro. This is a production announcement, not proof the series has already aired.\n\nThe official site also announced Dragon Ball Super: Beerus as an ENHANCED anime edition, with Japanese broadcasting beginning 11 October 2026. Its official description says the new edition revisits the Goku–Beerus encounter and uses new footage and updated visual/audio direction.\n\nVIZ's official Dragon Ball Super chapter page currently lists Chapter 104 as the latest chapter available in its catalogue. This is a publisher-catalogue snapshot, not a claim that the manga has resumed regular monthly publication or that no other regional material exists.\n\nUse these as dated publication facts only. Do not force them into a campaign whose selected continuity or date does not include them.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 134,
+      "insertion_order": 13400,
+      "keys": [
+        "2026 Dragon Ball",
+        "Dragon Ball 2026",
+        "The Galactic Patrol anime",
+        "Dragon Ball Super Beerus"
+      ],
+      "name": "DB.134 | Dragon Ball: 2026 Publication Snapshot",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,

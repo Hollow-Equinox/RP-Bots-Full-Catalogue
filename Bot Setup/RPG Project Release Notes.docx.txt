@@ -1,3 +1,11 @@
+# 2026-12-05 — Dragon Ball Universal Lorebook expanded
+
+Expanded `DB.Universal Lorebook` to 134 entries. Added individual character profiles, the supporting cast and early adversaries, Frieza Force and Red Ribbon personnel, signature techniques, locations, event boundaries for the major manga/anime arcs, and separate branches for GT, DAIMA, films and games.
+
+The source remains manga-first. The 2026 Galactic Patrol and enhanced Beerus anime announcements remain dated publication notes, not forced campaign events. The Super anime, Super manga and other versions are kept distinct.
+
+Static authoring checks pass for sequential unique IDs, unique entry names, non-empty keys and standard entry fields. Further detail and source review remain before the factual layer is ready for Story/RPG cards.
+
 # 2026-12-05 — Dragon Ball source foundation initiated
 
 Started Dragon Ball directly in the main RP-Bots-Full-Catalogue repository. Added the first 78-entry `DB.Universal Lorebook` source foundation and registered the `DB.` file and Lorebook-entry prefix.
