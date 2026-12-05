@@ -466,8 +466,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 90686,
-      "git_blob_sha": "231d41020ba274cd224be7e8997fa062c699e401"
+      "size_bytes": 91987,
+      "git_blob_sha": "a2f69bb75ee47fcbe690e4c4415934a16068430e"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -843,6 +843,11 @@
       "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json",
       "git_blob_sha": "953aa5e301f873086cb7a6fdb1ae4df6ef426e1e",
       "size_bytes": 200963
+    },
+    {
+      "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.RPG System Lorebook.json",
+      "git_blob_sha": "6ef9bf7f87d4c3558ecdb03dc9db195efb66f8e8",
+      "size_bytes": 655236
     }
   ],
   "qa_policy": {
@@ -2001,7 +2006,7 @@
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 105,
+  "files_inventory_count": 106,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
@@ -2564,7 +2569,7 @@
     "Attack on Titan"
   ],
   "dragon_ball_work": {
-    "status": "in_progress — Model 1 factual source foundation initiated; not yet a deployable bot",
+    "status": "in_progress — Universal source expanded to 202 entries; Ki-focused RPG System committed; behaviour prompts/cards/Studio packs pending",
     "initiated_on": "2026-12-05",
     "continuity_policy": "Manga-first. Original Dragon Ball manga is foundational; for a post-manga continuation, Dragon Ball Super manga is the default branch unless the user selects another. Super anime, DAIMA, GT, films, games and promotional continuities remain distinct.",
     "universal_lorebook": {
@@ -2604,13 +2609,57 @@
       }
     ],
     "pending": [
-      "Continue expanding the Universal Lorebook with niche cast, locations, techniques and timeline details; then conduct a source-by-source branch audit.",
-      "Complete a manga/anime branch audit, especially where Super manga and anime events differ.",
-      "Create a Dragon Ball RPG System Lorebook with Ki, physical stamina, transformations, training and source-specific progression rules; do not import universal Mana defaults.",
-      "Create separate Dragon Ball Story and always-on RPG behaviour prompts and Character Card V2 exports.",
-      "Prepare manual Studio Setup Packs for Story and RPG with separate tags, Lorebook summaries, tracker settings, model recommendations and privacy settings.",
-      "Create one shared Dragon Ball CSS theme and mirror it in the themes repository after all franchise bots are completed; chat themes remain last."
+      "Expand and source-audit the 202-entry Dragon Ball Universal Lorebook, checking manga/anime branch claims and timeline-sensitive details.",
+      "Run broader static mechanics regression over the Dragon Ball RPG System.",
+      "Create separate Dragon Ball Story and always-on RPG behaviour prompts below 28,000 characters.",
+      "Create Dragon Ball Story and RPG Character Card V2 exports with exactly nine alternate greetings each and styled Creator's Notes.",
+      "Create separate user-side prompt copies and field-by-field manual Studio Setup Packs.",
+      "Create one shared Dragon Ball CSS theme and mirror it in the themes repository after all franchise bots are completed; chat themes remain last.",
+      "Update final Dragon Ball QA counts, hashes and release notes once the full card/theme set is ready."
     ],
-    "static_validation": "Static authoring checks pass for 202 sequential unique IDs, unique names, non-empty trigger keys and standard entry fields. Final QA registration remains pending."
+    "static_validation": "Static authoring checks pass for 202 sequential unique IDs, unique names, non-empty trigger keys and standard entry fields. Final QA registration remains pending.",
+    "rpg_system_lorebook": {
+      "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.RPG System Lorebook.json",
+      "entries": 159,
+      "size_bytes": 655236,
+      "status": "Model 1 mechanics foundation with Ki/Mana source separation and targeted generic-default regression passed; prompts/cards and broader audit pending",
+      "source": "Adapted from the complete 141-entry Generic RPG System, preserving established formulas and adding Dragon Ball-specific Ki, martial arts, transformations, species, fusion and wish rules.",
+      "attachments": [
+        "DB.RPG System Lorebook.json",
+        "DB.Universal Lorebook.json"
+      ]
+    },
+    "static_regression": {
+      "inherited_entries": 141,
+      "dragon_ball_entries": 18,
+      "total": 159,
+      "checks": [
+        {
+          "check": "raw Mana default",
+          "conflict": false
+        },
+        {
+          "check": "default Raw/Universal nature",
+          "conflict": false
+        },
+        {
+          "check": "always-accessible System Shop",
+          "conflict": false
+        },
+        {
+          "check": "unlimited stock",
+          "conflict": false
+        },
+        {
+          "check": "missing Ki N/A default",
+          "conflict": false
+        },
+        {
+          "check": "missing custom footer",
+          "conflict": false
+        }
+      ],
+      "result": "PASS — targeted Ki/Mana defaults and footer checked; broader mechanics audit remains"
+    }
   }
 }

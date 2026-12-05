@@ -1,3 +1,12 @@
+# 2026-12-05 — Dragon Ball RPG System Lorebook foundation
+
+Created `Bots/Dragon Ball/Deployment Lorebooks/DB.RPG System Lorebook.json` as a 159-entry mechanics collection. It preserves the complete 141-entry Generic RPG System framework and adds 18 Dragon Ball-specific modules for Ki access and resource accounting; Ki sensing and control; techniques; Stamina separation; transformations; Saiyan biology; species; divine Ki; magic; android technology; scouters; fusion; Dragon Ball wishes; training; tournaments; space travel; factions; chronology and deployment.
+
+Critical adaptation: Ki and Mana are not interchangeable. Trained Ki users track Ki separately from Health and physical Stamina. Non-Ki characters default to Ki 0/0 (N/A). Mana remains optional for genuinely magical sources only; no Raw/Universal Mana nature is granted by default. System Shop, System Currency, dungeons and Return-by-Death are off by default.
+
+The RPG deployment loadout is exactly DB.RPG System Lorebook plus DB.Universal Lorebook. Behaviour prompts, V2 cards, manual Studio packs, shared theme and full static QA remain pending.
+
+Static authoring checks pass for unique names and IDs, enabled entries and non-empty trigger keys. Targeted source/resource regression: PASS. Broader mechanics audit remains pending.
 # 2026-12-05 — Dragon Ball Universal Lorebook second expansion
 
 Expanded `DB.Universal Lorebook` to 202 entries. Added further cast profiles, major arc antagonists, Yardratian and fusion techniques, Super Saiyan transformation boundaries, divine techniques, Dragon Ball wish rules, android and Namekian mechanics, GT-specific branches, and further adaptation/publication separation.
