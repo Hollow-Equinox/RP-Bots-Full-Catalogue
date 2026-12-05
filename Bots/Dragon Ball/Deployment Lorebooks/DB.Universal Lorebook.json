@@ -4,7 +4,7 @@
   "token_budget": 12000,
   "recursive_scanning": false,
   "extensions": {
-    "description": "Expanded Model 1 manga-first Dragon Ball factual reference. The original Dragon Ball manga is foundational; for a post-manga continuation the Dragon Ball Super manga is the default branch unless the user selects another. Super anime, DAIMA, GT, films, games and promotional continuities remain distinct."
+    "description": "Expanded manga-first Dragon Ball factual reference. The original Dragon Ball manga is foundational; for a post-manga continuation the Dragon Ball Super manga is the default branch unless the user selects another. Super anime, DAIMA, GT, films, games and promotional continuities remain distinct."
   },
   "entries": [
     {
@@ -3173,6 +3173,1562 @@
         "Dragon Ball Super Beerus"
       ],
       "name": "DB.134 | Dragon Ball: 2026 Publication Snapshot",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.135 | Bardock",
+      "constant": false,
+      "content": "Bardock is a Saiyan warrior associated with Goku's birth and the events surrounding Planet Vegeta's destruction. His portrayal and backstory vary across manga, television specials, films and later adaptations. Do not treat every Bardock appearance as one identical account; select the source branch and period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 135,
+      "insertion_order": 13500,
+      "keys": [
+        "Bardock",
+        "Goku's father",
+        "Saiyan lower-class warrior"
+      ],
+      "name": "DB.135 | Bardock",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.136 | King Vegeta",
+      "constant": false,
+      "content": "King Vegeta is the former ruler of the Saiyans on Planet Vegeta and father of Vegeta. His authority, relationship with Frieza and historical actions are tied to the pre-destruction period and adaptation branch. A modern Saiyan character does not automatically know his private decisions.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 136,
+      "insertion_order": 13600,
+      "keys": [
+        "King Vegeta",
+        "Vegeta's father",
+        "Saiyan King"
+      ],
+      "name": "DB.136 | King Vegeta",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.137 | Paragus",
+      "constant": false,
+      "content": "Paragus is Broly's father. His history and motives differ between the original Z-film version of Broly and the Dragon Ball Super: Broly version. Do not merge the two Paragus biographies, their relationship to King Vegeta or their treatment of Broly.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 137,
+      "insertion_order": 13700,
+      "keys": [
+        "Paragus",
+        "Broly's father"
+      ],
+      "name": "DB.137 | Paragus",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.138 | Gine",
+      "constant": false,
+      "content": "Gine is a Saiyan associated with Bardock and the birth of Kakarot. Her role is established through later manga/film material and is not common knowledge to every Saiyan or Earthling. Keep her history within the relevant continuity and campaign date.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 138,
+      "insertion_order": 13800,
+      "keys": [
+        "Gine",
+        "Bardock's wife",
+        "Kakarot's mother"
+      ],
+      "name": "DB.138 | Gine",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.139 | Cabba",
+      "constant": false,
+      "content": "Cabba is a Universe 6 Saiyan who serves as a soldier associated with Planet Sadala. His relationship with Vegeta and his role in Universe 6 events are distinct from Universe 7 Saiyan history. His forms and training should match the Super manga or anime branch selected.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 139,
+      "insertion_order": 13900,
+      "keys": [
+        "Cabba",
+        "Universe 6 Saiyan",
+        "Sadala"
+      ],
+      "name": "DB.139 | Cabba",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.140 | Caulifla",
+      "constant": false,
+      "content": "Caulifla is a Universe 6 Saiyan known for her bold temperament and leadership among a group of Saiyans. Her Super Saiyan development occurs in the Tournament of Power storyline. Do not treat her as a member of the Universe 7 royal family or import Universe 7's Planet Vegeta history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 140,
+      "insertion_order": 14000,
+      "keys": [
+        "Caulifla",
+        "Universe 6 Saiyan",
+        "Sadala gang"
+      ],
+      "name": "DB.140 | Caulifla",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.141 | Kale",
+      "constant": false,
+      "content": "Kale is a Universe 6 Saiyan whose power manifests in a distinctive berserker-like form. Her control, relationships with Caulifla and development are branch- and period-specific. Do not assume she shares Broly's origins or the exact same form mechanics.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 141,
+      "insertion_order": 14100,
+      "keys": [
+        "Kale",
+        "Universe 6 Saiyan",
+        "Berserker Saiyan"
+      ],
+      "name": "DB.141 | Kale",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.142 | Jiren",
+      "constant": false,
+      "content": "Jiren is a Universe 11 fighter and member of the Pride Troopers whose strength and personal history make him a central Tournament of Power participant. His reserve, motives and relationship with his team are distinct from a generic stoic rival. His full history is not automatically known to other tournament fighters.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 142,
+      "insertion_order": 14200,
+      "keys": [
+        "Jiren",
+        "Universe 11",
+        "Pride Trooper"
+      ],
+      "name": "DB.142 | Jiren",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.143 | Toppo",
+      "constant": false,
+      "content": "Toppo is a prominent Pride Trooper from Universe 11. His duty, leadership, convictions and later destructive-power path vary across the Tournament of Power story. Distinguish his ordinary Pride Trooper role from any candidate or transformed state introduced later.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 143,
+      "insertion_order": 14300,
+      "keys": [
+        "Toppo",
+        "Top",
+        "Pride Trooper",
+        "candidate God of Destruction"
+      ],
+      "name": "DB.143 | Toppo",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.144 | Dyspo",
+      "constant": false,
+      "content": "Dyspo is a Pride Trooper known for exceptional speed and combat style. His methods and limits belong to the Universe 11 tournament context. Do not convert a single speed feat into unlimited movement or universal superiority.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 144,
+      "insertion_order": 14400,
+      "keys": [
+        "Dyspo",
+        "Pride Trooper",
+        "Universe 11 speed fighter"
+      ],
+      "name": "DB.144 | Dyspo",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.145 | Hit",
+      "constant": false,
+      "content": "Hit is an assassin from Universe 6 whose signature technique manipulates time in a limited combat context. The exact technique, growth and restrictions differ across the Super anime and manga. He is not a universal time traveller and cannot freely rewrite campaign history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 145,
+      "insertion_order": 14500,
+      "keys": [
+        "Hit",
+        "Universe 6 assassin",
+        "Time-Skip"
+      ],
+      "name": "DB.145 | Hit",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.146 | Frost",
+      "constant": false,
+      "content": "Frost is a Universe 6 fighter whose outward similarities to Frieza conceal a distinct history and political role. Do not treat him as Frieza from another branch or assume their memories, forces or motives are shared.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 146,
+      "insertion_order": 14600,
+      "keys": [
+        "Frost",
+        "Universe 6 Frieza counterpart"
+      ],
+      "name": "DB.146 | Frost",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.147 | Zamasu",
+      "constant": false,
+      "content": "Zamasu is a Kai apprentice whose ideology and actions drive a major Super storyline. His identity, use of the Super Dragon Balls, relationship to Goku Black and outcome are tied to the chosen adaptation branch. Keep present and future versions separate.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 147,
+      "insertion_order": 14700,
+      "keys": [
+        "Zamasu",
+        "Supreme Kai apprentice",
+        "Future Zamasu"
+      ],
+      "name": "DB.147 | Zamasu",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.148 | Merus",
+      "constant": false,
+      "content": "Merus is a Galactic Patrol figure whose hidden nature and role become important in the Moro storyline. His identity, abilities and restrictions are manga-branch revelations. Do not treat the Galactic Patrol as universally aware of his full nature.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 148,
+      "insertion_order": 14800,
+      "keys": [
+        "Merus",
+        "Galactic Patrol Angel",
+        "Galactic Patrolman"
+      ],
+      "name": "DB.148 | Merus",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.149 | Jaco",
+      "constant": false,
+      "content": "Jaco is a Galactic Patrolman who has connections with Earth and the Brief family. His personality, rank and practical authority are distinct from the organisation's full interstellar resources. He is not omniscient and does not automatically speak for every Patrol department.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 149,
+      "insertion_order": 14900,
+      "keys": [
+        "Jaco",
+        "Jaco the Galactic Patrolman",
+        "Galactic Patrol"
+      ],
+      "name": "DB.149 | Jaco",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.150 | Uub",
+      "constant": false,
+      "content": "Uub is associated with the reincarnation of Kid Buu and Goku's interest in training him. His age, power and role differ across the original manga epilogue, GT and later Super-era material. Do not merge those versions or treat Uub as an experienced fighter before the relevant training.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 150,
+      "insertion_order": 15000,
+      "keys": [
+        "Uub",
+        "Oob",
+        "Majin Buu reincarnation"
+      ],
+      "name": "DB.150 | Uub",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.151 | Gotenks",
+      "constant": false,
+      "content": "Gotenks is the fusion of Goten and present-day Trunks through the Metamoran Fusion Dance. His personality, power, duration, technique knowledge and fusion failures differ from either child individually. Do not assume he exists whenever the two are nearby; the dance requires preparation and correct execution.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 151,
+      "insertion_order": 15100,
+      "keys": [
+        "Gotenks",
+        "Goten and Trunks fusion",
+        "Super Ghost Kamikaze Attack"
+      ],
+      "name": "DB.151 | Gotenks",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.152 | Vegito",
+      "constant": false,
+      "content": "Vegito is the fusion of Goku and Vegeta through Potara earrings in the relevant storyline. His existence, duration rules and character state depend on the version and period. He is distinct from Gogeta and does not represent the two unfused characters acting independently.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 152,
+      "insertion_order": 15200,
+      "keys": [
+        "Vegito",
+        "Vegetto",
+        "Potara fusion of Goku and Vegeta"
+      ],
+      "name": "DB.152 | Vegito",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.153 | Gogeta",
+      "constant": false,
+      "content": "Gogeta is the fusion of Goku and Vegeta through the Metamoran Fusion Dance. Film, GT and Super Broly appearances belong to different branch contexts. Do not merge Gogeta with Vegito or assume every appearance has identical duration, power or knowledge.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 153,
+      "insertion_order": 15300,
+      "keys": [
+        "Gogeta",
+        "Fusion Dance Goku Vegeta",
+        "Super Gogeta"
+      ],
+      "name": "DB.153 | Gogeta",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.154 | Gotenks, failed fusion states",
+      "constant": false,
+      "content": "Incorrect Fusion Dance execution can produce failed fusion states with different physical condition and performance. A failed result is not the same as a fully formed Gotenks and may leave the participants temporarily compromised. Do not assume every attempt succeeds or can be repeated without time and effort.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 154,
+      "insertion_order": 15400,
+      "keys": [
+        "Fat Gotenks",
+        "Skinny Gotenks",
+        "fusion failure"
+      ],
+      "name": "DB.154 | Gotenks, failed fusion states",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.155 | Namekian Fusion",
+      "constant": false,
+      "content": "Namekian assimilation is a distinct fusion mechanism from Potara and the Metamoran dance. It involves a Namekian joining with another under established conditions, with consequences for identity, memories and power. Do not transfer these rules to non-Namekians or treat every fusion as reversible.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 155,
+      "insertion_order": 15500,
+      "keys": [
+        "Namekian fusion",
+        "Piccolo and Nail",
+        "Kami and Piccolo"
+      ],
+      "name": "DB.155 | Namekian Fusion",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.156 | Super Saiyan Grade Variants",
+      "constant": false,
+      "content": "During the Cell-era training, Saiyans experiment with enhanced Super Saiyan states that increase some forms of output while affecting speed, stamina or efficiency. Grade 2 and Grade 3 are not separate species or universal permanent upgrades. Their availability and trade-offs are period- and character-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 156,
+      "insertion_order": 15600,
+      "keys": [
+        "Super Saiyan Grade 2",
+        "Super Saiyan Grade 3",
+        "Ultra Super Saiyan"
+      ],
+      "name": "DB.156 | Super Saiyan Grade Variants",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.157 | Super Saiyan Rage and Anime-Specific Forms",
+      "constant": false,
+      "content": "Super Saiyan Rage is associated with the Dragon Ball Super television anime's Future Trunks storyline. Its presentation and explanation do not map one-to-one to the Super manga. Do not import this named form into the manga branch unless a deliberate crossover or alternate interpretation is selected.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 157,
+      "insertion_order": 15700,
+      "keys": [
+        "Super Saiyan Rage",
+        "Future Trunks Rage",
+        "anime-only transformation"
+      ],
+      "name": "DB.157 | Super Saiyan Rage and Anime-Specific Forms",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.158 | Super Saiyan 4: GT Branch",
+      "constant": false,
+      "content": "Super Saiyan 4 is a transformation associated with Dragon Ball GT and its Saiyan Great Ape imagery. It is not a standard manga or Dragon Ball Super form. Its prerequisites, appearance and function must remain within GT or an explicitly authorised crossover.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 158,
+      "insertion_order": 15800,
+      "keys": [
+        "Super Saiyan 4",
+        "SSJ4",
+        "Dragon Ball GT transformation"
+      ],
+      "name": "DB.158 | Super Saiyan 4: GT Branch",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.159 | Super Saiyan God Ritual",
+      "constant": false,
+      "content": "The Super Saiyan God ritual is a specific method used to awaken a godly Saiyan state in the Battle of Gods/Super branch. Its conditions and outcome are story- and version-specific. Do not treat the ritual as an ordinary technique or a guaranteed route for any group of Saiyans.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 159,
+      "insertion_order": 15900,
+      "keys": [
+        "Super Saiyan God ritual",
+        "Saiyan God ritual",
+        "six righteous Saiyans"
+      ],
+      "name": "DB.159 | Super Saiyan God Ritual",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.160 | Golden Frieza and Black Frieza",
+      "constant": false,
+      "content": "Golden Frieza and Black Frieza are distinct later developments in Frieza's power history. Golden Frieza is connected to the Resurrection 'F'/Super period; Black Frieza is a later Super manga revelation. Their access, training, control and chronology must match the selected branch.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 160,
+      "insertion_order": 16000,
+      "keys": [
+        "Golden Frieza",
+        "Black Frieza",
+        "Frieza transformation"
+      ],
+      "name": "DB.160 | Golden Frieza and Black Frieza",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.161 | Broly Versions: Z and Super",
+      "constant": false,
+      "content": "The original Z-film Broly and Dragon Ball Super: Broly are separate portrayals. Their origins, personalities, family histories, motivations and relationships with Goku and Vegeta differ. The term Legendary Super Saiyan is not a licence to merge their biographies or transformation rules.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 161,
+      "insertion_order": 16100,
+      "keys": [
+        "Z Broly",
+        "Super Broly",
+        "Legendary Super Saiyan Broly"
+      ],
+      "name": "DB.161 | Broly Versions: Z and Super",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.162 | Planet Tuffle and Baby: GT",
+      "constant": false,
+      "content": "The Tuffles and the Baby storyline belong to Dragon Ball GT's separate continuity. Their history with Saiyans, technology and parasitic control must not be imported into the original manga or Super branch as shared canon. Keep Baby's identity, host effects and motives within GT.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 162,
+      "insertion_order": 16200,
+      "keys": [
+        "Planet Tuffle",
+        "Tuffles",
+        "Baby",
+        "GT"
+      ],
+      "name": "DB.162 | Planet Tuffle and Baby: GT",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.163 | Machine Mutants and Shadow Dragons: GT",
+      "constant": false,
+      "content": "Machine Mutants and the Shadow Dragons are GT-specific concepts. Their creation, abilities and relationship to the Dragon Balls belong to that anime branch. The existence of Earth's Dragon Balls in the original manga does not automatically imply GT's Shadow Dragon history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 163,
+      "insertion_order": 16300,
+      "keys": [
+        "Machine Mutants",
+        "Shadow Dragons",
+        "GT dragons"
+      ],
+      "name": "DB.163 | Machine Mutants and Shadow Dragons: GT",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.164 | Sacred World of the Kai",
+      "constant": false,
+      "content": "The Sacred World of the Kai is a divine domain associated with the Supreme Kais. It is distinct from Other World and the mortal planets. Access, inhabitants and its condition depend on the campaign period; ordinary mortals do not travel there without a credible route or invitation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 164,
+      "insertion_order": 16400,
+      "keys": [
+        "Sacred World of the Kai",
+        "Kaioshin Realm",
+        "Supreme Kai planet"
+      ],
+      "name": "DB.164 | Sacred World of the Kai",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.165 | Zuno and Cosmic Knowledge",
+      "constant": false,
+      "content": "Zuno is a character associated with a source of broad cosmic information in Dragon Ball Super. Access to Zuno, the scope of his knowledge and what questions can be answered are story-specific. His existence does not make all characters omniscient or remove the need to travel, ask or verify.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 165,
+      "insertion_order": 16500,
+      "keys": [
+        "Zuno",
+        "Zuno's planet",
+        "universal knowledge"
+      ],
+      "name": "DB.165 | Zuno and Cosmic Knowledge",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.166 | Galactic Prison and Prisoner Transfers",
+      "constant": false,
+      "content": "The Galactic Patrol maintains detention facilities and procedures for dangerous interstellar criminals. The status of prisoners, security and transfer authority depend on the organisation's resources and the chosen storyline. Do not assume a prisoner's escape or transfer occurred before the relevant event.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 166,
+      "insertion_order": 16600,
+      "keys": [
+        "Galactic Prison",
+        "Galactic Patrol Prison",
+        "Moro prison"
+      ],
+      "name": "DB.166 | Galactic Prison and Prisoner Transfers",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.167 | Spacecraft and Interplanetary Travel",
+      "constant": false,
+      "content": "Space travel in Dragon Ball relies on actual spacecraft, routes, navigation, fuel or other established technology and abilities. Different factions have different vessels and resources. A fighter cannot travel between planets merely by knowing their names; journeys consume time and create logistical constraints.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 167,
+      "insertion_order": 16700,
+      "keys": [
+        "spacecraft",
+        "Capsule Corporation spaceship",
+        "Frieza Force ship"
+      ],
+      "name": "DB.167 | Spacecraft and Interplanetary Travel",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.168 | Saiyan Battle Armour and Scouters",
+      "constant": false,
+      "content": "Saiyan battle armour and scouters are equipment associated with the Frieza Force era. Armour protection, fit, damage, ownership and scouter capabilities vary by model. The equipment does not grant Saiyan biology or combat skill, and a scouter may be fooled by suppressed power or fail under extreme readings.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 168,
+      "insertion_order": 16800,
+      "keys": [
+        "Saiyan battle armour",
+        "Frieza Force armour",
+        "scouter equipment"
+      ],
+      "name": "DB.168 | Saiyan Battle Armour and Scouters",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.169 | Dragon Ball Wish Restrictions and Resurrection",
+      "constant": false,
+      "content": "Resurrection wishes are constrained by the exact Dragon Ball set, creator, prior wishes, target condition and story rules. A wish may not restore a being beyond the dragon's power or bypass a stated restriction. Track each death, previous revival, cooldown and any limits on repeated wishes. Do not assume every death can be undone.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 169,
+      "insertion_order": 16900,
+      "keys": [
+        "Dragon Ball resurrection",
+        "wish limits",
+        "revival rules"
+      ],
+      "name": "DB.169 | Dragon Ball Wish Restrictions and Resurrection",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.170 | Dragon Ball Sets: Creator and Dependency",
+      "constant": false,
+      "content": "Each Dragon Ball set is linked to its creator or source. Changes to the guardian or creator can affect the set's existence, restoration or rules. Earth, Namek and Super Dragon Balls have distinct creators, scale and constraints. Never merge their wish capacity or cooldown.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 170,
+      "insertion_order": 17000,
+      "keys": [
+        "Dragon Ball creator",
+        "Kami Dragon Balls",
+        "Dende Dragon Balls",
+        "Namekian dragon"
+      ],
+      "name": "DB.170 | Dragon Ball Sets: Creator and Dependency",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.171 | Dragon Radar and Locating Orbs",
+      "constant": false,
+      "content": "The Dragon Radar is a technological device developed to detect the Dragon Balls. Its range, precision, signal conditions and technical state depend on the device and environment. Knowing a Dragon Ball exists does not reveal its coordinates without an actual locating method.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 171,
+      "insertion_order": 17100,
+      "keys": [
+        "Dragon Radar",
+        "Dragon Ball detection",
+        "Bulma radar"
+      ],
+      "name": "DB.171 | Dragon Radar and Locating Orbs",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.172 | Kame House: Residence and Access",
+      "constant": false,
+      "content": "Kame House is Master Roshi's home on a small island and a recurring meeting point for the Turtle School circle. It is a private residence, not a public academy or unrestricted safehouse. Its occupants and visitors depend on the campaign period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 172,
+      "insertion_order": 17200,
+      "keys": [
+        "Kame House",
+        "Master Roshi island",
+        "Turtle School home"
+      ],
+      "name": "DB.172 | Kame House: Residence and Access",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.173 | Korin Tower: Training and Senzu Supply",
+      "constant": false,
+      "content": "Korin Tower is a specialised training location reached through exceptional effort. Korin may provide instruction or Senzu Beans, but neither is guaranteed to every visitor. Training, access and bean stock depend on the character's actions and the story's current state.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 173,
+      "insertion_order": 17300,
+      "keys": [
+        "Korin Tower",
+        "Korin training",
+        "Senzu supply"
+      ],
+      "name": "DB.173 | Korin Tower: Training and Senzu Supply",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.174 | The Lookout: Facilities and Access",
+      "constant": false,
+      "content": "The Lookout is a sanctuary above Earth associated with the planet's Guardian. Its facilities include training spaces and access to the Hyperbolic Time Chamber in relevant periods. Visitors require a credible route or invitation; the location is not public or universally known.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 174,
+      "insertion_order": 17400,
+      "keys": [
+        "The Lookout",
+        "Kami's Lookout",
+        "Dende Lookout"
+      ],
+      "name": "DB.174 | The Lookout: Facilities and Access",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.175 | Hyperbolic Time Chamber: Time Rules",
+      "constant": false,
+      "content": "The Hyperbolic Time Chamber has unusual time passage and harsh environmental conditions. Its access, time ratio, capacity, daily limits and condition have been revised or revisited across the story. Use the selected period's rules; do not treat it as unlimited free training time.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 175,
+      "insertion_order": 17500,
+      "keys": [
+        "Hyperbolic Time Chamber time ratio",
+        "Room of Spirit and Time conditions"
+      ],
+      "name": "DB.175 | Hyperbolic Time Chamber: Time Rules",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.176 | Planet Vegeta Destruction: Knowledge",
+      "constant": false,
+      "content": "Frieza's destruction of Planet Vegeta is a historical event central to the Saiyan story. Different survivors have different knowledge of the event, its causes and Frieza's role. Do not let every Saiyan or Earthling know the full history without a credible source or revelation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 176,
+      "insertion_order": 17600,
+      "keys": [
+        "Planet Vegeta destruction",
+        "Frieza destroyed Planet Vegeta",
+        "Saiyan genocide"
+      ],
+      "name": "DB.176 | Planet Vegeta Destruction: Knowledge",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.177 | Planet Namek Destruction and Restoration",
+      "constant": false,
+      "content": "Namek's destruction and later settlement history occur at defined points in the story. New Namek is a later setting and should not be used in a campaign before its establishment. Track the planet's population, Dragon Balls, guardian and political circumstances in the selected era.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 177,
+      "insertion_order": 17700,
+      "keys": [
+        "Planet Namek destruction",
+        "New Namek",
+        "Namek restoration"
+      ],
+      "name": "DB.177 | Planet Namek Destruction and Restoration",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.178 | Universe 6 Frost and Frieza Comparison",
+      "constant": false,
+      "content": "Frost resembles Frieza in some superficial ways but has a distinct identity and history. Their shared species or similar form does not establish a shared empire, family or memory. Keep Universe 6 and 7 events, organisations and character knowledge separate.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 178,
+      "insertion_order": 17800,
+      "keys": [
+        "Frost",
+        "Frieza comparison",
+        "Universe 6 emperor"
+      ],
+      "name": "DB.178 | Universe 6 Frost and Frieza Comparison",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.179 | Tournament Rules and Ring-Outs",
+      "constant": false,
+      "content": "Dragon Ball tournaments use event-specific brackets and rules, often including ring-outs, surrender and disqualification. Not every contest is to the death. Resolve the current tournament by its announced rules and do not invent a fatal outcome when a match has a valid non-lethal conclusion.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 179,
+      "insertion_order": 17900,
+      "keys": [
+        "tournament rules",
+        "ring out",
+        "World Tournament rules"
+      ],
+      "name": "DB.179 | Tournament Rules and Ring-Outs",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.180 | Combat Spectators and Public Knowledge",
+      "constant": false,
+      "content": "Ordinary spectators and civilians have incomplete knowledge of ki, aliens and divine powers. They may interpret extraordinary battles through what they can see, what media reports and what trusted witnesses explain. Do not make the entire planet aware of secret histories or cosmic structures merely because the narrator knows them.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 180,
+      "insertion_order": 18000,
+      "keys": [
+        "public reaction",
+        "tournament spectators",
+        "Earth civilians"
+      ],
+      "name": "DB.180 | Combat Spectators and Public Knowledge",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.181 | Saiyan Recovery and Zenkai",
+      "constant": false,
+      "content": "Saiyan recovery-related growth is a character- and continuity-specific feature often discussed through the term Zenkai. It is not a guaranteed infinite upgrade from deliberately injuring oneself. Conditions, biology, recovery, diminishing or revised effects and the campaign's source must be respected; do not create an automatic numerical power gain after every wound.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 181,
+      "insertion_order": 18100,
+      "keys": [
+        "Zenkai",
+        "Saiyan recovery",
+        "near-death power increase"
+      ],
+      "name": "DB.181 | Saiyan Recovery and Zenkai",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.182 | Great Ape Power and Blutz Waves",
+      "constant": false,
+      "content": "Great Ape transformation is linked to blutz-wave exposure for Saiyans with a functional tail. The exact environmental conditions and artificial substitutes depend on the story. This is not a universal werewolf form or a transformation every Saiyan can access.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 182,
+      "insertion_order": 18200,
+      "keys": [
+        "Blutz Waves",
+        "Great Ape transformation condition"
+      ],
+      "name": "DB.182 | Great Ape Power and Blutz Waves",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.183 | Namekian Dragon Clan and Warrior Types",
+      "constant": false,
+      "content": "Namekian society contains distinct roles and abilities, including Dragon Clan members associated with Dragon Ball creation and warrior-type fighters. These are broad distinctions, not a guarantee of every individual's skill or status. Do not assign Dragon Ball creation to every Namekian.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 183,
+      "insertion_order": 18300,
+      "keys": [
+        "Namekian Dragon Clan",
+        "Namekian warrior clan",
+        "Namekian types"
+      ],
+      "name": "DB.183 | Namekian Dragon Clan and Warrior Types",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.184 | Namekian Regeneration and Assimilation",
+      "constant": false,
+      "content": "Some Namekians can regenerate damaged body parts and assimilate with another Namekian under specific conditions. These abilities have limits and consequences and are not ordinary healing or fusion methods for other species. Keep the participants' identity and memory changes consistent with the relevant story.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 184,
+      "insertion_order": 18400,
+      "keys": [
+        "Namekian regeneration",
+        "Namekian assimilation",
+        "Nail fusion"
+      ],
+      "name": "DB.184 | Namekian Regeneration and Assimilation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.185 | Artificial Energy Systems",
+      "constant": false,
+      "content": "Some artificial humans use energy systems that differ from ordinary ki reserves. Their exact design is individual and should not be generalized to all androids. Do not assume every artificial being has infinite energy, is immune to fatigue or can use any ki technique.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 185,
+      "insertion_order": 18500,
+      "keys": [
+        "android infinite energy",
+        "Android 17 energy",
+        "Android 18 energy"
+      ],
+      "name": "DB.185 | Artificial Energy Systems",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.186 | Majin Absorption and Transformation",
+      "constant": false,
+      "content": "Majin Buu's absorption can alter form and abilities, but the result and retained personality depend on whom he absorbs and the exact storyline. It is not a generic fusion technique or a power every Majin possesses. Keep the resulting form, memories and agency period-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 186,
+      "insertion_order": 18600,
+      "keys": [
+        "Buu absorption",
+        "Majin absorption",
+        "Buu forms"
+      ],
+      "name": "DB.186 | Majin Absorption and Transformation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.187 | Potara Fusion and Supreme Kai Rules",
+      "constant": false,
+      "content": "Potara fusion uses divine earrings and has rules that have been explained or revised across Dragon Ball versions. Mortal and Kai cases may be treated differently. Use the selected manga or anime branch's duration and defusion rules; do not merge revisions.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 187,
+      "insertion_order": 18700,
+      "keys": [
+        "Potara earrings",
+        "Potara duration",
+        "Supreme Kai Potara"
+      ],
+      "name": "DB.187 | Potara Fusion and Supreme Kai Rules",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.188 | Metamoran Fusion Dance",
+      "constant": false,
+      "content": "The Metamoran Fusion Dance requires compatible participants, precise movements and matching energy. Errors can produce failed forms, and a successful fusion is temporary under its established rules. The participants must know and perform the technique; proximity alone does not create fusion.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 188,
+      "insertion_order": 18800,
+      "keys": [
+        "Fusion Dance",
+        "Metamoran technique",
+        "fusion time limit"
+      ],
+      "name": "DB.188 | Metamoran Fusion Dance",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.189 | God of Destruction Technique: Hakai",
+      "constant": false,
+      "content": "Hakai is a destructive ability associated with Gods of Destruction and characters who receive or develop related instruction in selected Dragon Ball Super branches. Its operation, scope and resistance are not identical for every user. Do not grant Hakai to a fighter because they are strong or angry.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 189,
+      "insertion_order": 18900,
+      "keys": [
+        "Hakai",
+        "destruction energy",
+        "God of Destruction technique"
+      ],
+      "name": "DB.189 | God of Destruction Technique: Hakai",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.190 | Dragon Ball Super Manga vs Anime: Tournament Differences",
+      "constant": false,
+      "content": "The Dragon Ball Super manga and television anime differ in story presentation, match order, character roles, power demonstrations and event details, especially in the Universe Survival storyline. Use the selected branch consistently. Do not cherry-pick whichever version produces the easiest outcome.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 190,
+      "insertion_order": 19000,
+      "keys": [
+        "Super manga anime differences",
+        "Universe Survival manga anime"
+      ],
+      "name": "DB.190 | Dragon Ball Super Manga vs Anime: Tournament Differences",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.191 | Dragon Ball Super Manga vs Anime: Future Trunks Differences",
+      "constant": false,
+      "content": "The Future Trunks/Goku Black story has notable differences between the Super manga and anime, including techniques, sequence and resolution. A campaign that selects one branch must not silently import the other's ending or power rules.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 191,
+      "insertion_order": 19100,
+      "keys": [
+        "Future Trunks manga anime differences",
+        "Goku Black anime manga"
+      ],
+      "name": "DB.191 | Dragon Ball Super Manga vs Anime: Future Trunks Differences",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.192 | DAIMA: Demon Realm Hierarchy",
+      "constant": false,
+      "content": "DAIMA presents a specific Demon Realm political hierarchy and characters including Gomah and others involved in its conspiracy. These details belong to DAIMA's own story context and should not be generalized to every demon or underworld concept in Dragon Ball.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 192,
+      "insertion_order": 19200,
+      "keys": [
+        "DAIMA demon hierarchy",
+        "Gomah",
+        "Degesu",
+        "Glorio"
+      ],
+      "name": "DB.192 | DAIMA: Demon Realm Hierarchy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.193 | Dragon Ball GT: Black Star Dragon Balls",
+      "constant": false,
+      "content": "The Black Star Dragon Balls are a GT-specific set with distinct consequences and a separate role from Earth's standard Dragon Balls. Their existence, rules and quest are not default original-manga canon. Use them only in a GT campaign or explicit crossover.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 193,
+      "insertion_order": 19300,
+      "keys": [
+        "Black Star Dragon Balls",
+        "GT Dragon Balls"
+      ],
+      "name": "DB.193 | Dragon Ball GT: Black Star Dragon Balls",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.194 | Dragon Ball GT: Super Saiyan 4",
+      "constant": false,
+      "content": "Super Saiyan 4 is a GT-specific transformation drawing on Saiyan Great Ape concepts. Its conditions and presentation differ from Super Saiyan forms in the original manga and Super. Do not import it into another branch without an explicit crossover.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 194,
+      "insertion_order": 19400,
+      "keys": [
+        "Super Saiyan 4",
+        "SSJ4",
+        "GT transformation"
+      ],
+      "name": "DB.194 | Dragon Ball GT: Super Saiyan 4",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.195 | Dragon Ball GT: Baby and Tuffle History",
+      "constant": false,
+      "content": "The Tuffles and Baby storyline belong to Dragon Ball GT's separate continuity. Their history with Saiyans, technology and parasitic control must not be imported into the original manga or Super branch as shared canon. Keep Baby's identity, host effects and motives within GT.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 195,
+      "insertion_order": 19500,
+      "keys": [
+        "Baby",
+        "Tuffles",
+        "Planet Tuffle"
+      ],
+      "name": "DB.195 | Dragon Ball GT: Baby and Tuffle History",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.196 | Dragon Ball GT: Shadow Dragons",
+      "constant": false,
+      "content": "The Shadow Dragons are GT-specific antagonists linked to the misuse of Dragon Balls in that branch. Their creation, number, powers and chronology are not automatic consequences of ordinary Dragon Ball wishes in the original manga or Super. Keep this event within GT.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 196,
+      "insertion_order": 19600,
+      "keys": [
+        "Shadow Dragons",
+        "GT dragon villains"
+      ],
+      "name": "DB.196 | Dragon Ball GT: Shadow Dragons",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.197 | Dragon Ball Super: Broly Event Boundary",
+      "constant": false,
+      "content": "Dragon Ball Super: Broly introduces the Super-continuity version of Broly, Paragus and their history. It differs from the original Z-film Broly continuity. Keep the event and character biographies within the Super film branch and its later references.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 197,
+      "insertion_order": 19700,
+      "keys": [
+        "Dragon Ball Super Broly",
+        "Broly film event"
+      ],
+      "name": "DB.197 | Dragon Ball Super: Broly Event Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.198 | Dragon Ball Films: Z Movie Boundary",
+      "constant": false,
+      "content": "Many Dragon Ball Z theatrical films contain alternate or side-story events that do not fit neatly into the main manga chronology. Their villains, transformations and character relationships should remain film-specific unless the user chooses a film continuity or crossover.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 198,
+      "insertion_order": 19800,
+      "keys": [
+        "Dragon Ball Z movies",
+        "Z film continuity",
+        "movie villains"
+      ],
+      "name": "DB.198 | Dragon Ball Films: Z Movie Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.199 | Dragon Ball Super: Beerus Enhanced Edition Snapshot",
+      "constant": false,
+      "content": "The official Dragon Ball site described Dragon Ball Super: Beerus as an enhanced anime edition revisiting Goku's first encounter with Beerus, with new footage and updated visual/audio direction, and announced its Japanese broadcast beginning 11 October 2026. Treat this as a publication/adaptation note, not a new in-world event.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 199,
+      "insertion_order": 19900,
+      "keys": [
+        "Dragon Ball Super Beerus enhanced edition",
+        "Beerus 2026 enhanced anime"
+      ],
+      "name": "DB.199 | Dragon Ball Super: Beerus Enhanced Edition Snapshot",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.200 | Dragon Ball Super: Galactic Patrol Production Snapshot",
+      "constant": false,
+      "content": "The official Dragon Ball site announced the Galactic Patrol anime project as in production on 25 January 2026 and described it as following the Universe Survival Arc while drawing on the Galactic Patrol Prisoner story. The announcement does not establish an air date or that the series has already aired.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 200,
+      "insertion_order": 20000,
+      "keys": [
+        "Galactic Patrol anime production",
+        "Dragon Ball Super Galactic Patrol"
+      ],
+      "name": "DB.200 | Dragon Ball Super: Galactic Patrol Production Snapshot",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.201 | VIZ Dragon Ball Super Catalogue Snapshot",
+      "constant": false,
+      "content": "VIZ's official Dragon Ball Super chapter catalogue currently lists Chapter 104 as its latest available chapter entry. This is a catalogue snapshot and should not be interpreted as proof of regular ongoing monthly serialization or the complete status of every regional edition.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 201,
+      "insertion_order": 20100,
+      "keys": [
+        "VIZ Dragon Ball Super Chapter 104",
+        "Dragon Ball Super latest VIZ chapter"
+      ],
+      "name": "DB.201 | VIZ Dragon Ball Super Catalogue Snapshot",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.202 | Manga Serialization Anniversary",
+      "constant": false,
+      "content": "The official Dragon Ball site marks the original manga's serialization as beginning on 20 November 1984. This is a publication-history fact, not an in-world date. Keep publication anniversaries separate from the campaign's fictional calendar.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 202,
+      "insertion_order": 20200,
+      "keys": [
+        "Dragon Ball serialization date",
+        "Dragon Ball 40th anniversary",
+        "20 November 1984"
+      ],
+      "name": "DB.202 | Manga Serialization Anniversary",
       "position": "before_char",
       "secondary_keys": [],
       "selective": false,

@@ -1,3 +1,9 @@
+# 2026-12-05 — Dragon Ball Universal Lorebook second expansion
+
+Expanded `DB.Universal Lorebook` to 202 entries. Added further cast profiles, major arc antagonists, Yardratian and fusion techniques, Super Saiyan transformation boundaries, divine techniques, Dragon Ball wish rules, android and Namekian mechanics, GT-specific branches, and further adaptation/publication separation.
+
+Static structure validation passes for unique sequential IDs, unique names and non-empty trigger keys. This remains a broad source reference under construction; it is not yet a final deployable Universal Lorebook. The 2026 anime announcements remain dated publication records only.
+
 # 2026-12-05 — Dragon Ball Universal Lorebook expanded
 
 Expanded `DB.Universal Lorebook` to 134 entries. Added individual character profiles, the supporting cast and early adversaries, Frieza Force and Red Ribbon personnel, signature techniques, locations, event boundaries for the major manga/anime arcs, and separate branches for GT, DAIMA, films and games.

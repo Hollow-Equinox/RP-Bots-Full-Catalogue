@@ -466,8 +466,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 90017,
-      "git_blob_sha": "fddfb8c9a1ac6cf1e6445f3c7f4b3cd32f2633e6"
+      "size_bytes": 90686,
+      "git_blob_sha": "231d41020ba274cd224be7e8997fa062c699e401"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -841,8 +841,8 @@
     },
     {
       "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json",
-      "git_blob_sha": "f02df5114ebad20d1acb96ed2ecf21cb8e99814c",
-      "size_bytes": 141342
+      "git_blob_sha": "953aa5e301f873086cb7a6fdb1ae4df6ef426e1e",
+      "size_bytes": 200963
     }
   ],
   "qa_policy": {
@@ -2569,9 +2569,9 @@
     "continuity_policy": "Manga-first. Original Dragon Ball manga is foundational; for a post-manga continuation, Dragon Ball Super manga is the default branch unless the user selects another. Super anime, DAIMA, GT, films, games and promotional continuities remain distinct.",
     "universal_lorebook": {
       "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json",
-      "entries": 134,
-      "size_bytes": 141342,
-      "status": "Model 1 expanded reference; more detailed source audit and character/arc coverage required before card deployment"
+      "entries": 202,
+      "size_bytes": 200963,
+      "status": "Model 1 broad reference; source audit and remaining niche coverage required before card deployment"
     },
     "source_references": [
       {
@@ -2604,13 +2604,13 @@
       }
     ],
     "pending": [
-      "Continue expanding the Universal Lorebook with detailed character, arc, technique, transformation, species, location, organisation, Dragon Ball wish-limit and chronology entries; then perform a fact-by-fact source audit.",
+      "Continue expanding the Universal Lorebook with niche cast, locations, techniques and timeline details; then conduct a source-by-source branch audit.",
       "Complete a manga/anime branch audit, especially where Super manga and anime events differ.",
       "Create a Dragon Ball RPG System Lorebook with Ki, physical stamina, transformations, training and source-specific progression rules; do not import universal Mana defaults.",
       "Create separate Dragon Ball Story and always-on RPG behaviour prompts and Character Card V2 exports.",
       "Prepare manual Studio Setup Packs for Story and RPG with separate tags, Lorebook summaries, tracker settings, model recommendations and privacy settings.",
       "Create one shared Dragon Ball CSS theme and mirror it in the themes repository after all franchise bots are completed; chat themes remain last."
     ],
-    "static_validation": "Static authoring checks pass for 134 sequential unique IDs, unique names, non-empty trigger keys and standard entry fields. Final QA registration remains pending."
+    "static_validation": "Static authoring checks pass for 202 sequential unique IDs, unique names, non-empty trigger keys and standard entry fields. Final QA registration remains pending."
   }
 }
