@@ -1,3 +1,13 @@
+# 2026-12-05 — Dragon Ball source foundation initiated
+
+Started Dragon Ball directly in the main RP-Bots-Full-Catalogue repository. Added the first 78-entry `DB.Universal Lorebook` source foundation and registered the `DB.` file and Lorebook-entry prefix.
+
+Continuity policy: manga-first. The original Dragon Ball manga is foundational; the Dragon Ball Super manga is the default continuation only when a post-manga campaign has not selected another source. The Super television anime, DAIMA, GT, films, games and promotional projects remain distinct branches.
+
+The dated publication snapshot records the official 25 January 2026 production announcement for Dragon Ball Super: The Galactic Patrol; the 11 October 2026 Japanese premiere of the enhanced Dragon Ball Super: Beerus edition; and VIZ's current listing of Dragon Ball Super Chapter 104. Those are publication facts, not forced campaign events.
+
+Next stages: expand and audit the Universal Lorebook, create a separate Ki-focused RPG System Lorebook without universal Mana assumptions, then build independent Story and always-on RPG prompts/cards and manual Studio packs. Attack on Titan remains in the queue. Chat themes remain last.
+
 # 2026-12-05 — Marvel Story/RPG cards and Studio packs
 
 Completed the Marvel Model 1 Character Card V2 stage. Added `Marvel Universe — Story` and `Marvel Universe — RPG`, each with nine alternate greetings, Creator's Notes HTML and its complete bot-side prompt. Added separate user-side prompt copies and field-by-field manual Studio Setup Packs, and linked both packs in the catalogue index.

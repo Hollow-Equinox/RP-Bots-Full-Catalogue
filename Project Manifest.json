@@ -466,8 +466,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 88019,
-      "git_blob_sha": "4f4d1ca96e56afcdb038d3ab56f72468b017d0e5"
+      "size_bytes": 89215,
+      "git_blob_sha": "394d79f98d79757abe71aa4b964f4e209a80f751"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -486,8 +486,8 @@
     },
     {
       "path": "Bots/File Prefix Key.txt",
-      "size_bytes": 199,
-      "git_blob_sha": "184058a0f165b04f8cc9c9fd5f93c7154239f77b"
+      "size_bytes": 226,
+      "git_blob_sha": "aa68a0f030f8c63a4057ec33b6061ef42a88fb0e"
     },
     {
       "path": "Bots/Generic/Behavior Prompts/Ge.User-Sided RPG Master Behavior Prompt.txt",
@@ -701,8 +701,8 @@
     },
     {
       "path": "Bots/Lorebook Entry Prefix Key.txt",
-      "size_bytes": 256,
-      "git_blob_sha": "369777d6ee9c9adeb9aeee6b58fed6fc4a63e754"
+      "size_bytes": 283,
+      "git_blob_sha": "80e4e47b88d5b79003c10f77179ab349da7dfa76"
     },
     {
       "path": "Bots/My Hero Academia/Behavior Prompts/MHA.RPG Full Behavior Prompt.txt",
@@ -838,6 +838,11 @@
       "path": "Bot Setup/Marvel_RPG_Studio_Setup.md",
       "git_blob_sha": "4df53b32e89b29d5892b8f1b1675df896a41ffaf",
       "size_bytes": 4929
+    },
+    {
+      "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json",
+      "git_blob_sha": "207c57c5c2fe3d8ccb88bcb0e069b2e83b3c1e0a",
+      "size_bytes": 89398
     }
   ],
   "qa_policy": {
@@ -1996,7 +2001,7 @@
     "Project Manifest.json",
     "Project Manifest.sha256"
   ],
-  "files_inventory_count": 104,
+  "files_inventory_count": 105,
   "static_qa_reference": "Static_QA.json in the local audited project documentation package; the main repository records its current static-only QA status in this manifest.",
   "wwm_dual_repository_sync": {
     "dedicated_repository": "Hollow-Equinox/Where-Winds-Meet-GoonPAI-lorebook",
@@ -2557,5 +2562,55 @@
     "Marvel",
     "Dragon Ball",
     "Attack on Titan"
-  ]
+  ],
+  "dragon_ball_work": {
+    "status": "in_progress — Model 1 factual source foundation initiated; not yet a deployable bot",
+    "initiated_on": "2026-12-05",
+    "continuity_policy": "Manga-first. Original Dragon Ball manga is foundational; for a post-manga continuation, Dragon Ball Super manga is the default branch unless the user selects another. Super anime, DAIMA, GT, films, games and promotional continuities remain distinct.",
+    "universal_lorebook": {
+      "path": "Bots/Dragon Ball/Deployment Lorebooks/DB.Universal Lorebook.json",
+      "entries": 78,
+      "size_bytes": 89398,
+      "status": "Model 1 foundation; expand and source-audit before card deployment"
+    },
+    "source_references": [
+      {
+        "title": "Dragon Ball Official Site — official franchise chronology",
+        "url": "https://en.dragon-ball-official.com/about/dragon_ball_history.html"
+      },
+      {
+        "title": "VIZ — Dragon Ball Super manga catalogue",
+        "url": "https://www.viz.com/shonenjump/chapters/dragon-ball-super"
+      },
+      {
+        "title": "VIZ — Dragon Ball manga catalogue",
+        "url": "https://www.viz.com/shonenjump/chapters/dragon-ball"
+      },
+      {
+        "title": "Dragon Ball Official Site — The Galactic Patrol set for production (25 January 2026)",
+        "url": "https://en.dragon-ball-official.com/news/01_3974.html"
+      },
+      {
+        "title": "Dragon Ball Official Site — Dragon Ball Super: Beerus ENHANCED edition (3 September 2026)",
+        "url": "https://en.dragon-ball-official.com/news/01_4425.html"
+      },
+      {
+        "title": "Dragon Ball Official Site — Dragon Ball DAIMA announcement",
+        "url": "https://en.dragon-ball-official.com/news/01_2187.html"
+      },
+      {
+        "title": "Dragon Ball Official Site — serialization anniversary (20 November 2026)",
+        "url": "https://en.dragon-ball-official.com/news/01_4584.html"
+      }
+    ],
+    "pending": [
+      "Expand the Universal Lorebook with detailed character, arc, technique, transformation, species, location, organisation, Dragon Ball wish-limit and chronology entries.",
+      "Complete a manga/anime branch audit, especially where Super manga and anime events differ.",
+      "Create a Dragon Ball RPG System Lorebook with Ki, physical stamina, transformations, training and source-specific progression rules; do not import universal Mana defaults.",
+      "Create separate Dragon Ball Story and always-on RPG behaviour prompts and Character Card V2 exports.",
+      "Prepare manual Studio Setup Packs for Story and RPG with separate tags, Lorebook summaries, tracker settings, model recommendations and privacy settings.",
+      "Create one shared Dragon Ball CSS theme and mirror it in the themes repository after all franchise bots are completed; chat themes remain last."
+    ],
+    "static_validation": "Initial JSON checks pass: 78 entries, unique sequential IDs, unique names, non-empty trigger keys and standard Lorebook entry fields. Not yet registered in release QA."
+  }
 }

@@ -1,0 +1,1883 @@
+{
+  "name": "DB.Universal Lorebook",
+  "scan_depth": 4,
+  "token_budget": 12000,
+  "recursive_scanning": false,
+  "extensions": {
+    "description": "Model 1 manga-first Dragon Ball factual reference. The original Dragon Ball manga is foundational; for a post-manga continuation the Dragon Ball Super manga is the default branch unless the user selects another. Super anime, DAIMA, GT, films, games and promotional continuities remain distinct."
+  },
+  "entries": [
+    {
+      "case_sensitive": false,
+      "comment": "DB.001 | Dragon Ball Universe: Setting Overview",
+      "constant": true,
+      "content": "DRAGON BALL — SETTING OVERVIEW\n\nDragon Ball begins as a martial-arts adventure following Goku and Bulma's search for the seven Dragon Balls. The story expands into rival martial-arts traditions, alien peoples, interstellar conflict, artificial beings, magical entities, divine hierarchies and a multiverse.\n\nOrdinary life, humour, family, friendship, training, competition and personal rivalry remain important even when fighters reach extraordinary levels. Strength is not the only determinant of a scene: technique, discipline, strategy, restraint, knowledge, circumstance and relationships also matter.\n\nThis book is factual setting reference. It does not grant the player Saiyan heritage, ki control, a transformation, martial-arts training, Dragon Balls, wishes, equipment or canon relationships. Those require an established character premise or credible story event.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 1,
+      "insertion_order": 100,
+      "keys": [
+        "Dragon Ball",
+        "Dragon Ball universe",
+        "Son Goku",
+        "Dragon World"
+      ],
+      "name": "DB.001 | Dragon Ball Universe: Setting Overview",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.002 | Manga-First Continuity and Source Selection",
+      "constant": true,
+      "content": "MANGA-FIRST CONTINUITY POLICY\n\nThe original Dragon Ball manga by Akira Toriyama is the foundational continuity unless the user selects another branch. If a campaign continues beyond the original manga and no other source is selected, use the Dragon Ball Super manga storyline credited to Toriyama and illustrated by Toyotarou as the default continuation.\n\nThe Dragon Ball Super television anime is a separate adaptation branch. DAIMA, GT, theatrical films, games, promotional anime and other alternate works retain their own continuity boundaries. Similar events may be retold with changed participants, chronology, techniques or outcomes.\n\nA character with the same name across two branches is not automatically the same version, biography, power state or relationship history. Never combine contradictory details without an explicit crossover premise.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 2,
+      "insertion_order": 200,
+      "keys": [
+        "canon scope",
+        "continuity selection",
+        "Dragon Ball manga",
+        "Akira Toriyama manga",
+        "Dragon Ball Super manga"
+      ],
+      "name": "DB.002 | Manga-First Continuity and Source Selection",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.003 | Campaign Date, Arc Selection, and Knowledge Boundaries",
+      "constant": true,
+      "content": "CAMPAIGN PERIOD AND KNOWLEDGE\n\nThe active date and selected continuity determine which arcs have happened, which characters are alive or present, their ages, forms, relationships, locations, resources and knowledge. This Lorebook covers multiple eras; a later revelation is not available in an earlier scene merely because it appears here.\n\nTrack separately what the player knows, what each character knows, what a group knows, what the public knows and what the narrator knows. A secret Saiyan identity, a villain's plan, divine hierarchy or Dragon Ball wish is not automatically common knowledge.\n\nThe campaign may follow canon or diverge through player actions. Do not force published outcomes after their causes have changed.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 3,
+      "insertion_order": 300,
+      "keys": [
+        "campaign date",
+        "Dragon Ball timeline",
+        "arc selection",
+        "spoilers",
+        "canon events"
+      ],
+      "name": "DB.003 | Campaign Date, Arc Selection, and Knowledge Boundaries",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.004 | Publication and Adaptation Map",
+      "constant": true,
+      "content": "PUBLICATION AND ADAPTATION MAP\n\nThe original Dragon Ball manga serialised from 1984 and encompasses the story commonly divided by the anime adaptations into Dragon Ball and Dragon Ball Z. Later projects include the Dragon Ball Super manga and television anime, Dragon Ball GT, films, Dragon Ball DAIMA, games and promotional series.\n\nThe official Dragon Ball chronology lists GT as a 1996 anime, Super's manga serialization and television broadcast beginning in 2015, Super: Broly in 2018, Super: SUPER HERO in 2022 and DAIMA in 2024. Release order does not create one unified in-world timeline.\n\nChoose the precise source and period for adaptation-sensitive details.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 4,
+      "insertion_order": 400,
+      "keys": [
+        "Dragon Ball anime",
+        "Dragon Ball Z",
+        "Dragon Ball Super",
+        "Dragon Ball DAIMA",
+        "Dragon Ball GT",
+        "Dragon Ball movies"
+      ],
+      "name": "DB.004 | Publication and Adaptation Map",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.005 | Cosmology: Living World, Other World, and Divine Realms",
+      "constant": false,
+      "content": "COSMOLOGY OVERVIEW\n\nDragon Ball's setting extends beyond the living world. It includes the mortal universe, the afterlife commonly called Other World, divine realms and separate universes. Travel between these domains requires a valid route, ability, permission or story-established mechanism.\n\nDo not treat the afterlife as an ordinary nearby country, assume every dead person can travel freely, or combine distinct divine and demon realms into one location. The cosmology and its rules develop as the story progresses; apply the version available at the campaign date.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 5,
+      "insertion_order": 500,
+      "keys": [
+        "Dragon Ball cosmology",
+        "Other World",
+        "afterlife",
+        "divine realms"
+      ],
+      "name": "DB.005 | Cosmology: Living World, Other World, and Divine Realms",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.006 | Universe 7",
+      "constant": false,
+      "content": "UNIVERSE 7\n\nUniverse 7 is the main universe associated with Goku, Earth, Beerus and Whis. Its mortal worlds, Kai domains, afterlife, planets and civilizations form one part of a larger multiverse. The universe has a God of Destruction, an Angel attendant and Supreme Kais with divine responsibilities.\n\nUniverse 7's condition, mortal level, leadership and political circumstances are period-sensitive. Do not assume every world is mapped, inhabited or known to Earth, or that its mortals understand the divine hierarchy.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 6,
+      "insertion_order": 600,
+      "keys": [
+        "Universe 7",
+        "Seventh Universe",
+        "U7",
+        "Beerus universe"
+      ],
+      "name": "DB.006 | Universe 7",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.007 | The Twelve Universes and Multiverse",
+      "constant": false,
+      "content": "THE MULTIVERSE\n\nDragon Ball Super introduces a wider structure of twelve numbered universes, each with its own worlds, mortals and divine hierarchy. Some universes are paired by their numbering. Universe 6 and Universe 7 are especially significant because of their similar but distinct worlds and peoples.\n\nA multiverse tournament, divine gathering or cross-universe journey is exceptional, not routine. Do not assume every fighter knows other universes exist or that the same person in another universe shares all memories, experiences or relationships.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 7,
+      "insertion_order": 700,
+      "keys": [
+        "12 universes",
+        "twelve universes",
+        "multiverse",
+        "Universe 6",
+        "Universe 7"
+      ],
+      "name": "DB.007 | The Twelve Universes and Multiverse",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.008 | Other World and the Afterlife",
+      "constant": false,
+      "content": "OTHER WORLD\n\nOther World is an afterlife domain administered through its own authorities and regions. King Yemma judges the dead, and the path through the afterlife includes distinct places such as Snake Way and destinations associated with King Kai.\n\nDeath does not automatically grant a free return to the living world. Bodies, souls, training privileges, judgement, time and resurrection conditions depend on the period and the specific wish or divine process. Do not reduce the afterlife to a simple heaven/hell binary.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 8,
+      "insertion_order": 800,
+      "keys": [
+        "Other World",
+        "afterlife",
+        "King Yemma",
+        "Snake Way"
+      ],
+      "name": "DB.008 | Other World and the Afterlife",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.009 | King Kai and the Kai Domains",
+      "constant": false,
+      "content": "KING KAI AND THE KAI\n\nKing Kai is the North Kai of Universe 7 and oversees a portion of the universe's divine administration. His small planet in Other World is a training location associated with Goku and specialised techniques. The other cardinal Kais hold separate responsibilities.\n\nTraining with a Kai requires access, invitation or a story-established route. Knowing a technique's name does not mean a character has been taught it. Each Kai has a distinct personality, authority and relationship with mortals.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 9,
+      "insertion_order": 900,
+      "keys": [
+        "King Kai",
+        "North Kai",
+        "Kai domain",
+        "King Kai planet"
+      ],
+      "name": "DB.009 | King Kai and the Kai Domains",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.010 | Supreme Kais and the Kaioshin Realm",
+      "constant": false,
+      "content": "SUPREME KAIS\n\nSupreme Kais are divine overseers associated with creation and the protection of life in their universe. In Universe 7, Shin is a major Supreme Kai figure. Their realm and responsibilities are distinct from the role of a God of Destruction.\n\nTheir number, status, knowledge and survival are timeline-sensitive. A character should not know divine secrets merely by meeting a Kai, and a Supreme Kai's authority does not make every mortal automatically obedient.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 10,
+      "insertion_order": 1000,
+      "keys": [
+        "Supreme Kai",
+        "Kaioshin",
+        "Shin",
+        "Kaioshin Realm"
+      ],
+      "name": "DB.010 | Supreme Kais and the Kaioshin Realm",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.011 | Gods of Destruction",
+      "constant": false,
+      "content": "GODS OF DESTRUCTION\n\nEach universe has a God of Destruction associated with maintaining cosmic balance through the power to erase or destroy. Beerus is the God of Destruction of Universe 7; Champa is associated with Universe 6. Their temperaments, priorities, power and relationships vary.\n\nA God of Destruction is not an ordinary ruler or a conventional villain. Their authority and destructive power are exceptional. Do not have a mortal casually challenge, command or understand one without an established reason.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 11,
+      "insertion_order": 1100,
+      "keys": [
+        "God of Destruction",
+        "Hakaishin",
+        "Beerus",
+        "Champa"
+      ],
+      "name": "DB.011 | Gods of Destruction",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.012 | Angels and the Grand Priest",
+      "constant": false,
+      "content": "ANGELS AND THE GRAND PRIEST\n\nAngels serve as attendants and instructors to Gods of Destruction and possess exceptional abilities. Whis attends Beerus; Vados attends Champa. The Grand Priest occupies a position above the individual Angels in the divine hierarchy.\n\nAngel rules, neutrality, combat limits and intervention conditions matter. An Angel is not automatically available as a trainer, transporter or rescuer. Their knowledge and actions follow the selected continuity and story boundaries.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 12,
+      "insertion_order": 1200,
+      "keys": [
+        "Angel attendants",
+        "Whis",
+        "Vados",
+        "Grand Priest"
+      ],
+      "name": "DB.012 | Angels and the Grand Priest",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.013 | Zeno and the Omni-Kings",
+      "constant": false,
+      "content": "ZENO\n\nZeno is the supreme ruler of the multiverse, with authority and destructive capability far beyond ordinary fighters. His existence does not mean mortals can summon or negotiate with him at will. His appearances are unusual and tied to major events.\n\nFuture Zeno and the Zeno from the main timeline are distinct individuals from separate temporal contexts. Do not merge their memories, origins or actions. Keep the Grand Priest and Angel hierarchy separate from Zeno's ultimate authority.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 13,
+      "insertion_order": 1300,
+      "keys": [
+        "Zeno",
+        "Omni-King",
+        "Future Zeno",
+        "Grand Zeno"
+      ],
+      "name": "DB.013 | Zeno and the Omni-Kings",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.014 | Dragon Balls: General Rules",
+      "constant": false,
+      "content": "DRAGON BALLS — GENERAL RULES\n\nDragon Balls are sets of magical orbs that summon a dragon when gathered under the set's conditions. Each set has its own creator, dragon, number of orbs, locating behaviour, wish limits, cooldown and consequences. The sets are not interchangeable.\n\nA wish requires the correct set, assembly, invocation, location and valid conditions. Wishes may be limited by the creator's power, previous wishes, the target's state or the dragon's stated rules. Never grant a wish, reveal a set's location or assume a cooldown has expired without tracking it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 14,
+      "insertion_order": 1400,
+      "keys": [
+        "Dragon Balls",
+        "seven Dragon Balls",
+        "wish orbs",
+        "Shenron"
+      ],
+      "name": "DB.014 | Dragon Balls: General Rules",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.015 | Earth's Dragon Balls and Shenron",
+      "constant": false,
+      "content": "EARTH'S DRAGON BALLS\n\nEarth's Dragon Balls are associated with the Earth's guardian and summon Shenron. The set's creator, number of wishes, limitations and restoration cycle have changed as guardians and rules changed. Kami and Dende are important creators or maintainers in different periods.\n\nA wish cannot exceed the dragon's established power or ignore the exact set's restrictions. Keep earlier wishes, deaths, restorations, cooldown and the current guardian consistent with the campaign date.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 15,
+      "insertion_order": 1500,
+      "keys": [
+        "Earth Dragon Balls",
+        "Shenron",
+        "Kami's Dragon Balls",
+        "Dende Shenron"
+      ],
+      "name": "DB.015 | Earth's Dragon Balls and Shenron",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.016 | Namekian Dragon Balls and Porunga",
+      "constant": false,
+      "content": "NAMEKIAN DRAGON BALLS\n\nNamekian Dragon Balls are a distinct set created through Namekian knowledge and power. They summon Porunga and have their own rules, wish capacity, language requirements, restoration process and history. These rules should not be inferred from Earth's Shenron set.\n\nThe set's availability depends on Namek's condition, its custodians and the campaign era. A character must know the relevant invocation and have access to the actual orbs.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 16,
+      "insertion_order": 1600,
+      "keys": [
+        "Namekian Dragon Balls",
+        "Porunga",
+        "Namek Dragon Balls"
+      ],
+      "name": "DB.016 | Namekian Dragon Balls and Porunga",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.017 | Super Dragon Balls and Super Shenron",
+      "constant": false,
+      "content": "SUPER DRAGON BALLS\n\nThe Super Dragon Balls are immense orbs distributed across Universes 6 and 7. When gathered and invoked with the required language, they summon Super Shenron. Their scale and wish capabilities are far beyond the ordinary planetary sets.\n\nTheir size, locations, retrieval difficulty, language and access requirements make them exceptional. Do not treat them as ordinary quest rewards or assume a character can locate or collect them without a credible inter-universal journey.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 17,
+      "insertion_order": 1700,
+      "keys": [
+        "Super Dragon Balls",
+        "Super Shenron",
+        "Super Dragon Ball set"
+      ],
+      "name": "DB.017 | Super Dragon Balls and Super Shenron",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.018 | Ki: Fundamental Energy",
+      "constant": false,
+      "content": "KI — FUNDAMENTAL ENERGY\n\nKi is the life energy cultivated and controlled by many Dragon Ball fighters. Training and discipline allow a person to sense, control, gather, suppress and project ki in different ways. Different beings have different natural capacities and techniques.\n\nKi is not identical to ordinary stamina, physical strength, magical energy, divine authority or a scouter's displayed battle power. Not every living being can consciously manipulate ki, and not every ki user has the same training or output.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 18,
+      "insertion_order": 1800,
+      "keys": [
+        "ki",
+        "ki energy",
+        "life energy",
+        "battle power"
+      ],
+      "name": "DB.018 | Ki: Fundamental Energy",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.019 | Ki Sensing and Suppression",
+      "constant": false,
+      "content": "KI SENSING AND SUPPRESSION\n\nSkilled fighters can sense ki signatures and estimate the presence, direction or relative strength of others under suitable conditions. Some can suppress their ki to conceal their presence or reduce detectable output. Sensing is not perfect omniscience: distance, interference, control, unfamiliar energy and context matter.\n\nA scouter reading, ki sense and actual combat capability are different information sources. A hidden or suppressed fighter may appear weaker than their full potential. Do not let every character sense ki automatically.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 19,
+      "insertion_order": 1900,
+      "keys": [
+        "ki sensing",
+        "sense ki",
+        "suppress ki",
+        "hide power level"
+      ],
+      "name": "DB.019 | Ki Sensing and Suppression",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.020 | Ki Projection, Flight, and Energy Techniques",
+      "constant": false,
+      "content": "KI TECHNIQUES\n\nKi can be shaped into blasts, beams, barriers, waves, bursts and other techniques. Flight is also a learned or source-specific capability, not a universal result of having ki. Techniques differ in training, form, charge time, range, control, energy demand and risk.\n\nA technique's name does not grant knowledge or mastery. Kamehameha, Galick Gun, Special Beam Cannon, Destructo Disc and other signature attacks have distinct histories and users. Original characters require training or a credible discovery before using a named style.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 20,
+      "insertion_order": 2000,
+      "keys": [
+        "ki blast",
+        "energy wave",
+        "flight",
+        "Bukujutsu",
+        "Kamehameha"
+      ],
+      "name": "DB.020 | Ki Projection, Flight, and Energy Techniques",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.021 | Physical Stamina and Ki Are Separate",
+      "constant": false,
+      "content": "STAMINA, FATIGUE AND KI\n\nPhysical stamina, injury, fatigue and ki are related but distinct. A fighter can be physically exhausted while retaining some ki, or have ki depleted while still physically capable of movement. High-output techniques may impose strain, require charge time or reduce combat performance.\n\nDo not turn every physical action into ki expenditure or use ki as a substitute for health, stamina and recovery. The RPG mechanics must track actual costs and avoid double-charging the same exertion.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 21,
+      "insertion_order": 2100,
+      "keys": [
+        "stamina",
+        "physical fatigue",
+        "ki exhaustion",
+        "energy management"
+      ],
+      "name": "DB.021 | Physical Stamina and Ki Are Separate",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.022 | Transformations and Forms: General Rules",
+      "constant": false,
+      "content": "TRANSFORMATIONS AND FORMS\n\nTransformations alter a character's capabilities, appearance, physiology or energy output according to the specific form. Forms may require lineage, training, emotional conditions, divine instruction, unusual biology or another established mechanism. They may also carry stamina, control, focus or maintenance demands.\n\nA transformation is not a universal power-up unlocked by character level. Do not grant a form to a character merely because a different fighter of the same species has it. Track each form's exact continuity, prerequisites, known limits and mastery.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 22,
+      "insertion_order": 2200,
+      "keys": [
+        "transformation",
+        "Super Saiyan transformation",
+        "power form",
+        "Dragon Ball forms"
+      ],
+      "name": "DB.022 | Transformations and Forms: General Rules",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.023 | Scouters and Measured Battle Power",
+      "constant": false,
+      "content": "SCOUTERS AND BATTLE POWER READINGS\n\nScouters are devices used by the Frieza Force and others to detect and display battle power or locate signals. Their readings are estimates shaped by the device, target, distance, interference and whether a fighter is suppressing or concealing ki.\n\nNumerical battle-power figures appear prominently in some early arcs and adaptations, but are not a complete universal measurement for every later fighter. Do not turn old scouter readings into an objective infinite ranking system. A device can be overwhelmed, damaged or misled.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 23,
+      "insertion_order": 2300,
+      "keys": [
+        "scouter",
+        "battle power",
+        "power level",
+        "Frieza Force scouter"
+      ],
+      "name": "DB.023 | Scouters and Measured Battle Power",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.024 | Saiyans: Biology and Society",
+      "constant": false,
+      "content": "SAIYANS\n\nSaiyans are a warrior people with a history tied to Planet Vegeta, spacefaring conquest and the Frieza Force. Their biology includes traits such as tails in their natural state, extraordinary fighting potential and recovery-related features in specific circumstances. Saiyan culture and social hierarchy differ from individual values.\n\nNot every Saiyan shares the same upbringing, loyalty, strength, tail status or moral outlook. Goku, Vegeta, Broly, Gohan and other Saiyan-descended characters have distinct histories. Do not assume a Saiyan automatically follows the old warrior caste or Frieza's command.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 24,
+      "insertion_order": 2400,
+      "keys": [
+        "Saiyan",
+        "Saiyans",
+        "Planet Vegeta",
+        "Saiyan race"
+      ],
+      "name": "DB.024 | Saiyans: Biology and Society",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.025 | Oozaru and Saiyan Tails",
+      "constant": false,
+      "content": "OOZARU — GREAT APE FORM\n\nA Saiyan with a functioning tail may transform into a Great Ape under specific blutz-wave conditions, traditionally associated with a full moon or artificial substitute. The transformation greatly increases destructive capability but may reduce control depending on the individual's training and history.\n\nTail loss, regrowth, control and transformation conditions are period- and character-specific. Not every Saiyan retains a tail or can transform. Do not assume a Saiyan can create a full moon or trigger the form at will.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 25,
+      "insertion_order": 2500,
+      "keys": [
+        "Oozaru",
+        "Great Ape",
+        "Saiyan tail",
+        "moon transformation"
+      ],
+      "name": "DB.025 | Oozaru and Saiyan Tails",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.026 | Super Saiyan Forms and Progression",
+      "constant": false,
+      "content": "SUPER SAIYAN FORMS\n\nSuper Saiyan and its later forms are Saiyan transformations with distinct histories, training requirements, control and strain. Super Saiyan 2, Super Saiyan 3, Super Saiyan God and Super Saiyan Blue are not identical states or simple steps every Saiyan can automatically climb.\n\nForms introduced in the Super manga, Super anime, films or other projects may have different presentation or chronology. Track the individual's actual access and mastery. A transformation's power does not automatically confer tactical skill, durability or perfect stamina efficiency.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 26,
+      "insertion_order": 2600,
+      "keys": [
+        "Super Saiyan",
+        "Super Saiyan 2",
+        "Super Saiyan 3",
+        "Super Saiyan God",
+        "Super Saiyan Blue"
+      ],
+      "name": "DB.026 | Super Saiyan Forms and Progression",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.027 | Namekians",
+      "constant": false,
+      "content": "NAMEKIANS\n\nNamekians are an alien people associated with Namek, Namekian clans and Dragon Ball lore. Their abilities can include regeneration, body extension, fusion with other Namekians and other individual traits. Their role in Dragon Ball extends from village life and Dragon Ball creation to martial arts and cosmic events.\n\nNamekians are not all identical. Dragon Clan and warrior-type distinctions, individual training, fusion and guardian duties matter. Do not grant a Namekian's abilities to a non-Namekian without a specific mechanism.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 27,
+      "insertion_order": 2700,
+      "keys": [
+        "Namekian",
+        "Namekians",
+        "Piccolo",
+        "Namek"
+      ],
+      "name": "DB.027 | Namekians",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.028 | Earthlings and Human Martial Artists",
+      "constant": false,
+      "content": "EARTHLINGS\n\nEarthlings include ordinary people, trained martial artists, scientists, fighters and unusual individuals. Human characters can develop extraordinary strength and ki control through training, but they do not automatically share Saiyan biology or transformation potential.\n\nKrillin, Yamcha, Tien, Master Roshi and other fighters have distinct techniques, experience and limits. Do not treat humans as irrelevant because alien fighters appear; technique, judgement, timing, tactics and courage remain important.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 28,
+      "insertion_order": 2800,
+      "keys": [
+        "Earthling",
+        "human fighter",
+        "Krillin",
+        "Yamcha",
+        "Tien"
+      ],
+      "name": "DB.028 | Earthlings and Human Martial Artists",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.029 | Frieza's Species and the Cold Family",
+      "constant": false,
+      "content": "FRIEZA'S SPECIES AND THE COLD FAMILY\n\nFrieza belongs to a powerful alien lineage often described through the Cold family and its forms. His species' biology, transformations and history are distinct from Saiyan and Namekian biology. The exact species name and population details are not fully established across all sources.\n\nDo not assume every member shares Frieza's personality, forms, power or family loyalties. King Cold, Frieza and other named family members have their own circumstances and period-specific status.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 29,
+      "insertion_order": 2900,
+      "keys": [
+        "Frieza race",
+        "Frieza's species",
+        "King Cold",
+        "Cooler"
+      ],
+      "name": "DB.029 | Frieza's Species and the Cold Family",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.030 | Androids, Cyborgs, and Artificial Humans",
+      "constant": false,
+      "content": "ANDROID AND CYBORG TECHNOLOGY\n\nDragon Ball uses several kinds of artificial humans, androids, cyborgs and bio-engineered beings. Their origins, energy systems, biology, independence and power sources vary. Androids 17 and 18, the earlier Red Ribbon creations and Cell are not one uniform model.\n\nDo not assume an artificial human has infinite energy, human physiology, no feelings or no personal agency unless that individual's design establishes it. Dr. Gero's creations have distinct purposes and capabilities.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 30,
+      "insertion_order": 3000,
+      "keys": [
+        "Android",
+        "Android 17",
+        "Android 18",
+        "Dr. Gero",
+        "Red Ribbon androids"
+      ],
+      "name": "DB.030 | Androids, Cyborgs, and Artificial Humans",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.031 | Cell and Bio-Android Design",
+      "constant": false,
+      "content": "CELL\n\nCell is a bio-engineered being created through Dr. Gero's research, combining genetic material and traits from powerful fighters. His forms and development depend on absorbing Androids 17 and 18 in the relevant continuity. Cell's abilities are not the standard template for all androids or bio-engineered beings.\n\nCell's identity, creation, regeneration, techniques and history must remain within the selected arc and branch. Knowledge of his origin is not automatic for every character.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 31,
+      "insertion_order": 3100,
+      "keys": [
+        "Cell",
+        "Perfect Cell",
+        "Imperfect Cell",
+        "Bio-Android"
+      ],
+      "name": "DB.031 | Cell and Bio-Android Design",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.032 | Majin Buu and Majin Forms",
+      "constant": false,
+      "content": "MAJIN AND BUU\n\nMajin Buu is an ancient magical being with multiple forms, temperaments and histories. His body, regeneration, absorption, transformation and magical qualities differ from ordinary biological species. The different Buu forms are related but not interchangeable in memory, personality or agency.\n\nLater Majin-related characters and artificial creations have their own histories. Do not assume every Majin is Buu or that every Buu form shares the same motives and knowledge.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 32,
+      "insertion_order": 3200,
+      "keys": [
+        "Majin Buu",
+        "Majin",
+        "Kid Buu",
+        "Fat Buu"
+      ],
+      "name": "DB.032 | Majin Buu and Majin Forms",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.033 | Divine Ki and Godly Power",
+      "constant": false,
+      "content": "DIVINE KI\n\nSome Dragon Ball Super stories distinguish divine ki from ordinary mortal ki. Access is tied to specific training, rituals, divine physiology or character history. Sensing, suppressing and using divine ki may differ from ordinary ki.\n\nDo not grant divine ki to every strong fighter or assume any character can sense it. Divine energy is not the same as magical power, a Dragon Ball wish or the authority of a deity. The campaign branch determines exactly which characters know and use it.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 33,
+      "insertion_order": 3300,
+      "keys": [
+        "God ki",
+        "divine ki",
+        "God Ki",
+        "Super Saiyan God",
+        "Beerus"
+      ],
+      "name": "DB.033 | Divine Ki and Godly Power",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.034 | Fusion: Potara and Fusion Dance",
+      "constant": false,
+      "content": "FUSION\n\nDragon Ball includes distinct fusion methods. Potara earrings and the Metamoran Fusion Dance have different conditions, duration rules, compatibility, preparation and historical revisions. Some forms are temporary and can end for specific reasons.\n\nFusion requires the actual items or instruction, correct participants and the relevant technique. It is not a casual ability every character knows. A fused being has a distinct combined identity, abilities and limitations; do not assume they simply act as two separate people in one body.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 34,
+      "insertion_order": 3400,
+      "keys": [
+        "Fusion",
+        "Potara fusion",
+        "Fusion Dance",
+        "Metamoran fusion"
+      ],
+      "name": "DB.034 | Fusion: Potara and Fusion Dance",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.035 | Senzu Beans, Healing, and Recovery",
+      "constant": false,
+      "content": "SENZU BEANS AND RECOVERY\n\nSenzu Beans are rare restorative items associated with Korin. They can restore significant physical condition and hunger in the stories, but their availability and healing boundaries are not universal medical treatment. The quantity, stock and distribution should follow the campaign's period.\n\nNatural recovery, medical treatment, senzu restoration, regeneration, Namekian healing, magical recovery and Dragon Ball resurrection are distinct mechanisms. Do not restore every injury, exhaustion or consequence automatically.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 35,
+      "insertion_order": 3500,
+      "keys": [
+        "Senzu Bean",
+        "Senzu Beans",
+        "Korin",
+        "healing"
+      ],
+      "name": "DB.035 | Senzu Beans, Healing, and Recovery",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.036 | Capsule Corporation and Hoi-Poi Capsules",
+      "constant": false,
+      "content": "CAPSULE CORPORATION\n\nCapsule Corporation is a major technology company founded by the Brief family and associated with Bulma. Hoi-Poi Capsules store and deploy certain objects and vehicles in compact form. Capsule technology is advanced engineering, not magic and not a universal ability of every character.\n\nOwnership, access, manufacturing knowledge and stock are separate. A player does not receive capsules, vehicles or Capsule Corp access merely because they know Bulma or visit West City.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 36,
+      "insertion_order": 3600,
+      "keys": [
+        "Capsule Corporation",
+        "Capsule Corp",
+        "Hoi-Poi Capsule",
+        "Bulma technology"
+      ],
+      "name": "DB.036 | Capsule Corporation and Hoi-Poi Capsules",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.037 | World Martial Arts Tournament",
+      "constant": false,
+      "content": "WORLD MARTIAL ARTS TOURNAMENT\n\nThe World Martial Arts Tournament is a major public competition with distinct rules, brackets, referees, arenas and eligibility conditions. Its history spans several Dragon Ball eras and has been affected by major threats and interruptions.\n\nTournament matches are not always fights to the death. Ring-outs, surrender, disqualification and referee judgement may matter. The current event, participants and rules must match the selected period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 37,
+      "insertion_order": 3700,
+      "keys": [
+        "World Martial Arts Tournament",
+        "Tenkaichi Budokai",
+        "martial arts tournament"
+      ],
+      "name": "DB.037 | World Martial Arts Tournament",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.038 | Turtle School and Master Roshi",
+      "constant": false,
+      "content": "TURTLE SCHOOL\n\nThe Turtle School is a martial-arts tradition associated with Master Roshi and students including Goku and Krillin. Its teaching emphasises foundational conditioning, discipline and practical martial arts alongside signature techniques such as the Kamehameha.\n\nTraining requires a teacher, time and practice. Knowing that the Turtle School exists does not grant its techniques or make a character a student. Master Roshi's role and capabilities vary by period.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 38,
+      "insertion_order": 3800,
+      "keys": [
+        "Turtle School",
+        "Kame-Sennin",
+        "Master Roshi",
+        "Turtle Hermit"
+      ],
+      "name": "DB.038 | Turtle School and Master Roshi",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.039 | Crane School and Rival Martial Traditions",
+      "constant": false,
+      "content": "CRANE SCHOOL\n\nThe Crane School is a rival martial-arts tradition associated with Master Shen, Tien Shinhan, Chiaotzu and Mercenary Tao. Its history includes tournament rivalry, techniques and differing attitudes toward combat.\n\nA student does not automatically share the school's philosophy or remain loyal to its master. Track personal training, departure, relationships and the actual techniques learned.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 39,
+      "insertion_order": 3900,
+      "keys": [
+        "Crane School",
+        "Tenshinhan",
+        "Tien Shinhan",
+        "Chiaotzu",
+        "Mercenary Tao"
+      ],
+      "name": "DB.039 | Crane School and Rival Martial Traditions",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.040 | Kame House",
+      "constant": false,
+      "content": "KAME HOUSE\n\nKame House is Master Roshi's home on a small island and a recurring meeting place for the Turtle School's circle. It is a residence, not a formal public training academy or an unrestricted safehouse. Who lives or visits there is period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 40,
+      "insertion_order": 4000,
+      "keys": [
+        "Kame House",
+        "Master Roshi's island",
+        "Turtle Hermit home"
+      ],
+      "name": "DB.040 | Kame House",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.041 | The Lookout and Earth's Guardian",
+      "constant": false,
+      "content": "THE LOOKOUT\n\nThe Lookout is a high-altitude sanctuary above Earth associated with the planet's guardian, Kami and later Dende. It includes facilities with distinct functions, including access to the Hyperbolic Time Chamber. The guardian's status and the Lookout's occupants change through the story.\n\nAccess requires a credible invitation, ability or established route. The Lookout is not a public observation deck, and its guardian's knowledge is not automatically shared with visitors.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 41,
+      "insertion_order": 4100,
+      "keys": [
+        "The Lookout",
+        "Kami's Lookout",
+        "Dende",
+        "Earth's guardian"
+      ],
+      "name": "DB.041 | The Lookout and Earth's Guardian",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.042 | Hyperbolic Time Chamber",
+      "constant": false,
+      "content": "HYPERBOLIC TIME CHAMBER\n\nThe Hyperbolic Time Chamber is a specialised training space with unusual time passage and harsh environmental conditions. Its rules and limitations have been revised or revisited across the story, so the exact version and access limit must follow the selected continuity and period.\n\nTraining inside it still requires food, rest, control and survival. Time dilation is not a free way to erase all consequences or perform unlimited training. Entry, exit and daily limits should be grounded in the relevant arc.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 42,
+      "insertion_order": 4200,
+      "keys": [
+        "Hyperbolic Time Chamber",
+        "Room of Spirit and Time",
+        "time chamber"
+      ],
+      "name": "DB.042 | Hyperbolic Time Chamber",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.043 | Planet Vegeta and Saiyan History",
+      "constant": false,
+      "content": "PLANET VEGETA AND SAIYAN HISTORY\n\nPlanet Vegeta became the central Saiyan homeworld in the era leading to Frieza's destruction of the planet. Saiyan history includes earlier homeworld traditions and the relationship between the Saiyans and the Frieza Force. Universe 6's Saiyans have a different history and homeworld context.\n\nDo not conflate Universe 6 Planet Sadala with Universe 7 Planet Vegeta. Survivors, royal history, planetary destruction and character knowledge are period- and universe-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 43,
+      "insertion_order": 4300,
+      "keys": [
+        "Planet Vegeta",
+        "Planet Sadala",
+        "Saiyan homeworld",
+        "Saiyan history"
+      ],
+      "name": "DB.043 | Planet Vegeta and Saiyan History",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.044 | Planet Namek",
+      "constant": false,
+      "content": "PLANET NAMEK\n\nNamek is the homeworld of the Namekians and the location of the Namekian Dragon Balls in major arcs. Its villages, elders, climate and later history are important to the Namek saga and subsequent events. The planet's condition and population status change through the story.\n\nThe Namekian Dragon Balls are not always available, and travel to Namek requires a spacecraft, ability or valid route. Do not use the planet's later status in an earlier campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 44,
+      "insertion_order": 4400,
+      "keys": [
+        "Planet Namek",
+        "Namekian villages",
+        "Namek Dragon Balls"
+      ],
+      "name": "DB.044 | Planet Namek",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.045 | Frieza Force",
+      "constant": false,
+      "content": "FRIEZA FORCE\n\nThe Frieza Force is an interstellar military and conquest organisation built around Frieza's authority. It uses ranks, squads, scouters, spacecraft, occupation forces and client or subordinate groups. Its members have varied motives and levels of loyalty.\n\nThe Force is not a single mind. Orders, intelligence, internal rivalry, fear, local commanders and timing matter. The Ginyu Force is an elite unit with its own members and methods. The organisation's structure changes after major defeats and leadership changes.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 45,
+      "insertion_order": 4500,
+      "keys": [
+        "Frieza Force",
+        "Frieza's army",
+        "Ginyu Force",
+        "Saiyan Force"
+      ],
+      "name": "DB.045 | Frieza Force",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.046 | Z Fighters and Earth's Defender Circle",
+      "constant": false,
+      "content": "Z FIGHTERS\n\n\"Z Fighters\" is a common informal name for the group of martial artists and allies who repeatedly defend Earth. Membership, presence and the label itself vary by era and source. Core figures include Goku, Vegeta, Gohan, Piccolo, Krillin, Bulma, Trunks and others at different times.\n\nThey are not a formal military institution with one permanent chain of command. Their relationships, training, families, responsibilities and availability change. A new character is not automatically a member or friend.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 46,
+      "insertion_order": 4600,
+      "keys": [
+        "Z Fighters",
+        "Z-Fighters",
+        "Earth's defenders",
+        "Goku's allies"
+      ],
+      "name": "DB.046 | Z Fighters and Earth's Defender Circle",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.047 | Galactic Patrol",
+      "constant": false,
+      "content": "GALACTIC PATROL\n\nThe Galactic Patrol is an interstellar peacekeeping organisation with jurisdiction and resources that differ from local planetary governments. Jaco is a notable Patrolman, and the organisation becomes central to the Galactic Patrol Prisoner storyline in Dragon Ball Super.\n\nThe Patrol's authority, technology, ranks, personnel and limits are story-specific. Membership or cooperation requires a credible route. The 2026 anime production announcement is a publication event, not an in-world campaign incident.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 47,
+      "insertion_order": 4700,
+      "keys": [
+        "Galactic Patrol",
+        "Galactic Patrolmen",
+        "Jaco",
+        "Merus"
+      ],
+      "name": "DB.047 | Galactic Patrol",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.048 | Universe 6 Saiyans and Their Society",
+      "constant": false,
+      "content": "UNIVERSE 6 SAIYANS\n\nUniverse 6 has its own Saiyan people and a surviving homeworld, Planet Sadala. Cabba, Caulifla and Kale are prominent Universe 6 Saiyans with histories and social roles distinct from Universe 7 Saiyans.\n\nDo not transfer Planet Vegeta's destruction, Frieza's occupation or Universe 7 royal history to Universe 6. Similar biology does not make their cultures, governments or personal experiences identical.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 48,
+      "insertion_order": 4800,
+      "keys": [
+        "Universe 6 Saiyans",
+        "Cabba",
+        "Caulifla",
+        "Kale",
+        "Sadala"
+      ],
+      "name": "DB.048 | Universe 6 Saiyans and Their Society",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.049 | Pride Troopers and Universe 11",
+      "constant": false,
+      "content": "PRIDE TROOPERS\n\nThe Pride Troopers are a superhero-like team associated with Universe 11 and the Tournament of Power. Jiren, Toppo and Dyspo are major members with different abilities and temperaments. Their team ethic and institutional role are distinct from the Z Fighters.\n\nTheir roster, status and knowledge depend on the campaign period. A tournament participant does not automatically know every event in the other universes.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 49,
+      "insertion_order": 4900,
+      "keys": [
+        "Pride Troopers",
+        "Universe 11",
+        "Jiren",
+        "Toppo",
+        "Dyspo"
+      ],
+      "name": "DB.049 | Pride Troopers and Universe 11",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.050 | Red Ribbon Army and Successor Groups",
+      "constant": false,
+      "content": "RED RIBBON ARMY\n\nThe Red Ribbon Army is a military organisation that appears in the original Dragon Ball and has later successors and related research groups. Its history includes global ambitions, advanced weapons, android development and attempts to use technology to overcome powerful opponents.\n\nDistinguish the original organisation, later revival movements, individual scientists and successor groups. The name alone does not establish command, membership or shared knowledge.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 50,
+      "insertion_order": 5000,
+      "keys": [
+        "Red Ribbon Army",
+        "Red Ribbon",
+        "Dr. Gero",
+        "Hedo"
+      ],
+      "name": "DB.050 | Red Ribbon Army and Successor Groups",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.051 | Heeters and Planet Cereal",
+      "constant": false,
+      "content": "THE HEETERS AND PLANET CEREAL\n\nThe Heeters are an interstellar group whose members include Elec, Gas, Macki and Oil. Their story intersects with the Granolah arc and the histories of Planet Cereal, the Saiyans and the Frieza Force. Their motives, power and alliances are period-specific.\n\nDo not assume every Heeter shares Elec's plans or that information from the Granolah arc is known before it occurs in the campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 51,
+      "insertion_order": 5100,
+      "keys": [
+        "Heeters",
+        "Elec",
+        "Gas",
+        "Macki",
+        "Oil",
+        "Planet Cereal"
+      ],
+      "name": "DB.051 | Heeters and Planet Cereal",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.052 | Son Goku: Character Profile",
+      "constant": false,
+      "content": "SON GOKU — PROFILE\n\nSon Goku, born Kakarot, is a Saiyan raised on Earth. His life is shaped by martial-arts training, friends, family, repeated encounters with powerful rivals and a desire to test himself. His personality, knowledge and priorities vary by period but should not be reduced to battle hunger alone.\n\nGoku's forms, techniques, strength, injuries, family status and knowledge must match the selected continuity and campaign date. Do not import later Super abilities into an original Dragon Ball or early Z campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 52,
+      "insertion_order": 5200,
+      "keys": [
+        "Son Goku",
+        "Goku",
+        "Kakarot"
+      ],
+      "name": "DB.052 | Son Goku: Character Profile",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.053 | Vegeta: Character Profile",
+      "constant": false,
+      "content": "VEGETA — PROFILE\n\nVegeta is the Saiyan prince and a former member of the Frieza Force whose pride, rivalry with Goku, family life and changing loyalties shape his story. His development is gradual and period-dependent. He is not simply a second Goku or a permanently villainous character.\n\nTrack his power, transformations, relationships, political identity, family and personal motives according to the chosen arc. Do not give early Vegeta the knowledge or relationships of later periods.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 53,
+      "insertion_order": 5300,
+      "keys": [
+        "Vegeta",
+        "Prince of all Saiyans",
+        "Vegeta IV"
+      ],
+      "name": "DB.053 | Vegeta: Character Profile",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.054 | Gohan: Character Profile",
+      "constant": false,
+      "content": "GOHAN — PROFILE\n\nGohan is the son of Goku and Chi-Chi, whose life moves between family, study, martial arts and extraordinary battles. His potential, training, transformations and willingness to fight vary by period and circumstance.\n\nGohan is not automatically a full-time martial artist or a copy of Goku. His forms and later developments, including Beast, must be placed in the right branch and period. Preserve his civilian ambitions and family life.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 54,
+      "insertion_order": 5400,
+      "keys": [
+        "Son Gohan",
+        "Gohan",
+        "Great Saiyaman",
+        "Beast Gohan"
+      ],
+      "name": "DB.054 | Gohan: Character Profile",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.055 | Piccolo: Character Profile",
+      "constant": false,
+      "content": "PICCOLO — PROFILE\n\nPiccolo's history begins with the split between Kami and the entity known as Demon King Piccolo, followed by Piccolo Jr.'s rivalry with Goku and later transformation into an ally and mentor. His Namekian identity and fusions are central to his development.\n\nPiccolo's relationships, moral outlook, power and forms vary by era. Do not treat Demon King Piccolo and Piccolo Jr. as interchangeable in memory or motives. Orange Piccolo belongs to the later Super: SUPER HERO branch.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 55,
+      "insertion_order": 5500,
+      "keys": [
+        "Piccolo",
+        "Piccolo Junior",
+        "Demon King Piccolo",
+        "Orange Piccolo"
+      ],
+      "name": "DB.055 | Piccolo: Character Profile",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.056 | Bulma: Character Profile",
+      "constant": false,
+      "content": "BULMA — PROFILE\n\nBulma is an exceptionally gifted inventor and a central member of Goku's circle from the earliest Dragon Ball adventure. Her work includes capsules, scanners, spacecraft, time-travel technology and other inventions. She is also a member of the Brief family and a leader within Capsule Corporation.\n\nBulma is not a combat fighter by default. Her scientific knowledge, resources, family relationships and current projects are period-dependent. Access to her inventions requires permission, materials, facilities and a credible relationship.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 56,
+      "insertion_order": 5600,
+      "keys": [
+        "Bulma",
+        "Bulma Brief",
+        "Capsule Corporation heiress"
+      ],
+      "name": "DB.056 | Bulma: Character Profile",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.057 | Krillin: Character Profile",
+      "constant": false,
+      "content": "KRILLIN — PROFILE\n\nKrillin is a human martial artist and long-time friend of Goku. His training, courage, tactical skill and personal life are distinct from Saiyan power progression. He has studied under Master Roshi and later fought alongside Earth's defenders.\n\nKrillin's abilities, techniques, relationships and active status must match the campaign period. Do not reduce his role to a power comparison with Saiyans.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 57,
+      "insertion_order": 5700,
+      "keys": [
+        "Krillin",
+        "Kuririn"
+      ],
+      "name": "DB.057 | Krillin: Character Profile",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.058 | Frieza: Character Profile",
+      "constant": false,
+      "content": "FRIEZA — PROFILE\n\nFrieza is a galactic tyrant associated with the Frieza Force and the destruction of Planet Vegeta. His transformations, political reach, personal cruelty, strategic intelligence and return to power vary across the story.\n\nFrieza's current form, resources, alliances and status are period-specific. Black Frieza is a later manga development and must not appear in an earlier campaign. Knowledge of his survival or plans is also character-specific.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 58,
+      "insertion_order": 5800,
+      "keys": [
+        "Frieza",
+        "Freeza",
+        "Emperor Frieza",
+        "Black Frieza"
+      ],
+      "name": "DB.058 | Frieza: Character Profile",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.059 | Cell: Character Profile",
+      "constant": false,
+      "content": "CELL — PROFILE\n\nCell is a bio-engineered antagonist associated with Dr. Gero's research, combining genetic material and traits from powerful fighters. His forms and development depend on absorption of Androids 17 and 18 in the relevant continuity. His abilities are not the standard template for all androids or bio-engineered beings.\n\nCell Max from the Super: SUPER HERO branch is distinct from the original Cell. Do not merge their bodies, memories, capabilities or event histories.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 59,
+      "insertion_order": 5900,
+      "keys": [
+        "Cell",
+        "Perfect Cell",
+        "Imperfect Cell",
+        "Cell Max"
+      ],
+      "name": "DB.059 | Cell: Character Profile",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.060 | Majin Buu: Character Profile",
+      "constant": false,
+      "content": "MAJIN BUU — PROFILE\n\nMajin Buu is an ancient magical being with distinct forms and personalities created through transformation, splitting and absorption. Fat Buu, Evil Buu, Super Buu and Kid Buu are not one stable personality with interchangeable memories.\n\nThe current Buu form, relationships, morality and power must follow the campaign date. Do not assume every form can be summoned or reversed at will.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 60,
+      "insertion_order": 6000,
+      "keys": [
+        "Majin Buu",
+        "Fat Buu",
+        "Kid Buu",
+        "Good Buu"
+      ],
+      "name": "DB.060 | Majin Buu: Character Profile",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.061 | Beerus and Whis: Character Profiles",
+      "constant": false,
+      "content": "BEERUS AND WHIS\n\nBeerus is Universe 7's God of Destruction; Whis is his Angel attendant and martial instructor. Their relationship, divine duties, sleeping periods, knowledge and interaction with mortals vary by story. Beerus is not simply a villain, and Whis does not act as an unrestricted servant of mortals.\n\nThe 2026 Dragon Ball Super: Beerus project is an enhanced anime edition of the earlier Beerus material, not a new character state in every continuity.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 61,
+      "insertion_order": 6100,
+      "keys": [
+        "Beerus",
+        "Whis",
+        "God of Destruction of Universe 7"
+      ],
+      "name": "DB.061 | Beerus and Whis: Character Profiles",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.062 | Broly: Character and Version Control",
+      "constant": false,
+      "content": "BROLY — PROFILE AND VERSION CONTROL\n\nBroly has different versions across the original Z films and Dragon Ball Super: Broly. The Z-film Broly and Super continuity Broly have distinct origins, personalities, histories and relationships. Never merge them into one biography.\n\nThe Super version's Saiyan background and relationship with Goku and Vegeta are tied to the Super: Broly film branch and its later references. His control, forms and experience are period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 62,
+      "insertion_order": 6200,
+      "keys": [
+        "Broly",
+        "Legendary Super Saiyan",
+        "Dragon Ball Super Broly"
+      ],
+      "name": "DB.062 | Broly: Character and Version Control",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.063 | Future Trunks and Timeline Branches",
+      "constant": false,
+      "content": "TRUNKS AND FUTURE TIMELINES\n\nTrunks has distinct present and future versions, and the Future Trunks timeline has its own history of Androids, conflict, survival and time travel. Present Trunks and Future Trunks must not share memories or experiences automatically.\n\nTime travel creates complex branches and is not ordinary transportation. Track point of departure, destination, branch, causal changes and knowledge. The Super anime's Future Trunks arc differs in details from the manga version.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 63,
+      "insertion_order": 6300,
+      "keys": [
+        "Future Trunks",
+        "Trunks",
+        "Future timeline",
+        "Time Machine"
+      ],
+      "name": "DB.063 | Future Trunks and Timeline Branches",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.064 | Androids 17 and 18: Character Profiles",
+      "constant": false,
+      "content": "ANDROID 17 AND ANDROID 18\n\nAndroids 17 and 18 are artificial humans created through Dr. Gero's work, with histories that differ from the androids' original roles as antagonists. Their personalities, relationships, power and lives develop across later arcs.\n\nDo not treat the two as interchangeable or assume they have identical equipment, motives or energy mechanisms. Their later family and professional lives are period-dependent.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 64,
+      "insertion_order": 6400,
+      "keys": [
+        "Android 17",
+        "Android 18",
+        "Lapis",
+        "Lazuli"
+      ],
+      "name": "DB.064 | Androids 17 and 18: Character Profiles",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.065 | Goku Black and Zamasu",
+      "constant": false,
+      "content": "GOKU BLACK AND ZAMASU\n\nGoku Black and Zamasu are connected through a specific divine plot involving a body theft, time travel and alternate timelines in the Super anime and manga branches. Their identities, motivations, fusion and outcomes differ between those versions.\n\nDo not treat Goku Black as an ordinary alternate Goku or assume every character knows his origin. The exact chain of events and future timeline must follow the selected adaptation.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 65,
+      "insertion_order": 6500,
+      "keys": [
+        "Goku Black",
+        "Zamasu",
+        "Future Zamasu",
+        "Time Ring"
+      ],
+      "name": "DB.065 | Goku Black and Zamasu",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.066 | Moro and the Galactic Patrol Prisoner Arc",
+      "constant": false,
+      "content": "MORO — GALACTIC PATROL PRISONER STORY\n\nThe Galactic Patrol Prisoner arc is a Dragon Ball Super manga storyline featuring Moro, an ancient sorcerer and planet-consuming threat, and the Galactic Patrol's involvement with Goku and Vegeta. Its events and mechanics are manga-branch facts unless a later adaptation establishes its own version.\n\nDo not treat the 2026 anime production announcement as proof that the arc has already aired. The Galactic Patrol anime project was officially announced as in production on January 25, 2026; the announcement described it as following the anime's Universe Survival Arc while drawing on the manga's Galactic Patrol Prisoner arc.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 66,
+      "insertion_order": 6600,
+      "keys": [
+        "Moro",
+        "Planet-Eater Moro",
+        "Galactic Patrol Prisoner",
+        "Moro arc"
+      ],
+      "name": "DB.066 | Moro and the Galactic Patrol Prisoner Arc",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.067 | Granolah, the Cerealian Survivor",
+      "constant": false,
+      "content": "GRANOLAH — PROFILE\n\nGranolah is a Cerealian survivor whose history is connected to the destruction of Planet Cereal, the Saiyans and the Frieza Force. His story explores vengeance, memory, wish-granting consequences and the difference between power gained and time remaining.\n\nHis history and power state belong to the Dragon Ball Super manga branch. Do not import the arc's revelations into earlier campaigns or treat a wish as a cost-free upgrade.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 67,
+      "insertion_order": 6700,
+      "keys": [
+        "Granolah",
+        "Planet Cereal",
+        "Cerealian",
+        "Dragon Ball Super Granolah arc"
+      ],
+      "name": "DB.067 | Granolah, the Cerealian Survivor",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.068 | Super: SUPER HERO and Later Power States",
+      "constant": false,
+      "content": "SUPER: SUPER HERO — BRANCH AND EVENT\n\nDragon Ball Super: SUPER HERO is a later film storyline involving the Red Ribbon Army's revival, new artificial threats and major developments for Gohan and Piccolo. Its manga adaptation and anime/film presentation should be kept distinct where details differ.\n\nBeast Gohan, Orange Piccolo and Cell Max belong to this later story context. They are not available in earlier campaign periods, and their presence does not mean every character knows the events or their details.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 68,
+      "insertion_order": 6800,
+      "keys": [
+        "Dragon Ball Super Super Hero",
+        "Super Hero",
+        "Beast Gohan",
+        "Orange Piccolo",
+        "Cell Max"
+      ],
+      "name": "DB.068 | Super: SUPER HERO and Later Power States",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.069 | Dragon Ball DAIMA: Continuity Boundary",
+      "constant": false,
+      "content": "DRAGON BALL DAIMA — CONTINUITY BOUNDARY\n\nDragon Ball DAIMA is an original anime project whose original concept, story and character designs were credited to Akira Toriyama. Its plot involves Goku and friends being transformed into smaller forms and travelling into the Demon Realm following Gomah's conspiracy.\n\nDAIMA has its own sequence of events, characters, rules and visual treatment. Keep it as a clearly selected branch rather than silently mixing its Demon Realm lore or miniaturised forms into an unrelated manga or Super anime campaign.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 69,
+      "insertion_order": 6900,
+      "keys": [
+        "Dragon Ball DAIMA",
+        "DAIMA",
+        "Demon Realm",
+        "Gomah"
+      ],
+      "name": "DB.069 | Dragon Ball DAIMA: Continuity Boundary",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.070 | Dragon Ball GT: Separate Sequel Anime",
+      "constant": false,
+      "content": "DRAGON BALL GT — SEPARATE BRANCH\n\nDragon Ball GT is a sequel anime that began broadcasting in 1996, as listed in the official franchise chronology. It is not part of the original Toriyama manga and has a distinct continuation, characters, transformations and events.\n\nGT material may be used when the user selects that branch or an explicit crossover. Do not treat Super manga or anime events as automatically occurring before or within GT. Keep GT forms, villains and timeline separate.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 70,
+      "insertion_order": 7000,
+      "keys": [
+        "Dragon Ball GT",
+        "GT continuity",
+        "Baby",
+        "Shadow Dragons"
+      ],
+      "name": "DB.070 | Dragon Ball GT: Separate Sequel Anime",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.071 | Films and Adaptation Variants",
+      "constant": true,
+      "content": "FILMS AND ADAPTATION VARIANTS\n\nDragon Ball films range from earlier Z-era theatrical stories to later Super-era films. Many older Z movies tell stories that do not fit neatly into the main manga chronology. Super-era films such as Battle of Gods, Resurrection 'F', Broly and SUPER HERO relate to the broader Super story but have adaptation-specific details.\n\nSelect the exact film, manga or anime version before using its events. A film-only villain is not automatically part of the manga's historical timeline.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 71,
+      "insertion_order": 7100,
+      "keys": [
+        "Dragon Ball films",
+        "Z movies",
+        "Super Broly",
+        "Battle of Gods",
+        "Resurrection F"
+      ],
+      "name": "DB.071 | Films and Adaptation Variants",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.072 | Games and Promotional Continuities",
+      "constant": false,
+      "content": "GAMES AND PROMOTIONAL CONTINUITIES\n\nDragon Ball games and promotional projects can introduce alternate histories, custom protagonists, transformations, crossovers and what-if scenarios. Xenoverse, Super Dragon Ball Heroes and other game continuities are not automatically the original manga, Super manga or television anime.\n\nA game mechanic, avatar, transformation or character relationship is not canon to another branch merely because it appears in an official licensed game. If a user chooses a game continuity, identify the title and use its own rules.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 72,
+      "insertion_order": 7200,
+      "keys": [
+        "Dragon Ball games",
+        "Xenoverse",
+        "Heroes",
+        "Sparking Zero",
+        "Super Dragon Ball Heroes"
+      ],
+      "name": "DB.072 | Games and Promotional Continuities",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.073 | The Demon Realm",
+      "constant": false,
+      "content": "THE DEMON REALM\n\nDragon Ball uses demon-related concepts across different periods and works. DAIMA develops a specific Demon Realm with its own worlds, inhabitants and political structure. Earlier Dragon Ball stories also use demon and underworld terminology with distinct contexts.\n\nDo not collapse every demon, demon realm, underworld or magical being into one shared geography. Use the realm's selected continuity, access rules and political history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 73,
+      "insertion_order": 7300,
+      "keys": [
+        "Demon Realm",
+        "Demon World",
+        "Supreme Demon King",
+        "DAIMA Demon Realm"
+      ],
+      "name": "DB.073 | The Demon Realm",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.074 | West City and Capsule Corporation",
+      "constant": false,
+      "content": "WEST CITY\n\nWest City is a major urban centre and the home of Capsule Corporation's headquarters. It is a modern city in a world where advanced technology, martial artists and unusual creatures coexist. Its districts, infrastructure and public life continue outside the main cast's adventures.\n\nDo not assume the city is destroyed, repaired or under emergency conditions unless the campaign's events establish it. Capsule Corporation security and access are not automatically available to visitors.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 74,
+      "insertion_order": 7400,
+      "keys": [
+        "West City",
+        "Capsule Corporation headquarters",
+        "Capsule Corp"
+      ],
+      "name": "DB.074 | West City and Capsule Corporation",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.075 | Beerus' Planet",
+      "constant": false,
+      "content": "BEERUS' PLANET\n\nBeerus' planet is a divine residence and training location associated with Beerus and Whis. It has unusual environmental features and access conditions. It is not a public resort or an ordinary location any mortal can travel to without permission or a credible route.\n\nTraining with Whis has specific context, prerequisites and expectations. A character's presence there does not automatically mean they have learned divine techniques.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 75,
+      "insertion_order": 7500,
+      "keys": [
+        "Beerus' planet",
+        "Beerus planet",
+        "Whis training world"
+      ],
+      "name": "DB.075 | Beerus' Planet",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.076 | Planet Sadala",
+      "constant": false,
+      "content": "PLANET SADALA\n\nPlanet Sadala is the homeworld of Universe 6's Saiyans and has a different history from Universe 7's Planet Vegeta. Its Saiyan society has not followed the same path of conquest under Frieza. The planet's leadership, culture and current condition are tied to the Universe 6 branch.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 76,
+      "insertion_order": 7600,
+      "keys": [
+        "Planet Sadala",
+        "Universe 6 Saiyan homeworld"
+      ],
+      "name": "DB.076 | Planet Sadala",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.077 | Planet Cereal",
+      "constant": false,
+      "content": "PLANET CEREAL\n\nPlanet Cereal is the homeworld of the Cerealians and the setting for important historical events tied to the Granolah arc. Its destruction and surviving population are central to the manga's account. Do not import Planet Cereal's later revelations into an earlier campaign or assume every character knows its history.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 77,
+      "insertion_order": 7700,
+      "keys": [
+        "Planet Cereal",
+        "Cerealian homeworld",
+        "Granolah"
+      ],
+      "name": "DB.077 | Planet Cereal",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    },
+    {
+      "case_sensitive": false,
+      "comment": "DB.078 | 2026 Publication Snapshot",
+      "constant": true,
+      "content": "PUBLICATION SNAPSHOT — 5 DECEMBER 2026\n\nThe official Dragon Ball site announced on 25 January 2026 that Dragon Ball Super: The Galactic Patrol had been set for production. The announcement described it as the story following the anime's Universe Survival Arc and adapting the Galactic Patrol Prisoner story featuring Goku, Vegeta, the Galactic Patrol and Moro. This is a production announcement; it does not establish that the anime has already aired.\n\nThe official site also announced Dragon Ball Super: Beerus as an ENHANCED anime edition, with Japanese broadcasting beginning 11 October 2026. The official description says the new edition revisits the Goku–Beerus encounter and uses new footage and updated visual/audio direction.\n\nVIZ's official Dragon Ball Super chapter page currently lists Chapter 104 as the latest chapter available in its catalogue. This is a publisher-catalogue snapshot, not a claim that the manga has resumed regular monthly publication or that no other regional material exists.\n\nUse these as dated publication facts only. Do not force them into a campaign whose selected continuity or date does not include them.",
+      "enabled": true,
+      "extensions": {
+        "selectiveLogic": 0,
+        "goonpai_book": "DB.Universal Lorebook"
+      },
+      "id": 78,
+      "insertion_order": 7800,
+      "keys": [
+        "2026 Dragon Ball",
+        "Dragon Ball 2026",
+        "Dragon Ball Super The Galactic Patrol",
+        "Dragon Ball Super Beerus"
+      ],
+      "name": "DB.078 | 2026 Publication Snapshot",
+      "position": "before_char",
+      "secondary_keys": [],
+      "selective": false,
+      "selectiveLogic": 0
+    }
+  ]
+}
