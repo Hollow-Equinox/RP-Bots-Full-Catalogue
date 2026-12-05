@@ -1,3 +1,8 @@
+# 2026-12-05 — Marvel Story and RPG behaviour prompts
+
+Added separate Marvel Story Mode and always-on RPG full behaviour prompts. Both are below GoonPAI's 28,000-character native read window. Story explicitly excludes RPG mechanics; RPG preserves always-on execution, source-specific powers and costs, Mana 0/0 for non-mystical characters, the exact two-Lorebook Studio loadout and the required status footer.
+
+Character Card V2 exports, nine alternate greetings each, separate user-side prompt copies and field-by-field Studio Setup Packs are the next build stage. No live Studio import or runtime check is represented.
 # 2026-12-05 — Marvel Lorebook entry-name normalization
 
 Normalized the 261 Universal Lorebook entry names to the same `MAR.### | Title` convention used by the existing franchise Lorebooks. Entry IDs, trigger keys, factual content, settings and activation metadata remain unchanged. This corrects the entry-name prefix before the Character Card V2 portability snapshot is built.
