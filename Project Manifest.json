@@ -466,8 +466,8 @@
     },
     {
       "path": "Bot Setup/RPG Project Release Notes.docx.txt",
-      "size_bytes": 84557,
-      "git_blob_sha": "5bdd2d620ce4f7f3963af9da995ff14d8970c996"
+      "size_bytes": 84939,
+      "git_blob_sha": "5385b538232caebd68bdcf174149127b6bb971fd"
     },
     {
       "path": "Bot Setup/Where_Winds_Meet_-_RPG Studio Setup.md",
@@ -791,8 +791,8 @@
     },
     {
       "path": "Bots/Marvel/Deployment Lorebooks/Marvel.Universal Lorebook.json",
-      "size_bytes": 285498,
-      "git_blob_sha": "98520889a05bb15e5501d83e8aee01f9fed20f15"
+      "size_bytes": 281844,
+      "git_blob_sha": "8d6e001bc7b6344b9a0396e50cf6e84caa19fcae"
     },
     {
       "path": "Bots/Marvel/Deployment Lorebooks/Marvel.RPG System Lorebook.json",
@@ -1976,7 +1976,7 @@
     "dedicated_repository_latest_commit": "981d9d14bcd6983305c12f287c67f29f45da7342",
     "last_verified": "2026-12-01"
   },
-  "release_updated_at": "2026-12-03",
+  "release_updated_at": "2026-12-05",
   "hp_rpg_card_review": {
     "completed": "2026-11-30",
     "cards": {
@@ -2228,7 +2228,7 @@
       "path": "Bots/Marvel/Deployment Lorebooks/Marvel.Universal Lorebook.json",
       "entries": 261,
       "status": "Model 1 broad setting reference; source audit and targeted corrections remain before final Story/RPG card deployment",
-      "size_bytes": 285498
+      "size_bytes": 281844
     },
     "source_references": [
       {

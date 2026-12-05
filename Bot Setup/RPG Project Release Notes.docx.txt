@@ -1,3 +1,7 @@
+# 2026-12-05 — Marvel Lorebook entry-name normalization
+
+Normalized the 261 Universal Lorebook entry names to the same `MAR.### | Title` convention used by the existing franchise Lorebooks. Entry IDs, trigger keys, factual content, settings and activation metadata remain unchanged. This corrects the entry-name prefix before the Character Card V2 portability snapshot is built.
+
 # 2026-12-03 — Marvel RPG System Lorebook foundation
 
 Created `Bots/Marvel/Deployment Lorebooks/Marvel.RPG System Lorebook.json` as a 166-entry executable mechanics collection. It preserves the complete 141-entry Generic RPG System framework and adds 25 Marvel-specific modules covering power-source taxonomy; mutant and non-mutant powers; technology; gamma; mysticism and source-bound resources; cosmic sources; symbiotes; psychic abilities; resource separation; movement; regeneration; power copying/suppression; equipment; team operations; civilian safety; law, identity, chronology and character-sheet boundaries.
